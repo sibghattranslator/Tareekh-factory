@@ -9,7 +9,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 EPIS = ROOT / "episodes"; IMGS = ROOT / "images"; RECS = ROOT / "recordings"
-READY = ROOT / "Ready to Upload"; MUSIC = ROOT / "music"; WORK = ROOT / "factory" / "_work"
+import paths
+READY = paths.READY; MUSIC = ROOT / "music"; WORK = paths.WORK
 W, H, FPS = 1920, 1080, 30
 VOICE_HI = os.environ.get("TK_VOICE", "hi-IN-MadhurNeural")  # male Hindi voice (reads narration_hi); female: hi-IN-SwaraNeural
 VOICE_UR = "ur-PK-AsadNeural"                            # only for old episodes that have no narration_hi
@@ -25,7 +26,10 @@ def ffmpeg():
 
 
 def run(args):
-    r = subprocess.run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y"] + [str(a) for a in args])
+    try:
+        import v2; a = v2.gpu_args(args)
+    except Exception: a = [str(x) for x in args]
+    r = subprocess.run([ffmpeg(), "-hide_banner", "-loglevel", "error", "-y"] + a)
     if r.returncode: raise RuntimeError("ffmpeg failed: " + " ".join(map(str, args[:6])))
 
 
@@ -473,6 +477,9 @@ def build_short_v2(ep, sh, k, work, rec_dir, final):
 
 def render(ep_file):
     ep = ep_file.stem
+    try:
+        import flowprompts; flowprompts.ensure(ep_file)               # Flow shots from PROMPTS.txt if not placed yet
+    except Exception as e: print(f"  (could not read PROMPTS.txt: {e})")
     data = json.loads(ep_file.read_text(encoding="utf-8"))
     out_dir = READY / ep; sh_dir = out_dir / "Shorts"
     (IMGS / ep).mkdir(parents=True, exist_ok=True)
@@ -484,6 +491,12 @@ def render(ep_file):
             for f in old: f.unlink()
             shutil.rmtree(sh_dir, ignore_errors=True); old = []
             if data.get("reupload"): (out_dir / "uploaded.json").unlink(missing_ok=True)   # new version replaces the live one
+    if data.get("format") == 2 and old:
+        import v2
+        if v2.flow_newer(ep, data, min(f.stat().st_mtime for f in old)):
+            print(f"  {ep}: new Google Flow pictures/videos - making the video again")
+            for f in old: f.unlink()
+            shutil.rmtree(sh_dir, ignore_errors=True); old = []
     if fetch_pictures(ep) and old:
         print(f"  {ep}: new pictures downloaded - making the video again")
         for f in old: f.unlink()
