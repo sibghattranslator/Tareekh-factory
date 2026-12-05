@@ -88,7 +88,7 @@ def get_service():
             sys.exit("\n  The Google sign-in file (client_secret.json) was not found.\n"
                      "  Copy the file client_secret....json from your Chestha Exams Winner folder into:\n"
                      f"     {HERE}\n  and rename it to client_secret.json. Then run DETAILS.bat again.")
-        print("\n  A browser window opens: sign in with Sibghatuu@gmail.com.\n")
+        print(GUIDE)
         creds = InstalledAppFlow.from_client_secrets_file(str(sec), SCOPES).run_local_server(port=0, prompt="select_account consent")
     TOKEN_F.write_text(creds.to_json())
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
@@ -113,15 +113,29 @@ def signed_channel(yt):
     except Exception as e: return (None, str(e)[:100])
 
 
+GUIDE = """
+  ==================================================================
+   GOOGLE SIGN-IN - please read, this is the step that goes wrong
+   1. Click your account  Sibghatuu@gmail.com
+   2. A list of CHANNELS / brand accounts appears.
+      Click   TAREEKH KI KAHANI   (NOT 'Badrango Data Comparison')
+      If you do not see it, scroll down or click 'Show all'.
+   3. Click Continue / Allow (tick every box).
+  =================================================================="""
+
+
 def right_channel():
-    """Private (just uploaded) videos are only visible when signed in AS the channel. Wrong one: sign in once more."""
+    """Private (just uploaded) videos are only visible when signed in AS the channel Tareekh Ki Kahani."""
     yt = get_service(); cid, name = signed_channel(yt)
-    if cid != CHANNEL_ID:
-        print(f"\n  Signed in as '{name}', not Tareekh Ki Kahani, so new private videos cannot be seen.")
-        print("  The browser opens again: choose the  TAREEKH KI KAHANI  channel.")
+    for attempt in (1, 2, 3):
+        if cid == CHANNEL_ID: break
+        print(f"\n  Signed in as '{name}' - that is the WRONG channel, so your new private videos are invisible.")
+        print(GUIDE)
         if TOKEN_F.exists(): TOKEN_F.unlink()
         yt = get_service(); cid, name = signed_channel(yt)
-        if cid != CHANNEL_ID: print(f"\n  WARNING: still signed in as '{name}'. New private videos may be missing.")
+    if cid != CHANNEL_ID:
+        sys.exit(f"\n  STOPPED: still signed in as '{name}', not Tareekh Ki Kahani.\n"
+                 "  Nothing was changed. Run DAILY_2_PUBLISH.bat again and click TAREEKH KI KAHANI in the channel list.")
     log(f"Signed in as: {name}")
     return yt
 
