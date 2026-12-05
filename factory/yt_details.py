@@ -89,6 +89,44 @@ def call(req):
 
 
 # ----------------------------------------------------------------------------- what is on the channel / what we know
+def signed_channel(yt):
+    try:
+        me = call(yt.channels().list(part="id,snippet", mine=True)).get("items", [])
+        return (me[0]["id"], me[0]["snippet"]["title"]) if me else (None, "no channel")
+    except Stop: raise
+    except Exception as e: return (None, str(e)[:100])
+
+
+def right_channel():
+    """Private (just uploaded) videos are only visible when signed in AS the channel. Wrong one: sign in once more."""
+    yt = get_service(); cid, name = signed_channel(yt)
+    if cid != CHANNEL_ID:
+        print(f"\n  Signed in as '{name}', not Tareekh Ki Kahani, so new private videos cannot be seen.")
+        print("  The browser opens again: choose the  TAREEKH KI KAHANI  channel.")
+        if TOKEN_F.exists(): TOKEN_F.unlink()
+        yt = get_service(); cid, name = signed_channel(yt)
+        if cid != CHANNEL_ID: print(f"\n  WARNING: still signed in as '{name}'. New private videos may be missing.")
+    log(f"Signed in as: {name}")
+    return yt
+
+
+def match_by_file(yt, vids, targets):
+    """For videos whose title does not match: compare the uploaded file's name / exact size (owner only)."""
+    out = {}
+    ids = [v["id"] for v in vids]
+    by_name = {norm(t["name"]): t for t in targets}
+    by_size = {t["size"]: t for t in targets if t.get("size")}
+    try:
+        for k in range(0, len(ids), 50):
+            for it in call(yt.videos().list(part="fileDetails", id=",".join(ids[k:k + 50]))).get("items", []):
+                f = it.get("fileDetails", {})
+                t = by_size.get(int(f.get("fileSize") or 0)) or by_name.get(norm(Path(f.get("fileName") or "").stem))
+                if t: out[it["id"]] = t
+    except Stop: raise
+    except Exception as e: log(f"(could not check file names: {str(e)[:120]})")
+    return out
+
+
 def channel_videos(yt):
     """Reads Tareekh Ki Kahani by its channel id (works whichever channel of Sibghatuu the sign-in landed on)."""
     items = call(yt.channels().list(part="id,snippet,contentDetails", id=CHANNEL_ID)).get("items", [])
@@ -121,12 +159,12 @@ def build_targets(skip):
         if not longs: continue
         ep = d.name
         meta = Y.parse_upload(d, ep)
-        out.append(dict(ep=ep, dir=d, kind="long", name=longs[0].stem, norm=norm(longs[0].stem), index=0, meta=meta))
+        out.append(dict(ep=ep, dir=d, kind="long", name=longs[0].stem, norm=norm(longs[0].stem), size=longs[0].stat().st_size, index=0, meta=meta))
         shorts = sorted((d / "Shorts").glob("*.mp4")) if (d / "Shorts").exists() else []
         for i, f in enumerate(shorts):
             sm = dict(meta); sm["title"] = f.stem[:100]
             sm["desc"] = f"{re.sub(r'#Shorts', '', f.stem).strip(' -')} - full video on the channel.\n\n#Shorts #TareekhKiKahani"
-            out.append(dict(ep=ep, dir=d, kind="short", name=f.stem, norm=norm(f.stem), index=i, meta=sm))
+            out.append(dict(ep=ep, dir=d, kind="short", name=f.stem, norm=norm(f.stem), size=f.stat().st_size, index=i, meta=sm))
     return out
 
 
@@ -247,12 +285,21 @@ def main():
     targets = build_targets(Y.skipped_episodes())
     if not targets: sys.exit("  No finished episodes found in 'Ready to Upload'.")
     print("\n  Signing in to Google / reading your channel ...")
-    yt = get_service(); vids = channel_videos(yt)
+    yt = right_channel(); vids = channel_videos(yt)
     found, unmatched = [], []
+    private = [v for v in vids if v["status"]["privacyStatus"] == "private" and match(v["snippet"]["title"], targets) is None]
+    by_file = match_by_file(yt, private, targets) if private else {}
+    log(f"{len(vids)} videos read from the channel.")
     for v in vids:
-        t = match(v["snippet"]["title"], targets)
+        t = match(v["snippet"]["title"], targets) or by_file.get(v["id"])
         if t: found.append((v, t))
         elif v["status"]["privacyStatus"] == "private" and not v["status"].get("publishAt"): unmatched.append(v["snippet"]["title"])
+    have = {(t["ep"], t["kind"], t["index"]) for v, t in found}
+    missing = [t for t in targets if (t["ep"], t["kind"], t["index"]) not in have]
+    if missing:
+        print("\n  NOT FOUND on the channel (upload these, or check they went to Tareekh Ki Kahani):")
+        for t in missing: print(f"     {t['ep']} {t['kind']:5}  {t['name'][:60]}")
+        print()
     if not found:
         print("  No video on the channel matches your episodes yet. Upload the video files in YouTube Studio first")
         print("  (keep the file name as the title). Private videos that were not recognised:")
