@@ -21,10 +21,26 @@ CATEGORY = "27"                                          # Education
 class Stop(Exception): pass
 
 
+LOG_F = HERE.parent / "Ready to Upload" / "_publish_log.txt"
+
+
+class _Tee:
+    def __init__(self, a, f): self.a, self.f = a, f
+    def write(self, x):
+        self.a.write(x)
+        try: self.f.write(x); self.f.flush()
+        except Exception: pass
+    def flush(self): self.a.flush()
+
+
 def log(m): print("  " + m, flush=True)
 
 
-def norm(s): return re.sub(r"[\W_]+", "", (s or "").casefold())
+def norm(s):
+    """Same text however YouTube / Windows wrote it: Unicode-normalised, only letters and digits kept (Hindi nukta, Urdu marks, dashes, colons ignored)."""
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").casefold()
+    return "".join(c for c in s if c.isalnum())
 
 
 # ----------------------------------------------------------------------------- Google sign-in
@@ -175,7 +191,12 @@ def match(video_title, targets):
         if n == t["norm"]: return t
     for t in targets:                                    # YouTube may shorten a long file name
         if len(n) >= 25 and (t["norm"].startswith(n) or n.startswith(t["norm"])): return t
-    return None
+    import difflib
+    best, br = None, 0.0
+    for t in targets:                                    # small differences (a missing word or sign)
+        r = difflib.SequenceMatcher(None, n, t["norm"]).ratio()
+        if r > br: best, br = t, r
+    return best if br >= 0.88 and len(n) >= 12 else None
 
 
 def fit_bytes(text, limit=4900):
@@ -277,6 +298,9 @@ def reschedule(yt, found):
 
 
 def main():
+    try:
+        sys.stdout = _Tee(sys.stdout, open(LOG_F, "a", encoding="utf-8")); print("\n===== " + dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S") + " " + " ".join(sys.argv[1:]))
+    except Exception: pass
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--plan", action="store_true", help="only show which videos were found and when they would go out")
@@ -287,13 +311,19 @@ def main():
     print("\n  Signing in to Google / reading your channel ...")
     yt = right_channel(); vids = channel_videos(yt)
     found, unmatched = [], []
-    private = [v for v in vids if v["status"]["privacyStatus"] == "private" and match(v["snippet"]["title"], targets) is None]
+    private = [v for v in vids if match(v["snippet"]["title"], targets) is None]          # any visibility: compare the uploaded file name / size
     by_file = match_by_file(yt, private, targets) if private else {}
     log(f"{len(vids)} videos read from the channel.")
     for v in vids:
         t = match(v["snippet"]["title"], targets) or by_file.get(v["id"])
         if t: found.append((v, t))
         elif v["status"]["privacyStatus"] == "private" and not v["status"].get("publishAt"): unmatched.append(v["snippet"]["title"])
+    pv = sum(1 for v in vids if v["status"]["privacyStatus"] == "private")
+    log(f"{pv} private and {len(vids) - pv} public/unlisted videos visible; {len(found)} matched to your episodes.")
+    if len(found) < len(targets):                                                      # help to find out why (also saved in the log file)
+        log("Videos on the channel that matched nothing (newest first):")
+        for v in sorted(vids, key=lambda x: x["snippet"]["publishedAt"], reverse=True)[:25]:
+            if not any(v is f[0] for f in found): log(f"   {v['status']['privacyStatus']:8} {v['snippet']['publishedAt'][:16]}  {v['snippet']['title'][:70]}")
     have = {(t["ep"], t["kind"], t["index"]) for v, t in found}
     missing = [t for t in targets if (t["ep"], t["kind"], t["index"]) not in have]
     if missing:
