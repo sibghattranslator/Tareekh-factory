@@ -30,12 +30,18 @@ def _model(name):
         raise RuntimeError("faster-whisper could not be installed")
     from faster_whisper import WhisperModel
     print(f"  loading the speech model '{name}' (first time: downloads about 1.5 GB, please wait) ...", flush=True)
+    dev, ct = "cpu", "int8"
     try:
-        m = WhisperModel(name, device="cpu", compute_type="int8")
+        import ctranslate2
+        if ctranslate2.get_cuda_device_count() > 0: dev, ct = "cuda", "float16"     # Colab GPU: about 10x faster
+    except Exception: pass
+    print(f"    (speech model on {dev.upper()})", flush=True)
+    try:
+        m = WhisperModel(name, device=dev, compute_type=ct)
     except Exception as e:                                       # Hugging Face blocked or slow: try the mirror
         print(f"    (download failed: {e}; trying the mirror ...)", flush=True)
         os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
-        m = WhisperModel(name, device="cpu", compute_type="int8")
+        m = WhisperModel(name, device=dev, compute_type=ct)
     _M[name] = m
     return m
 
@@ -122,7 +128,7 @@ def scene_text(ep, i, sc, a48, rec_file, cache_dir):
     cache_dir = Path(cache_dir); cache_dir.mkdir(parents=True, exist_ok=True)
     cf = cache_dir / f"{i:02d}.json"
     st = Path(rec_file).stat(); stamp = f"{VERSION}|{st.st_size}|{int(st.st_mtime)}|{len(a48)}|{zlib.crc32(sc.get('narration_ur', '').encode('utf-8'))}"
-    if cf.exists():
+    if cf.exists() and os.environ.get("TK_RELISTEN") != "1":      # TK_RELISTEN=1: listen again even if a result is saved
         try:
             d = json.loads(cf.read_text(encoding="utf-8"))
             if d.get("stamp") == stamp: return d
@@ -136,7 +142,7 @@ def scene_text(ep, i, sc, a48, rec_file, cache_dir):
     for j in range(n):
         mine = [t for t in toks if t[3] == j]
         added = sum(1 for t in mine if t[4])
-        if mine and added >= 4:
+        if mine and added >= 4 and not sc.get("spoken_en"):        # Claude's exact English (spoken_en) makes this unnecessary
             try:
                 tr = translate(a48, mine[0][1] - 0.1, mine[-1][2] + 0.1)
                 if tr: en[str(j)] = tr
@@ -170,6 +176,23 @@ def _chunks(words, maxw=9):
     return out
 
 
+def _chunk_words_text(sent, maxw=9):
+    """Cut an Urdu sentence (plain text) into subtitle pieces: after a comma when possible, else every ~maxw words."""
+    words = sent.split(); out, cur = [], []
+    for w in words:
+        cur.append(w)
+        if (len(cur) >= 4 and w.endswith("،")) or len(cur) >= maxw: out.append(" ".join(cur)); cur = []
+    if cur:
+        if out and len(cur) < 3 and len(out[-1].split()) + len(cur) <= maxw + 2: out[-1] += " " + " ".join(cur)
+        else: out.append(" ".join(cur))
+    return out
+
+
+def sentence_text(d, j):
+    """What was really said in sentence j (script spelling where it matched, heard words where added)."""
+    return " ".join(t[0] for t in d["tokens"] if t[3] == j)
+
+
 def _chunk_chars(sent, limit=84):
     out, cur = [], ""
     for w in sent.split():
@@ -184,14 +207,27 @@ def cues(d, sc, total):
     toks = d["tokens"]; n = d["n"]
     if not toks: return [], []
     en_list = sc.get("subtitle_en") or []
+    sp_ur = sc.get("spoken_ur") or []                              # checked by Claude after listening: exact Urdu per sentence
+    sp_en = sc.get("spoken_en") or []                              # exact English of what was really said, per sentence
+    rec_size = (str(d.get("stamp", "")).split("|") + ["", ""])[1]  # size of the .wav: changes when the scene is recorded again
+    if sc.get("spoken_for") and str(sc["spoken_for"]) != rec_size:  # written for an older recording of this scene: ignore
+        print(f"    (scene recorded again: Claude's exact subtitles are old - using the automatic ones. Tell Claude: transcribed)")
+        sp_ur, sp_en = [], []
     ur_cues, en_cues = [], []
     for j in range(n):
         mine = [t for t in toks if t[3] == j]
         if not mine: continue
-        for ch in _chunks(mine):
-            a = ch[0][1]; b = ch[-1][2] + 0.25
-            ur_cues.append([a, b, " ".join(t[0] for t in ch), ""])
-        e = d.get("en", {}).get(str(j)) or (en_list[j] if j < len(en_list) else "")
+        fixed = sp_ur[j].strip() if j < len(sp_ur) and isinstance(sp_ur[j], str) else ""
+        if fixed:                                                  # exact Urdu text, spread over the real time of that sentence
+            a, b = mine[0][1], mine[-1][2] + 0.25
+            parts = _chunk_words_text(fixed); tot = sum(len(p) for p in parts) or 1; t = a
+            for p in parts:
+                dd = (b - a) * len(p) / tot; ur_cues.append([t, t + dd, p, ""]); t += dd
+        else:
+            for ch in _chunks(mine):
+                a = ch[0][1]; b = ch[-1][2] + 0.25
+                ur_cues.append([a, b, " ".join(t[0] for t in ch), ""])
+        e = (sp_en[j].strip() if j < len(sp_en) and isinstance(sp_en[j], str) else "")             or d.get("en", {}).get(str(j)) or (en_list[j] if j < len(en_list) else "")
         if e:
             a, b = mine[0][1], mine[-1][2] + 0.25
             parts = _chunk_chars(e); tot = sum(len(p) for p in parts) or 1; t = a
