@@ -316,7 +316,11 @@ RULES ADDED 15 NOV 2026 (from tk007 on; the user's instructions - be critical ab
    Map places may carry today's country as a 4th item: ["Badakhshan", 36.2, 70.8, "Afghanistan"] - always give it for cities and regions. Maps show today's country borders as thin light lines.
 
 SHORTS RULES (added 15 NOV 2026)
-- Every Short has its own 6 lines: he must record them in RECORD.bat (tabs Short 1, 2, 3), otherwise the AI voice is used. Say this at the top of every script message.
+- SHORTS ARE NOT RECORDED SEPARATELY (changed 6 DEC 2026). Every Short is CUT from the long video's own recording. Write the long script so that
+  3 stretches work as Shorts: each starts on an emotional / suspense hook sentence (a question or shock) and ends on a cliffhanger (an unanswered question
+  or 'and the most amazing part?'), 30-55 seconds, taken from whole sentences of one or two scenes. In the JSON a Short scene is
+  {"long":{"scene":N,"from":a,"to":b},"image":"03d","text_on_screen":"..."} = sentences a..b-1 (0-based) of long scene N; no narration_ur needed. Say in the script message which sentences are the Shorts.
+- A COVER (thumbnail, 1080x1920) is made for EVERY Short of every video, always: put the Short's Urdu title in episodes/cover_text.json -> shorts_ur (3 entries per episode). RENDER/COVERS.bat create them.
 - Every Short frame shows a red SUBSCRIBE button with a bell at the bottom-left (like the Chestha Shorts), with a small line beside it; the last scene shows a bigger one (render.py subscribe_button).
 
 RULES ADDED 4 DEC 2026 (from tk015 on) - HOOK, STRONG LINES, PRONUNCIATION

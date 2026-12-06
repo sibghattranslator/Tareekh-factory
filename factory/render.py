@@ -432,7 +432,27 @@ def add_music(joined, final):
         shutil.copy(joined, final)
 
 
-def build_short_v2(ep, sh, k, work, rec_dir, final):
+def long_slice(ep, spec, scenes, work):
+    """A Short made from YOUR recording of the long video: sentences spec["from"] .. spec["to"]-1 (0-based) of scene spec["scene"]."""
+    import v2, numpy as np
+    n = spec["scene"]; sc = scenes[n - 1]; rec = RECS / ep
+    a, who = v2.scene_voice(ep, n, sc, work / "_long", rec)
+    sents = v2.split_sentences(sc["narration_ur"]); total = len(a) / v2.SR; starts = None
+    try:
+        import transcribe
+        d = transcribe.scene_text(ep, n, sc, a, rec / f"{n:02d}.wav", rec / "_text")
+        if d and d.get("n") == len(sents): starts = transcribe.sentence_starts(d, total)
+    except Exception as e: print(f"    (sentence times: {e})")
+    if not starts:                                       # no listening result: share the time by sentence length
+        L = np.array([max(len(x), 1) for x in sents], float); starts = list(np.concatenate([[0], np.cumsum(L)])[:-1] / L.sum() * total)
+    i0, i1 = spec.get("from", 0), spec.get("to", len(sents))
+    t0 = max(0.0, starts[i0] - 0.12); t1 = total if i1 >= len(sents) else max(t0 + 1.0, starts[i1] - 0.05)
+    out = a[int(t0 * v2.SR):int(t1 * v2.SR)].copy(); f = int(0.03 * v2.SR)
+    out[:f] *= np.linspace(0, 1, f); out[-f:] *= np.linspace(1, 0, f)
+    return out.astype(np.float32), who + " (cut from the long video)"
+
+
+def build_short_v2(ep, sh, k, work, rec_dir, final, long_scenes=None):
     """Shorts of format-2 episodes: same voice clean-up, mood colour, music beds, ducking and drum/guitar accents as the long video."""
     import v2, numpy as np
     work.mkdir(parents=True, exist_ok=True)
@@ -443,7 +463,7 @@ def build_short_v2(ep, sh, k, work, rec_dir, final):
         pic = find_pic(ep, sc.get("image", i)); had = bool(pic)
         if not pic:
             pic = work / f"{i:02d}_placeholder.jpg"; placeholder(pic, sc, i)
-        a, who = v2.scene_voice(ep, i, sc, work, rec_dir)
+        a, who = long_slice(ep, sc["long"], long_scenes, work) if sc.get("long") else v2.scene_voice(ep, i, sc, work, rec_dir)
         wav = work / f"{i:02d}.wav"; v2.write_wav(wav, a)
         secs = len(a) / v2.SR + 0.7
         img2x = work / f"{i:02d}_2x.jpg"; ov = work / f"{i:02d}_text.png"
@@ -517,11 +537,14 @@ def render(ep_file):
         sfinal = sh_dir / (safe_name(sh["title"]) + ".mp4")
         if sfinal.exists(): continue
         sdir = RECS / ep / f"short{k}"
-        if any((RECS / ep).glob("*.wav")) and not (sdir.exists() and any(sdir.glob("*.wav"))):
+        from_long = all(x.get("long") for x in sh["scenes"])          # cut from the long recording: nothing extra to record
+        if from_long and not any((RECS / ep).glob("*.wav")):
+            print(f"  Short {k}: waits for your long-video recording"); continue
+        if not from_long and any((RECS / ep).glob("*.wav")) and not (sdir.exists() and any(sdir.glob("*.wav"))):
             print(f"  Short {k}: not recorded yet - skipped (record it in RECORD.bat, then run RENDER.bat again)"); continue
         sh_dir.mkdir(parents=True, exist_ok=True)
         if data.get("format") == 2:
-            build_short_v2(ep, sh, k, work / f"short{k}", RECS / ep / f"short{k}", sfinal)
+            build_short_v2(ep, sh, k, work / f"short{k}", RECS / ep / f"short{k}", sfinal, data["scenes"])
         else:
             joined, _, _ = build(ep, sh["scenes"], work / f"short{k}", f"{ep} SHORT {k}", vertical=True,
                                  rec_dir=RECS / ep / f"short{k}")
@@ -529,7 +552,8 @@ def render(ep_file):
         print(f"  DONE: {sfinal}")
     for k, sh in enumerate(data.get("shorts", []), 1):   # a cover picture for every Short
         cv = sh_dir / f"{ep}_short{k}_cover.jpg"
-        if sh_dir.exists() and not cv.exists():
+        sh_dir.mkdir(parents=True, exist_ok=True)                      # covers are always made, even before the Shorts are rendered
+        if not cv.exists():
             try: short_cover(ep, data, sh, k, cv)
             except Exception as e: print(f"  (cover for Short {k} failed: {e})")
     shutil.rmtree(work, ignore_errors=True)

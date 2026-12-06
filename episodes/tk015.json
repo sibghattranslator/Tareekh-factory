@@ -1987,42 +1987,31 @@
    "title": "The World's First Dentists Were in Balochistan? #Shorts",
    "scenes": [
     {
+     "long": {
+      "scene": 2,
+      "from": 4,
+      "to": 6
+     },
      "image": "03d",
-     "text_on_screen": "Mehrgarh, Balochistan",
-     "narration_ur": "کوئٹہ کے قریب درۂ بولان کے دامن میں مہر گڑھ کا قدیم گاؤں ہے۔",
-     "narration_roman": "",
-     "narration_say": "کوئٹہ کے قریب درۂ بولان {بو-لان} کے دامن میں مہر گڑھ {مہر-گڑھ} کا قدیم گاؤں ہے۔"
+     "text_on_screen": "Which hands?"
     },
     {
-     "image": "03c",
-     "text_on_screen": "9,000 years old",
-     "narration_ur": "یہاں نو ہزار سال پہلے لوگ کھیتی کرتے تھے۔",
-     "narration_roman": ""
-    },
-    {
+     "long": {
+      "scene": 3,
+      "from": 2,
+      "to": 3
+     },
      "image": "03f",
-     "text_on_screen": "11 drilled molars",
-     "narration_ur": "قبروں میں نو لوگوں کی گیارہ داڑھیں ملیں، جن میں سوراخ کیے گئے تھے۔",
-     "narration_roman": ""
+     "text_on_screen": "11 drilled molars"
     },
     {
+     "long": {
+      "scene": 3,
+      "from": 3,
+      "to": 5
+     },
      "image": "03g",
-     "text_on_screen": "A bow drill",
-     "narration_ur": "شاید چقماق کی نوک والی کمان ڈرل سے، اور مریض زندہ تھا۔",
-     "narration_roman": ""
-    },
-    {
-     "image": "03h",
-     "text_on_screen": "Nature, 2006",
-     "narration_ur": "دو ہزار چھ میں جریدہ نیچر نے اسے دندان سازی کا سب سے پرانا ثبوت کہا۔",
-     "narration_roman": "",
-     "narration_say": "دو ہزار چھ میں جریدہ نیچر {نے-چَر} نے اسے دندان سازی کا سب سے پرانا ثبوت کہا۔"
-    },
-    {
-     "image": "03b",
-     "text_on_screen": "Our Balochistan",
-     "narration_ur": "یعنی دنیا کے پہلے دانتوں کے ڈاکٹر شاید ہمارے بلوچستان میں تھے۔ پوری کہانی ویڈیو میں۔",
-     "narration_roman": ""
+     "text_on_screen": "Mehrgarh, Balochistan"
     }
    ]
   },
@@ -2030,43 +2019,31 @@
    "title": "4,000-Year-Old Law: A Failed Surgery Cost the Surgeon's Hand #Shorts",
    "scenes": [
     {
-     "image": "06b",
-     "text_on_screen": "Babylon",
-     "narration_ur": "تقریباً چار ہزار سال پہلے عراق کے شہر بابل میں بھی سرجن تھے۔",
-     "narration_roman": ""
-    },
-    {
-     "image": "06d",
-     "text_on_screen": "Code of Hammurabi",
-     "narration_ur": "بادشاہ حمورابی نے ان کے لیے قانون پتھر پر لکھوایا۔",
-     "narration_roman": "",
-     "narration_say": "بادشاہ حمورابی {حَم-مو-را-بی} نے ان کے لیے قانون پتھر پر لکھوایا۔"
-    },
-    {
+     "long": {
+      "scene": 6,
+      "from": 2,
+      "to": 4
+     },
      "image": "06e",
-     "text_on_screen": "10 shekels",
-     "narration_ur": "کامیاب آپریشن کی فیس: دس شیکل چاندی۔",
-     "narration_roman": "",
-     "narration_say": "کامیاب آپریشن کی فیس: دس شیکل {شے-کَل} چاندی۔"
+     "text_on_screen": "10 shekels vs 2"
     },
     {
-     "image": "06g",
-     "text_on_screen": "2 shekels",
-     "narration_ur": "اگر مریض غلام ہو تو صرف دو شیکل۔",
-     "narration_roman": "",
-     "narration_say": "اگر مریض غلام ہو تو صرف دو شیکل {شے-کَل}۔"
-    },
-    {
+     "long": {
+      "scene": 6,
+      "from": 4,
+      "to": 5
+     },
      "image": "06h",
-     "text_on_screen": "The hand is cut off",
-     "narration_ur": "لیکن اگر معزز مریض مر جائے، تو سرجن کا ہاتھ کاٹ دیا جاتا۔",
-     "narration_roman": ""
+     "text_on_screen": "The hand is cut off"
     },
     {
+     "long": {
+      "scene": 6,
+      "from": 5,
+      "to": 6
+     },
      "image": "05a",
-     "text_on_screen": "Full story",
-     "narration_ur": "آپ ایسے قانون میں سرجن بنتے؟ پوری کہانی ویڈیو میں دیکھیں۔",
-     "narration_roman": ""
+     "text_on_screen": "Would you dare?"
     }
    ]
   },
@@ -2074,44 +2051,31 @@
    "title": "Ether Day 1846: The First Surgery Without Pain #Shorts",
    "scenes": [
     {
+     "long": {
+      "scene": 12,
+      "from": 0,
+      "to": 2
+     },
      "image": "12b",
-     "text_on_screen": "The biggest problem: pain",
-     "narration_ur": "ہزاروں سال تک ہر آپریشن درد سے بھرا ہوتا تھا۔",
-     "narration_roman": ""
+     "text_on_screen": "The biggest problem: pain"
     },
     {
+     "long": {
+      "scene": 12,
+      "from": 2,
+      "to": 4
+     },
      "image": "12c",
-     "text_on_screen": "Japan, 1804",
-     "narration_ur": "اٹھارہ سو چار میں جاپان کے ہاناؤکا سیشو نے جڑی بوٹیوں سے بے ہوش کر کے آپریشن کیا۔",
-     "narration_roman": "",
-     "narration_say": "اٹھارہ سو چار میں جاپان کے ہاناؤکا سیشو {ہا-نا-او-کا سے-شُو} نے جڑی بوٹیوں سے بے ہوش کر کے آپریشن کیا۔"
+     "text_on_screen": "Japan, 1804"
     },
     {
+     "long": {
+      "scene": 12,
+      "from": 4,
+      "to": 5
+     },
      "image": "12g",
-     "text_on_screen": "William Morton",
-     "narration_ur": "پھر سولہ اکتوبر اٹھارہ سو چھیالیس کو بوسٹن میں ولیم مورٹن نے ایتھر سنگھایا۔",
-     "narration_roman": "",
-     "narration_say": "پھر سولہ اکتوبر اٹھارہ سو چھیالیس کو بوسٹن میں ولیم مورٹن {وِل-یَم مور-ٹَن} نے ایتھر سنگھایا۔"
-    },
-    {
-     "image": "12h",
-     "text_on_screen": "Ether",
-     "narration_ur": "مریض گلبرٹ ایبٹ سو گیا، اور سرجن نے اس کی گردن کی رسولی نکالی۔",
-     "narration_roman": "",
-     "narration_say": "مریض گلبرٹ ایبٹ {گِل-بَرٹ اے-بَٹ} سو گیا، اور سرجن نے اس کی گردن کی رسولی نکالی۔"
-    },
-    {
-     "image": "12j",
-     "text_on_screen": "The Ether Dome",
-     "narration_ur": "یہ کمرہ آج 'ایتھر ڈوم' کہلاتا ہے۔",
-     "narration_roman": "",
-     "narration_say": "یہ کمرہ آج 'ایتھر ڈوم {ای-تھر ڈوم}' کہلاتا ہے۔"
-    },
-    {
-     "image": "14h",
-     "text_on_screen": "Full story",
-     "narration_ur": "پتھر کے چاقو سے روبوٹ تک، سرجری کی پوری کہانی ویڈیو میں دیکھیں۔",
-     "narration_roman": ""
+     "text_on_screen": "Boston, 1846"
     }
    ]
   }
