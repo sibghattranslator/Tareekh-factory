@@ -1,0 +1,73 @@
+TK016 - UPLOAD DETAILS  (topic: new order #6 - Tariq bin Ziyad, Islamic history)
+===========================================================
+
+TITLE (best, already used as the file name)
+Tariq bin Ziyad – तारिक़ बिन ज़ियाद – طارق بن زیاد
+
+OTHER TITLE OPTIONS
+2. Did Tariq Burn His Ships? – क्या तारिक़ ने कश्तियाँ जलाईं – کیا طارق نے کشتیاں جلائیں؟
+3. Gibraltar: Mountain of Tariq – जबल तारिक़ – جبل طارق کی کہانی
+4. Spain 711: The Day the King Vanished – स्पेन ७११ – اسپین ۷۱۱
+5. Tariq bin Ziyad: Myth and Evidence – तारिक़: मिथक और सबूत – طارق: افسانہ اور ثبوت
+
+THUMBNAIL
+Made by RENDER.bat: big Urdu words طارق بن زیاد + "TARIQ BIN ZIYAD" + "Gibraltar · Guadalete · 711".
+(Neutral pictures only: the Rock of Gibraltar, maps, manuscripts, Toledo, Córdoba, Damascus. No faces of the Prophet or his companions; no flags of any banned group.)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk016_chapters.txt made by RENDER.bat)
+-----------------------------------------------------------
+Tariq ibn Ziyad (died c. 720) was a Berber general under Musa ibn Nusayr who crossed the Strait of Gibraltar in 711 and defeated the Visigothic king Roderic at Guadalete. Gibraltar is named after him (Jabal Tariq). This video separates what the early sources say from the later stories: the burning of the ships and the famous speech first appear centuries after the event.
+तारिक़ बिन ज़ियाद (मृत्यु लगभग ७२०) मूसा बिन नुसैर के अधीन एक बर्बर सेनापति थे, जिन्होंने ७११ में जिब्राल्टर जलडमरूमध्य पार किया और ग्वाडालेट में विज़िगोथ राजा रोडरिक को हराया। जिब्राल्टर उन्हीं के नाम पर है। कश्तियाँ जलाने और मशहूर भाषण की कहानियाँ घटना के सदियों बाद की किताबों में मिलती हैं।
+طارق بن زیاد (وفات تقریباً ۷۲۰) موسیٰ بن نصیر کے ماتحت بربر سپہ سالار تھے جنہوں نے ۷۱۱ میں آبنائے جبرالٹر پار کی اور گواڈالیٹ میں گوتھ بادشاہ رودریک کو شکست دی۔ جبرالٹر کا نام انہی کے نام پر ہے۔ کشتیاں جلانے اور مشہور تقریر کی کہانیاں واقعے کے سینکڑوں سال بعد کی کتابوں میں ملتی ہیں۔
+
+CHAPTERS
+(paste from tk016_chapters.txt)
+
+SOURCES (main)
+- Encyclopaedia Britannica, "Tariq ibn Ziyad": https://www.britannica.com/biography/Tariq-ibn-Ziyad
+- Wikipedia: Tariq ibn Ziyad; Battle of Guadalete; Muslim conquest of the Iberian Peninsula; Roderic; Julian, Count of Ceuta; Chronicle of 754; Ibn Abd al-Hakam; Musa ibn Nusayr; Al-Idrisi; Al-Maqqari
+- Chronicle of 754 (Mozarabic Chronicle), via Roger Collins, The Arab Conquest of Spain 710-797 (Blackwell, 1989)
+- Ibn Abd al-Hakam, Futuh Misr (9th century); al-Baladhuri, Futuh al-Buldan; al-Idrisi, Nuzhat al-Mushtaq (1154); Ibn Khallikan, Wafayat al-A'yan (1274); al-Maqqari, Nafh al-Tib
+- Kiley McIntosh Foster, "Reinterpreting the Conquest: 9th-13th Century Portrayals of Andalusi History" (Cornell University, 2020): https://ecommons.cornell.edu/server/api/core/bitstreams/82cc19ec-85d6-4f3a-a637-e250f251901d/content
+- The National (UAE), "Tariq ibn Ziyad's legacy stands as a reminder to reject failure": https://www.thenationalnews.com/uae/tariq-ibn-ziyad-s-legacy-stands-as-a-reminder-to-reject-failure-1.431707/
+- EBSCO Research Starters, "Tariq ibn-Ziyad": https://ebsco.com/research-starters/biography/tariq-ibn-ziyad
+
+#TariqBinZiyad #Andalus #Gibraltar #IslamicHistory #TareekhKiKahani #History
+
+TAGS (15)
+tariq bin ziyad, tariq ibn ziyad urdu, tariq bin ziyad history, conquest of spain, battle of guadalete, jabal tariq, gibraltar name, burning the ships, musa bin nusayr, andalus history, muslim spain, roderic visigoth, islamic history urdu, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ کے خیال میں طارق بن زیاد کی سب سے بڑی کامیابی کیا تھی؟ اور کیا بعد کی مشہور کہانیاں تاریخ کا حصہ ہونی چاہئیں؟ احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔
+Main sources: Britannica, Wikipedia (Tariq ibn Ziyad, Guadalete), the Chronicle of 754, Ibn Abd al-Hakam, al-Idrisi, al-Maqqari, Roger Collins. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk016_subtitles_Urdu.srt
+- English: tk016_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Gibraltar comes from Arabic Jabal Tariq, "mountain of Tariq" | Wikipedia (Tariq ibn Ziyad) | high
+Most modern sources: Tariq a Berber mawla of Musa ibn Nusayr; Ibn Khaldun: Berber tribe of today's Algeria; tradition: Wadi Tafna near Tlemcen | Wikipedia (Tariq ibn Ziyad); Britannica | high (origin itself disputed, said so)
+Medieval Arabic sources contradict each other on his origin; exact birth date unknown | Wikipedia; EBSCO | high
+Musa left Tariq as governor of Tangier | Britannica; Ibn Abd al-Hakam | high
+No contemporary Muslim account; Chronicle of 754 is the closest source; Ibn Abd al-Hakam (c. 803-871, Egypt) about 150 years later | Wikipedia (Muslim conquest; Battle of Guadalete) | high
+Berbers beaten about 703 and 12,000 enlisted in the Umayyad army | The National (UAE) | medium (one newspaper account; script says "according to one account")
+Roderic took the throne "tumultuously" (Chronicle of 754); Wittiza's family opposed him; raids on southern towns beforehand | Wikipedia (Roderic; Muslim conquest) | high
+Goths only 1-2 percent of the population | Wikipedia (Muslim conquest) | medium (script says "by some estimates")
+Musa's scouts reported Spain's splendour and beauty | Wikipedia (Muslim conquest) | medium
+Julian, Count of Ceuta, ferried the army (Ibn Abd al-Hakam); daughter story absent from the earliest accounts; Chronicle of 754 does not mention Julian | Wikipedia (Julian; Muslim conquest; Talk page note) | medium (historians disagree, said so)
+Landing 26 or 29 April 711 | Wikipedia (Tariq ibn Ziyad); The National | medium (two dates given)
+Army about 7,000 (Ibn Abd al-Hakam); modern estimates about 1,700-1,900 (Collins); Roderic's 100,000 improbable | Wikipedia (Battle of Guadalete; Muslim conquest) | medium (numbers disputed, said so)
+Burning of the ships first appears in al-Idrisi (1154), over 400 years later; not in Ibn Abd al-Hakam or the Chronicle | Wikipedia (Tariq ibn Ziyad) | high
+Speech: Ibn Khallikan (1274) and al-Maqqari (16th-17th c.); not Tariq's actual words | Wikipedia (Tariq ibn Ziyad); The National | high
+Ships borrowed from Julian, so burning them is questioned | Alukah article (researchers' argument) | low-medium (script says "some researchers ask")
+Guadalete 19 July 711; site unidentified, probably the Guadalete river; Roderic killed; Wittiza's sons may have deserted | Wikipedia (Tariq ibn Ziyad; Battle of Guadalete) | high on date, medium on details
+Chronicle of 754 read literally gives Roderic a one-year reign (711-712) | Wikipedia (Roderic; Battle of Guadalete) | medium
+Army split in four; Mughith al-Rumi took Córdoba; Tariq took Toledo and went to Guadalajara and Astorga | Wikipedia (Tariq ibn Ziyad) | medium-high
+Musa arrived in 712 with 12,000-18,000 men; met Tariq at Talavera | Wikipedia (Tariq ibn Ziyad; Muslim conquest) | medium (numbers differ)
+Al-Baladhuri: only a severe letter, then reconciliation; other histories mention anger and envy | Wikipedia (Tariq ibn Ziyad) | medium (said "we cannot say how serious")
+Summoned to Damascus 714 by al-Walid I; accused of misappropriating funds; died in obscurity c. 720 | Britannica; Wikipedia | high
+Abd al-Aziz ibn Musa first governor, capital Seville (715), assassinated 716 | Wikipedia (Muslim conquest; Tariq ibn Ziyad) | high
+Al-Andalus 711-1492 (about 780 years); Tours Oct 732; Berber Revolt 740-742; Granada 1492 | Wikipedia (Muslim conquest) | high
+Roads in Abu Dhabi named for Tariq; Spanish memory sees the end of the Gothic kingdom | The National; general historiography | medium (generalisation, worded "in many")

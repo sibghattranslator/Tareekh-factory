@@ -1,0 +1,1727 @@
+{
+ "id": "tk016",
+ "format": 2,
+ "title": "Tariq bin Ziyad – तारिक़ बिन ज़ियाद – طارق بن زیاد",
+ "thumb_text": "Tariq bin Ziyad",
+ "thumb_ur": "طارق بن زیاد",
+ "thumb_sub": "Gibraltar · Guadalete · 711",
+ "scenes": [
+  {
+   "text_on_screen": "Jabal Tariq",
+   "narration_ur": "آج بھی اسپین کے جنوب میں ایک چٹان کا نام ایک آدمی کے نام پر ہے: جبل طارق، یعنی طارق کا پہاڑ۔ سات سو گیارہ میں اس کے ساتھ چند ہزار آدمی تھے، اور سامنے ایک پورا بادشاہ۔ کچھ ہی مہینوں میں اسپین کا بادشاہ میدان سے غائب ہو چکا تھا۔ لیکن صرف تین سال بعد خود یہ فاتح دمشق بلایا گیا، اور تاریخ سے تقریباً غائب ہو گیا۔ اس کی ایک مشہور تقریر ہے: پیچھے سمندر ہے، آگے دشمن۔ اور ایک مشہور کہانی کہ اس نے اپنی کشتیاں جلا دیں۔ لیکن یہ دونوں باتیں واقعے کے سینکڑوں سال بعد کی کتابوں میں ملتی ہیں۔ تو اصل میں کیا ہوا تھا؟ آج ہم دیکھیں گے کہ طارق کون تھا، اس نے سمندر کیسے پار کیا، گواڈالیٹ میں کیا ہوا، اور آخر میں اس کے ساتھ کیا ہوا۔",
+   "narration_say": "آج بھی اسپین کے جنوب میں ایک چٹان کا نام ایک آدمی کے نام پر ہے: جبل طارق {جَبَل طا-رِق}، یعنی طارق کا پہاڑ۔ سات سو گیارہ میں اس کے ساتھ چند ہزار آدمی تھے، اور سامنے ایک پورا بادشاہ۔ کچھ ہی مہینوں میں اسپین کا بادشاہ میدان سے غائب ہو چکا تھا۔ لیکن صرف تین سال بعد خود یہ فاتح دمشق بلایا گیا، اور تاریخ سے تقریباً غائب ہو گیا۔ اس کی ایک مشہور تقریر ہے: پیچھے سمندر ہے، آگے دشمن۔ اور ایک مشہور کہانی کہ اس نے اپنی کشتیاں جلا دیں۔ لیکن یہ دونوں باتیں واقعے کے سینکڑوں سال بعد کی کتابوں میں ملتی ہیں۔ تو اصل میں کیا ہوا تھا؟ آج ہم دیکھیں گے کہ طارق کون تھا، اس نے سمندر کیسے پار کیا، گواڈالیٹ {گوا-ڈا-لے-ٹے} میں کیا ہوا، اور آخر میں اس کے ساتھ کیا ہوا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Even today a rock at the southern tip of Spain is named after one man: Jabal Tariq, the mountain of Tariq.",
+    "In 711 he had a few thousand men, and in front of him an entire king.",
+    "Within a few months the king of Spain had vanished from the battlefield.",
+    "But only three years later the conqueror himself was summoned to Damascus and almost vanished from history.",
+    "He has a famous speech: the sea behind you, the enemy in front.",
+    "And a famous story that he burned his ships.",
+    "But both of these appear in books written hundreds of years after the event.",
+    "So what really happened?",
+    "Today we see who Tariq was, how he crossed the sea, what happened at Guadalete, and what happened to him in the end."
+   ],
+   "shots": [
+    {
+     "search": "Rock of Gibraltar",
+     "at": 1
+    },
+    {
+     "search": "Tariq ibn Ziyad",
+     "at": 2
+    },
+    {
+     "search": "Roderic",
+     "at": 3
+    },
+    {
+     "search": "Damascus",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "پیچھے سمندر، آگے دشمن",
+      "en": "The sea behind, the enemy ahead"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "کشتیاں جلانا؟",
+      "en": "Burning the ships?"
+     },
+     "at": 6
+    },
+    {
+     "search": "Al-Maqqari",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "سچ کیا ہے؟",
+      "en": "What is true?"
+     },
+     "at": 8
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Tangier",
+        35.77,
+        -5.8,
+        "Morocco"
+       ],
+       [
+        "Gibraltar",
+        36.14,
+        -5.35,
+        "Gibraltar"
+       ],
+       [
+        "Toledo",
+        39.86,
+        -4.03,
+        "Spain"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "Tariq's road, 711"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Gibraltar, 711",
+    "ur": "جبرالٹر، ۷۱۱"
+   },
+   "sfx": "hit",
+   "feel": "رک رک کر، تجسس کے ساتھ۔ 'تو اصل میں کیا ہوا تھا؟' پر ٹھہریں۔ آخری جملے میں وعدہ کریں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چٹان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بادشاہ"
+    },
+    {
+     "m": [
+      "pause",
+      "stress"
+     ],
+     "w": "غائب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دمشق"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کشتیاں"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "ہوا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "How do we know?",
+   "narration_ur": "طارق کے زمانے میں کسی مسلمان نے اس فتح کی تاریخ نہیں لکھی۔ اس دور کی سب سے قریبی تحریر ایک ہسپانوی عیسائی کی ہے، جو سات سو چون کے بعد ٹولیڈو کے آس پاس لکھی گئی، اور اسے سات سو چون کا تاریخ نامہ کہا جاتا ہے۔ مسلمان مؤرخوں میں سب سے پرانے ابن عبد الحکم ہیں، جو مصر میں رہتے تھے اور آٹھ سو اکہتر میں فوت ہوئے۔ یعنی ان کی کتاب واقعے کے تقریباً ڈیڑھ سو سال بعد کی ہے۔ اس لیے ہم یہ ویڈیو ایک اصول کے ساتھ دیکھیں گے: جہاں پرانا ثبوت ہے، وہاں پکی بات؛ جہاں صرف بعد کی کہانی ہے، وہاں صاف بتائیں گے کہ یہ بعد کی کہانی ہے۔ اب سوال یہ ہے کہ یہ آدمی تھا کون؟",
+   "narration_say": "طارق کے زمانے میں کسی مسلمان نے اس فتح کی تاریخ نہیں لکھی۔ اس دور کی سب سے قریبی تحریر ایک ہسپانوی عیسائی کی ہے، جو سات سو چون کے بعد ٹولیڈو {ٹو-لے-ڈو} کے آس پاس لکھی گئی، اور اسے سات سو چون کا تاریخ نامہ کہا جاتا ہے۔ مسلمان مؤرخوں میں سب سے پرانے ابن عبد الحکم {اِب-نِ عَبْ-دُل حَ-کَم} ہیں، جو مصر میں رہتے تھے اور آٹھ سو اکہتر میں فوت ہوئے۔ یعنی ان کی کتاب واقعے کے تقریباً ڈیڑھ سو سال بعد کی ہے۔ اس لیے ہم یہ ویڈیو ایک اصول کے ساتھ دیکھیں گے: جہاں پرانا ثبوت ہے، وہاں پکی بات؛ جہاں صرف بعد کی کہانی ہے، وہاں صاف بتائیں گے کہ یہ بعد کی کہانی ہے۔ اب سوال یہ ہے کہ یہ آدمی تھا کون؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In Tariq's own time no Muslim wrote the history of this conquest.",
+    "The closest text of that age was written by a Christian in Spain, near Toledo shortly after 754, and is called the Chronicle of 754.",
+    "Among Muslim historians the earliest is Ibn Abd al-Hakam, who lived in Egypt and died in 871.",
+    "So his book comes about a hundred and fifty years after the event.",
+    "So we follow one rule: where there is early evidence, a firm statement; where there is only a later story, we say plainly that it is a later story.",
+    "Now the question: who was this man?"
+   ],
+   "shots": [
+    {
+     "search": "Umayyad Caliphate",
+     "at": 1
+    },
+    {
+     "search": "Chronicle of 754",
+     "at": 2
+    },
+    {
+     "search": "Ibn Abd al-Hakam",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "ڈیڑھ سو سال بعد",
+      "en": "150 years later"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "پرانا ثبوت بمقابلہ بعد کی کہانی",
+      "en": "Early evidence vs later story"
+     },
+     "at": 5
+    },
+    {
+     "search": "Tariq ibn Ziyad",
+     "at": 6
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "The sources",
+    "ur": "ماخذ"
+   },
+   "feel": "سنجیدہ اور صاف۔ سات سو چون اور آٹھ سو اکہتر کے سال آہستہ پڑھیں۔ آخر میں سوال کی طرف اٹھیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "نہیں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چون"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اکہتر"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "اصول"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "تھا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who was Tariq?",
+   "narration_ur": "زیادہ تر جدید مؤرخین کے مطابق طارق بن زیاد بربر تھے، یعنی شمالی افریقہ کی قدیم قوم کے فرد۔ وہ موسیٰ بن نصیر کے آزاد کردہ غلام تھے، جنہیں عربی میں مولیٰ کہتے ہیں۔ موسیٰ اس وقت اموی خلافت کی طرف سے شمالی افریقہ کے گورنر تھے، جس کا مرکز قیروان تھا۔ ایک بیان کے مطابق سات سو تین کے آس پاس شمالی افریقہ کے بربر مسلم فوج کے سامنے ہار گئے، اور بارہ ہزار بربر اموی فوج میں بھرتی ہوئے۔ اس ماحول میں ایک آزاد کردہ بربر کا اتنی بڑی فوج کا کمانڈر بن جانا اس دور میں اوپر اٹھنے کی ایک بڑی مثال ہے۔ ابن خلدون انہیں آج کے الجزائر کے ایک بربر قبیلے سے بتاتے ہیں، اور روایت میں ان کی جائے پیدائش تلمسان کے قریب وادیِ تافنہ ہے۔ لیکن پرانی عربی کتابیں ان کے نسب کے بارے میں ایک دوسرے سے مختلف باتیں لکھتی ہیں۔ ان کی صحیح تاریخِ پیدائش بھی ہمیں معلوم نہیں۔ ہمیں اتنا معلوم ہے کہ موسیٰ نے مراکش فتح کیا، اور طارق کو طنجہ کا گورنر بنایا۔ اور طنجہ سے تقریباً چودہ کلومیٹر کے فاصلے پر یورپ کا کنارہ نظر آتا ہے۔",
+   "narration_say": "زیادہ تر جدید مؤرخین کے مطابق طارق بن زیاد بربر {بَر-بَر} تھے، یعنی شمالی افریقہ کی قدیم قوم کے فرد۔ وہ موسیٰ بن نصیر {مو-سا بن نُ-صَیر} کے آزاد کردہ غلام تھے، جنہیں عربی میں مولیٰ کہتے ہیں۔ موسیٰ اس وقت اموی خلافت کی طرف سے شمالی افریقہ کے گورنر تھے، جس کا مرکز قیروان {قَی-رَوان} تھا۔ ایک بیان کے مطابق سات سو تین کے آس پاس شمالی افریقہ کے بربر مسلم فوج کے سامنے ہار گئے، اور بارہ ہزار بربر اموی فوج میں بھرتی ہوئے۔ اس ماحول میں ایک آزاد کردہ بربر کا اتنی بڑی فوج کا کمانڈر بن جانا اس دور میں اوپر اٹھنے کی ایک بڑی مثال ہے۔ ابن خلدون {اِب-نِ خَل-دون} انہیں آج کے الجزائر کے ایک بربر قبیلے سے بتاتے ہیں، اور روایت میں ان کی جائے پیدائش تلمسان {تِل-مِسان} کے قریب وادیِ تافنہ ہے۔ لیکن پرانی عربی کتابیں ان کے نسب کے بارے میں ایک دوسرے سے مختلف باتیں لکھتی ہیں۔ ان کی صحیح تاریخِ پیدائش بھی ہمیں معلوم نہیں۔ ہمیں اتنا معلوم ہے کہ موسیٰ نے مراکش فتح کیا، اور طارق کو طنجہ {طَن-جَہ} کا گورنر بنایا۔ اور طنجہ سے تقریباً چودہ کلومیٹر کے فاصلے پر یورپ کا کنارہ نظر آتا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Most modern historians say Tariq ibn Ziyad was a Berber, a member of the ancient people of North Africa.",
+    "He was a freedman of Musa ibn Nusayr, called a mawla in Arabic.",
+    "Musa was then the Umayyad governor of North Africa, with Kairouan as his centre.",
+    "According to one account, around 703 the Berbers of North Africa were beaten by the Muslim army, and twelve thousand Berbers were enlisted in the Umayyad army.",
+    "In that setting a freed Berber becoming a commander of such an army is a striking example of rising through the ranks in that age.",
+    "Ibn Khaldun places him in a Berber tribe of today's Algeria, and tradition puts his birthplace in Wadi Tafna near Tlemcen.",
+    "But the old Arabic books give contradictory accounts of his ancestry.",
+    "Even his exact date of birth is unknown to us.",
+    "What we do know is that Musa conquered Morocco and left Tariq as governor of Tangier.",
+    "And about fourteen kilometres from Tangier the edge of Europe is in sight."
+   ],
+   "shots": [
+    {
+     "search": "Berbers",
+     "at": 1
+    },
+    {
+     "search": "Musa ibn Nusayr",
+     "at": 2
+    },
+    {
+     "search": "Kairouan",
+     "at": 3
+    },
+    {
+     "search": "Umayyad conquest of the Maghreb",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "ایک آزاد کردہ بربر، کمانڈر",
+      "en": "A freed Berber, a commander"
+     },
+     "at": 5
+    },
+    {
+     "search": "Ibn Khaldun",
+     "at": 6
+    },
+    {
+     "search": "Tlemcen",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "نسب پر اختلاف",
+      "en": "Ancestry: sources disagree"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "تاریخِ پیدائش نامعلوم",
+      "en": "Date of birth: unknown"
+     },
+     "at": 8
+    },
+    {
+     "search": "Tangier",
+     "at": 9
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Tangier",
+        35.77,
+        -5.8,
+        "Morocco"
+       ],
+       [
+        "Gibraltar",
+        36.14,
+        -5.35,
+        "Gibraltar"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "14 km across the strait"
+     },
+     "at": 10
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Who was Tariq?",
+    "ur": "طارق کون تھا؟"
+   },
+   "feel": "تعارف کا انداز، صاف اور یقین کے ساتھ۔ 'معلوم نہیں' والے جملوں میں ایمانداری رکھیں۔ آخری جملے پر ہلکا سا تجسس۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بربر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آزاد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قیروان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مختلف"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "نہیں"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کنارہ"
+    }
+   ],
+   "chapter": {
+    "n": 1,
+    "ur": "طارق کون تھا؟",
+    "en": "Who was Tariq?"
+   }
+  },
+  {
+   "text_on_screen": "Spain, 710",
+   "narration_ur": "اس وقت اسپین پر گوتھ بادشاہوں کی حکومت تھی، اور ان کا دارالحکومت ٹولیڈو تھا۔ سات سو دس کے آس پاس رودریک بادشاہ بنا، مگر ہسپانوی تاریخ نامے کے مطابق اس نے تخت ہنگامے کے ساتھ لیا۔ گوتھ امیروں میں پہلے ہی دھڑے بندی تھی، اور سابق بادشاہ وٹیزا کا خاندان رودریک کا مخالف تھا۔ کچھ اندازوں کے مطابق گوتھ پوری آبادی کا صرف ایک سے دو فیصد تھے۔ اسی تاریخ نامے کے مطابق شمالی افریقہ سے آنے والے حملہ آور پہلے ہی جنوبی شہروں پر چھاپے مار رہے تھے۔ اور موسیٰ کے ابتدائی جاسوسی دستے واپس آ کر اسپین کی شان و شوکت اور حسن کی خبریں لائے تھے۔ اور اسی موقع پر ایک نام سامنے آتا ہے: جولین۔",
+   "narration_say": "اس وقت اسپین پر گوتھ {گوتھ} بادشاہوں کی حکومت تھی، اور ان کا دارالحکومت ٹولیڈو تھا۔ سات سو دس کے آس پاس رودریک {رو-دری-ک} بادشاہ بنا، مگر ہسپانوی تاریخ نامے کے مطابق اس نے تخت ہنگامے کے ساتھ لیا۔ گوتھ امیروں میں پہلے ہی دھڑے بندی تھی، اور سابق بادشاہ وٹیزا {وِٹی-زا} کا خاندان رودریک کا مخالف تھا۔ کچھ اندازوں کے مطابق گوتھ پوری آبادی کا صرف ایک سے دو فیصد تھے۔ اسی تاریخ نامے کے مطابق شمالی افریقہ سے آنے والے حملہ آور پہلے ہی جنوبی شہروں پر چھاپے مار رہے تھے۔ اور موسیٰ کے ابتدائی جاسوسی دستے واپس آ کر اسپین کی شان و شوکت اور حسن کی خبریں لائے تھے۔ اور اسی موقع پر ایک نام سامنے آتا ہے: جولین {جو-لی-ان}۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Spain was then ruled by the Visigothic kings, and their capital was Toledo.",
+    "Around 710 Roderic became king, but the Spanish chronicle says he took the throne tumultuously.",
+    "The Gothic nobles were already divided, and the family of the former king Wittiza opposed Roderic.",
+    "By some estimates the Goths were only one to two percent of the population.",
+    "According to the same chronicle, raiders from North Africa were already attacking southern towns.",
+    "And Musa's first scouting parties had returned with reports of Spain's splendour and beauty.",
+    "And at this point a name appears: Julian."
+   ],
+   "shots": [
+    {
+     "search": "Visigothic Kingdom",
+     "at": 1
+    },
+    {
+     "search": "Toledo, Spain",
+     "at": 1
+    },
+    {
+     "search": "Roderic",
+     "at": 2
+    },
+    {
+     "search": "Wittiza",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "آبادی کا ۱ سے ۲ فیصد",
+      "en": "1-2% of the population"
+     },
+     "at": 4
+    },
+    {
+     "search": "Chronicle of 754",
+     "at": 5
+    },
+    {
+     "search": "Seville",
+     "at": 6
+    },
+    {
+     "search": "Ceuta",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Spain, 710",
+    "ur": "اسپین، ۷۱۰"
+   },
+   "feel": "صورتحال سمجھاتے ہوئے، مگر رفتار تیز۔ آخری جملے پر آواز نیچے اور تجسس۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ٹولیڈو"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "رودریک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دھڑے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھاپے"
+    },
+    {
+     "m": [
+      "pause2",
+      "rise"
+     ],
+     "w": "جولین"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Julian of Ceuta",
+   "narration_ur": "ابن عبد الحکم لکھتے ہیں کہ طنجہ کے بعد بھی سبتہ کا قلعہ فتح نہیں ہوا تھا، جسے آج سیوٹا کہتے ہیں۔ اس کا حاکم جولین تھا، جسے بعض روایتیں گوتھ بادشاہ کا افسر اور بعض بازنطینی کہتی ہیں۔ روایت ہے کہ اس نے طارق سے معاہدہ کیا اور اپنے جہاز دیے تاکہ فوج کو آبنائے پار پہنچایا جا سکے۔ ایک اور کہانی کہتی ہے کہ بادشاہ رودریک نے جولین کی بیٹی کے ساتھ ظلم کیا تھا، اور جولین بدلہ لینا چاہتا تھا۔ لیکن سات سو چون کا ہسپانوی تاریخ نامہ جولین کا ذکر نہیں کرتا، اور بیٹی والی کہانی ابتدائی بیانات میں نہیں ملتی۔ اس لیے مؤرخ اس بات پر متفق نہیں کہ جولین کا کردار کتنا بڑا تھا۔ اور پھر وہ دن آیا جب جہاز ساحل پر پہنچے۔",
+   "narration_say": "ابن عبد الحکم لکھتے ہیں کہ طنجہ کے بعد بھی سبتہ {سَب-تَہ} کا قلعہ فتح نہیں ہوا تھا، جسے آج سیوٹا کہتے ہیں۔ اس کا حاکم جولین تھا، جسے بعض روایتیں گوتھ بادشاہ کا افسر اور بعض بازنطینی کہتی ہیں۔ روایت ہے کہ اس نے طارق سے معاہدہ کیا اور اپنے جہاز دیے تاکہ فوج کو آبنائے پار پہنچایا جا سکے۔ ایک اور کہانی کہتی ہے کہ بادشاہ رودریک نے جولین کی بیٹی کے ساتھ ظلم کیا تھا، اور جولین بدلہ لینا چاہتا تھا۔ لیکن سات سو چون کا ہسپانوی تاریخ نامہ جولین کا ذکر نہیں کرتا، اور بیٹی والی کہانی ابتدائی بیانات میں نہیں ملتی۔ اس لیے مؤرخ اس بات پر متفق نہیں کہ جولین کا کردار کتنا بڑا تھا۔ اور پھر وہ دن آیا جب جہاز ساحل پر پہنچے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Ibn Abd al-Hakam writes that even after Tangier the fortress of Ceuta, called Sabta then, had not been conquered.",
+    "Its ruler was Julian, whom some accounts call an officer of the Gothic king and others a Byzantine.",
+    "Tradition says he made a treaty with Tariq and gave his ships to carry the army across the strait.",
+    "Another story says King Roderic wronged Julian's daughter, and Julian wanted revenge.",
+    "But the Spanish chronicle of 754 does not mention Julian, and the story of the daughter is not found in the earliest accounts.",
+    "So historians do not agree on how large Julian's role was.",
+    "And then came the day the ships reached the shore."
+   ],
+   "shots": [
+    {
+     "search": "Ceuta",
+     "at": 1
+    },
+    {
+     "search": "Julian, Count of Ceuta",
+     "at": 2
+    },
+    {
+     "search": "Strait of Gibraltar",
+     "at": 3
+    },
+    {
+     "search": "Roderic",
+     "at": 4
+    },
+    {
+     "search": "Chronicle of 754",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "جولین کا کردار؟",
+      "en": "Julian's real role?"
+     },
+     "at": 6
+    },
+    {
+     "search": "Rock of Gibraltar",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Julian",
+    "ur": "جولین"
+   },
+   "feel": "قصہ سناتے ہوئے، مگر 'روایت ہے' اور 'ایک اور کہانی' پر فاصلہ رکھیں۔ آخری جملے پر ہلکی سی تیزی۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سبتہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جولین"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "روایت"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "نہیں"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "پہنچے"
+    }
+   ],
+   "chapter": {
+    "n": 2,
+    "ur": "جولین اور آبنائے",
+    "en": "Julian and the strait"
+   }
+  },
+  {
+   "text_on_screen": "April 711",
+   "narration_ur": "سات سو گیارہ کے موسمِ بہار میں طارق نے آبنائے پار کی۔ فوج اس پہاڑ کے دامن میں اتری جو بعد میں انہی کے نام پر جبل طارق کہلایا۔ جدید ماخذ اترنے کی تاریخ چھبیس یا انتیس اپریل بتاتے ہیں۔ ابن عبد الحکم کے مطابق فوج کی تعداد تقریباً سات ہزار تھی، جن میں اکثر بربر تھے اور کچھ عرب۔ جدید تحقیق میں بعض مؤرخین بہت چھوٹی تعداد مانتے ہیں، یہاں تک کہ دو ہزار سے بھی کم۔ رودریک کی فوج کے بارے میں ایک پرانی روایت ایک لاکھ سپاہی بتاتی ہے، لیکن اصل تعداد غالباً اس سے بہت کم تھی۔ تو سوال یہ ہے: کیا اس موقع پر کشتیاں واقعی جلائی گئیں؟",
+   "narration_say": "سات سو گیارہ کے موسمِ بہار میں طارق نے آبنائے پار کی۔ فوج اس پہاڑ کے دامن میں اتری جو بعد میں انہی کے نام پر جبل طارق کہلایا۔ جدید ماخذ اترنے کی تاریخ چھبیس یا انتیس اپریل بتاتے ہیں۔ ابن عبد الحکم کے مطابق فوج کی تعداد تقریباً سات ہزار تھی، جن میں اکثر بربر تھے اور کچھ عرب۔ جدید تحقیق میں بعض مؤرخین بہت چھوٹی تعداد مانتے ہیں، یہاں تک کہ دو ہزار سے بھی کم۔ رودریک کی فوج کے بارے میں ایک پرانی روایت ایک لاکھ سپاہی بتاتی ہے، لیکن اصل تعداد غالباً اس سے بہت کم تھی۔ تو سوال یہ ہے: کیا اس موقع پر کشتیاں واقعی جلائی گئیں؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In the spring of 711 Tariq crossed the strait.",
+    "The army landed at the foot of the mountain that was later named Jabal Tariq after him.",
+    "Modern sources give the landing date as 26 or 29 April.",
+    "According to Ibn Abd al-Hakam the army numbered about seven thousand, mostly Berbers with some Arabs.",
+    "In modern research some historians accept a much smaller figure, even under two thousand.",
+    "An old tradition gives Roderic's army as a hundred thousand men, but the real number was probably much lower.",
+    "So the question: were the ships really burned at this moment?"
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Tangier",
+        35.77,
+        -5.8,
+        "Morocco"
+       ],
+       [
+        "Gibraltar",
+        36.14,
+        -5.35,
+        "Gibraltar"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "The crossing, spring 711"
+     },
+     "at": 1
+    },
+    {
+     "search": "Gibraltar",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "۲۶ یا ۲۹ اپریل",
+      "en": "26 or 29 April"
+     },
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "تقریباً ۷۰۰۰ آدمی",
+      "en": "About 7,000 men (Ibn Abd al-Hakam)"
+     },
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "۲۰۰۰ سے کم؟",
+      "en": "Under 2,000? (modern estimates)"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "۱۰۰,۰۰۰؟ (پرانی روایت)",
+      "en": "100,000? (old tradition)"
+     },
+     "at": 6
+    },
+    {
+     "search": "Rock of Gibraltar",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The crossing",
+    "ur": "آبنائے پار"
+   },
+   "feel": "یہاں فوج اترتی ہے، آواز میں وزن۔ تعداد والے جملے صاف اور آہستہ، اور آخری سوال پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گیارہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سات"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لاکھ"
+    },
+    {
+     "m": [
+      "pause2",
+      "rise"
+     ],
+     "w": "جلائی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The burning ships",
+   "narration_ur": "سب سے مشہور کہانی یہ ہے کہ طارق نے ساحل پر اترتے ہی اپنی کشتیاں جلوا دیں۔ پھر فوج کے سامنے تقریر کی: پیچھے سمندر ہے، آگے دشمن۔ لیکن سات سو چون کا ہسپانوی تاریخ نامہ اور ابن عبد الحکم، دونوں میں یہ بات نہیں ہے۔ تو یہ کہانی آئی کہاں سے؟ اس کا پہلا ذکر گیارہ سو چون میں جغرافیہ دان الادریسی کی کتاب میں ملتا ہے، یعنی چار سو سال سے بھی زیادہ بعد۔ لمبی تقریر کا ذکر اور بھی بعد کا ہے: ابن خلکان کے ہاں بارہ سو چوہتر میں، اور المقری کے ہاں، جو سولہویں اور سترہویں صدی میں رہے۔ اس لیے یہ تقریر طارق کے اصل الفاظ نہیں مانی جاتی۔ کچھ محققین یہ سوال بھی اٹھاتے ہیں کہ اگر جہاز جولین سے لیے گئے تھے، تو انہیں جلانا کیسے ممکن تھا۔ تو کیا طارق نے فوج سے کچھ کہا ہی نہیں؟ شاید کہا ہو، مگر وہ الفاظ ہم تک نہیں پہنچے۔ اصل امتحان اگلے چند دنوں میں تھا۔",
+   "narration_say": "سب سے مشہور کہانی یہ ہے کہ طارق نے ساحل پر اترتے ہی اپنی کشتیاں جلوا دیں۔ پھر فوج کے سامنے تقریر کی: پیچھے سمندر ہے، آگے دشمن۔ لیکن سات سو چون کا ہسپانوی تاریخ نامہ اور ابن عبد الحکم، دونوں میں یہ بات نہیں ہے۔ تو یہ کہانی آئی کہاں سے؟ اس کا پہلا ذکر گیارہ سو چون میں جغرافیہ دان الادریسی {اَل اِد-ری-سی} کی کتاب میں ملتا ہے، یعنی چار سو سال سے بھی زیادہ بعد۔ لمبی تقریر کا ذکر اور بھی بعد کا ہے: ابن خلکان {اِب-نِ خَل-لِ-کان} کے ہاں بارہ سو چوہتر میں، اور المقری {اَل مَق-قَ-ری} کے ہاں، جو سولہویں اور سترہویں صدی میں رہے۔ اس لیے یہ تقریر طارق کے اصل الفاظ نہیں مانی جاتی۔ کچھ محققین یہ سوال بھی اٹھاتے ہیں کہ اگر جہاز جولین سے لیے گئے تھے، تو انہیں جلانا کیسے ممکن تھا۔ تو کیا طارق نے فوج سے کچھ کہا ہی نہیں؟ شاید کہا ہو، مگر وہ الفاظ ہم تک نہیں پہنچے۔ اصل امتحان اگلے چند دنوں میں تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The most famous story is that Tariq, on landing, had his ships burned.",
+    "Then he gave a speech to the army: the sea behind you, the enemy in front.",
+    "But neither the Spanish chronicle of 754 nor Ibn Abd al-Hakam contains this.",
+    "So where did the story come from?",
+    "Its first mention is in 1154 in the book of the geographer al-Idrisi, more than four hundred years later.",
+    "The long speech appears even later: in Ibn Khallikan in 1274, and in al-Maqqari, who lived in the sixteenth and seventeenth centuries.",
+    "So the speech is not regarded as Tariq's actual words.",
+    "Some researchers also ask: if the ships were borrowed from Julian, how could they be burned?",
+    "So did Tariq say nothing to his army at all?",
+    "Perhaps he did, but those words did not reach us.",
+    "The real test came in the next few days."
+   ],
+   "shots": [
+    {
+     "search": "Rock of Gibraltar",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "پیچھے سمندر، آگے دشمن",
+      "en": "The sea behind, the enemy ahead"
+     },
+     "at": 2
+    },
+    {
+     "search": "Chronicle of 754",
+     "at": 3
+    },
+    {
+     "search": "Ibn Abd al-Hakam",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "یہ کہانی کہاں سے آئی؟",
+      "en": "Where did this story come from?"
+     },
+     "at": 4
+    },
+    {
+     "search": "Al-Idrisi",
+     "at": 5
+    },
+    {
+     "search": "Tabula Rogeriana",
+     "at": 5
+    },
+    {
+     "search": "Ibn Khallikan",
+     "at": 6
+    },
+    {
+     "search": "Al-Maqqari",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "اصل الفاظ نہیں",
+      "en": "Not his real words"
+     },
+     "at": 7
+    },
+    {
+     "search": "Julian, Count of Ceuta",
+     "at": 8
+    },
+    {
+     "search": "Tariq ibn Ziyad",
+     "at": 9
+    },
+    {
+     "search": "Guadalete",
+     "at": 11
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Myth or fact?",
+    "ur": "افسانہ یا حقیقت؟"
+   },
+   "feel": "تجسس سے شروع کریں، پھر ثبوت دیتے ہوئے ٹھنڈے اور یقین بھرے انداز میں۔ 'تو یہ کہانی آئی کہاں سے؟' پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کشتیاں"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "نہیں"
+    },
+    {
+     "m": [
+      "pause2",
+      "rise"
+     ],
+     "w": "کہاں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گیارہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بارہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اصل"
+    }
+   ],
+   "chapter": {
+    "n": 3,
+    "ur": "کشتیاں اور تقریر",
+    "en": "The ships and the speech"
+   }
+  },
+  {
+   "text_on_screen": "19 July 711",
+   "narration_ur": "انیس جولائی سات سو گیارہ، جنوبی اسپین۔ ایک طرف بادشاہ رودریک، دوسری طرف طارق۔ جنگ کی صحیح جگہ آج بھی معلوم نہیں، مگر عام طور پر اسے دریائے گواڈالیٹ کے قریب مانا جاتا ہے۔ گوتھ فوج کے اندر بھی اتحاد نہیں تھا۔ بعض روایتوں کے مطابق وٹیزا کے بیٹے، جو فوج کے بڑے حصے کی قیادت کر رہے تھے، میدان میں ساتھ چھوڑ گئے۔ ہسپانوی تاریخ نامہ لکھتا ہے کہ گوتھ فوج بھاگ نکلی۔ اور بادشاہ رودریک؟ اکثر مؤرخین کے مطابق وہ اسی جنگ میں مارا گیا۔ ہسپانوی تاریخ نامہ رودریک کی حکومت صرف ایک سال بتاتا ہے، اور اسے لفظ بہ لفظ پڑھیں تو سال سات سو گیارہ سے بارہ بنتا ہے، اس لیے تاریخوں پر بھی مؤرخ بحث کرتے ہیں۔ اور ٹولیڈو کا تخت بغیر بادشاہ کے رہ گیا۔",
+   "narration_say": "انیس جولائی سات سو گیارہ، جنوبی اسپین۔ ایک طرف بادشاہ رودریک، دوسری طرف طارق۔ جنگ کی صحیح جگہ آج بھی معلوم نہیں، مگر عام طور پر اسے دریائے گواڈالیٹ کے قریب مانا جاتا ہے۔ گوتھ فوج کے اندر بھی اتحاد نہیں تھا۔ بعض روایتوں کے مطابق وٹیزا کے بیٹے، جو فوج کے بڑے حصے کی قیادت کر رہے تھے، میدان میں ساتھ چھوڑ گئے۔ ہسپانوی تاریخ نامہ لکھتا ہے کہ گوتھ فوج بھاگ نکلی۔ اور بادشاہ رودریک؟ اکثر مؤرخین کے مطابق وہ اسی جنگ میں مارا گیا۔ ہسپانوی تاریخ نامہ رودریک کی حکومت صرف ایک سال بتاتا ہے، اور اسے لفظ بہ لفظ پڑھیں تو سال سات سو گیارہ سے بارہ بنتا ہے، اس لیے تاریخوں پر بھی مؤرخ بحث کرتے ہیں۔ اور ٹولیڈو کا تخت بغیر بادشاہ کے رہ گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "19 July 711, southern Spain.",
+    "On one side King Roderic, on the other Tariq.",
+    "The exact site of the battle is still unknown, but it is generally placed near the Guadalete river.",
+    "There was no unity inside the Gothic army either.",
+    "According to some accounts, Wittiza's sons, who commanded a large part of the army, abandoned the field.",
+    "The Spanish chronicle writes that the Gothic army fled.",
+    "And King Roderic?",
+    "According to most historians he was killed in this battle.",
+    "The Spanish chronicle gives Roderic a reign of only one year, and read literally it implies 711 to 712, so historians also debate the dates.",
+    "And the throne of Toledo was left without a king."
+   ],
+   "shots": [
+    {
+     "search": "Battle of Guadalete",
+     "at": 1
+    },
+    {
+     "search": "Roderic",
+     "at": 2
+    },
+    {
+     "search": "Guadalete",
+     "at": 3
+    },
+    {
+     "search": "Visigothic Kingdom",
+     "at": 4
+    },
+    {
+     "search": "Wittiza",
+     "at": 5
+    },
+    {
+     "search": "Chronicle of 754",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "رودریک؟",
+      "en": "Roderic?"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "تاریخوں پر بحث",
+      "en": "The dates are debated"
+     },
+     "at": 9
+    },
+    {
+     "search": "Toledo, Spain",
+     "at": 10
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Guadalete",
+    "ur": "گواڈالیٹ"
+   },
+   "sfx": "hit",
+   "feel": "جنگ کا منظر، تیز مگر صاف۔ 'اور بادشاہ رودریک؟' پر پورا ٹھہراؤ۔ بعد کے جملے دھیمے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "انیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جنگ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بھاگ"
+    },
+    {
+     "m": [
+      "pause2",
+      "rise"
+     ],
+     "w": "رودریک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مارا"
+    }
+   ],
+   "chapter": {
+    "n": 4,
+    "ur": "گواڈالیٹ",
+    "en": "Guadalete"
+   }
+  },
+  {
+   "text_on_screen": "Toledo and beyond",
+   "narration_ur": "فتح کے بعد طارق نے اپنی فوج کو کئی حصوں میں بانٹ دیا۔ ایک دستے نے، جس کی قیادت مغیث الرومی کے پاس تھی، قرطبہ لیا۔ ایک اور دستے نے غرناطہ کے علاقے کو لیا۔ اور خود طارق کی فوج ٹولیڈو، یعنی گوتھ سلطنت کے دارالحکومت تک پہنچی۔ پھر وہ شمال میں گواڈالاخارا اور استورگا تک بڑھے۔ تقریباً ایک سال تک، موسیٰ کے آنے تک، اسپین میں اصل کمان طارق ہی کے ہاتھ میں رہی۔ اور اب موسیٰ بن نصیر خود سمندر پار کرنے والے تھے۔",
+   "narration_say": "فتح کے بعد طارق نے اپنی فوج کو کئی حصوں میں بانٹ دیا۔ ایک دستے نے، جس کی قیادت مغیث الرومی {مُ-غیث اَر-رو-می} کے پاس تھی، قرطبہ {قُر-طُ-بَہ} لیا۔ ایک اور دستے نے غرناطہ {غَر-نا-طَہ} کے علاقے کو لیا۔ اور خود طارق کی فوج ٹولیڈو، یعنی گوتھ سلطنت کے دارالحکومت تک پہنچی۔ پھر وہ شمال میں گواڈالاخارا اور استورگا {اَس-تور-گا} تک بڑھے۔ تقریباً ایک سال تک، موسیٰ کے آنے تک، اسپین میں اصل کمان طارق ہی کے ہاتھ میں رہی۔ اور اب موسیٰ بن نصیر خود سمندر پار کرنے والے تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After the victory Tariq split his army into several columns.",
+    "One column, led by Mughith al-Rumi, took Córdoba.",
+    "Another took the region of Granada.",
+    "And Tariq's own force reached Toledo, the capital of the Gothic kingdom.",
+    "Then they advanced north to Guadalajara and Astorga.",
+    "For about a year, until Musa came, real command in Spain stayed in Tariq's hands.",
+    "And now Musa ibn Nusayr was about to cross the sea himself."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Gibraltar",
+        36.14,
+        -5.35,
+        "Gibraltar"
+       ],
+       [
+        "Córdoba",
+        37.89,
+        -4.78,
+        "Spain"
+       ],
+       [
+        "Granada",
+        37.18,
+        -3.6,
+        "Spain"
+       ],
+       [
+        "Toledo",
+        39.86,
+        -4.03,
+        "Spain"
+       ],
+       [
+        "Astorga",
+        42.46,
+        -6.06,
+        "Spain"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "title": "After Guadalete, 711-712"
+     },
+     "at": 1
+    },
+    {
+     "search": "Mughith al-Rumi",
+     "at": 2
+    },
+    {
+     "search": "Córdoba, Spain",
+     "at": 2
+    },
+    {
+     "search": "Granada",
+     "at": 3
+    },
+    {
+     "search": "Toledo, Spain",
+     "at": 4
+    },
+    {
+     "search": "Astorga, Spain",
+     "at": 5
+    },
+    {
+     "search": "Tariq ibn Ziyad",
+     "at": 6
+    },
+    {
+     "search": "Musa ibn Nusayr",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Toledo",
+    "ur": "ٹولیڈو"
+   },
+   "feel": "فتوحات گنواتے ہوئے رفتار بڑھائیں، شہروں کے نام صاف۔ آخر میں آواز ہلکی سی بھاری۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قرطبہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "غرناطہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ٹولیڈو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "استورگا"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "موسیٰ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Musa arrives",
+   "narration_ur": "سات سو بارہ میں موسیٰ بن نصیر تقریباً بارہ سے اٹھارہ ہزار فوج لے کر اسپین پہنچے، جن میں اکثر عرب تھے۔ دونوں کمانڈروں کی ملاقات تالاویرا کے قریب ہوئی۔ یہاں پرانی کتابیں ایک دوسرے سے اختلاف کرتی ہیں۔ کچھ عربی تاریخیں موسیٰ کے غصے اور حسد کا ذکر کرتی ہیں۔ بلاذری صرف اتنا لکھتے ہیں کہ موسیٰ نے طارق کو ایک سخت خط بھیجا، اور بعد میں دونوں میں صلح ہو گئی۔ اس لیے اس جھگڑے کی شدت کے بارے میں ہم یقین سے کچھ نہیں کہہ سکتے۔ اس کے بعد دونوں نے شمال کی مہم جاری رکھی، اور جزیرہ نما کا بڑا حصہ ان کے قبضے میں آ گیا۔ پھر دمشق سے ایک حکم آیا۔",
+   "narration_say": "سات سو بارہ میں موسیٰ بن نصیر تقریباً بارہ سے اٹھارہ ہزار فوج لے کر اسپین پہنچے، جن میں اکثر عرب تھے۔ دونوں کمانڈروں کی ملاقات تالاویرا {تا-لا-وی-را} کے قریب ہوئی۔ یہاں پرانی کتابیں ایک دوسرے سے اختلاف کرتی ہیں۔ کچھ عربی تاریخیں موسیٰ کے غصے اور حسد کا ذکر کرتی ہیں۔ بلاذری {اَل-بَلا-ذُ-ری} صرف اتنا لکھتے ہیں کہ موسیٰ نے طارق کو ایک سخت خط بھیجا، اور بعد میں دونوں میں صلح ہو گئی۔ اس لیے اس جھگڑے کی شدت کے بارے میں ہم یقین سے کچھ نہیں کہہ سکتے۔ اس کے بعد دونوں نے شمال کی مہم جاری رکھی، اور جزیرہ نما کا بڑا حصہ ان کے قبضے میں آ گیا۔ پھر دمشق سے ایک حکم آیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 712 Musa ibn Nusayr reached Spain with about twelve to eighteen thousand men, mostly Arabs.",
+    "The two commanders met near Talavera.",
+    "Here the old books disagree with one another.",
+    "Some Arabic histories speak of Musa's anger and envy.",
+    "Al-Baladhuri writes only that Musa sent Tariq a severe letter and that the two later reconciled.",
+    "So we cannot say with certainty how serious the quarrel was.",
+    "After that the two continued the campaign northward, and a large part of the peninsula came under their control.",
+    "Then an order came from Damascus."
+   ],
+   "shots": [
+    {
+     "search": "Musa ibn Nusayr",
+     "at": 1
+    },
+    {
+     "search": "Talavera de la Reina",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "کتابوں میں اختلاف",
+      "en": "The books disagree"
+     },
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "غصہ یا حسد؟",
+      "en": "Anger or envy?"
+     },
+     "at": 4
+    },
+    {
+     "search": "Al-Baladhuri",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "ایک سخت خط",
+      "en": "A severe letter"
+     },
+     "at": 6
+    },
+    {
+     "search": "Al-Andalus",
+     "at": 7
+    },
+    {
+     "search": "Damascus",
+     "at": 8
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Two commanders",
+    "ur": "دو سپہ سالار"
+   },
+   "feel": "غیر جانبدار اور محتاط۔ 'ہم یقین سے نہیں کہہ سکتے' پر دیانت دار لہجہ۔ آخری جملہ دھیما اور بھاری۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تالاویرا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اختلاف"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سخت"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "یقین"
+    },
+    {
+     "m": [
+      "pause2",
+      "rise"
+     ],
+     "w": "حکم"
+    }
+   ],
+   "chapter": {
+    "n": 5,
+    "ur": "موسیٰ کی آمد",
+    "en": "Musa arrives"
+   }
+  },
+  {
+   "text_on_screen": "Damascus, 714",
+   "narration_ur": "سات سو چودہ میں خلیفہ ولید اول نے موسیٰ اور طارق، دونوں کو دمشق بلا لیا۔ برٹانیکا لکھتا ہے کہ وہاں دونوں پر مال میں خیانت کا الزام لگا۔ تو اندلس کے فاتح کا انجام کیا ہوا؟ وہی ماخذ کہتا ہے کہ دونوں گمنامی میں فوت ہوئے۔ موسیٰ کے بیٹے عبد العزیز کو اندلس کا پہلا گورنر بنایا گیا، اور اس کا دارالحکومت اشبیلیہ یعنی سیویا تھا۔ سات سو سولہ میں عبد العزیز قتل کر دیے گئے۔ طارق کا انتقال تقریباً سات سو بیس میں ہوا، مگر ان کی زندگی کے آخری برسوں کے بارے میں ہمارے پاس تقریباً کچھ نہیں۔",
+   "narration_say": "سات سو چودہ میں خلیفہ ولید اول {وَ-لید} نے موسیٰ اور طارق، دونوں کو دمشق بلا لیا۔ برٹانیکا لکھتا ہے کہ وہاں دونوں پر مال میں خیانت کا الزام لگا۔ تو اندلس کے فاتح کا انجام کیا ہوا؟ وہی ماخذ کہتا ہے کہ دونوں گمنامی میں فوت ہوئے۔ موسیٰ کے بیٹے عبد العزیز کو اندلس کا پہلا گورنر بنایا گیا، اور اس کا دارالحکومت اشبیلیہ {اِش-بی-لی-ہ} یعنی سیویا تھا۔ سات سو سولہ میں عبد العزیز قتل کر دیے گئے۔ طارق کا انتقال تقریباً سات سو بیس میں ہوا، مگر ان کی زندگی کے آخری برسوں کے بارے میں ہمارے پاس تقریباً کچھ نہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 714 Caliph al-Walid I summoned both Musa and Tariq to Damascus.",
+    "Britannica writes that there both were accused of misappropriating funds.",
+    "So what became of the conqueror of Andalus?",
+    "The same source says both died in obscurity.",
+    "Musa's son Abd al-Aziz was made the first governor of al-Andalus, with Seville as his capital.",
+    "In 716 Abd al-Aziz was assassinated.",
+    "Tariq died around 720, but we have almost nothing on the last years of his life."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Toledo",
+        39.86,
+        -4.03,
+        "Spain"
+       ],
+       [
+        "Damascus",
+        33.51,
+        36.29,
+        "Syria"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Summoned to Damascus, 714"
+     },
+     "at": 1
+    },
+    {
+     "search": "Al-Walid I",
+     "at": 1
+    },
+    {
+     "search": "Great Mosque of Damascus",
+     "at": 2
+    },
+    {
+     "search": "Tariq ibn Ziyad",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "گمنامی",
+      "en": "Obscurity"
+     },
+     "at": 4
+    },
+    {
+     "search": "Abd al-Aziz ibn Musa",
+     "at": 5
+    },
+    {
+     "search": "Seville",
+     "at": 5
+    },
+    {
+     "search": "Umayyad Caliphate",
+     "at": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Damascus, 714",
+    "ur": "دمشق، ۷۱۴"
+   },
+   "feel": "یہاں فاتح کی کہانی اداس موڑ لیتی ہے، دھیمی اور بھاری آواز۔ 'تو اندلس کے فاتح کا انجام کیا ہوا؟' پر ٹھہرائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دمشق"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خیانت"
+    },
+    {
+     "m": [
+      "pause2",
+      "rise"
+     ],
+     "w": "انجام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گمنامی"
+    },
+    {
+     "m": [
+      "slow",
+      "soft"
+     ],
+     "w": "کچھ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Al-Andalus",
+   "narration_ur": "طارق کے بعد اندلس کی تاریخ تقریباً سات سو اسی سال چلی۔ قرطبہ ایک بڑا علمی مرکز بنا، اور وہیں الزہراوی جیسے سرجن پیدا ہوئے، جن کا ذکر ہم سرجری والی ویڈیو میں کر چکے ہیں۔ سات سو بتیس میں فرانس کے شہر تور کے قریب مسلم فوج کو چارلس مارٹل نے شکست دی۔ سات سو چالیس سے سات سو بیالیس تک ایک بربر بغاوت نے بھی پیش قدمی روک دی۔ شمال کے پہاڑوں میں عیسائی ریاستیں آہستہ آہستہ مضبوط ہوتی گئیں، جسے ہسپانوی تاریخ ریکونکیستا کہتی ہے۔ چودہ سو بانوے میں غرناطہ، آخری مسلم ریاست، فرڈیننڈ اور ازابیلا کے ہاتھوں ختم ہوئی۔ یوں وہ مدت ختم ہوئی جس کی ابتدا طارق کے اترنے سے ہوئی تھی۔",
+   "narration_say": "طارق کے بعد اندلس کی تاریخ تقریباً سات سو اسی سال چلی۔ قرطبہ ایک بڑا علمی مرکز بنا، اور وہیں الزہراوی {اَز-زَہ-را-وی} جیسے سرجن پیدا ہوئے، جن کا ذکر ہم سرجری والی ویڈیو میں کر چکے ہیں۔ سات سو بتیس میں فرانس کے شہر تور {تُور} کے قریب مسلم فوج کو چارلس مارٹل {چارلس مار-ٹل} نے شکست دی۔ سات سو چالیس سے سات سو بیالیس تک ایک بربر بغاوت نے بھی پیش قدمی روک دی۔ شمال کے پہاڑوں میں عیسائی ریاستیں آہستہ آہستہ مضبوط ہوتی گئیں، جسے ہسپانوی تاریخ ریکونکیستا {ری-کون-کِس-ٹا} کہتی ہے۔ چودہ سو بانوے میں غرناطہ، آخری مسلم ریاست، فرڈیننڈ اور ازابیلا {اِزا-بے-لا} کے ہاتھوں ختم ہوئی۔ یوں وہ مدت ختم ہوئی جس کی ابتدا طارق کے اترنے سے ہوئی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "After Tariq the history of al-Andalus lasted about seven hundred and eighty years.",
+    "Córdoba became a great centre of learning, and surgeons such as al-Zahrawi came from there, whom we covered in our surgery video.",
+    "In 732 near Tours in France a Muslim army was defeated by Charles Martel.",
+    "From 740 to 742 a Berber revolt also halted the advance.",
+    "In the northern mountains Christian kingdoms slowly grew stronger, a process Spanish history calls the Reconquista.",
+    "In 1492 Granada, the last Muslim state, fell to Ferdinand and Isabella.",
+    "So ended the period that began with Tariq's landing."
+   ],
+   "shots": [
+    {
+     "search": "Al-Andalus",
+     "at": 1
+    },
+    {
+     "search": "Al-Zahrawi",
+     "at": 2
+    },
+    {
+     "search": "Córdoba, Spain",
+     "at": 2
+    },
+    {
+     "search": "Battle of Tours",
+     "at": 3
+    },
+    {
+     "search": "Berber Revolt",
+     "at": 4
+    },
+    {
+     "search": "Reconquista",
+     "at": 5
+    },
+    {
+     "search": "Alhambra",
+     "at": 6
+    },
+    {
+     "search": "Mosque–Cathedral of Córdoba",
+     "at": 7
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Al-Andalus",
+    "ur": "اندلس"
+   },
+   "feel": "وسیع تاریخ کو سمیٹتے ہوئے، وقار کے ساتھ۔ سال صاف اور آہستہ۔ آخری جملہ دھیما۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اسی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قرطبہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بتیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بانوے"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "اترنے"
+    }
+   ],
+   "chapter": {
+    "n": 6,
+    "ur": "اندلس کا سفر",
+    "en": "The road of al-Andalus"
+   }
+  },
+  {
+   "text_on_screen": "Hero and evidence",
+   "narration_ur": "عرب اور مسلم دنیا میں طارق کو ایک بڑا ہیرو مانا جاتا ہے، اور ابوظہبی جیسے شہروں میں سڑکیں ان کے نام پر ہیں۔ بہت سی ہسپانوی روایتوں میں یہی واقعہ بادشاہت کے خاتمے اور ریکونکیستا کی ابتدا کے طور پر یاد کیا جاتا ہے۔ اور کچھ مؤرخین کے مطابق یہ فتح اتنی بیرونی طاقت کی نہیں تھی جتنی گوتھ سلطنت کی اندرونی کمزوری کی۔ طارق کی اپنی نسل پر بھی بحث ہے: بربر، عرب یا فارسی؟ زیادہ تر جدید ماخذ بربر کہتے ہیں۔ اور بعد کے زمانوں میں ان کے گرد کہانیاں بنتی گئیں۔ ایک ہی آدمی ہیرو بھی ہو سکتا ہے، اور اس کی کہانی کا بڑا حصہ بعد کی تخلیق بھی۔",
+   "narration_say": "عرب اور مسلم دنیا میں طارق کو ایک بڑا ہیرو مانا جاتا ہے، اور ابوظہبی جیسے شہروں میں سڑکیں ان کے نام پر ہیں۔ بہت سی ہسپانوی روایتوں میں یہی واقعہ بادشاہت کے خاتمے اور ریکونکیستا کی ابتدا کے طور پر یاد کیا جاتا ہے۔ اور کچھ مؤرخین کے مطابق یہ فتح اتنی بیرونی طاقت کی نہیں تھی جتنی گوتھ سلطنت کی اندرونی کمزوری کی۔ طارق کی اپنی نسل پر بھی بحث ہے: بربر، عرب یا فارسی؟ زیادہ تر جدید ماخذ بربر کہتے ہیں۔ اور بعد کے زمانوں میں ان کے گرد کہانیاں بنتی گئیں۔ ایک ہی آدمی ہیرو بھی ہو سکتا ہے، اور اس کی کہانی کا بڑا حصہ بعد کی تخلیق بھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In the Arab and Muslim world Tariq is regarded as a great hero, and in cities such as Abu Dhabi roads are named after him.",
+    "In many Spanish traditions the same event is remembered as the end of the kingdom and the start of the Reconquista.",
+    "And according to some historians this victory owed less to outside strength than to the internal weakness of the Gothic kingdom.",
+    "There is debate even about Tariq's own origin: Berber, Arab or Persian?",
+    "Most modern sources say Berber.",
+    "And in later ages stories kept growing around him.",
+    "One man can be a hero, and a large part of his story can still be a later creation."
+   ],
+   "shots": [
+    {
+     "search": "Tariq ibn Ziyad",
+     "at": 1
+    },
+    {
+     "search": "Reconquista",
+     "at": 2
+    },
+    {
+     "search": "Visigothic Kingdom",
+     "at": 3
+    },
+    {
+     "search": "Berbers",
+     "at": 4
+    },
+    {
+     "search": "Berbers",
+     "at": 5
+    },
+    {
+     "search": "Gibraltar",
+     "at": 6
+    },
+    {
+     "search": "Al-Andalus",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Hero and evidence",
+    "ur": "ہیرو اور ثبوت"
+   },
+   "feel": "منصفانہ اور پرسکون۔ ہر فریق کا نقطۂ نظر ایک ہی احترام کے ساتھ۔ آخری جملے پر زور۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہیرو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ریکونکیستا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اندرونی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "فارسی"
+    },
+    {
+     "m": [
+      "stress",
+      "pause"
+     ],
+     "w": "تخلیق"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Legacy",
+   "narration_ur": "آج جبرالٹر کا نام ہر نقشے پر طارق کی یاد دلاتا ہے۔ اندلس نے بعد میں سائنس، طب اور فن تعمیر کو بہت کچھ دیا، جیسے قرطبہ کی مسجد اور غرناطہ کا الحمرا۔ اور اس سب کا آغاز چند ہزار آدمیوں کے ایک سمندری سفر سے ہوا تھا، جس کی کہانی ہم نے ثبوت کے ساتھ دیکھی۔",
+   "narration_say": "آج جبرالٹر کا نام ہر نقشے پر طارق کی یاد دلاتا ہے۔ اندلس نے بعد میں سائنس، طب اور فن تعمیر کو بہت کچھ دیا، جیسے قرطبہ کی مسجد اور غرناطہ کا الحمرا {اَل-حَم-را}۔ اور اس سب کا آغاز چند ہزار آدمیوں کے ایک سمندری سفر سے ہوا تھا، جس کی کہانی ہم نے ثبوت کے ساتھ دیکھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Today the name Gibraltar on every map recalls Tariq.",
+    "Al-Andalus later gave much to science, medicine and architecture, such as the mosque of Córdoba and the Alhambra of Granada.",
+    "And all of it began with a sea crossing of a few thousand men, whose story we have seen together with its evidence."
+   ],
+   "shots": [
+    {
+     "search": "Strait of Gibraltar",
+     "at": 1
+    },
+    {
+     "search": "Alhambra",
+     "at": 2
+    },
+    {
+     "search": "Mosque–Cathedral of Córdoba",
+     "at": 2
+    },
+    {
+     "search": "Rock of Gibraltar",
+     "at": 3
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Legacy",
+    "ur": "ورثہ"
+   },
+   "feel": "ٹھہراؤ کے ساتھ، فخر اور سادگی۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جبرالٹر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "الحمرا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ثبوت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Next videos",
+   "narration_ur": "تو یہ تھی طارق بن زیاد کی کہانی: ایک بربر سپہ سالار، چند ہزار آدمی، اور ایک چٹان جس پر آج بھی ان کا نام ہے۔ ہم نے دیکھا کہ کشتیاں جلانے کی کہانی اور مشہور تقریر بعد کی کتابوں میں ملتی ہیں، جبکہ گواڈالیٹ کی جنگ ابتدائی ذرائع میں بھی موجود ہے۔ آپ کے خیال میں طارق کی سب سے بڑی کامیابی کیا تھی؟ کمنٹ میں احترام کے ساتھ لکھیں۔ اگلی ویڈیو میں ہم اپنے خطے کی طرف لوٹیں گے اور محمود غزنوی کی کہانی دیکھیں گے: حقیقت اور افسانے۔ اس کے بعد پانی پت کی لڑائیاں آئیں گی، جنہوں نے ہندوستان کی تاریخ بدل دی۔ اگر ویڈیو پسند آئی تو چینل کو سبسکرائب کریں، بیل کا بٹن دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_say": "تو یہ تھی طارق بن زیاد کی کہانی: ایک بربر سپہ سالار، چند ہزار آدمی، اور ایک چٹان جس پر آج بھی ان کا نام ہے۔ ہم نے دیکھا کہ کشتیاں جلانے کی کہانی اور مشہور تقریر بعد کی کتابوں میں ملتی ہیں، جبکہ گواڈالیٹ کی جنگ ابتدائی ذرائع میں بھی موجود ہے۔ آپ کے خیال میں طارق کی سب سے بڑی کامیابی کیا تھی؟ کمنٹ میں احترام کے ساتھ لکھیں۔ اگلی ویڈیو میں ہم اپنے خطے کی طرف لوٹیں گے اور محمود غزنوی کی کہانی دیکھیں گے: حقیقت اور افسانے۔ اس کے بعد پانی پت کی لڑائیاں آئیں گی، جنہوں نے ہندوستان کی تاریخ بدل دی۔ اگر ویڈیو پسند آئی تو چینل کو سبسکرائب کریں، بیل کا بٹن دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So that was the story of Tariq ibn Ziyad: a Berber general, a few thousand men, and a rock that still carries his name.",
+    "We saw that the burning-ships story and the famous speech come from later books, while the battle of Guadalete is already in the early sources.",
+    "What do you think was Tariq's greatest achievement?",
+    "Write in the comments, respectfully.",
+    "In the next video we return to our region and look at the story of Mahmud of Ghazni: facts and myths.",
+    "After that come the battles of Panipat, which changed the history of India.",
+    "If you liked the video, subscribe to the channel, press the bell, and share it with your friends.",
+    "We will meet again on Tareekh Ki Kahani, goodbye."
+   ],
+   "shots": [
+    {
+     "search": "Tariq ibn Ziyad",
+     "at": 1
+    },
+    {
+     "search": "Battle of Guadalete",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "آپ کی رائے؟",
+      "en": "Your view?"
+     },
+     "at": 3
+    },
+    {
+     "search": "Mahmud of Ghazni",
+     "at": 5
+    },
+    {
+     "search": "Third Battle of Panipat",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "سبسکرائب • بیل",
+      "en": "Subscribe • Bell"
+     },
+     "at": 7
+    },
+    {
+     "search": "Rock of Gibraltar",
+     "at": 8
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Next videos",
+    "ur": "اگلی ویڈیوز"
+   },
+   "feel": "گرمجوشی کے ساتھ، سبسکرائب اور بیل پر مسکراہٹ۔ خدا حافظ آہستہ اور پیار سے۔",
+   "delivery": [
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "کہانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کمنٹ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "غزنوی"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "warm",
+      "slow"
+     ],
+     "w": "حافظ"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Did Tariq Really Burn His Ships? #Shorts",
+   "scenes": [
+    {
+     "long": {
+      "scene": 7,
+      "from": 0,
+      "to": 2
+     },
+     "image": "07a",
+     "text_on_screen": "Burning the ships?"
+    },
+    {
+     "long": {
+      "scene": 7,
+      "from": 2,
+      "to": 3
+     },
+     "image": "07c",
+     "text_on_screen": "Not in the early sources"
+    },
+    {
+     "long": {
+      "scene": 7,
+      "from": 3,
+      "to": 4
+     },
+     "image": "07g",
+     "text_on_screen": "So where did it come from?"
+    }
+   ]
+  },
+  {
+   "title": "19 July 711: The Day Spain's King Disappeared #Shorts",
+   "scenes": [
+    {
+     "long": {
+      "scene": 8,
+      "from": 0,
+      "to": 2
+     },
+     "image": "08a",
+     "text_on_screen": "19 July 711"
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 2,
+      "to": 3
+     },
+     "image": "08c",
+     "text_on_screen": "Guadalete river"
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 3,
+      "to": 4
+     },
+     "image": "08d",
+     "text_on_screen": "A divided army"
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 4,
+      "to": 5
+     },
+     "image": "08e",
+     "text_on_screen": "Wittiza's sons?"
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 5,
+      "to": 6
+     },
+     "image": "08f",
+     "text_on_screen": "The chronicle: they fled"
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 6,
+      "to": 7
+     },
+     "image": "08b",
+     "text_on_screen": "And King Roderic?"
+    }
+   ]
+  },
+  {
+   "title": "The Conqueror of Spain Was Summoned to Damascus #Shorts",
+   "scenes": [
+    {
+     "long": {
+      "scene": 11,
+      "from": 0,
+      "to": 1
+     },
+     "image": "11b",
+     "text_on_screen": "714: Summoned"
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 1,
+      "to": 2
+     },
+     "image": "11c",
+     "text_on_screen": "Accused"
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 2,
+      "to": 3
+     },
+     "image": "11d",
+     "text_on_screen": "What happened to him?"
+    }
+   ]
+  }
+ ]
+}
