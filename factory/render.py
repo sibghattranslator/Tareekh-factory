@@ -504,6 +504,11 @@ def render(ep_file):
             for f in old: f.unlink()
             shutil.rmtree(sh_dir, ignore_errors=True); old = []
             if data.get("reupload"): (out_dir / "uploaded.json").unlink(missing_ok=True)   # new version replaces the live one
+    if old and any(s.get("script_date") and (RECS / ep / f"{i:02d}.wav").exists() and (RECS / ep / f"{i:02d}.wav").stat().st_mtime > max(f.stat().st_mtime for f in old)
+                   for i, s in enumerate(data["scenes"], 1)):          # a changed scene was recorded again after this video was made
+        print(f"  {ep}: newer recording found - making the video again")
+        for f in old: f.unlink()
+        shutil.rmtree(sh_dir, ignore_errors=True); old = []
     if fetch_pictures(ep) and old:
         print(f"  {ep}: new pictures downloaded - making the video again")
         for f in old: f.unlink()
@@ -611,6 +616,8 @@ def missing_takes(e):
     for name, folder, scenes in [("Long video", d, data["scenes"])] + [(f"Short {k}", d / f"short{k}", sh["scenes"]) for k, sh in enumerate(data.get("shorts", []), 1)]:
         if name != "Long video" and not (folder.exists() and any(folder.glob("*.wav"))): continue   # Short not recorded yet: it waits
         gone = [i for i in range(1, len(scenes) + 1) if not (folder / f"{i:02d}.wav").exists()]
+        late = [i for i, s in enumerate(scenes, 1) if (folder / f"{i:02d}.wav").exists() and (folder / f"{i:02d}.wav").stat().st_mtime < float(s.get("script_date") or 0)]
+        if late: out.append(f"{name}: box " + ", ".join(f"{i:02d}" for i in late) + " was recorded with the OLD script - open RECORD.bat and record it again")
         if gone: out.append(f"{name}: no recording for box " + ", ".join(f"{i:02d}" for i in gone) + f" ({len(scenes) - len(gone)} of {len(scenes)} found)")
     return out
 
@@ -633,7 +640,7 @@ def main():
     for e in eps:
         miss = missing_takes(e)
         if miss:
-            print(f"\n  {e.stem}: STOPPED - some recordings are missing, so the video would get a robot voice:")
+            print(f"\n  {e.stem}: STOPPED - some recordings are missing or were made with an older script:")
             for m in miss: print("    -", m)
             print("  Fix: copy ALL phone files into  Phone recordings\\" + e.stem + "  and run IMPORT_PHONE.bat " + str(int(e.stem[2:])) + " again (it shows what it imported), then render.")
             continue

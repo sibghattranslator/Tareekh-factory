@@ -31,6 +31,17 @@ def checked(q):
     return ep, part, int(n)
 
 
+def old_take(f, s):
+    """True = this take was recorded BEFORE the scene's script was changed ("script_date" in the episode file), so it must be recorded again."""
+    return f.exists() and f.stat().st_mtime < float(s.get("script_date") or 0)
+
+
+def outdated(ep):
+    try: data = json.loads((EPIS / f"{ep}.json").read_text(encoding="utf-8"))
+    except Exception: return False
+    return any(old_take(rec_dir(ep, p["id"]) / f"{i:02d}.wav", s) for p in parts(data) for i, s in enumerate(p["scenes"], 1))
+
+
 class H(BaseHTTPRequestHandler):
     def log_message(self, *a): pass
 
@@ -52,7 +63,7 @@ class H(BaseHTTPRequestHandler):
                 pf = EPIS.parent / "RECORD_FIRST.txt"                      # one line, e.g. tk010 = open this episode first (if not rendered yet)
                 if pf.exists():
                     want = pf.read_text(encoding="utf-8").strip().split()[0] if pf.read_text(encoding="utf-8").strip() else ""
-                    if want in eps and not ((READY / want).exists() and list((READY / want).glob("*.mp4"))): dflt = want
+                    if want in eps and (outdated(want) or not ((READY / want).exists() and list((READY / want).glob("*.mp4")))): dflt = want
                 return self.send(200, {"episodes": eps, "default": dflt})
             if u.path == "/api/episode":
                 ep = q.get("ep", [""])[0]
@@ -63,7 +74,7 @@ class H(BaseHTTPRequestHandler):
                     d = rec_dir(ep, p["id"])
                     res.append({"id": p["id"], "name": p["name"], "scenes": [
                         {"n": i, "roman": s.get("narration_roman", ""), "hi": s.get("narration_hi", ""), "ur": s.get("narration_say") or s.get("narration_ur", ""),
-                         "title": s.get("text_on_screen", ""), "dl": s.get("delivery"), "feel": s.get("feel", ""), "done": (d / f"{i:02d}.wav").exists()}
+                         "title": s.get("text_on_screen", ""), "dl": s.get("delivery"), "feel": s.get("feel", ""), "done": (d / f"{i:02d}.wav").exists() and not old_take(d / f"{i:02d}.wav", s), "old": old_take(d / f"{i:02d}.wav", s)}
                         for i, s in enumerate(p["scenes"], 1)]})
                 rendered = bool(list((READY / ep).glob("*.mp4"))) if (READY / ep).exists() else False
                 return self.send(200, {"ep": ep, "title": data.get("title", ep), "parts": res, "rendered": rendered})
@@ -167,7 +178,7 @@ async function load(keep){const d=await api('/api/episode?ep='+$('ep').value);EP
 function sc(){return EP.parts[part].scenes}
 function draw(){const S=sc(),s=S[idx];
  $('list').innerHTML=S.map((x,i)=>`<button class="${i==idx?'cur':''}" data-i="${i}"><span class="${x.done?'ok':'no'}">${x.done?'✓':'○'}</span><span class="t">${x.n}. ${esc(x.title||x.roman.slice(0,28))}</span></button>`).join('');
- $('meta').textContent=`${EP.ep} · ${EP.parts[part].name} · Scene ${s.n} of ${S.length}`+(s.done?' · recorded ✓':' · not recorded yet');
+ $('meta').textContent=`${EP.ep} · ${EP.parts[part].name} · Scene ${s.n} of ${S.length}`+(s.done?' · recorded ✓':s.old?' · OLD SCRIPT – please record this scene again':' · not recorded yet');
  $('roman').classList.toggle('ur',!!s.ur);
  if(s.dl&&s.ur){const L={slow:['🐢','آہستہ'],soft:['🤫','دھیمی'],low:['🔉','گہری آواز'],stress:['🔊','زور'],fast:['⚡','تیز'],pause:['⏸','وقفہ'],pause2:['⏸⏸','لمبا وقفہ'],warm:['🙂','نرمی'],rise:['❓','آواز اوپر']};
   const ss=s.ur.match(/[^\u06d4\u061f!?]+[\u06d4\u061f!?]?/g).map(x=>x.trim()).filter(x=>x.replace(/\u06d4/g,'').trim());

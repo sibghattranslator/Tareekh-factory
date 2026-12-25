@@ -682,6 +682,8 @@ def purge_banned(ep, data=None):
             for ext in (".jpg", ".jpeg", ".png", ".webp"):
                 f = folder / f"{stem}{ext}"
                 if f.exists(): f.unlink(); n += 1
+        if cf.exists():                                          # their old credit lines go too
+            cf.write_text("\n".join(l for l in cf.read_text(encoding="utf-8").splitlines() if l.split("|")[0].strip() not in rp["stems"]), encoding="utf-8")
         mark.write_text("done", encoding="utf-8")
     rv = (data or {}).get("rerender_v")
     rm = folder / f".rerender_v{rv}"
@@ -779,6 +781,22 @@ def wiki_lead(query, used):
     return None
 
 
+def wiki_file(name):
+    """One exact picture, chosen by hand: {"file": "Name.jpg", "search": "..."}. Same result as commons_search (or None)."""
+    from urllib.parse import quote
+    try:
+        j = json.loads(_http_get("https://en.wikipedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=3840&titles="
+                                 + quote("File:" + name)).decode("utf-8", "ignore"))
+    except Exception: return None
+    for p in (j.get("query", {}).get("pages", {})).values():
+        ii = (p.get("imageinfo") or [{}])[0]
+        if ii.get("mime") not in ("image/jpeg", "image/png") or _BAN.search(name): continue
+        meta = ii.get("extmetadata", {})
+        return dict(url=ii.get("thumburl") or ii.get("url"), title=p.get("title", ""), license=_clean(meta.get("LicenseShortName", {}).get("value")),
+                    author=_clean(meta.get("Artist", {}).get("value"))[:90], page=ii.get("descriptionurl", ""))
+    return None
+
+
 def commons_search(query, used, want_landscape=True, limit=12):
     """Find one free picture on Wikimedia Commons. Returns dict(url, title, author, license, page) or None."""
     from urllib.parse import quote
@@ -868,7 +886,7 @@ def fetch_pictures(ep, scenes):
                             try: o |= set(json.loads(uf.read_text(encoding="utf-8")))
                             except Exception: pass
                     _OTHER_USED[ep] = o
-                hit = wiki_lead(sh["search"], used) or commons_search(sh["search"], used | _OTHER_USED[ep]) or commons_search(sh["search"], used)
+                hit = (wiki_file(sh["file"]) if sh.get("file") else None) or wiki_lead(sh["search"], used) or commons_search(sh["search"], used | _OTHER_USED[ep]) or commons_search(sh["search"], used)
                 if hit:
                     try:
                         raw = _http_get(hit["url"], 120)

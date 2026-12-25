@@ -2,8 +2,52 @@
  "id": "tk016",
  "format": 2,
  "refresh_pics": {
-  "v": 2,
-  "all": true
+  "v": 3,
+  "stems": [
+   "03d",
+   "04f",
+   "05a",
+   "05b",
+   "05e",
+   "05f",
+   "06c",
+   "06h",
+   "06i",
+   "07a",
+   "07e",
+   "07i",
+   "07j",
+   "07l",
+   "07m",
+   "07n",
+   "08a",
+   "08b",
+   "08c",
+   "08d",
+   "08i",
+   "09a",
+   "09c",
+   "09f",
+   "09h",
+   "09i",
+   "10a",
+   "10g",
+   "10h",
+   "11d",
+   "11e",
+   "11j",
+   "12a",
+   "12e",
+   "13a",
+   "13d",
+   "13e",
+   "13f",
+   "13g",
+   "14a",
+   "14d",
+   "15a",
+   "15b"
+  ]
  },
  "title": "Tariq bin Ziyad – तारिक़ बिन ज़ियाद – طارق بن زیاد",
  "thumb_text": "Tariq bin Ziyad",
@@ -57,7 +101,8 @@
     },
     {
      "search": "Visigothic Kingdom",
-     "at": 2
+     "at": 2,
+     "file": "Visigothic Kingdom.png"
     },
     {
      "card": {
@@ -75,19 +120,23 @@
     },
     {
      "search": "Battle of Guadalete",
-     "at": 5
+     "at": 5,
+     "file": "The battle of Guadelete.jpg"
     },
     {
      "search": "Tariq ibn Ziyad",
-     "at": 6
+     "at": 6,
+     "file": "The Moorish Castle.jpg"
     },
     {
      "search": "Rock of Gibraltar",
-     "at": 7
+     "at": 7,
+     "file": "Clouds covering the walls of Gibraltar Rock.jpg"
     },
     {
      "search": "Damascus",
-     "at": 8
+     "at": 8,
+     "file": "Damascus Azem Palace reception hall (qa'a) 5104.jpg"
     },
     {
      "card": {
@@ -105,7 +154,8 @@
     },
     {
      "search": "Strait of Gibraltar",
-     "at": 11
+     "at": 11,
+     "file": "STS059-238-074 Strait of Gibraltar.jpg"
     }
    ],
    "mood": "tense",
@@ -182,7 +232,8 @@
      ],
      "w": "سچ"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "How do we know?",
@@ -209,15 +260,18 @@
     },
     {
      "search": "Umayyad Caliphate",
-     "at": 2
+     "at": 2,
+     "file": "Umayyad Caliphate 740-en.png"
     },
     {
      "search": "Chronicle of 754",
-     "at": 3
+     "at": 3,
+     "file": "Chronicle of 754, London, Egerton 1934, fol. 2r.jpg"
     },
     {
      "search": "Toledo, Spain",
-     "at": 4
+     "at": 4,
+     "file": "Toledo (37737041515).jpg"
     },
     {
      "card": {
@@ -235,7 +289,8 @@
     },
     {
      "search": "Tangier",
-     "at": 8
+     "at": 8,
+     "file": "Tanger cor.jpg"
     }
    ],
    "mood": "calm",
@@ -293,7 +348,8 @@
      ],
      "w": "کون"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Who was Tariq?",
@@ -314,18 +370,43 @@
    "shots": [
     {
      "search": "Berbers",
-     "at": 1
+     "at": 1,
+     "file": "Ait Benhaddou Qsar (588071549).jpg"
     },
     {
      "search": "Kairouan",
-     "at": 2
+     "at": 2,
+     "file": "Montage ville de Kairouan.png"
     },
     {
      "search": "Umayyad conquest of the Maghreb",
-     "at": 3
+     "at": 3,
+     "file": "Muslim conquest of the Maghreb.png"
     },
     {
-     "search": "Tangier",
+     "map": {
+      "places": [
+       [
+        "Kairouan",
+        35.68,
+        10.1,
+        "Tunisia"
+       ],
+       [
+        "Tangier",
+        35.77,
+        -5.8,
+        "Morocco"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Tariq becomes governor of Tangier"
+     },
      "at": 4
     },
     {
@@ -337,11 +418,13 @@
     },
     {
      "search": "Ibn Khaldun",
-     "at": 6
+     "at": 6,
+     "file": "Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg"
     },
     {
      "search": "Tlemcen",
-     "at": 6
+     "at": 6,
+     "file": "Andalusian Studies Center, Tlemcen - 20240324 015507775.jpg"
     },
     {
      "card": {
@@ -450,7 +533,8 @@
     "n": 1,
     "ur": "طارق کون تھا؟",
     "en": "Who was Tariq?"
-   }
+   },
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Spain, 710",
@@ -472,18 +556,24 @@
    "shots": [
     {
      "search": "Visigothic Kingdom",
-     "at": 1
+     "at": 1,
+     "file": "Visigothic - Pair of Eagle Fibula - Walters 54421, 54422 - Group.jpg"
     },
     {
      "search": "Toledo, Spain",
-     "at": 2
+     "at": 2,
+     "file": "Alcázar of Toledo, Spain. May, morning.jpg"
     },
     {
      "search": "Roderic",
-     "at": 3
+     "at": 3,
+     "file": "Corona de (29049230050).jpg"
     },
     {
-     "search": "Wittiza",
+     "card": {
+      "ur": "وٹیزا کا خاندان، نئے بادشاہ کے خلاف",
+      "en": "Wittiza's family against the new king"
+     },
      "at": 4
     },
     {
@@ -494,24 +584,50 @@
      "at": 5
     },
     {
-     "search": "Chronicle of 754",
+     "map": {
+      "places": [
+       [
+        "North Africa",
+        34.6,
+        -5.4,
+        "Morocco"
+       ],
+       [
+        "Southern Spain",
+        37.3,
+        -5.2,
+        "Spain"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Raids on the southern cities"
+     },
      "at": 6
     },
     {
      "search": "Seville",
-     "at": 7
+     "at": 7,
+     "file": "Sevilla Cathedral - Southeast.jpg"
     },
     {
      "search": "Musa ibn Nusayr",
-     "at": 8
+     "at": 8,
+     "file": "Mūsá bin Nuṣayr, Sayr mulhimah min al-Sharq wa-al-Gharb.png"
     },
     {
      "search": "Musa ibn Nusayr",
-     "at": 9
+     "at": 9,
+     "file": "Vue sur les côtes africaines depuis le belvédère du détroit.jpg"
     },
     {
      "search": "Ceuta",
-     "at": 10
+     "at": 10,
+     "file": "Museo militar del Desnarigado.jpg"
     }
    ],
    "mood": "tense",
@@ -581,7 +697,8 @@
      ],
      "w": "پراسرار"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Julian of Ceuta",
@@ -601,16 +718,37 @@
    ],
    "shots": [
     {
-     "search": "Ceuta",
+     "map": {
+      "places": [
+       [
+        "Tangier",
+        35.77,
+        -5.8,
+        "Morocco"
+       ],
+       [
+        "Ceuta",
+        35.89,
+        -5.31,
+        "Spain"
+       ]
+      ],
+      "routes": "none",
+      "title": "Ceuta, the fortress not yet taken"
+     },
      "at": 1
     },
     {
-     "search": "Julian, Count of Ceuta",
+     "card": {
+      "ur": "جولین کون تھا؟",
+      "en": "Who was Julian?"
+     },
      "at": 2
     },
     {
      "search": "Strait of Gibraltar",
-     "at": 3
+     "at": 3,
+     "file": "The Strait of Gibraltar, April 2023.jpg"
     },
     {
      "card": {
@@ -620,10 +758,12 @@
      "at": 4
     },
     {
+     "file": "Corona de (29049230050).jpg",
      "search": "Roderic",
      "at": 5
     },
     {
+     "file": "Chronicle of 754, London, Egerton 1934, fol. 2r.jpg",
      "search": "Chronicle of 754",
      "at": 6
     },
@@ -639,11 +779,13 @@
       "ur": "مؤرخ متفق نہیں",
       "en": "Historians disagree"
      },
-     "at": 8
+     "at": 8,
+     "skip": true
     },
     {
      "search": "Rock of Gibraltar",
-     "at": 9
+     "at": 9,
+     "file": "1890s G Washington Wilson Gibraltar from Santa Barbara.jpg"
     }
    ],
    "mood": "tense",
@@ -712,7 +854,8 @@
     "n": 2,
     "ur": "جولین اور آبنائے",
     "en": "Julian and the strait"
-   }
+   },
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "April 711",
@@ -733,7 +876,8 @@
    "shots": [
     {
      "search": "Strait of Gibraltar",
-     "at": 1
+     "at": 1,
+     "file": "InternalWaves Gibraltar ISS009-E-09952 54.jpg"
     },
     {
      "map": {
@@ -762,6 +906,7 @@
      "at": 2
     },
     {
+     "file": "View of Moorish Castle from Grand Battery.jpg",
      "search": "Gibraltar",
      "at": 3
     },
@@ -784,7 +929,8 @@
       "ur": "۲۰۰۰ سے کم؟",
       "en": "Under 2,000? (modern estimates)"
      },
-     "at": 6
+     "at": 6,
+     "skip": true
     },
     {
      "card": {
@@ -794,11 +940,15 @@
      "at": 7
     },
     {
+     "file": "Vue sur les côtes africaines depuis le belvédère du détroit.jpg",
      "search": "Rock of Gibraltar",
      "at": 8
     },
     {
-     "search": "Rock of Gibraltar",
+     "card": {
+      "ur": "کیا کشتیاں جلیں؟",
+      "en": "Did he burn the ships?"
+     },
      "at": 9
     }
    ],
@@ -863,7 +1013,8 @@
      ],
      "w": "جلا"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "The burning ships",
@@ -887,6 +1038,7 @@
    ],
    "shots": [
     {
+     "file": "1890s G Washington Wilson Gibraltar from Santa Barbara.jpg",
      "search": "Rock of Gibraltar",
      "at": 1
     },
@@ -905,11 +1057,15 @@
      "at": 3
     },
     {
+     "file": "Chronicle of 754, London, Egerton 1934, fol. 2r.jpg",
      "search": "Chronicle of 754",
      "at": 4
     },
     {
-     "search": "Ibn Abd al-Hakam",
+     "card": {
+      "ur": "ابن عبد الحکم: کوئی ذکر نہیں",
+      "en": "Ibn Abd al-Hakam: no mention"
+     },
      "at": 4
     },
     {
@@ -921,37 +1077,51 @@
     },
     {
      "search": "Al-Idrisi",
-     "at": 6
+     "at": 6,
+     "file": "Muhammad al-Idrisi - Oxford transcript of V-4.jpg"
     },
     {
      "search": "Tabula Rogeriana",
-     "at": 6
+     "at": 6,
+     "file": "89v 90r نزهة المشتاق Arabe 2221 BNF.jpg"
     },
     {
-     "search": "Ibn Khallikan",
+     "card": {
+      "ur": "تقریر: بعد کی کتابیں",
+      "en": "The speech: later books"
+     },
      "at": 7
     },
     {
      "search": "Al-Maqqari",
-     "at": 7
+     "at": 7,
+     "skip": true
     },
     {
      "card": {
       "ur": "اصل الفاظ نہیں",
       "en": "Not his real words"
      },
-     "at": 8
+     "at": 8,
+     "skip": true
     },
     {
+     "file": "Museo militar del Desnarigado.jpg",
      "search": "Julian, Count of Ceuta",
      "at": 9
     },
     {
-     "search": "Tariq ibn Ziyad",
-     "at": 10
+     "card": {
+      "ur": "اصل الفاظ کھو گئے",
+      "en": "His real words are lost"
+     },
+     "at": 12
     },
     {
-     "search": "Guadalete",
+     "card": {
+      "ur": "اصل امتحان",
+      "en": "The real test"
+     },
      "at": 13
     }
    ],
@@ -1045,7 +1215,8 @@
     "n": 3,
     "ur": "کشتیاں اور تقریر",
     "en": "The ships and the speech"
-   }
+   },
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "19 July 711",
@@ -1066,26 +1237,36 @@
    ],
    "shots": [
     {
+     "file": "The battle of Guadelete.jpg",
      "search": "Battle of Guadalete",
      "at": 1
     },
     {
+     "file": "Battle between Clovis and the Visigoths.jpg",
      "search": "Roderic",
      "at": 2
     },
     {
+     "file": "Desembocadura del río Guadalete2.JPG",
      "search": "Guadalete",
      "at": 3
     },
     {
-     "search": "Visigothic Kingdom",
+     "card": {
+      "ur": "بڑی فوج، بٹے ہوئے دل",
+      "en": "A great army, divided hearts"
+     },
      "at": 4
     },
     {
-     "search": "Wittiza",
+     "card": {
+      "ur": "میدان میں ساتھ چھوڑ دیا",
+      "en": "They deserted him"
+     },
      "at": 5
     },
     {
+     "file": "Chronicle of 754, London, Egerton 1934, fol. 2r.jpg",
      "search": "Chronicle of 754",
      "at": 6
     },
@@ -1104,6 +1285,7 @@
      "at": 9
     },
     {
+     "file": "Corona de (29049230050).jpg",
      "search": "Toledo, Spain",
      "at": 10
     }
@@ -1181,7 +1363,8 @@
     "n": 4,
     "ur": "گواڈالیٹ",
     "en": "Guadalete"
-   }
+   },
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Toledo and beyond",
@@ -1202,7 +1385,8 @@
    "shots": [
     {
      "search": "Tariq ibn Ziyad",
-     "at": 1
+     "at": 1,
+     "skip": true
     },
     {
      "map": {
@@ -1258,34 +1442,64 @@
       ],
       "title": "After Guadalete, 711-712"
      },
-     "at": 2
+     "at": 1
     },
     {
      "search": "Mughith al-Rumi",
-     "at": 3
+     "at": 3,
+     "skip": true
     },
     {
      "search": "Córdoba, Spain",
-     "at": 3
+     "at": 3,
+     "file": "Córdoba aerial 2.jpg"
     },
     {
      "search": "Granada",
-     "at": 4
+     "at": 4,
+     "file": "Granada (25987961022).jpg"
     },
     {
+     "file": "Toledo (37737041515).jpg",
      "search": "Toledo, Spain",
      "at": 5
     },
     {
      "search": "Astorga, Spain",
-     "at": 6
+     "at": 6,
+     "file": "Astorga Cathedral Façade.jpg"
     },
     {
-     "search": "Tariq ibn Ziyad",
+     "card": {
+      "ur": "ایک سال، طارق کا حکم",
+      "en": "One year under Tariq"
+     },
      "at": 7
     },
     {
-     "search": "Musa ibn Nusayr",
+     "map": {
+      "places": [
+       [
+        "Kairouan",
+        35.68,
+        10.1,
+        "Tunisia"
+       ],
+       [
+        "Algeciras",
+        36.13,
+        -5.45,
+        "Spain"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "712: Musa crosses the sea"
+     },
      "at": 8
     },
     {
@@ -1357,7 +1571,8 @@
      ],
      "w": "حساب"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Musa arrives",
@@ -1376,19 +1591,24 @@
    ],
    "shots": [
     {
-     "search": "Musa ibn Nusayr",
+     "card": {
+      "ur": "۱۲ سے ۱۸ ہزار کی فوج",
+      "en": "An army of 12,000 to 18,000"
+     },
      "at": 1
     },
     {
      "search": "Talavera de la Reina",
-     "at": 2
+     "at": 2,
+     "file": "Basílica del Prado.jpg"
     },
     {
      "card": {
       "ur": "کتابوں میں اختلاف",
       "en": "The books disagree"
      },
-     "at": 3
+     "at": 3,
+     "skip": true
     },
     {
      "card": {
@@ -1409,13 +1629,16 @@
       "ur": "یقین سے نہیں کہہ سکتے",
       "en": "We cannot be certain"
      },
-     "at": 6
+     "at": 6,
+     "skip": true
     },
     {
+     "file": "Muslim conquest of the Iberian Peninsula 711-719.png",
      "search": "Al-Andalus",
      "at": 7
     },
     {
+     "file": "Damascus Azem Palace reception hall (qa'a) 5104.jpg",
      "search": "Damascus",
      "at": 8
     }
@@ -1480,7 +1703,8 @@
     "n": 5,
     "ur": "موسیٰ کی آمد",
     "en": "Musa arrives"
-   }
+   },
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Damascus, 714",
@@ -1528,18 +1752,26 @@
     },
     {
      "search": "Al-Walid I",
-     "at": 1
+     "at": 1,
+     "file": "Gold dinar of al-Walid 707-708 CE.jpg"
     },
     {
      "search": "Great Mosque of Damascus",
-     "at": 2
+     "at": 2,
+     "file": "Umayyad Mosque, Damascus.jpg"
     },
     {
-     "search": "Umayyad Caliphate",
+     "card": {
+      "ur": "مال میں خیانت کا الزام",
+      "en": "Accused of misusing funds"
+     },
      "at": 3
     },
     {
-     "search": "Tariq ibn Ziyad",
+     "card": {
+      "ur": "فاتح کا انجام؟",
+      "en": "What became of him?"
+     },
      "at": 4
     },
     {
@@ -1551,11 +1783,13 @@
     },
     {
      "search": "Abd al-Aziz ibn Musa",
-     "at": 6
+     "at": 6,
+     "skip": true
     },
     {
      "search": "Seville",
-     "at": 6
+     "at": 6,
+     "file": "(Sevilla) Seville, Spain (49104522676) (cropped).jpg"
     },
     {
      "card": {
@@ -1565,6 +1799,7 @@
      "at": 8
     },
     {
+     "file": "Clouds covering the walls of Gibraltar Rock.jpg",
      "search": "Rock of Gibraltar",
      "at": 10
     }
@@ -1636,7 +1871,8 @@
      ],
      "w": "آخری"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Al-Andalus",
@@ -1654,36 +1890,44 @@
    ],
    "shots": [
     {
+     "file": "Alhambra Löwenhof mit Löwenbrunnen 2014.jpg",
      "search": "Al-Andalus",
      "at": 1
     },
     {
      "search": "Al-Zahrawi",
-     "at": 2
+     "at": 2,
+     "file": "Treatise on Surgery of al-Zahrawi (CBL Ar 3172, ff. 49b-50a).jpg"
     },
     {
      "search": "Córdoba, Spain",
-     "at": 2
+     "at": 2,
+     "file": "Córdoba Spain.14 (18558092192).jpg"
     },
     {
      "search": "Battle of Tours",
-     "at": 3
+     "at": 3,
+     "file": "Steuben - Bataille de Poitiers.png"
     },
     {
+     "file": "Berber Revolt West.png",
      "search": "Berber Revolt",
      "at": 4
     },
     {
      "search": "Reconquista",
-     "at": 5
+     "at": 5,
+     "file": "Alfonso VI reconquista Toledo.JPG"
     },
     {
      "search": "Alhambra",
-     "at": 6
+     "at": 6,
+     "file": "Granada - View from Mirador de San Nicolás - 02.jpg"
     },
     {
      "search": "Mosque–Cathedral of Córdoba",
-     "at": 7
+     "at": 7,
+     "file": "Mezquita de Córdoba desde el aire (Córdoba, España).jpg"
     }
    ],
    "mood": "epic",
@@ -1740,7 +1984,8 @@
     "n": 6,
     "ur": "اندلس کا سفر",
     "en": "The road of al-Andalus"
-   }
+   },
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Hero and evidence",
@@ -1758,31 +2003,44 @@
    ],
    "shots": [
     {
-     "search": "Tariq ibn Ziyad",
+     "card": {
+      "ur": "مسلم دنیا کا ہیرو",
+      "en": "A hero of the Muslim world"
+     },
      "at": 1
     },
     {
      "search": "Reconquista",
-     "at": 2
+     "at": 2,
+     "file": "Spain Reconquista cities.png"
     },
     {
      "search": "Visigothic Kingdom",
-     "at": 3
+     "at": 3,
+     "file": "Carte historique des Royaumes d'Espagne et Portugal.jpg"
     },
     {
-     "search": "Berbers",
+     "card": {
+      "ur": "بربر، عرب یا فارسی؟",
+      "en": "Berber, Arab or Persian?"
+     },
      "at": 4
     },
     {
+     "file": "Ait Benhaddou Qsar (588071549).jpg",
      "search": "Berbers",
      "at": 5
     },
     {
+     "file": "The Moorish Castle.jpg",
      "search": "Gibraltar",
      "at": 6
     },
     {
-     "search": "Al-Andalus",
+     "card": {
+      "ur": "آدمی اصلی، کہانی بعد کی",
+      "en": "A real man, a later story"
+     },
      "at": 7
     }
    ],
@@ -1835,7 +2093,8 @@
      ],
      "w": "بعد"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Legacy",
@@ -1849,18 +2108,22 @@
    ],
    "shots": [
     {
+     "file": "Gibraltar2021OSM.png",
      "search": "Strait of Gibraltar",
      "at": 1
     },
     {
      "search": "Alhambra",
-     "at": 2
+     "at": 2,
+     "file": "-Courtyard of the Lions, Alhambra, Granada- MET DP366396.jpg"
     },
     {
      "search": "Mosque–Cathedral of Córdoba",
-     "at": 2
+     "at": 2,
+     "file": "Cathedral–Mosque of Córdoba (6933169868).jpg"
     },
     {
+     "file": "The Strait of Gibraltar, April 2023.jpg",
      "search": "Rock of Gibraltar",
      "at": 3
     }
@@ -1890,7 +2153,8 @@
      ],
      "w": "سفر"
     }
-   ]
+   ],
+   "script_date": 1798223540
   },
   {
    "text_on_screen": "Next videos",
@@ -1909,10 +2173,12 @@
    ],
    "shots": [
     {
+     "file": "Clouds covering the walls of Gibraltar Rock.jpg",
      "search": "Tariq ibn Ziyad",
      "at": 1
     },
     {
+     "file": "The battle of Guadelete.jpg",
      "search": "Battle of Guadalete",
      "at": 2
     },
@@ -1925,11 +2191,13 @@
     },
     {
      "search": "Mahmud of Ghazni",
-     "at": 5
+     "at": 5,
+     "file": "Captured Indian Raja Brought to Sultan Mahmud of Ghazni, Folio from a Majma al-Tavarikh (World Histories) MET AD-37.193a (detail).jpg"
     },
     {
      "search": "Third Battle of Panipat",
-     "at": 6
+     "at": 6,
+     "file": "The Third battle of Panipat 13 January 1761.jpg"
     },
     {
      "card": {
@@ -1940,7 +2208,8 @@
     },
     {
      "search": "Rock of Gibraltar",
-     "at": 8
+     "at": 8,
+     "skip": true
     }
    ],
    "mood": "calm",
@@ -1998,7 +2267,8 @@
      ],
      "w": "خدا"
     }
-   ]
+   ],
+   "script_date": 1798223540
   }
  ],
  "shorts": [
@@ -2061,7 +2331,7 @@
       "from": 3,
       "to": 4
      },
-     "image": "08d",
+     "image": "08b",
      "text_on_screen": "A divided army"
     },
     {
@@ -2070,7 +2340,7 @@
       "from": 4,
       "to": 5
      },
-     "image": "08e",
+     "image": "01b",
      "text_on_screen": "Wittiza's sons?"
     },
     {
@@ -2088,7 +2358,7 @@
       "from": 6,
       "to": 7
      },
-     "image": "08b",
+     "image": "08i",
      "text_on_screen": "And King Roderic?"
     }
    ]
@@ -2120,7 +2390,7 @@
       "from": 3,
       "to": 4
      },
-     "image": "11e",
+     "image": "01g",
      "text_on_screen": "What happened to him?"
     }
    ]
