@@ -15,6 +15,7 @@ PORT = 8765
 def parts(data):
     out = [{"id": "main", "name": "Long video", "scenes": data["scenes"]}]
     for k, sh in enumerate(data.get("shorts", []), 1):
+        if all(x.get("long") for x in sh["scenes"]): continue      # cut from the long recording: nothing to record
         out.append({"id": f"short{k}", "name": f"Short {k}", "scenes": sh["scenes"]})
     return out
 

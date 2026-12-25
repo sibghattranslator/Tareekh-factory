@@ -21,6 +21,7 @@ def load(ep):
 def parts(d):
     out = [("long", "Long video", d["scenes"])]
     for k, s in enumerate(d.get("shorts", []), 1):
+        if all(x.get("long") for x in s["scenes"]): continue       # cut from the long recording: nothing to record
         out.append((f"short{k}", f"Short {k}: {s.get('title', '')}", s["scenes"]))
     return out
 
