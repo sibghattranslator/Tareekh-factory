@@ -1,0 +1,74 @@
+TK017 - UPLOAD DETAILS  (topic: Mahmud of Ghazni - facts vs myths, roadmap 19)
+===========================================================
+
+TITLE (best, already used as the file name)
+Mahmud Ghaznavi Ka Sach – महमूद ग़ज़नवी का सच – محمود غزنوی کا سچ
+
+OTHER TITLE OPTIONS
+2. Somnath Gates: The 1842 Mistake – सोमनाथ के दरवाज़े – سومنات کے دروازوں کا راز
+3. Mahmud of Ghazni: Hero or Looter? – हीरो या लुटेरा? – ہیرو یا لٹیرا؟
+4. 17 Raids of Mahmud Ghaznavi – १७ हमले – محمود غزنوی کے سترہ حملے
+5. Mahmud, Firdausi and Ayaz – महमूद, फ़िरदौसी, अयाज़ – محمود، فردوسی اور ایاز
+
+THUMBNAIL
+Made by RENDER: big Urdu words محمود غزنوی کا سچ + "MAHMUD OF GHAZNI" + "Hero or Looter? · Somnath 1026" over the 1839-40 picture of his tomb.
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk017_chapters.txt made by RENDER)
+-----------------------------------------------------------
+In 1842 the British army carried the doors of Mahmud's tomb from Ghazni to India and called them the lost gates of Somnath. They were not. So what else about Mahmud of Ghazni (971-1030) is a story? This video separates evidence from legend: the seventeen raids, Somnath in 1026, the idol full of jewels, Firdausi's gold, and Ayaz.
+१८४२ में अंग्रेज़ फ़ौज महमूद के मक़बरे के दरवाज़े ग़ज़नी से हिंदुस्तान लाई और उन्हें सोमनाथ के दरवाज़े कहा। वे सोमनाथ के थे ही नहीं। महमूद ग़ज़नवी (९७१-१०३०) की कहानी में सच कितना है: १७ हमले, सोमनाथ १०२६, हीरों वाला बुत, फ़िरदौसी का सोना और अयाज़।
+۱۸۴۲ میں برطانوی فوج محمود کے مقبرے کے دروازے غزنی سے ہندوستان لائی اور انہیں سومنات کے دروازے کہا۔ وہ سومنات کے تھے ہی نہیں۔ محمود غزنوی (۹۷۱ تا ۱۰۳۰) کی کہانی میں سچ کتنا ہے: سترہ حملے، سومنات ۱۰۲۶، ہیروں والا بت، فردوسی کا سونا، اور ایاز۔
+
+CHAPTERS
+(paste from tk017_chapters.txt)
+
+SOURCES (main)
+- Encyclopaedia Iranica, "Mahmud b. Sebuktegin": https://iranicaonline.org/articles/mahmud-b-sebuktegin
+- Encyclopaedia Iranica, "Ferdowsi i. Life" and "ii. Hajw-nama": https://www.iranicaonline.org/articles/ferdowsi-i
+- Encyclopaedia Iranica, "Ala-al-Din Hosayn": https://www.iranicaonline.org/articles/ala-al-din-hosayn-b
+- Al-Biruni, Kitab al-Hind (c. 1030), English translation by E. C. Sachau, "Alberuni's India": https://www.gutenberg.org/ebooks/79672
+- Romila Thapar, "Somanatha: The Many Voices of a History", and her essay "Somanatha and Mahmud"
+- Victoria and Albert Museum, "The Somnath gates, Fort Agra" (William Simpson): https://collections.vam.ac.uk/item/O431923/
+- Dawn, Majid Sheikh, "Myths and mysteries of Ayaz, the slave from Lahore" (20 August 2017): https://www.dawn.com/news/1352720
+- Leu Numismatik, bilingual dirham of Mahmudpur (Lahore), AH 419
+- Wikipedia: Mahmud of Ghazni; Sack of Somnath; The Proclamation of the Gates; Battle of Peshawar (1001); Jayapala; Malik Ayaz; Ferdowsi
+
+#MahmudGhaznavi #Somnath #Ghazni #TareekhKiKahani #History
+
+TAGS (15)
+mahmud ghaznavi, mahmud of ghazni, mahmood ghaznavi history, somnath history, somnath temple 1026, 17 attacks of mahmud ghaznavi, firdausi shahnama, mahmud aur ayaz, al biruni, ghazni afghanistan, ghaznavid empire, raja jaipal, gates of somnath, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ ان میں سے کون سا قصہ پہلے سچ سمجھتے تھے: ہیروں والا بت، سومنات کے دروازے، یا فردوسی کا جنازہ؟ احترام کے ساتھ لکھیں، اور کسی مذہب یا قوم کی توہین سے بچیں۔
+Main sources: Encyclopaedia Iranica, al-Biruni (Sachau), Romila Thapar, V&A Museum, Dawn. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk017_subtitles_Urdu.srt
+- English: tk017_subtitles_English.srt
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Gates removed September 1842 by Gen. Nott on Lord Ellenborough's order; called the Somnath gates; "insult of 800 years" | Wikipedia (Proclamation of the Gates); Agra Fort plaque; V&A | high
+Gates are deodar, not sandalwood; not Gujarati work; Arabic inscription names Mahmud; kept in Agra Fort | V&A Museum; Wikipedia | high
+House of Commons debate 1843 (Macaulay, 9 March 1843) | Wikipedia; Hansard; Thapar | high
+Earliest mention of a "Hindu trauma" over Somnath is in the 1843 debate | Thapar | medium-high (one historian's argument, named in the script)
+Born 971, died 30 April 1030 aged 58; father Sabuktigin a Turkish slave commander; mother from Zabolestan | Iranica; Wikipedia | high
+Ismail named heir, reason unclear; Mahmud beat him outside Ghazna in 998 | Iranica | high
+Ismail kept under guard for the rest of his life | Wikipedia; standard histories | medium
+Caliph al-Qadir's title Yamin al-Dawla | Iranica | high
+Peshawar 27 Nov 1001, 15,000 cavalry, 300 elephants | Wikipedia, from al-Utbi | date high, numbers medium (script says so)
+Jayapala captured, later freed, gave the throne to Anandapala and ended his life | Wikipedia; Dawn; medievalists.net | medium (chroniclers differ on the release)
+About seventeen Indian campaigns; motive mainly financial | Iranica | high (motive is debated, both views given)
+Mathura sacked 1018 | Wikipedia (al-Utbi) | high
+Muslim rulers removed: Multan 1006/1010, Khwarazm 1017, Rayy 1029; Indian non-Muslim soldiers in the army | Iranica | high
+Bilingual Arabic-Sanskrit dirham of Lahore (Mahmudpur), 1027-28 | Leu Numismatik; Fitzwilliam Museum | high
+Al-Biruni: prosperity ruined, people scattered like dust, hatred of Muslims | Sachau, Alberuni's India, vol. I, p. 22 | high
+Somnath: left Ghazni 18 Oct 1025, siege January 1026 | Wikipedia (Sack of Somnath) | high
+50,000 dead "appears to be notional" | Thapar | high (as her view)
+Linga broken, pieces taken to Ghazni | al-Biruni (Sachau, vol. II, p. 103) | high
+Jewels in the belly: later exaggeration, Firishta (17th c.) | Thapar | high
+1264 inscription: Nur al-Din Firuz of Hormuz got land for a mosque; Sanskrit and Arabic | Thapar | high
+Firdausi: gold/silver story first in Nizami Aruzi, over 100 years later; first version of the Shahnameh finished 994, before Mahmud's reign | World History Encyclopedia; Iranica | high
+Ayaz: no credible source for governing Lahore in 1021; came with Prince Majdud in 1037; washed Mahmud's body (Bayhaqi) | Dawn (Majid Sheikh) | medium (one writer, named in the script)
+Mas'ud lost Khurasan at Dandanaqan, 1040 | standard histories | high
+Ghazni burned seven days by Ala al-Din Husayn of Ghor (545/1150-51); tombs of Mahmud, Mas'ud and Ibrahim spared | Iranica | high

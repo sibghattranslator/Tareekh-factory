@@ -1,0 +1,2911 @@
+{
+ "id": "tk017",
+ "format": 2,
+ "music": "persia",
+ "title": "Mahmud Ghaznavi Ka Sach – महमूद ग़ज़नवी का सच – محمود غزنوی کا سچ",
+ "thumb_text": "Mahmud of Ghazni",
+ "thumb_ur": "محمود غزنوی کا سچ",
+ "thumb_sub": "Hero or Looter? · Somnath 1026",
+ "scenes": [
+  {
+   "text_on_screen": "Ghazni, 1842",
+   "narration_ur": "سن اٹھارہ سو بیالیس، غزنی۔ برطانوی فوج ایک پرانے مقبرے کے دروازے اکھاڑ رہی ہے۔ یہ مقبرہ ایک ایسے بادشاہ کا ہے، جسے مرے ہوئے آٹھ سو سال ہو چکے ہیں۔ انگریز گورنر جنرل اعلان کرتا ہے: یہ سومنات مندر کے دروازے ہیں، اور آج ہم نے آٹھ سو سال پرانی بے عزتی کا بدلہ لے لیا۔ دروازے بڑی شان سے ہندوستان لائے جاتے ہیں۔ مگر جب ان کی لکڑی کو غور سے دیکھا گیا، تو ایک ایسی بات نکلی جس نے پوری کہانی الٹ دی۔ اس بادشاہ کا نام تھا: محمود غزنوی۔ کسی کے لیے وہ اسلام کا ہیرو ہے، اور کسی کے لیے مندر لوٹنے والا۔ سترہ حملے، ہیروں سے بھرا بت، فردوسی سے دھوکا، اور ایاز کی وفاداری: یہ سب ہم نے بچپن سے سنا ہے۔ مگر اس میں سچ کتنا ہے، اور کہانی کتنی؟ دروازوں کا راز ہم آخر میں کھولیں گے، پہلے اس آدمی کو جانتے ہیں۔",
+   "narration_say": "سن اٹھارہ سو بیالیس، غزنی۔ برطانوی فوج ایک پرانے مقبرے کے دروازے اکھاڑ رہی ہے۔ یہ مقبرہ ایک ایسے بادشاہ کا ہے، جسے مرے ہوئے آٹھ سو سال ہو چکے ہیں۔ انگریز گورنر جنرل اعلان کرتا ہے: یہ سومنات مندر کے دروازے ہیں، اور آج ہم نے آٹھ سو سال پرانی بے عزتی کا بدلہ لے لیا۔ دروازے بڑی شان سے ہندوستان لائے جاتے ہیں۔ مگر جب ان کی لکڑی کو غور سے دیکھا گیا، تو ایک ایسی بات نکلی جس نے پوری کہانی الٹ دی۔ اس بادشاہ کا نام تھا: محمود غزنوی۔ کسی کے لیے وہ اسلام کا ہیرو ہے، اور کسی کے لیے مندر لوٹنے والا۔ سترہ حملے، ہیروں سے بھرا بت، فردوسی سے دھوکا، اور ایاز کی وفاداری: یہ سب ہم نے بچپن سے سنا ہے۔ مگر اس میں سچ کتنا ہے، اور کہانی کتنی؟ دروازوں کا راز ہم آخر میں کھولیں گے، پہلے اس آدمی کو جانتے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The year 1842, Ghazni.",
+    "The British army is pulling the doors off an old tomb.",
+    "The tomb belongs to a king who has been dead for eight hundred years.",
+    "The British Governor-General announces: these are the gates of the Somnath temple, and today we have avenged an insult eight hundred years old.",
+    "The doors are carried to India with great ceremony.",
+    "But when the wood was examined closely, something came out that turned the whole story upside down.",
+    "That king's name was Mahmud of Ghazni.",
+    "To some he is a hero of Islam, and to others a looter of temples.",
+    "Seventeen raids, an idol full of jewels, the cheating of Firdausi, the loyalty of Ayaz: we have heard all this since childhood.",
+    "But how much of it is true, and how much is a story?",
+    "We will open the secret of the doors at the end; first let us get to know the man."
+   ],
+   "shots": [
+    {
+     "file": "Fortress citadel ghazni watercolor.jpg",
+     "search": "Ghazni",
+     "at": 1
+    },
+    {
+     "file": "Gates of the tomb of Mahmud of Ghazni, by James Atkinson in 1842.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 2
+    },
+    {
+     "file": "Tomb of Sultan Mahmud of Ghazni in 1839-40.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 3
+    },
+    {
+     "search": "Edward Law, 1st Earl of Ellenborough",
+     "at": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Agra",
+        27.18,
+        78.02,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "1842: the doors leave Ghazni"
+     },
+     "at": 5
+    },
+    {
+     "file": "Detail of the Gates from the tomb of Mahmud of Ghazni stored in the Arsenal of Agra Fort - ILN 1872.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 6
+    },
+    {
+     "file": "Mahmud in robe from the caliph.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "ہیرو یا لٹیرا؟",
+      "en": "Hero or looter?"
+     },
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "سترہ حملے • ہیروں والا بت • فردوسی • ایاز",
+      "en": "17 raids • The jewelled idol • Firdausi • Ayaz"
+     },
+     "at": 9
+    },
+    {
+     "card": {
+      "ur": "سچ یا کہانی؟",
+      "en": "Fact or story?"
+     },
+     "at": 10
+    },
+    {
+     "file": "Agra 46 - Red Fort, Somnath gate aka Ghaznin gate (27195522917).jpg",
+     "search": "Agra Fort",
+     "at": 11
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Ghazni, 1842",
+    "ur": "غزنی، ۱۸۴۲"
+   },
+   "sfx": "hit",
+   "feel": "آہستہ اور راز والی آواز سے شروع کریں۔ 'پوری کہانی الٹ دی' کے بعد رکیں۔ نام 'محمود غزنوی' بھاری آواز میں۔ دونوں سوالوں کے بعد ٹھہریں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "غزنی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دروازے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "آٹھ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بدلہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شان"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "الٹ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "محمود"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہیرو"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بچپن"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "سچ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "راز"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "How do we know?",
+   "narration_ur": "پہلا سوال: محمود کے بارے میں ہمیں بتایا کس نے؟ سب سے پہلے اس کے اپنے درباریوں نے، جیسے العتبی، جو سلطان کی تعریف لکھتا تھا۔ پھر ابو الفضل بیہقی نے، جس نے غزنی کا دربار اندر سے دیکھا تھا۔ اور البیرونی نے، جو اپنے زمانے کا بہت بڑا عالم تھا، اور غزنی میں رہتا تھا۔ البیرونی نے محمود کے بارے میں ایک ایسا جملہ لکھا، جو آج بھی چونکا دیتا ہے۔ وہ جملہ ہم تھوڑی دیر بعد سنیں گے۔ اور جو مشہور قصے ہم سب جانتے ہیں، ان میں سے کچھ سو سال بعد، اور کچھ تقریباً چھ سو سال بعد کی کتابوں میں ملتے ہیں۔ اس لیے آج ہم ہر قصے سے دو سوال پوچھیں گے: یہ کس نے کہا، اور کب کہا؟",
+   "narration_say": "پہلا سوال: محمود کے بارے میں ہمیں بتایا کس نے؟ سب سے پہلے اس کے اپنے درباریوں نے، جیسے العتبی {اَل-عُت-بی}، جو سلطان کی تعریف لکھتا تھا۔ پھر ابو الفضل بیہقی {بَے-ہَ-قی} نے، جس نے غزنی کا دربار اندر سے دیکھا تھا۔ اور البیرونی {اَل-بے-رو-نی} نے، جو اپنے زمانے کا بہت بڑا عالم تھا، اور غزنی میں رہتا تھا۔ البیرونی نے محمود کے بارے میں ایک ایسا جملہ لکھا، جو آج بھی چونکا دیتا ہے۔ وہ جملہ ہم تھوڑی دیر بعد سنیں گے۔ اور جو مشہور قصے ہم سب جانتے ہیں، ان میں سے کچھ سو سال بعد، اور کچھ تقریباً چھ سو سال بعد کی کتابوں میں ملتے ہیں۔ اس لیے آج ہم ہر قصے سے دو سوال پوچھیں گے: یہ کس نے کہا، اور کب کہا؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The first question: who told us about Mahmud?",
+    "First of all his own courtiers, such as al-Utbi, who wrote in praise of the sultan.",
+    "Then Abu'l-Fadl Bayhaqi, who had seen the court of Ghazni from the inside.",
+    "And al-Biruni, a very great scholar of his time, who lived in Ghazni.",
+    "Al-Biruni wrote one sentence about Mahmud that is still startling today.",
+    "We will hear that sentence in a little while.",
+    "And of the famous tales we all know, some appear in books a hundred years later, and some in books almost six hundred years later.",
+    "So today we will ask every tale two questions: who said this, and when?"
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "ہمیں کس نے بتایا؟",
+      "en": "Who told us?"
+     },
+     "at": 1
+    },
+    {
+     "search": "Jami' al-tawarikh",
+     "at": 2
+    },
+    {
+     "search": "Ghazni Minarets",
+     "at": 3
+    },
+    {
+     "search": "Al-Biruni",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "ایک چونکا دینے والا جملہ",
+      "en": "One startling sentence"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "۱۰۰ سال بعد • ۶۰۰ سال بعد",
+      "en": "100 years later • 600 years later"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "کس نے کہا؟ کب کہا؟",
+      "en": "Who said it? When?"
+     },
+     "at": 8
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "The sources",
+    "ur": "ماخذ"
+   },
+   "feel": "دوست کی طرح سمجھائیں۔ 'چونکا دیتا ہے' کے بعد ہلکا سا رکیں۔ آخری سوال صاف اور یقین سے۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "درباریوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اندر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "عالم"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "چونکا"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "جملہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھ"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کب"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The slave's son",
+   "narration_ur": "یہ کہانی ایک غلام سے شروع ہوتی ہے۔ محمود کے والد سبکتگین ترک تھے، اور جوانی میں انہیں خرید کر غلام سپاہی بنایا گیا تھا۔ مگر وہ اتنے قابل نکلے کہ ایک دن غزنی کے حاکم بن گئے۔ سن نو سو اکہتر میں ان کے گھر ایک بیٹا پیدا ہوا: محمود۔ محمود کی ماں اسی علاقے کی تھیں، جسے آج ہم افغانستان کہتے ہیں۔ یعنی باپ ترک، ماں مقامی، اور دربار کی زبان فارسی۔ جوانی میں ہی محمود اپنے والد کے ساتھ جنگیں لڑنے لگا، اور فوج اسے پہچاننے لگی۔ وہ بڑا بیٹا تھا، اور سب سے تجربہ کار بھی۔ مگر مرنے سے پہلے باپ نے ایک ایسا فیصلہ کیا، جس نے دو بھائیوں کو آمنے سامنے کھڑا کر دیا۔",
+   "narration_say": "یہ کہانی ایک غلام سے شروع ہوتی ہے۔ محمود کے والد سبکتگین {سَ-بُک-تَ-گین} ترک تھے، اور جوانی میں انہیں خرید کر غلام سپاہی بنایا گیا تھا۔ مگر وہ اتنے قابل نکلے کہ ایک دن غزنی کے حاکم بن گئے۔ سن نو سو اکہتر میں ان کے گھر ایک بیٹا پیدا ہوا: محمود۔ محمود کی ماں اسی علاقے کی تھیں، جسے آج ہم افغانستان کہتے ہیں۔ یعنی باپ ترک، ماں مقامی، اور دربار کی زبان فارسی۔ جوانی میں ہی محمود اپنے والد کے ساتھ جنگیں لڑنے لگا، اور فوج اسے پہچاننے لگی۔ وہ بڑا بیٹا تھا، اور سب سے تجربہ کار بھی۔ مگر مرنے سے پہلے باپ نے ایک ایسا فیصلہ کیا، جس نے دو بھائیوں کو آمنے سامنے کھڑا کر دیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "This story begins with a slave.",
+    "Mahmud's father Sabuktigin was a Turk, and in his youth he had been bought and made a slave soldier.",
+    "But he proved so able that one day he became the ruler of Ghazni.",
+    "In the year 971 a son was born to him: Mahmud.",
+    "Mahmud's mother was from this same land, which today we call Afghanistan.",
+    "So: a Turkish father, a local mother, and Persian as the language of the court.",
+    "While still young Mahmud began to fight beside his father, and the army came to know him.",
+    "He was the elder son, and the more experienced one too.",
+    "But before he died the father made a decision that set two brothers against each other."
+   ],
+   "shots": [
+    {
+     "search": "Mamluk",
+     "at": 1
+    },
+    {
+     "search": "Samanid Empire",
+     "at": 2
+    },
+    {
+     "search": "Ghazni",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "۹۷۱: محمود کی پیدائش",
+      "en": "971: Mahmud is born"
+     },
+     "at": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ]
+      ],
+      "routes": "none",
+      "title": "Where Mahmud was born"
+     },
+     "at": 5
+    },
+    {
+     "search": "Sabuktigin",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "دو بھائی، ایک تخت",
+      "en": "Two brothers, one throne"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Sabuktigin",
+    "ur": "سبکتگین"
+   },
+   "chapter": {
+    "n": 1,
+    "ur": "غلام کا بیٹا",
+    "en": "The slave's son"
+   },
+   "feel": "سادہ کہانی والا انداز۔ 'غلام' پر زور۔ آخری جملے میں تجسس، پھر ٹھہراؤ۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "غلام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خرید"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قابل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "محمود"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ماں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فارسی"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "فوج"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بڑا"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "فیصلہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Brother against brother",
+   "narration_ur": "سن نو سو ستانوے میں سبکتگین فوت ہوئے، اور تخت چھوٹے بیٹے اسماعیل کو دے گئے۔ محمود کو نہیں۔ مؤرخ کہتے ہیں کہ اس کی وجہ صاف معلوم نہیں، شاید اس لیے کہ اسماعیل کی ماں ایک بڑے سردار کی بیٹی تھی۔ سن نو سو اٹھانوے میں غزنی کے باہر دونوں بھائیوں کی فوجیں ٹکرائیں۔ محمود جیت گیا، اور ستائیس سال کی عمر میں غزنی کا مالک بن گیا۔ اس نے بھائی کو قتل نہیں کیا، مگر باقی عمر نگرانی میں رکھا۔ پھر بغداد کے خلیفہ نے اسے شاہی لباس بھیجا، اور ایک لقب دیا: یمین الدولہ، یعنی سلطنت کا دایاں ہاتھ۔ اب محمود کے پاس تخت بھی تھا، فوج بھی، اور خلیفہ کی منظوری بھی۔ کمی صرف ایک چیز کی تھی: دولت۔ اور دولت مشرق میں تھی۔",
+   "narration_say": "سن نو سو ستانوے میں سبکتگین فوت ہوئے، اور تخت چھوٹے بیٹے اسماعیل کو دے گئے۔ محمود کو نہیں۔ مؤرخ کہتے ہیں کہ اس کی وجہ صاف معلوم نہیں، شاید اس لیے کہ اسماعیل کی ماں ایک بڑے سردار کی بیٹی تھی۔ سن نو سو اٹھانوے میں غزنی کے باہر دونوں بھائیوں کی فوجیں ٹکرائیں۔ محمود جیت گیا، اور ستائیس سال کی عمر میں غزنی کا مالک بن گیا۔ اس نے بھائی کو قتل نہیں کیا، مگر باقی عمر نگرانی میں رکھا۔ پھر بغداد کے خلیفہ نے اسے شاہی لباس بھیجا، اور ایک لقب دیا: یمین الدولہ {یَ-می-نُد-دَو-لَہ}، یعنی سلطنت کا دایاں ہاتھ۔ اب محمود کے پاس تخت بھی تھا، فوج بھی، اور خلیفہ کی منظوری بھی۔ کمی صرف ایک چیز کی تھی: دولت۔ اور دولت مشرق میں تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 997 Sabuktigin died and left the throne to his younger son Ismail.",
+    "Not to Mahmud.",
+    "Historians say the reason is not clear; perhaps because Ismail's mother was the daughter of a great commander.",
+    "In 998 the armies of the two brothers clashed outside Ghazni.",
+    "Mahmud won, and at about twenty-seven he became master of Ghazni.",
+    "He did not kill his brother, but kept him under guard for the rest of his life.",
+    "Then the caliph in Baghdad sent him a robe of honour and a title: Yamin al-Dawla, the right hand of the state.",
+    "Now Mahmud had the throne, the army, and the approval of the caliph.",
+    "Only one thing was missing: wealth.",
+    "And the wealth was in the east."
+   ],
+   "shots": [
+    {
+     "search": "Ghaznavids",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "محمود کو نہیں!",
+      "en": "Not to Mahmud!"
+     },
+     "at": 2
+    },
+    {
+     "search": "Ghazni Citadel",
+     "at": 4
+    },
+    {
+     "file": "Captured Indian Raja Brought to Sultan Mahmud of Ghazni, Folio from a Majma al-Tavarikh (World Histories) MET AD-37.193a (detail).jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "بھائی نگرانی میں",
+      "en": "The brother under guard"
+     },
+     "at": 6
+    },
+    {
+     "file": "Mahmud in robe from the caliph.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "کمی صرف دولت کی",
+      "en": "Only wealth was missing"
+     },
+     "at": 9
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.57,
+        "Pakistan"
+       ],
+       [
+        "Lahore",
+        31.55,
+        74.34,
+        "Pakistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "Looking east"
+     },
+     "at": 10
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Ghazni, 998",
+    "ur": "غزنی، ۹۹۸"
+   },
+   "feel": "تناؤ کے ساتھ۔ 'محمود کو نہیں' مختصر اور بھاری۔ آخری دو جملے آہستہ، جیسے پردہ اٹھ رہا ہو۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اسماعیل"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "نہیں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "وجہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ٹکرائیں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جیت"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "قتل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لقب"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "تخت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دولت"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "مشرق"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The king of Peshawar",
+   "narration_ur": "ستائیس نومبر، سن ایک ہزار ایک، پشاور کے قریب۔ ایک طرف محمود کے پندرہ ہزار گھڑ سوار ہیں، اور دوسری طرف راجا جے پال کی بڑی فوج، اور اس کے تین سو ہاتھی۔ یہ گنتی محمود کے درباری مؤرخ کی ہے، اس لیے اسے احتیاط سے لیں۔ جے پال ہندو شاہی خاندان کے راجا تھے، جو کابل کے مشرق سے پنجاب تک راج کرتا تھا۔ دوپہر تک جنگ ختم ہو چکی تھی۔ ہاتھی تیز گھوڑوں کا مقابلہ نہ کر سکے، اور راجا پکڑا گیا۔ سوچیے، جو کل تک بادشاہ تھا، آج قیدی ہے۔ بعد میں اسے رہائی مل گئی، مگر دل کا زخم نہیں بھرا۔ اس نے تخت اپنے بیٹے آنند پال کو دے دیا، اور پرانی کتابیں کہتی ہیں کہ وہ اس ذلت کے ساتھ زندہ نہیں رہا۔ ادھر محمود کے لیے مشرق کا دروازہ کھل چکا تھا۔",
+   "narration_say": "ستائیس نومبر، سن ایک ہزار ایک، پشاور کے قریب۔ ایک طرف محمود کے پندرہ ہزار گھڑ سوار ہیں، اور دوسری طرف راجا جے پال کی بڑی فوج، اور اس کے تین سو ہاتھی۔ یہ گنتی محمود کے درباری مؤرخ کی ہے، اس لیے اسے احتیاط سے لیں۔ جے پال ہندو شاہی خاندان کے راجا تھے، جو کابل کے مشرق سے پنجاب تک راج کرتا تھا۔ دوپہر تک جنگ ختم ہو چکی تھی۔ ہاتھی تیز گھوڑوں کا مقابلہ نہ کر سکے، اور راجا پکڑا گیا۔ سوچیے، جو کل تک بادشاہ تھا، آج قیدی ہے۔ بعد میں اسے رہائی مل گئی، مگر دل کا زخم نہیں بھرا۔ اس نے تخت اپنے بیٹے آنند پال کو دے دیا، اور پرانی کتابیں کہتی ہیں کہ وہ اس ذلت کے ساتھ زندہ نہیں رہا۔ ادھر محمود کے لیے مشرق کا دروازہ کھل چکا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "27 November 1001, near Peshawar.",
+    "On one side are Mahmud's fifteen thousand horsemen, and on the other the great army of Raja Jayapala and his three hundred elephants.",
+    "These numbers come from Mahmud's court historian, so take them with care.",
+    "Jayapala was a king of the Hindu Shahi family, which ruled from the east of Kabul to the Punjab.",
+    "By noon the battle was over.",
+    "The elephants could not match the fast horses, and the king was captured.",
+    "Just think: the man who was a king yesterday is a prisoner today.",
+    "Later he was set free, but the wound in his heart did not heal.",
+    "He gave the throne to his son Anandapala, and the old books say that he did not live on with that humiliation.",
+    "Meanwhile, for Mahmud the door to the east stood open."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.57,
+        "Pakistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "1001: Ghazni to Peshawar"
+     },
+     "at": 1
+    },
+    {
+     "search": "War elephant",
+     "at": 2
+    },
+    {
+     "search": "Hindu Shahis",
+     "at": 4
+    },
+    {
+     "search": "Jayapala",
+     "at": 5
+    },
+    {
+     "file": "Captured Indian Raja Brought to Sultan Mahmud of Ghazni, Folio from a Majma al-Tavarikh (World Histories) MET AD-37.193a (detail).jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "کل بادشاہ، آج قیدی",
+      "en": "A king yesterday, a prisoner today"
+     },
+     "at": 7
+    },
+    {
+     "search": "Hund, Khyber Pakhtunkhwa",
+     "at": 8
+    },
+    {
+     "search": "Khyber Pass",
+     "at": 10
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Peshawar, 1001",
+    "ur": "پشاور، ۱۰۰۱"
+   },
+   "chapter": {
+    "n": 2,
+    "ur": "پشاور کا راجا",
+    "en": "The king of Peshawar"
+   },
+   "sfx": "hit",
+   "feel": "جنگ کا منظر، تیز مگر صاف۔ 'آج قیدی ہے' کے بعد رکیں۔ جے پال کے انجام پر احترام اور دھیمی آواز۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پشاور"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہاتھی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "احتیاط"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شاہی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دوپہر"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "گھوڑوں"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "قیدی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "زخم"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ذلت"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دروازہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Seventeen raids?",
+   "narration_ur": "کہتے ہیں، محمود نے ہندوستان پر سترہ حملے کیے۔ کیا یہ سچ ہے؟ مؤرخ عام طور پر تقریباً سترہ ہی گنتے ہیں، تو یہ بات کافی حد تک ٹھیک ہے۔ پشاور، ملتان، تھانیسر، متھرا، قنوج: ہر چند سال بعد فوج مشرق کی طرف نکل پڑتی۔ ایک ہزار اٹھارہ میں متھرا کو بری طرح لوٹا گیا، اور وہاں کے مندر جلا دیے گئے۔ سونا، چاندی، ہاتھی، اور ہزاروں قیدی، سب غزنی پہنچتے رہے۔ مگر ایک عجیب بات دیکھیے: ان میں سے زیادہ تر شہروں پر محمود نے حکومت کی ہی نہیں۔ وہ آتا، لوٹتا، اور واپس چلا جاتا۔ صرف پنجاب اور اس کے آس پاس کا علاقہ اس نے اپنی سلطنت میں ملایا، اور لاہور میں اپنا حاکم بٹھایا۔ تو پھر وہ لڑ کس لیے رہا تھا: دین کے لیے، یا خزانے کے لیے؟",
+   "narration_say": "کہتے ہیں، محمود نے ہندوستان پر سترہ حملے کیے۔ کیا یہ سچ ہے؟ مؤرخ عام طور پر تقریباً سترہ ہی گنتے ہیں، تو یہ بات کافی حد تک ٹھیک ہے۔ پشاور، ملتان، تھانیسر، متھرا، قنوج: ہر چند سال بعد فوج مشرق کی طرف نکل پڑتی۔ ایک ہزار اٹھارہ میں متھرا کو بری طرح لوٹا گیا، اور وہاں کے مندر جلا دیے گئے۔ سونا، چاندی، ہاتھی، اور ہزاروں قیدی، سب غزنی پہنچتے رہے۔ مگر ایک عجیب بات دیکھیے: ان میں سے زیادہ تر شہروں پر محمود نے حکومت کی ہی نہیں۔ وہ آتا، لوٹتا، اور واپس چلا جاتا۔ صرف پنجاب اور اس کے آس پاس کا علاقہ اس نے اپنی سلطنت میں ملایا، اور لاہور میں اپنا حاکم بٹھایا۔ تو پھر وہ لڑ کس لیے رہا تھا: دین کے لیے، یا خزانے کے لیے؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "They say Mahmud attacked India seventeen times.",
+    "Is that true?",
+    "Historians usually do count about seventeen, so this is largely right.",
+    "Peshawar, Multan, Thanesar, Mathura, Kannauj: every few years the army set out for the east.",
+    "In 1018 Mathura was badly plundered and its temples were burned.",
+    "Gold, silver, elephants and thousands of captives kept arriving in Ghazni.",
+    "But notice something strange: most of these cities Mahmud never ruled at all.",
+    "He came, plundered, and went back.",
+    "Only the Punjab and the land around it did he join to his empire, and he set his own governor in Lahore.",
+    "So what was he fighting for: for faith, or for treasure?"
+   ],
+   "shots": [
+    {
+     "search": "Ghaznavid campaigns in India",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "تقریباً سترہ: ٹھیک",
+      "en": "About seventeen: right"
+     },
+     "at": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.57,
+        "Pakistan"
+       ],
+       [
+        "Multan",
+        30.2,
+        71.47,
+        "Pakistan"
+       ],
+       [
+        "Thanesar",
+        29.97,
+        76.83,
+        "India"
+       ],
+       [
+        "Mathura",
+        27.49,
+        77.67,
+        "India"
+       ],
+       [
+        "Kannauj",
+        27.05,
+        79.92,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        5
+       ]
+      ],
+      "title": "The raids to the east"
+     },
+     "at": 4
+    },
+    {
+     "search": "Mathura",
+     "at": 5
+    },
+    {
+     "search": "Mahmud of Ghazni",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "حکومت نہیں، صرف لوٹ",
+      "en": "Not rule, only plunder"
+     },
+     "at": 7
+    },
+    {
+     "search": "Walled City of Lahore",
+     "at": 9
+    },
+    {
+     "card": {
+      "ur": "دین یا خزانہ؟",
+      "en": "Faith or treasure?"
+     },
+     "at": 10
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "About 17 raids",
+    "ur": "تقریباً ۱۷ حملے"
+   },
+   "chapter": {
+    "n": 3,
+    "ur": "سترہ حملے",
+    "en": "Seventeen raids"
+   },
+   "feel": "رفتار اور جوش بڑھائیں، شہروں کے نام صاف پڑھیں۔ متھرا والا جملہ سنجیدہ۔ آخری سوال کے بعد پورا ٹھہراؤ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سترہ"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "سچ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ٹھیک"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "فوج"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "متھرا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قیدی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "عجیب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "واپس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لاہور"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "خزانے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Faith or treasure?",
+   "narration_ur": "یہاں مؤرخ دو حصوں میں بٹ جاتے ہیں۔ کچھ کہتے ہیں کہ محمود دل سے مذہبی تھا، اور خود کو دین کا سپاہی سمجھتا تھا۔ اور کچھ کہتے ہیں کہ اصل وجہ پیسہ تھا، کیونکہ اتنی بڑی فوج کو تنخواہ بھی دینی تھی۔ تو آئیے ثبوت دیکھتے ہیں۔ پہلا ثبوت: محمود نے صرف ہندو راجاؤں پر حملہ نہیں کیا۔ ملتان کا حاکم مسلمان تھا، خوارزم کا بھی، اور ایران کے شہر رے کا بھی، اور محمود نے تینوں کو ہٹا دیا۔ دوسرا ثبوت: اس کی اپنی فوج میں ہندوستانی سپاہی بھی تھے، اور ان میں سے بہت سے مسلمان نہیں تھے۔ تیسرا ثبوت چاندی کا ایک چھوٹا سا سکہ ہے۔ لاہور میں بنے اس سکے پر ایک طرف عربی میں کلمہ لکھا ہے، اور دوسری طرف وہی بات سنسکرت میں سمجھائی گئی ہے۔ یعنی جو سلطان مندر توڑ رہا تھا، وہی اپنی ہندو رعایا سے ان کی زبان میں بات بھی کر رہا تھا۔ آدمی اتنا سادہ نہیں تھا، جتنا کہانی اسے بناتی ہے۔",
+   "narration_say": "یہاں مؤرخ دو حصوں میں بٹ جاتے ہیں۔ کچھ کہتے ہیں کہ محمود دل سے مذہبی تھا، اور خود کو دین کا سپاہی سمجھتا تھا۔ اور کچھ کہتے ہیں کہ اصل وجہ پیسہ تھا، کیونکہ اتنی بڑی فوج کو تنخواہ بھی دینی تھی۔ تو آئیے ثبوت دیکھتے ہیں۔ پہلا ثبوت: محمود نے صرف ہندو راجاؤں پر حملہ نہیں کیا۔ ملتان کا حاکم مسلمان تھا، خوارزم کا بھی، اور ایران کے شہر رے کا بھی، اور محمود نے تینوں کو ہٹا دیا۔ دوسرا ثبوت: اس کی اپنی فوج میں ہندوستانی سپاہی بھی تھے، اور ان میں سے بہت سے مسلمان نہیں تھے۔ تیسرا ثبوت چاندی کا ایک چھوٹا سا سکہ ہے۔ لاہور میں بنے اس سکے پر ایک طرف عربی میں کلمہ لکھا ہے، اور دوسری طرف وہی بات سنسکرت میں سمجھائی گئی ہے۔ یعنی جو سلطان مندر توڑ رہا تھا، وہی اپنی ہندو رعایا سے ان کی زبان میں بات بھی کر رہا تھا۔ آدمی اتنا سادہ نہیں تھا، جتنا کہانی اسے بناتی ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Here the historians split into two camps.",
+    "Some say Mahmud was truly religious and saw himself as a soldier of the faith.",
+    "Others say the real reason was money, because so large an army had to be paid.",
+    "So let us look at the evidence.",
+    "First: Mahmud did not attack only Hindu kings.",
+    "The ruler of Multan was a Muslim, so was the ruler of Khwarazm, and of the Iranian city of Rayy, and Mahmud removed all three.",
+    "Second: in his own army there were Indian soldiers too, and many of them were not Muslims.",
+    "The third piece of evidence is one small silver coin.",
+    "On this coin, struck in Lahore, one side has the Islamic creed in Arabic, and the other side explains it in Sanskrit.",
+    "So the sultan who was breaking temples was also speaking to his Hindu subjects in their own language.",
+    "The man was not as simple as the story makes him."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "مؤرخ دو حصوں میں",
+      "en": "Historians in two camps"
+     },
+     "at": 1
+    },
+    {
+     "search": "Abbasid Caliphate",
+     "at": 2
+    },
+    {
+     "search": "Ghilman",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "ثبوت نمبر ۱",
+      "en": "Evidence no. 1"
+     },
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Multan",
+        30.2,
+        71.47,
+        "Pakistan"
+       ],
+       [
+        "Khwarazm",
+        42.32,
+        59.15,
+        "Turkmenistan"
+       ],
+       [
+        "Rayy (Tehran)",
+        35.6,
+        51.43,
+        "Iran"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "title": "Muslim rulers he removed"
+     },
+     "at": 6
+    },
+    {
+     "search": "War elephant",
+     "at": 7
+    },
+    {
+     "search": "Ghaznavid bilingual coinage",
+     "at": 8
+    },
+    {
+     "search": "Sharada script",
+     "at": 10
+    },
+    {
+     "card": {
+      "ur": "اتنا سادہ نہیں",
+      "en": "Not so simple"
+     },
+     "at": 11
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The silver coin",
+    "ur": "چاندی کا سکہ"
+   },
+   "feel": "وکیل کی طرح ثبوت رکھیں، ایک ایک کر کے۔ 'چھوٹا سا سکہ' پر تجسس۔ کسی کی طرف داری نہ کریں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مذہبی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پیسہ"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "ثبوت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صرف"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تینوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہندوستانی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "سکہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سنسکرت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "زبان"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "سادہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Al-Biruni's sentence",
+   "narration_ur": "اب وہ جملہ سنیے، جس کا ہم نے وعدہ کیا تھا۔ البیرونی خوارزم کے عالم تھے، اور جب محمود نے ان کا ملک فتح کیا، تو انہیں غزنی لایا گیا۔ انہوں نے سنسکرت سیکھی، ہندو عالموں سے پڑھا، اور ہندوستان پر ایک زبردست کتاب لکھی: کتاب الہند۔ اسی کتاب میں وہ لکھتے ہیں کہ محمود نے اس ملک کی خوشحالی برباد کر دی، اور وہاں کے لوگ خاک کے ذروں کی طرح بکھر گئے۔ یہ بات کسی دشمن نے نہیں لکھی۔ یہ محمود کے اپنے شہر کے سب سے بڑے عالم نے لکھی۔ اور وہ کہتے ہیں کہ انہی حملوں کی وجہ سے لوگوں کے دلوں میں مسلمانوں کے لیے سخت نفرت بیٹھ گئی۔ مگر ایک حملہ ایسا تھا، جس کا شور ہزار سال بعد بھی نہیں رکا۔ سومنات۔",
+   "narration_say": "اب وہ جملہ سنیے، جس کا ہم نے وعدہ کیا تھا۔ البیرونی خوارزم کے عالم تھے، اور جب محمود نے ان کا ملک فتح کیا، تو انہیں غزنی لایا گیا۔ انہوں نے سنسکرت سیکھی، ہندو عالموں سے پڑھا، اور ہندوستان پر ایک زبردست کتاب لکھی: کتاب الہند۔ اسی کتاب میں وہ لکھتے ہیں کہ محمود نے اس ملک کی خوشحالی برباد کر دی، اور وہاں کے لوگ خاک کے ذروں کی طرح بکھر گئے۔ یہ بات کسی دشمن نے نہیں لکھی۔ یہ محمود کے اپنے شہر کے سب سے بڑے عالم نے لکھی۔ اور وہ کہتے ہیں کہ انہی حملوں کی وجہ سے لوگوں کے دلوں میں مسلمانوں کے لیے سخت نفرت بیٹھ گئی۔ مگر ایک حملہ ایسا تھا، جس کا شور ہزار سال بعد بھی نہیں رکا۔ سومنات۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now hear the sentence we promised.",
+    "Al-Biruni was a scholar of Khwarazm, and when Mahmud conquered his country he was brought to Ghazni.",
+    "He learned Sanskrit, studied with Hindu scholars, and wrote a remarkable book on India: Kitab al-Hind.",
+    "In that same book he writes that Mahmud ruined the prosperity of the country, and its people were scattered like specks of dust.",
+    "No enemy wrote this.",
+    "It was written by the greatest scholar of Mahmud's own city.",
+    "And he says that because of these very raids a deep hatred of Muslims settled in people's hearts.",
+    "But there was one raid whose noise has not died down even after a thousand years.",
+    "Somnath."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "وہ جملہ",
+      "en": "That sentence"
+     },
+     "at": 1
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Khwarazm",
+        42.32,
+        59.15,
+        "Turkmenistan"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "1017: al-Biruni is brought to Ghazni"
+     },
+     "at": 2
+    },
+    {
+     "search": "Al-Biruni",
+     "at": 3
+    },
+    {
+     "card": {
+      "ur": "خاک کے ذروں کی طرح",
+      "en": "Like specks of dust"
+     },
+     "at": 4
+    },
+    {
+     "search": "Al-Biruni",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "دلوں میں نفرت",
+      "en": "Hatred in their hearts"
+     },
+     "at": 7
+    },
+    {
+     "file": "Ruins somnath temple.jpg",
+     "search": "Somnath temple",
+     "at": 9
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Al-Biruni",
+    "ur": "البیرونی"
+   },
+   "feel": "وعدہ پورا کرنے والا انداز۔ البیرونی کی بات آہستہ اور وزن سے۔ آخری لفظ 'سومنات' اکیلا، بھاری، پھر ٹھہراؤ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "وعدہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خوارزم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کتاب"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "برباد"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دشمن"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اپنے"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "نفرت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شور"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "سومنات"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The road to Somnath",
+   "narration_ur": "اٹھارہ اکتوبر، سن ایک ہزار پچیس، محمود کی فوج غزنی سے نکلی۔ منزل تھی گجرات کا ساحل، جہاں سمندر کے کنارے سومنات کا مشہور شیو مندر تھا۔ راستے میں ملتان آیا، اور اس کے بعد ایک لمبا صحرا۔ نہ پانی، نہ سایہ، صرف ریت۔ پرانی کتابیں بتاتی ہیں کہ ہزاروں اونٹوں پر صرف پانی لادا گیا۔ ذرا سوچیے: ایک غلط موڑ، اور پوری فوج ختم۔ سومنات صرف عبادت کی جگہ نہیں تھی، یہ ایک امیر بندرگاہ بھی تھی۔ البیرونی کہتے ہیں کہ افریقہ اور چین کے درمیان چلنے والے جہاز یہاں رکتے تھے۔ جنوری ایک ہزار چھبیس میں، محمود سومنات کی دیوار کے سامنے کھڑا تھا۔",
+   "narration_say": "اٹھارہ اکتوبر، سن ایک ہزار پچیس، محمود کی فوج غزنی سے نکلی۔ منزل تھی گجرات کا ساحل، جہاں سمندر کے کنارے سومنات کا مشہور شیو مندر تھا۔ راستے میں ملتان آیا، اور اس کے بعد ایک لمبا صحرا۔ نہ پانی، نہ سایہ، صرف ریت۔ پرانی کتابیں بتاتی ہیں کہ ہزاروں اونٹوں پر صرف پانی لادا گیا۔ ذرا سوچیے: ایک غلط موڑ، اور پوری فوج ختم۔ سومنات صرف عبادت کی جگہ نہیں تھی، یہ ایک امیر بندرگاہ بھی تھی۔ البیرونی کہتے ہیں کہ افریقہ اور چین کے درمیان چلنے والے جہاز یہاں رکتے تھے۔ جنوری ایک ہزار چھبیس میں، محمود سومنات کی دیوار کے سامنے کھڑا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "18 October 1025: Mahmud's army left Ghazni.",
+    "The goal was the coast of Gujarat, where the famous Shiva temple of Somnath stood by the sea.",
+    "On the way came Multan, and after it a long desert.",
+    "No water, no shade, only sand.",
+    "The old books say that thousands of camels were loaded with nothing but water.",
+    "Just think: one wrong turn, and the whole army is finished.",
+    "Somnath was not only a place of worship; it was also a rich port.",
+    "Al-Biruni says that ships sailing between Africa and China stopped here.",
+    "In January 1026 Mahmud stood before the walls of Somnath."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Multan",
+        30.2,
+        71.47,
+        "Pakistan"
+       ],
+       [
+        "Somnath",
+        20.89,
+        70.4,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "October 1025: Ghazni to Somnath"
+     },
+     "at": 1
+    },
+    {
+     "search": "Somnath temple",
+     "at": 2
+    },
+    {
+     "search": "Thar Desert",
+     "at": 3
+    },
+    {
+     "search": "Camel train",
+     "at": 5
+    },
+    {
+     "search": "Rann of Kutch",
+     "at": 6
+    },
+    {
+     "search": "Veraval",
+     "at": 7
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "East Africa",
+        -20.15,
+        34.72,
+        "Mozambique"
+       ],
+       [
+        "Somnath",
+        20.89,
+        70.4,
+        "India"
+       ],
+       [
+        "Guangzhou",
+        23.13,
+        113.26,
+        "China"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "A port between Africa and China"
+     },
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "جنوری ۱۰۲۶",
+      "en": "January 1026"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "18 October 1025",
+    "ur": "۱۸ اکتوبر ۱۰۲۵"
+   },
+   "chapter": {
+    "n": 4,
+    "ur": "سومنات کا راستہ",
+    "en": "The road to Somnath"
+   },
+   "sfx": "hit",
+   "feel": "سفر کا منظر، پہلے دھیمی آواز، صحرا میں تناؤ۔ 'پوری فوج ختم' کے بعد رکیں۔ آخری جملہ بھاری۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "غزنی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ساحل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "صحرا"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "ریت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "غلط"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بندرگاہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جہاز"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دیوار"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "January 1026",
+   "narration_ur": "شہر والوں نے ہار نہیں مانی۔ کئی دن لڑائی ہوئی، اور بہت سے لوگ اپنا مندر بچاتے ہوئے مارے گئے۔ پرانی کتابیں پچاس ہزار کی تعداد بتاتی ہیں، مگر مؤرخ رومیلا تھاپر کہتی ہیں کہ یہ اصل گنتی نہیں لگتی۔ آخر محمود مندر کے اندر پہنچ گیا۔ وہاں پتھر کا شیو لنگ تھا، جو ہندوؤں کے لیے بہت مقدس ہے۔ البیرونی لکھتے ہیں کہ اسے توڑا گیا، اور اس کے ٹکڑے غزنی لے جائے گئے۔ مندر لوٹا گیا، اور بہت بڑی دولت محمود کے ہاتھ آئی۔ اتنی بات پر تقریباً سب مؤرخ متفق ہیں۔ مگر اس کے بعد جو قصہ ہم سب نے سنا ہے، وہ کہاں سے آیا؟",
+   "narration_say": "شہر والوں نے ہار نہیں مانی۔ کئی دن لڑائی ہوئی، اور بہت سے لوگ اپنا مندر بچاتے ہوئے مارے گئے۔ پرانی کتابیں پچاس ہزار کی تعداد بتاتی ہیں، مگر مؤرخ رومیلا تھاپر کہتی ہیں کہ یہ اصل گنتی نہیں لگتی۔ آخر محمود مندر کے اندر پہنچ گیا۔ وہاں پتھر کا شیو لنگ تھا، جو ہندوؤں کے لیے بہت مقدس ہے۔ البیرونی لکھتے ہیں کہ اسے توڑا گیا، اور اس کے ٹکڑے غزنی لے جائے گئے۔ مندر لوٹا گیا، اور بہت بڑی دولت محمود کے ہاتھ آئی۔ اتنی بات پر تقریباً سب مؤرخ متفق ہیں۔ مگر اس کے بعد جو قصہ ہم سب نے سنا ہے، وہ کہاں سے آیا؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The people of the city did not give up.",
+    "The fighting went on for days, and many people died defending their temple.",
+    "The old books give the number fifty thousand, but the historian Romila Thapar says this does not look like a real count.",
+    "At last Mahmud reached the inside of the temple.",
+    "There stood the stone Shiva linga, which is deeply sacred to Hindus.",
+    "Al-Biruni writes that it was broken and pieces of it were taken to Ghazni.",
+    "The temple was plundered, and very great wealth fell into Mahmud's hands.",
+    "On this much almost all historians agree.",
+    "But the tale we have all heard after this, where did that come from?"
+   ],
+   "shots": [
+    {
+     "file": "Somnath temple ruins (1869).jpg",
+     "search": "Somnath temple",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "مندر بچانے والے",
+      "en": "Those who defended the temple"
+     },
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "پچاس ہزار؟",
+      "en": "Fifty thousand?"
+     },
+     "at": 3
+    },
+    {
+     "search": "Somnath temple",
+     "at": 4
+    },
+    {
+     "search": "Lingam",
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Somnath",
+        20.89,
+        70.4,
+        "India"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "The pieces are taken to Ghazni"
+     },
+     "at": 6
+    },
+    {
+     "search": "Ghaznavids",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "یہاں تک سب متفق",
+      "en": "So far, all agree"
+     },
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "پھر وہ قصہ؟",
+      "en": "And that famous tale?"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Somnath, 1026",
+    "ur": "سومنات، ۱۰۲۶"
+   },
+   "feel": "سنجیدہ اور احترام والی آواز، فخر یا مذاق بالکل نہیں۔ آخری سوال پر تجسس۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہار"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "مارے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پچاس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اندر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مقدس"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "ٹکڑے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دولت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "متفق"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کہاں"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The idol full of jewels",
+   "narration_ur": "قصہ یوں ہے: پجاریوں نے کہا، جتنا سونا چاہو لے لو، مگر بت نہ توڑو۔ محمود نے جواب دیا: میں بت فروش نہیں، بت شکن کہلانا چاہتا ہوں۔ پھر اس نے بت پر وار کیا، اور اس کے پیٹ سے ہیرے اور موتی نکل پڑے۔ کیا زبردست کہانی ہے! لیکن ایک مسئلہ ہے۔ البیرونی کے مطابق وہ انسان کی شکل کا بت تھا ہی نہیں، وہ تو پتھر کا لنگ تھا۔ تو پھر پیٹ کہاں سے آیا، اور ہیرے کہاں سے نکلے؟ یہ قصہ بعد کے لکھنے والوں نے بڑھایا، جیسے فرشتہ، جو محمود کے تقریباً چھ سو سال بعد کا مؤرخ ہے۔ ہر نئی کتاب میں سونا بڑھتا گیا، اور کہانی بڑی ہوتی گئی۔",
+   "narration_say": "قصہ یوں ہے: پجاریوں نے کہا، جتنا سونا چاہو لے لو، مگر بت نہ توڑو۔ محمود نے جواب دیا: میں بت فروش نہیں، بت شکن کہلانا چاہتا ہوں۔ پھر اس نے بت پر وار کیا، اور اس کے پیٹ سے ہیرے اور موتی نکل پڑے۔ کیا زبردست کہانی ہے! لیکن ایک مسئلہ ہے۔ البیرونی کے مطابق وہ انسان کی شکل کا بت تھا ہی نہیں، وہ تو پتھر کا لنگ تھا۔ تو پھر پیٹ کہاں سے آیا، اور ہیرے کہاں سے نکلے؟ یہ قصہ بعد کے لکھنے والوں نے بڑھایا، جیسے فرشتہ {فَ-رِش-تَہ}، جو محمود کے تقریباً چھ سو سال بعد کا مؤرخ ہے۔ ہر نئی کتاب میں سونا بڑھتا گیا، اور کہانی بڑی ہوتی گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The tale goes like this: the priests said, take as much gold as you like, but do not break the idol.",
+    "Mahmud answered: I want to be called not a seller of idols but a breaker of idols.",
+    "Then he struck the idol, and diamonds and pearls poured out of its belly.",
+    "What a tremendous story!",
+    "But there is a problem.",
+    "According to al-Biruni it was not an idol in human shape at all; it was a stone linga.",
+    "So where did the belly come from, and where did the diamonds come out of?",
+    "The tale was enlarged by later writers such as Firishta, a historian who lived almost six hundred years after Mahmud.",
+    "In every new book the gold increased, and the story grew bigger."
+   ],
+   "shots": [
+    {
+     "search": "Gold coin",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "بت فروش یا بت شکن؟",
+      "en": "Idol-seller or idol-breaker?"
+     },
+     "at": 2
+    },
+    {
+     "search": "Diamond",
+     "at": 3
+    },
+    {
+     "file": "Ruins somnath temple.jpg",
+     "search": "Somnath temple",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "لیکن ایک مسئلہ ہے",
+      "en": "But there is a problem"
+     },
+     "at": 5
+    },
+    {
+     "search": "Lingam",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "ہیرے کہاں سے نکلے؟",
+      "en": "Where did the diamonds come from?"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "فرشتہ: ۶۰۰ سال بعد",
+      "en": "Firishta: 600 years later"
+     },
+     "at": 8
+    },
+    {
+     "search": "Firishta",
+     "at": 9
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The jewelled idol?",
+    "ur": "ہیروں والا بت؟"
+   },
+   "chapter": {
+    "n": 5,
+    "ur": "ہیروں والا بت",
+    "en": "The idol full of jewels"
+   },
+   "feel": "پہلے تین جملے پرانی کہانی کی طرح جوش سے، پھر 'لیکن' سے ٹھنڈا اور یقین والا انداز۔ 'کہاں سے نکلے؟' کے بعد پورا ٹھہراؤ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سونا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "شکن"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "ہیرے"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "زبردست"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "مسئلہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پتھر"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "پیٹ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فرشتہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بڑھتا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The stone that surprises",
+   "narration_ur": "اب وہ بات سنیے، جو بہت کم لوگ جانتے ہیں۔ سومنات ختم نہیں ہوا۔ مندر پھر سے بنا، اور لوگ پھر وہاں آنے لگے۔ اور حملے کے تقریباً دو سو چالیس سال بعد، اسی شہر میں ایک مسلمان تاجر آیا۔ اس کا نام نور الدین فیروز تھا، اور وہ ہرمز کا رہنے والا تھا۔ اس نے مسجد بنانے کے لیے زمین مانگی، اور وہاں کے ہندو راجا اور شہر کے بڑوں نے اسے زمین دے دی۔ یہ کوئی افواہ نہیں، یہ بات پتھر پر لکھی ہوئی ہے، سنسکرت میں بھی، اور عربی میں بھی۔ جس شہر کا مندر محمود نے توڑا تھا، اسی شہر نے مسجد کے لیے جگہ دی۔ کتابی کہانی کچھ اور ہے، اور پتھر کچھ اور بولتا ہے۔",
+   "narration_say": "اب وہ بات سنیے، جو بہت کم لوگ جانتے ہیں۔ سومنات ختم نہیں ہوا۔ مندر پھر سے بنا، اور لوگ پھر وہاں آنے لگے۔ اور حملے کے تقریباً دو سو چالیس سال بعد، اسی شہر میں ایک مسلمان تاجر آیا۔ اس کا نام نور الدین فیروز تھا، اور وہ ہرمز {ہُر-مُز} کا رہنے والا تھا۔ اس نے مسجد بنانے کے لیے زمین مانگی، اور وہاں کے ہندو راجا اور شہر کے بڑوں نے اسے زمین دے دی۔ یہ کوئی افواہ نہیں، یہ بات پتھر پر لکھی ہوئی ہے، سنسکرت میں بھی، اور عربی میں بھی۔ جس شہر کا مندر محمود نے توڑا تھا، اسی شہر نے مسجد کے لیے جگہ دی۔ کتابی کہانی کچھ اور ہے، اور پتھر کچھ اور بولتا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now hear something that very few people know.",
+    "Somnath did not end.",
+    "The temple was built again, and people began to come there again.",
+    "And about two hundred and forty years after the raid, a Muslim merchant came to the same town.",
+    "His name was Nur al-Din Firuz, and he was from Hormuz.",
+    "He asked for land to build a mosque, and the local Hindu raja and the elders of the town gave it to him.",
+    "This is no rumour; it is written on stone, in Sanskrit and in Arabic.",
+    "The very town whose temple Mahmud had broken gave a place for a mosque.",
+    "The story in the books says one thing, and the stone says another."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "کم لوگ جانتے ہیں",
+      "en": "Few people know this"
+     },
+     "at": 1
+    },
+    {
+     "search": "Somnath temple",
+     "at": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Hormuz",
+        27.07,
+        56.46,
+        "Iran"
+       ],
+       [
+        "Somnath",
+        20.89,
+        70.4,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "1264: a merchant from Hormuz"
+     },
+     "at": 4
+    },
+    {
+     "search": "Hormuz Island",
+     "at": 5
+    },
+    {
+     "search": "Jama Mosque, Khambhat",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "پتھر پر لکھا ہوا",
+      "en": "Written on stone"
+     },
+     "at": 7
+    },
+    {
+     "search": "Veraval",
+     "at": 8
+    },
+    {
+     "card": {
+      "ur": "پتھر کچھ اور بولتا ہے",
+      "en": "The stone says something else"
+     },
+     "at": 9
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Somnath, 1264",
+    "ur": "سومنات، ۱۲۶۴"
+   },
+   "feel": "نرم اور حیرت بھری آواز، جیسے چھپی ہوئی اچھی خبر بتا رہے ہوں۔ 'مسجد' پر ہلکا زور۔",
+   "delivery": [
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "کم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ختم"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پھر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تاجر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہرمز"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مسجد"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "پتھر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اسی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بولتا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Firdausi's gold",
+   "narration_ur": "اب آتے ہیں سب سے دکھ بھری کہانی پر: فردوسی۔ کہتے ہیں، محمود نے وعدہ کیا: شاہنامہ لکھو، ہر شعر پر سونے کا ایک سکہ دوں گا۔ شاعر نے تیس سال لگا دیے، اور ہزاروں شعر لکھ ڈالے۔ مگر انعام میں سونا نہیں، چاندی آئی۔ فردوسی نے غصے میں ساری چاندی بانٹ دی، اور وہاں سے نکل گیا۔ برسوں بعد محمود کو پچھتاوا ہوا، اور اس نے سونا بھیجا، مگر جب اونٹ شہر میں داخل ہوئے، تو سامنے سے فردوسی کا جنازہ نکل رہا تھا۔ دل ٹوٹ جاتا ہے، مگر کیا ایسا واقعی ہوا تھا؟ یہ قصہ ایک صدی سے بھی زیادہ بعد، نظامی عروضی نے لکھا۔ تحقیق کہتی ہے کہ فردوسی شاہنامے کا پہلا نسخہ محمود کے بادشاہ بننے سے پہلے ہی مکمل کر چکے تھے۔ یعنی یہ کتاب محمود کے کہنے پر شروع ہی نہیں ہوئی تھی۔ ہاں، شاعر کو وہ قدر نہیں ملی، جس کی اسے امید تھی۔ دکھ شاید سچا تھا، مگر جنازے والا منظر ثابت نہیں۔",
+   "narration_say": "اب آتے ہیں سب سے دکھ بھری کہانی پر: فردوسی {فِر-دَو-سی}۔ کہتے ہیں، محمود نے وعدہ کیا: شاہنامہ لکھو، ہر شعر پر سونے کا ایک سکہ دوں گا۔ شاعر نے تیس سال لگا دیے، اور ہزاروں شعر لکھ ڈالے۔ مگر انعام میں سونا نہیں، چاندی آئی۔ فردوسی نے غصے میں ساری چاندی بانٹ دی، اور وہاں سے نکل گیا۔ برسوں بعد محمود کو پچھتاوا ہوا، اور اس نے سونا بھیجا، مگر جب اونٹ شہر میں داخل ہوئے، تو سامنے سے فردوسی کا جنازہ نکل رہا تھا۔ دل ٹوٹ جاتا ہے، مگر کیا ایسا واقعی ہوا تھا؟ یہ قصہ ایک صدی سے بھی زیادہ بعد، نظامی عروضی {نِ-ظا-می عَ-رو-ضی} نے لکھا۔ تحقیق کہتی ہے کہ فردوسی شاہنامے کا پہلا نسخہ محمود کے بادشاہ بننے سے پہلے ہی مکمل کر چکے تھے۔ یعنی یہ کتاب محمود کے کہنے پر شروع ہی نہیں ہوئی تھی۔ ہاں، شاعر کو وہ قدر نہیں ملی، جس کی اسے امید تھی۔ دکھ شاید سچا تھا، مگر جنازے والا منظر ثابت نہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now we come to the saddest story of all: Firdausi.",
+    "They say Mahmud promised: write the Shahnameh, and I will give you one gold coin for every verse.",
+    "The poet spent thirty years and wrote thousands upon thousands of verses.",
+    "But the reward that came was not gold; it was silver.",
+    "In anger Firdausi gave all the silver away and left.",
+    "Years later Mahmud was sorry and sent the gold; but as the camels entered the city, Firdausi's funeral was coming out.",
+    "It breaks your heart; but did it really happen?",
+    "This tale was written down more than a century later by Nizami Aruzi.",
+    "Research says Firdausi had already completed the first version of the Shahnameh before Mahmud became king.",
+    "In other words, the book was not begun at Mahmud's request at all.",
+    "Yes, the poet did not receive the honour he had hoped for.",
+    "The sorrow may have been real, but the scene of the funeral is not proven."
+   ],
+   "shots": [
+    {
+     "search": "Ferdowsi",
+     "at": 1
+    },
+    {
+     "search": "Gold dinar",
+     "at": 2
+    },
+    {
+     "search": "Shahnameh",
+     "at": 3
+    },
+    {
+     "search": "Silver coin",
+     "at": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Tus",
+        36.48,
+        59.52,
+        "Iran"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "From Ghazni back to Tus"
+     },
+     "at": 5
+    },
+    {
+     "search": "Tomb of Ferdowsi",
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "کیا یہ واقعی ہوا؟",
+      "en": "Did it really happen?"
+     },
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "۱۰۰ سال سے بھی زیادہ بعد",
+      "en": "More than 100 years later"
+     },
+     "at": 8
+    },
+    {
+     "search": "Shahnameh",
+     "at": 9
+    },
+    {
+     "card": {
+      "ur": "جنازے والا منظر: ثابت نہیں",
+      "en": "The funeral scene: not proven"
+     },
+     "at": 12
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Firdausi",
+    "ur": "فردوسی"
+   },
+   "chapter": {
+    "n": 6,
+    "ur": "فردوسی اور ایاز",
+    "en": "Firdausi and Ayaz"
+   },
+   "feel": "پہلے چھ جملے دکھ بھری کہانی کی طرح۔ جنازے والے جملے کے بعد پورا ٹھہراؤ۔ پھر تحقیق والا سیدھا انداز۔",
+   "delivery": [
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "فردوسی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "وعدہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تیس"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "چاندی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "غصے"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "جنازہ"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "واقعی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "صدی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پہلے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کتاب"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "قدر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ثابت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Ayaz",
+   "narration_ur": "اور ایاز کی کہانی کیا ہے؟ اقبال کا مصرع سب کو یاد ہے: ایک ہی صف میں کھڑے ہو گئے محمود و ایاز۔ ایاز محمود کا غلام تھا، جو اپنی وفاداری سے بہت اوپر پہنچا۔ کہا جاتا ہے کہ لاہور فتح ہوتے ہی محمود نے اسے وہاں کا حاکم بنا دیا۔ مگر لاہور کی تاریخ پر لکھنے والے ماجد شیخ کہتے ہیں کہ اس کا کوئی پکا ثبوت نہیں ملتا۔ ان کے مطابق ایاز اس وقت غزنی میں تھا، اور لاہور میں اس کا زمانہ محمود کی موت کے بعد آیا۔ بعد کے شاعروں نے ان دونوں پر بڑی بڑی داستانیں لکھیں، مگر اس زمانے کے مؤرخ ایاز کو سلطان کا قریبی ساتھی اور افسر بتاتے ہیں۔ لاہور کے رنگ محل میں ایاز کی قبر آج بھی موجود ہے۔ اور بیہقی کے حوالے سے بتایا جاتا ہے کہ جب محمود مرا، تو اسے آخری غسل اسی ایاز نے دیا۔",
+   "narration_say": "اور ایاز کی کہانی کیا ہے؟ اقبال کا مصرع سب کو یاد ہے: ایک ہی صف میں کھڑے ہو گئے محمود و ایاز۔ ایاز محمود کا غلام تھا، جو اپنی وفاداری سے بہت اوپر پہنچا۔ کہا جاتا ہے کہ لاہور فتح ہوتے ہی محمود نے اسے وہاں کا حاکم بنا دیا۔ مگر لاہور کی تاریخ پر لکھنے والے ماجد شیخ کہتے ہیں کہ اس کا کوئی پکا ثبوت نہیں ملتا۔ ان کے مطابق ایاز اس وقت غزنی میں تھا، اور لاہور میں اس کا زمانہ محمود کی موت کے بعد آیا۔ بعد کے شاعروں نے ان دونوں پر بڑی بڑی داستانیں لکھیں، مگر اس زمانے کے مؤرخ ایاز کو سلطان کا قریبی ساتھی اور افسر بتاتے ہیں۔ لاہور کے رنگ محل میں ایاز کی قبر آج بھی موجود ہے۔ اور بیہقی کے حوالے سے بتایا جاتا ہے کہ جب محمود مرا، تو اسے آخری غسل اسی ایاز نے دیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "And what is the story of Ayaz?",
+    "Everyone remembers Iqbal's line: Mahmud and Ayaz stood in one and the same row.",
+    "Ayaz was Mahmud's slave, who rose very high through his loyalty.",
+    "It is said that as soon as Lahore was conquered, Mahmud made him its governor.",
+    "But Majid Sheikh, who writes on the history of Lahore, says there is no solid proof of this.",
+    "According to him Ayaz was in Ghazni at that time, and his days in Lahore came after Mahmud's death.",
+    "Later poets wrote great romances about the two, but the historians of that time describe Ayaz as a close companion and officer of the sultan.",
+    "The grave of Ayaz still exists today at Rang Mahal in Lahore.",
+    "And it is reported from Bayhaqi that when Mahmud died, it was this same Ayaz who gave him his last bath."
+   ],
+   "shots": [
+    {
+     "file": "Mahmud and Ayaz and Shah Abbas I.jpg",
+     "search": "Malik Ayaz",
+     "at": 1
+    },
+    {
+     "search": "Muhammad Iqbal",
+     "at": 2
+    },
+    {
+     "card": {
+      "ur": "غلام سے افسر تک",
+      "en": "From slave to officer"
+     },
+     "at": 3
+    },
+    {
+     "search": "Walled City of Lahore",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "پکا ثبوت نہیں",
+      "en": "No solid proof"
+     },
+     "at": 5
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Lahore",
+        31.55,
+        74.34,
+        "Pakistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Ayaz: first Ghazni, later Lahore"
+     },
+     "at": 6
+    },
+    {
+     "file": "Mahmud and Ayaz and Shah Abbas I.jpg",
+     "search": "Malik Ayaz",
+     "at": 7
+    },
+    {
+     "search": "Lahore",
+     "at": 8
+    },
+    {
+     "search": "Mahmud of Ghazni",
+     "at": 9
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Rang Mahal, Lahore",
+    "ur": "رنگ محل، لاہور"
+   },
+   "feel": "نرم اور اپنائیت والی آواز۔ اقبال کا مصرع ٹھہر کر پڑھیں۔ آخری جملہ دھیما، پھر خاموشی۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "ایاز"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "صف"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "وفاداری"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حاکم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ثبوت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بعد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "داستانیں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قبر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "غسل"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Ash, and one grave",
+   "narration_ur": "تیس اپریل، سن ایک ہزار تیس، غزنی۔ لمبی بیماری کے بعد محمود غزنوی مر گیا، اس کی عمر اٹھاون سال تھی۔ اس کی سلطنت ایران سے پنجاب تک پھیلی ہوئی تھی۔ مگر صرف دس سال بعد، اس کا بیٹا مسعود ایک بڑی جنگ ہار گیا، اور خراسان ہاتھ سے نکل گیا۔ اور محمود کی موت کے تقریباً ایک سو بیس سال بعد، غور کا حکمران علاء الدین حسین غزنی پہنچا۔ وہ اپنے بھائیوں کا بدلہ لینے آیا تھا۔ سات دن تک شہر جلتا رہا۔ ہندوستان کی دولت سے بنی شاندار عمارتیں اور کتب خانے راکھ ہو گئے۔ غزنوی بادشاہوں کی قبریں تک کھود دی گئیں۔ صرف تین قبریں چھوڑی گئیں، اور ان میں ایک محمود کی تھی۔ وہی قبر، جس کے دروازے سات سو سال بعد انگریز اکھاڑ کر لے گئے۔",
+   "narration_say": "تیس اپریل، سن ایک ہزار تیس، غزنی۔ لمبی بیماری کے بعد محمود غزنوی مر گیا، اس کی عمر اٹھاون سال تھی۔ اس کی سلطنت ایران سے پنجاب تک پھیلی ہوئی تھی۔ مگر صرف دس سال بعد، اس کا بیٹا مسعود ایک بڑی جنگ ہار گیا، اور خراسان ہاتھ سے نکل گیا۔ اور محمود کی موت کے تقریباً ایک سو بیس سال بعد، غور کا حکمران علاء الدین حسین غزنی پہنچا۔ وہ اپنے بھائیوں کا بدلہ لینے آیا تھا۔ سات دن تک شہر جلتا رہا۔ ہندوستان کی دولت سے بنی شاندار عمارتیں اور کتب خانے راکھ ہو گئے۔ غزنوی بادشاہوں کی قبریں تک کھود دی گئیں۔ صرف تین قبریں چھوڑی گئیں، اور ان میں ایک محمود کی تھی۔ وہی قبر، جس کے دروازے سات سو سال بعد انگریز اکھاڑ کر لے گئے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "30 April 1030, Ghazni.",
+    "After a long illness Mahmud of Ghazni died at the age of fifty-eight.",
+    "His empire stretched from Iran to the Punjab.",
+    "But only ten years later his son Mas'ud lost a great battle, and Khurasan was gone.",
+    "And about a hundred and twenty years after Mahmud's death, Ala al-Din Husayn, the ruler of Ghor, reached Ghazni.",
+    "He had come to avenge his brothers.",
+    "For seven days the city burned.",
+    "The splendid buildings and libraries made with the wealth of India turned to ash.",
+    "Even the graves of the Ghaznavid kings were dug up.",
+    "Only three graves were spared, and one of them was Mahmud's.",
+    "The same grave whose doors the British pulled off and carried away seven hundred years later."
+   ],
+   "shots": [
+    {
+     "file": "Exterior of the tomb of Sultan Mahmood (alt).jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 1
+    },
+    {
+     "search": "Mahmud of Ghazni",
+     "at": 2
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Rayy (Tehran)",
+        35.6,
+        51.43,
+        "Iran"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ],
+       [
+        "Lahore",
+        31.55,
+        74.34,
+        "Pakistan"
+       ]
+      ],
+      "routes": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "Mahmud's empire, from Iran to the Punjab"
+     },
+     "at": 3
+    },
+    {
+     "search": "Battle of Dandanaqan",
+     "at": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Ghor",
+        34.4,
+        64.6,
+        "Afghanistan"
+       ],
+       [
+        "Ghazni",
+        33.55,
+        68.42,
+        "Afghanistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Ghor comes for revenge",
+      "tight": false
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "سات دن کی آگ",
+      "en": "Seven days of fire"
+     },
+     "at": 7
+    },
+    {
+     "search": "Lashkari Bazar",
+     "at": 8
+    },
+    {
+     "search": "Ghazni Minarets",
+     "at": 9
+    },
+    {
+     "file": "Tomb of Sultan Mahmud of Ghazni in 1839-40.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 10
+    },
+    {
+     "file": "Gates of the tomb of Mahmud of Ghazni, by James Atkinson in 1842.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 11
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Ghazni, 1150",
+    "ur": "غزنی، ۱۱۵۰"
+   },
+   "chapter": {
+    "n": 7,
+    "ur": "راکھ اور ایک قبر",
+    "en": "Ash, and one grave"
+   },
+   "sfx": "hit",
+   "feel": "سنجیدہ اور بھاری۔ 'سات دن' پر زور۔ 'ان میں ایک محمود کی تھی' کے بعد پورا ٹھہراؤ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "غزنی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "بیماری"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سلطنت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "غور"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بدلہ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "سات"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "راکھ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قبریں"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دروازے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The secret of the doors",
+   "narration_ur": "تو اب وہ راز کھولتے ہیں۔ انگریز کہتے تھے کہ یہ سومنات کے دروازے ہیں، اور صندل کی لکڑی کے ہیں۔ مگر لکڑی صندل نہیں، دیودار نکلی۔ ان کا نقش و نگار بھی گجرات کا نہیں تھا۔ اور دروازے پر عربی میں ایک نام لکھا ہوا تھا۔ کس کا؟ خود محمود کا۔ یعنی یہ دروازے سومنات سے آئے ہی نہیں تھے، یہ محمود کے مقبرے کے اپنے دروازے تھے۔ لندن کی پارلیمنٹ میں اس پر سخت بحث ہوئی، اور گورنر جنرل پر تنقید ہوئی۔ رومیلا تھاپر کہتی ہیں کہ سومنات کو ہندوؤں کا صدیوں پرانا زخم کہنے کی سب سے پرانی مثال اسی بحث میں ملتی ہے۔ وہ دروازے سومنات کبھی نہیں پہنچے۔ وہ آج بھی آگرہ کے قلعے کے ایک کمرے میں بند پڑے ہیں۔",
+   "narration_say": "تو اب وہ راز کھولتے ہیں۔ انگریز کہتے تھے کہ یہ سومنات کے دروازے ہیں، اور صندل کی لکڑی کے ہیں۔ مگر لکڑی صندل نہیں، دیودار نکلی۔ ان کا نقش و نگار بھی گجرات کا نہیں تھا۔ اور دروازے پر عربی میں ایک نام لکھا ہوا تھا۔ کس کا؟ خود محمود کا۔ یعنی یہ دروازے سومنات سے آئے ہی نہیں تھے، یہ محمود کے مقبرے کے اپنے دروازے تھے۔ لندن کی پارلیمنٹ میں اس پر سخت بحث ہوئی، اور گورنر جنرل پر تنقید ہوئی۔ رومیلا تھاپر کہتی ہیں کہ سومنات کو ہندوؤں کا صدیوں پرانا زخم کہنے کی سب سے پرانی مثال اسی بحث میں ملتی ہے۔ وہ دروازے سومنات کبھی نہیں پہنچے۔ وہ آج بھی آگرہ کے قلعے کے ایک کمرے میں بند پڑے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So now let us open that secret.",
+    "The British said these were the gates of Somnath, made of sandalwood.",
+    "But the wood turned out to be not sandalwood but deodar.",
+    "Their carving was not from Gujarat either.",
+    "And on the doors a name was written in Arabic.",
+    "Whose?",
+    "Mahmud's own.",
+    "So these doors had never come from Somnath; they were the doors of Mahmud's own tomb.",
+    "There was a fierce debate on this in Parliament in London, and the Governor-General was criticised.",
+    "Romila Thapar says that the earliest example of calling Somnath a centuries-old wound of the Hindus is found in this very debate.",
+    "Those doors never reached Somnath.",
+    "They still lie shut away today in a room of the Agra Fort."
+   ],
+   "shots": [
+    {
+     "file": "Detail of the Gates from the tomb of Mahmud of Ghazni stored in the Arsenal of Agra Fort - ILN 1872.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 1
+    },
+    {
+     "search": "Sandalwood",
+     "at": 2
+    },
+    {
+     "search": "Cedrus deodara",
+     "at": 3
+    },
+    {
+     "file": "Red Fort, Ghazni gate (photographic restoration).jpg",
+     "search": "Agra Fort",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "کس کا نام؟",
+      "en": "Whose name?"
+     },
+     "at": 5
+    },
+    {
+     "file": "Tomb of Sultan Mahmud of Ghazni in 1839-40.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 7
+    },
+    {
+     "card": {
+      "ur": "مقبرے کے اپنے دروازے",
+      "en": "The tomb's own doors"
+     },
+     "at": 8
+    },
+    {
+     "search": "Thomas Babington Macaulay",
+     "at": 9
+    },
+    {
+     "search": "Palace of Westminster",
+     "at": 10
+    },
+    {
+     "search": "Agra Fort",
+     "at": 11
+    },
+    {
+     "file": "Agra 46 - Red Fort, Somnath gate aka Ghaznin gate (27195522917).jpg",
+     "search": "Agra Fort",
+     "at": 12
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The secret of the doors",
+    "ur": "دروازوں کا راز"
+   },
+   "feel": "راز کھولنے کا مزہ لیں۔ 'خود محمود کا' سے پہلے اور بعد میں پورا ٹھہراؤ۔ آخری جملہ دھیما، مسکراہٹ کے ساتھ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "راز"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "صندل"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دیودار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نقش"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "نام"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کس"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "محمود"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اپنے"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "پارلیمنٹ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "زخم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کبھی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "آگرہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Hero or looter?",
+   "narration_ur": "تو آخر محمود کون تھا: ہیرو، یا لٹیرا؟ پاکستان میں بہت سے لوگ اسے ایک بہادر فاتح مانتے ہیں، اور ایک میزائل کا نام بھی غزنوی ہے۔ ہندوستان میں بہت سے لوگ اسے مندر توڑنے والا حملہ آور سمجھتے ہیں، اور انیس سو اکاون میں سومنات کا مندر نئے سرے سے کھولا گیا۔ افغانستان میں وہ غزنی کی شان کی یاد ہے، جب یہ شہر علم اور شاعری کا مرکز تھا۔ شاید سچ یہ ہے کہ وہ ایک ہی وقت میں یہ سب کچھ تھا: زبردست سپہ سالار، عالموں کو جمع کرنے والا، اور شہروں کو لوٹنے والا۔ لوٹ اور تباہی اصلی تھی، اسے چھپانا ٹھیک نہیں۔ مگر ہیروں والا بت، سومنات کے دروازے، اور فردوسی کا جنازہ: یہ قصے ثبوت سے زیادہ شوق سے بنے ہیں۔",
+   "narration_say": "تو آخر محمود کون تھا: ہیرو، یا لٹیرا؟ پاکستان میں بہت سے لوگ اسے ایک بہادر فاتح مانتے ہیں، اور ایک میزائل کا نام بھی غزنوی ہے۔ ہندوستان میں بہت سے لوگ اسے مندر توڑنے والا حملہ آور سمجھتے ہیں، اور انیس سو اکاون میں سومنات کا مندر نئے سرے سے کھولا گیا۔ افغانستان میں وہ غزنی کی شان کی یاد ہے، جب یہ شہر علم اور شاعری کا مرکز تھا۔ شاید سچ یہ ہے کہ وہ ایک ہی وقت میں یہ سب کچھ تھا: زبردست سپہ سالار، عالموں کو جمع کرنے والا، اور شہروں کو لوٹنے والا۔ لوٹ اور تباہی اصلی تھی، اسے چھپانا ٹھیک نہیں۔ مگر ہیروں والا بت، سومنات کے دروازے، اور فردوسی کا جنازہ: یہ قصے ثبوت سے زیادہ شوق سے بنے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So who was Mahmud in the end: a hero, or a looter?",
+    "In Pakistan many people see him as a brave conqueror, and a missile is even named Ghaznavi.",
+    "In India many people see him as an invader who broke temples, and in 1951 a rebuilt Somnath temple was opened.",
+    "In Afghanistan he is a memory of Ghazni's glory, when the city was a centre of learning and poetry.",
+    "Perhaps the truth is that he was all of these at once: a formidable general, a gatherer of scholars, and a plunderer of cities.",
+    "The plunder and destruction were real, and it is not right to hide them.",
+    "But the jewelled idol, the gates of Somnath, and Firdausi's funeral: these tales are made more of desire than of evidence."
+   ],
+   "shots": [
+    {
+     "card": {
+      "ur": "ہیرو یا لٹیرا؟",
+      "en": "Hero or looter?"
+     },
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "پاکستان: فاتح",
+      "en": "Pakistan: a conqueror"
+     },
+     "at": 2
+    },
+    {
+     "search": "Somnath temple",
+     "at": 3
+    },
+    {
+     "search": "Ghazni",
+     "at": 4
+    },
+    {
+     "file": "Mahmud in robe from the caliph.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "تباہی اصلی تھی",
+      "en": "The destruction was real"
+     },
+     "at": 6
+    },
+    {
+     "card": {
+      "ur": "ثبوت سے زیادہ شوق",
+      "en": "More desire than evidence"
+     },
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Both sides",
+    "ur": "دونوں طرف کی بات"
+   },
+   "feel": "برابر اور غیر جانبدار انداز، ہر ملک کی بات ایک جیسے احترام سے۔ آخری جملہ آہستہ اور صاف۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "ہیرو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فاتح"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حملہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سب"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تباہی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قصے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Next videos",
+   "narration_ur": "تو یہ تھی محمود غزنوی کی کہانی: ایک غلام کا بیٹا، سومنات کا حملہ، اور وہ دروازے، جنہوں نے ایک پوری سلطنت کو دھوکا دیا۔ آپ ان میں سے کون سا قصہ پہلے سچ سمجھتے تھے؟ کمنٹ میں لکھیں، مگر احترام کے ساتھ، کسی مذہب یا قوم کی توہین کے بغیر۔ اگلی ویڈیو میں ہم پانی پت کے میدان میں جائیں گے، جہاں بابر کی چھوٹی فوج کے سامنے ابراہیم لودھی کے ہاتھی کھڑے تھے۔ اس کے بعد ہم حضرت عمر رضی اللہ عنہ کے دور کی کہانی سنائیں گے۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_say": "تو یہ تھی محمود غزنوی کی کہانی: ایک غلام کا بیٹا، سومنات کا حملہ، اور وہ دروازے، جنہوں نے ایک پوری سلطنت کو دھوکا دیا۔ آپ ان میں سے کون سا قصہ پہلے سچ سمجھتے تھے؟ کمنٹ میں لکھیں، مگر احترام کے ساتھ، کسی مذہب یا قوم کی توہین کے بغیر۔ اگلی ویڈیو میں ہم پانی پت کے میدان میں جائیں گے، جہاں بابر کی چھوٹی فوج کے سامنے ابراہیم لودھی کے ہاتھی کھڑے تھے۔ اس کے بعد ہم حضرت عمر رضی اللہ عنہ کے دور کی کہانی سنائیں گے۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So that was the story of Mahmud of Ghazni: a slave's son, the raid on Somnath, and the doors that fooled an entire empire.",
+    "Which of these tales did you believe before?",
+    "Write in the comments, but respectfully, without insulting any religion or people.",
+    "In the next video we go to the field of Panipat, where Babur's small army faced the elephants of Ibrahim Lodi.",
+    "After that we will tell the story of the time of Hazrat Umar, may God be pleased with him.",
+    "If you liked the video, subscribe to the channel, press the bell, and send it to your friends.",
+    "We will meet again on Tareekh Ki Kahani, goodbye."
+   ],
+   "shots": [
+    {
+     "file": "Exterior of the tomb of Sultan Mahmood (alt).jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 1
+    },
+    {
+     "card": {
+      "ur": "کون سا قصہ سچ لگا تھا؟",
+      "en": "Which tale did you believe?"
+     },
+     "at": 2
+    },
+    {
+     "search": "First Battle of Panipat",
+     "at": 4
+    },
+    {
+     "card": {
+      "ur": "پھر: حضرت عمرؓ کا دور",
+      "en": "Then: the time of Hazrat Umar"
+     },
+     "at": 5
+    },
+    {
+     "card": {
+      "ur": "سبسکرائب • بیل",
+      "en": "Subscribe • Bell"
+     },
+     "at": 6
+    },
+    {
+     "file": "Fortress citadel ghazni watercolor.jpg",
+     "search": "Ghazni",
+     "at": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Next videos",
+    "ur": "اگلی ویڈیوز"
+   },
+   "feel": "گرمجوشی کے ساتھ، سبسکرائب اور بیل پر مسکراہٹ۔ خدا حافظ آہستہ اور پیار سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دھوکا"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "قصہ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "عمر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "سبسکرائب"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "خدا"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Doors That Fooled the British Empire #Shorts",
+   "scenes": [
+    {
+     "long": {
+      "scene": 1,
+      "from": 0,
+      "to": 1
+     },
+     "image": "01a",
+     "text_on_screen": "Ghazni, 1842"
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 1,
+      "to": 3
+     },
+     "image": "01b",
+     "text_on_screen": "The doors of a dead king"
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 3,
+      "to": 4
+     },
+     "image": "01d",
+     "text_on_screen": "Revenge after 800 years?"
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 4,
+      "to": 5
+     },
+     "image": "01c",
+     "text_on_screen": "Carried to India"
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 5,
+      "to": 6
+     },
+     "image": "01f",
+     "text_on_screen": "Then they looked at the wood…"
+    }
+   ]
+  },
+  {
+   "title": "Was the Somnath Idol Full of Diamonds? #Shorts",
+   "scenes": [
+    {
+     "long": {
+      "scene": 11,
+      "from": 0,
+      "to": 2
+     },
+     "image": "11d",
+     "text_on_screen": "The idol-breaker"
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 2,
+      "to": 4
+     },
+     "image": "11c",
+     "text_on_screen": "Diamonds from its belly?"
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 4,
+      "to": 6
+     },
+     "image": "11f",
+     "text_on_screen": "But there is a problem"
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 6,
+      "to": 7
+     },
+     "image": "10a",
+     "text_on_screen": "So where did they come from?"
+    }
+   ]
+  },
+  {
+   "title": "Mahmud's Gold Arrived Too Late for Firdausi #Shorts",
+   "scenes": [
+    {
+     "long": {
+      "scene": 13,
+      "from": 0,
+      "to": 2
+     },
+     "image": "13a",
+     "text_on_screen": "A gold coin for every verse"
+    },
+    {
+     "long": {
+      "scene": 13,
+      "from": 2,
+      "to": 5
+     },
+     "image": "13c",
+     "text_on_screen": "Thirty years… for silver"
+    },
+    {
+     "long": {
+      "scene": 13,
+      "from": 5,
+      "to": 6
+     },
+     "image": "13f",
+     "text_on_screen": "The camels and the funeral"
+    },
+    {
+     "long": {
+      "scene": 13,
+      "from": 6,
+      "to": 7
+     },
+     "image": "13d",
+     "text_on_screen": "Did it really happen?"
+    }
+   ]
+  }
+ ]
+}

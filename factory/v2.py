@@ -1340,7 +1340,11 @@ def thumb_card(data, ep, out):
     if ur:
         usz = 210
         while usz > 90 and tlen(d, ur, urdu(usz), True) > TW - 150: usz -= 10      # long Urdu titles shrink to fit
-        draw_c(d, ur, urdu(usz), TW / 2, 110 + (210 - usz) // 3, (255, 255, 255, 255), True, stroke=6)
+        y0 = 110 + (210 - usz) // 3
+        probe = Image.new("RGBA", (TW, TH + 200), (0, 0, 0, 0)); draw_c(ImageDraw.Draw(probe), ur, urdu(usz), TW / 2, y0, (255, 255, 255, 255), True, stroke=6)
+        bb = probe.getbbox()                                                 # where the letters really are: the English line must never cover their lower dots
+        if bb: y0 += min(0, 412 - bb[3]) if bb[1] + min(0, 412 - bb[3]) >= 14 else 14 - bb[1]
+        draw_c(d, ur, urdu(usz), TW / 2, y0, (255, 255, 255, 255), True, stroke=6)
     if en:
         f = latin(92); lines = wrap(d, en, f, TW - 160)[:2]; y = 430 if ur else 250
         for ln in lines:

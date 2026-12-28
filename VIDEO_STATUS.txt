@@ -9,6 +9,7 @@ tk001 | 1. Who are the Pashtuns (Pathans)? | saved 2026-11-10 | rendered 2026-11
 
 SCRIPT SAVED (waiting for RENDER.bat)
 ------------------------------------------------------------
+tk017 | 19. Mahmud of Ghazni - 17 raids into India: facts vs myths | SCRIPT SAVED 2026-12-29
 tk016 | New order 6. Tariq bin Ziyad | SCRIPT SAVED 2026-12-09
 tk011 | New order 2. Khalid bin Walid | saved 2026-11-28
 tk012 | New order 3. Second Anglo-Afghan War | SCRIPT SAVED 2026-11-28
@@ -23,7 +24,7 @@ tk006 | 6. Ancient Afghanistan - Aryana, Bactria and the Avesta | saved 2026-11-
 tk005 | 5. Tajiks, Hazaras, Uzbeks, Turkmen - peoples of Afghanistan | saved 2026-11-14
 tk004 | 4. Who are the Baloch? Origin and history | saved 2026-11-13
 
-REMAINING (108 topics)
+REMAINING (107 topics)
 ------------------------------------------------------------
 
 ERA 1 - ANCIENT LAND & PEOPLES
@@ -39,7 +40,6 @@ ERA 2 - ISLAM & THE TURKIC DYNASTIES
  16. Saffarids - Yaqub Laith, the coppersmith king
  17. Samanids - the Persian golden age of Central Asia
  18. Ghaznavid Empire - Sabuktigin
- 19. Mahmud of Ghazni - 17 raids into India: facts vs myths
  20. Al-Biruni, Firdausi and the Ghazni court
  21. Ghurid Empire - Muhammad Ghori and the Battle of Tarain
  22. Delhi Sultanate - the Afghan and Turkic sultans
