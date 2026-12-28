@@ -1,9 +1,14 @@
 """Stronger, clearer voice (new videos). Input: one cleaned scene (mono, 48 kHz). Output: same length, so all timings stay right.
 
+0 noise    - RNNoise (trained on real rooms: fans, hum, street, breath) takes out what is left BEHIND the words; without this the
+             louder voice would also bring up the room. Installed once by itself (pyrnnoise, 13 MB); a simpler way is used if it is missing
 1 tone     - measures YOUR voice and gently moves it to the balance of a good documentary voice (less boom, clearer words)
 2 leveller - quiet words and sentence ends are lifted, pauses are not (no room noise comes up)
 3 compressor + s-softener + safe peaks
 """
+import ctypes, importlib, importlib.util, subprocess, sys
+from pathlib import Path
+
 import numpy as np
 from scipy.signal import butter, sosfiltfilt
 from scipy.ndimage import maximum_filter1d, minimum_filter1d, uniform_filter1d
@@ -14,6 +19,44 @@ LEVEL = -16.0                    # dB, level of the speaking voice (older videos
 _F = np.array([80, 100, 125, 160, 200, 250, 315, 400, 500, 630, 800, 1000, 1250, 1600, 2000, 2500, 3150, 4000, 5000, 6300, 8000, 10000, 12500])
 _T = np.array([43.5, 54.4, 57.7, 56.8, 60.2, 60.3, 59.0, 62.1, 62.1, 60.5, 56.8, 53.7, 53.0, 52.0, 48.7, 48.1, 46.8, 45.6, 44.5, 44.3, 43.7, 43.4, 41.3])
 _T = _T + np.interp(_F, [80, 200, 315, 500, 1000, 2000, 3150, 5000, 8000, 12500], [-1, 0, -1, -2, 0.5, 4, 5.5, 4.5, 2.5, 0])
+
+
+_RN = [None]
+
+
+def _rnnoise():
+    """The noise remover's library, loaded straight from the package (its other parts are not needed). None if not possible."""
+    if _RN[0] is None:
+        try:
+            for go in (0, 1):
+                importlib.invalidate_caches(); sp = importlib.util.find_spec("pyrnnoise")
+                if sp or go: break
+                print("  installing the noise remover (one time, 13 MB) ...", flush=True)
+                subprocess.run([sys.executable, "-m", "pip", "install", "--user", "--quiet", "--no-deps", "pyrnnoise==0.4.6"], check=False)
+                import site
+                if site.getusersitepackages() not in sys.path: sys.path.append(site.getusersitepackages())
+            d = Path(sp.submodule_search_locations[0]); f = next(x for x in ("rnnoise.dll", "librnnoise.so", "librnnoise.dylib") if (d / x).exists())
+            L = ctypes.CDLL(str(d / f)); F = ctypes.POINTER(ctypes.c_float)
+            L.rnnoise_create.argtypes = [ctypes.c_void_p]; L.rnnoise_create.restype = ctypes.c_void_p; L.rnnoise_destroy.argtypes = [ctypes.c_void_p]
+            L.rnnoise_process_frame.argtypes = [ctypes.c_void_p, F, F]; L.rnnoise_process_frame.restype = ctypes.c_float; _RN[0] = L
+        except Exception as e:
+            print(f"  (noise remover not available - simpler way used: {e})"); _RN[0] = False
+    return _RN[0]
+
+
+def denoise(a):
+    a = np.asarray(a, np.float32); L = _rnnoise()
+    if not L:
+        import v2
+        return v2.denoise(a, 1.6)[:len(a)]
+    F = ctypes.POINTER(ctypes.c_float); pad = np.zeros(960, np.float32); x = np.concatenate([a, pad, np.zeros(480 - len(a) % 480, np.float32)]) * 32767
+    x = np.ascontiguousarray(x, np.float32); o = np.zeros_like(x); st = L.rnnoise_create(None)
+    try:
+        for i in range(0, len(x), 480): L.rnnoise_process_frame(st, o[i:].ctypes.data_as(F), x[i:].ctypes.data_as(F))
+    finally: L.rnnoise_destroy(st)
+    y = o[960:960 + len(a)] / 32767                                                    # the remover answers 20 ms late
+    if len(y) != len(a) or not np.isfinite(y).all() or np.mean(y ** 2) < .25 * np.mean(a ** 2): return a   # never lose words
+    return y
 
 
 def _db(x): return 20 * np.log10(np.maximum(x, 1e-9))
@@ -55,6 +98,12 @@ def _level(a):
     return a * 10 ** (np.interp(np.arange(len(a)), i * hop + hop / 2, g) / 20)
 
 
+def _gate(x):
+    """Between the words: everything far below the voice goes down further (soft, no cut word ends)."""
+    l = _db(_rms(x, 30)); top = np.percentile(l[::480], 90); g = np.clip((l - top + 27) * 1.2, -22, 0)
+    g = maximum_filter1d(g, int(.05 * SR)); return x * 10 ** (uniform_filter1d(g, int(.05 * SR), mode="nearest") / 20)
+
+
 def _comp(x, thr, ratio, ms=18, knee=6.0):
     l = _db(_rms(x, ms)); o = l - thr
     r = np.where(o < -knee / 2, 0, np.where(o > knee / 2, o, (o + knee / 2) ** 2 / (2 * knee))) * (1 - 1 / ratio)
@@ -72,7 +121,7 @@ def _limit(x, top):
 
 
 def enhance(a, level=LEVEL):
-    a0 = np.asarray(a, np.float64); x = _tone(a0); x = _level(x); e, sp = _speech(x)
+    a0 = np.asarray(denoise(a), np.float64); x = _gate(_level(_tone(a0))); e, sp = _speech(x)
     if sp.sum() < 20: return np.asarray(a, np.float32)
     x = x * 10 ** ((-20 - 10 * np.log10(np.mean(10 ** (e[sp] / 10)))) / 20)
     x = _deess(_comp(x, -24, 2.6)); x = _level(x); x = _comp(x, -20, 2, 8); m = np.repeat(sp, 480); v = x[:len(m)][m]
