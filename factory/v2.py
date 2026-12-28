@@ -1020,6 +1020,11 @@ def scene_voice(ep, i, sc, work, rec_dir):
     rms = np.sqrt(np.mean(voiced ** 2)) + 1e-9 if voiced.size else 0.05
     a = a * (10 ** (-19 / 20) / rms)                                   # same loudness in every scene
     a = np.tanh(a * 0.85) / 0.85 if np.max(np.abs(a)) > 0.95 else a   # soft limit
+    if new_sound(ep):
+        try:
+            import voice_pro
+            a = voice_pro.enhance(a)                                       # louder, clearer, even (same length)
+        except Exception as e: print(f"    (voice upgrade skipped: {e})")
     return a.astype(np.float32), who
 
 
@@ -1132,13 +1137,48 @@ def load_music(name, channels=2):
     return None
 
 
+NEW_SOUND = [False]                                    # True = this video has its own composed music + the stronger voice
+
+
+def new_sound(ep):
+    """tk016 and later (and tk014, recorded later): own music + stronger voice. Older videos keep exactly the sound they had."""
+    n = int("".join(c for c in str(ep) if c.isdigit()) or 0)
+    return (n >= 16 or n == 14) and os.environ.get("TK_SOUND", "new") != "old"
+
+
+def use_sound(ep, data=None):
+    """Chooses the music of this episode before anything is mixed."""
+    MUSIC_PRE[0] = ""; NEW_SOUND[0] = False; MUSIC_SHIFT[0] = 0
+    if new_sound(ep):
+        try:
+            import music_score
+            MUSIC_PRE[0] = music_score.ensure(MUSIC, ep, data); NEW_SOUND[0] = True; return
+        except Exception as e: print(f"  (composing new music failed, using the earlier set: {e})")
+    if os.environ.get("TK_MUSIC_SET", "mix") != "old":      # set TK_MUSIC_SET=old to go back to the first music
+        try:
+            import music_pro
+            vv = music_pro.variant_for(ep); music_pro.ensure_pro(MUSIC, vv); MUSIC_PRE[0] = f"pro{vv}_"; MUSIC_SHIFT[0] = music_pro.VARIANTS[vv]["shift"]
+        except Exception as e: print(f"  (new music skipped, using the old one: {e})")
+
+
+def final_sound(wav, target, old):
+    """Last loudness step. New videos: one steady gain + safe peaks, so the voice/music balance stays as mixed."""
+    if NEW_SOUND[0]:
+        try:
+            r = subprocess.run([ffmpeg(), "-hide_banner", "-nostats", "-i", str(wav), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, errors="ignore").stderr
+            i = float(re.search(r"I:\s+(-?[\d.]+) LUFS", r[r.rfind("Summary"):])[1])
+            if i > -45: return f"volume={target - i:.2f}dB,aresample=192000,alimiter=limit=0.82:attack=4:release=80:level=false,aresample=48000"
+        except Exception as e: print(f"  (loudness measuring failed, using the earlier way: {e})")
+    return old
+
+
 MUSIC_SHIFT = [0]                                      # semitones the new set is moved from D (so the old music matches its key)
 OLD_LAYER = {"calm": 0.55, "tense": 0.75, "epic": 0.75}   # how much of the first music (deep drone, rubab, big drums) is mixed in
 
 
 def load_old_layer(name):
     """The FIRST music (music\\bed_*.wav, hit, riser) moved to the key of the new set, to be layered under it. None if missing."""
-    if os.environ.get("TK_MUSIC_SET", "mix") in ("pro", "old"): return None
+    if NEW_SOUND[0] or os.environ.get("TK_MUSIC_SET", "mix") in ("pro", "old"): return None
     for ext in (".wav", ".mp3", ".m4a"):
         p = MUSIC / f"{name}{ext}"
         if p.exists():
@@ -1221,7 +1261,7 @@ def build_master(timeline, total_samples, voices, hits, risers):
     voice2 = np.zeros((total_samples, 2), np.float32)
     for off, a in voices:
         m = next((mm for s_, e_, mm in timeline if s_ <= off + 1 < e_ + 1), "calm")
-        st = emotive(a, m)[: max(0, total_samples - off)]
+        st = emotive(a, m, 0.35 if NEW_SOUND[0] else None)[: max(0, total_samples - off)]      # the new voice is already shaped: only a little mood colour
         voice2[off:off + len(st)] += st
         voice[off:off + len(a)] += a[:max(0, total_samples - off)]
     # music beds, one tiled track per mood, faded in/out with 1.5 s smoothing
@@ -1326,12 +1366,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
     scenes = data["scenes"]
     idx = list(range(1, len(scenes) + 1)) if not only else list(only)
     ensure_music(MUSIC)
-    MUSIC_PRE[0] = ""
-    if os.environ.get("TK_MUSIC_SET", "mix") != "old":      # set TK_MUSIC_SET=old to go back to the first music
-        try:
-            import music_pro
-            vv = music_pro.variant_for(ep); music_pro.ensure_pro(MUSIC, vv); MUSIC_PRE[0] = f"pro{vv}_"; MUSIC_SHIFT[0] = music_pro.VARIANTS[vv]["shift"]
-        except Exception as e: print(f"  (new music skipped, using the old one: {e})")
+    use_sound(ep, data)
     if os.environ.get("TK_WATERMARK", "1") != "0":
         try: WM_PNG[0] = make_watermark(work / "watermark.png")
         except Exception as e: print(f"  (watermark skipped: {e})"); WM_PNG[0] = None
@@ -1537,7 +1572,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
     master = build_master(timeline, total_samples, voice_items, hit_items, riser_items)
     mw = work / "master.wav"; write_wav(mw, master)
     out_video.parent.mkdir(parents=True, exist_ok=True)
-    run(["-i", joined, "-i", mw, "-map", "0:v", "-map", "1:a", "-af", "loudnorm=I=-15:TP=-1.5:LRA=9",
+    run(["-i", joined, "-i", mw, "-map", "0:v", "-map", "1:a", "-af", final_sound(mw, -14, "loudnorm=I=-15:TP=-1.5:LRA=9"),
          "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", out_video])
     stem = out_video.stem
     if cues_ur_all: write_srt(out_dir / f"{ep}_subtitles_Urdu.srt", cues_ur_all)

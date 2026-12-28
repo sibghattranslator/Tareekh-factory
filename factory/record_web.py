@@ -199,17 +199,22 @@ async function start(){if(busy)return;try{await mic()}catch(e){say('Microphone n
  t0=Date.now();$('rec').textContent='■ Stop';$('rec').classList.add('on');say('Recording… read the lines, then press Stop (or Space).');
  timer=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('time').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},200)}
 function stop(){if(mr&&mr.state!='inactive')mr.stop()}
+function loud(a){const x=a.getChannelData(0),h=4800,e=[];for(let i=0;i+h<=x.length;i+=h){let q=0;for(let j=i;j<i+h;j++)q+=x[j]*x[j];e.push(q/h)}e.sort((p,q)=>q-p);const n=Math.max(1,Math.floor(e.length*.4));return 10*Math.log10(e.slice(0,n).reduce((p,q)=>p+q,0)/n+1e-12)}
+let pc;function boost(){if(pc){pc.resume();return}pc=new AudioContext();const s=pc.createMediaElementSource($('au')),hp=pc.createBiquadFilter(),pr=pc.createBiquadFilter(),c=pc.createDynamicsCompressor(),g=pc.createGain(),l=pc.createDynamicsCompressor();
+ hp.type='highpass';hp.frequency.value=85;pr.type='peaking';pr.frequency.value=3000;pr.Q.value=.8;pr.gain.value=5;c.threshold.value=-30;c.ratio.value=3;c.attack.value=.005;c.release.value=.15;g.gain.value=1.1;l.threshold.value=-3;l.knee.value=0;l.ratio.value=20;l.attack.value=.001;l.release.value=.08;
+ s.connect(hp);hp.connect(pr);pr.connect(c);c.connect(g);g.connect(l);l.connect(pc.destination);pc.resume()}
 async function finish(){clearInterval(timer);$('rec').textContent='● Record';$('rec').classList.remove('on');mr=null;busy=true;say('Saving…');
  try{const buf=await new Blob(chunks).arrayBuffer();const a=await ac.decodeAudioData(buf);const wav=toWav(a);const s=sc()[idx];
   if(a.duration<0.7)throw new Error('That take was too short – record again.');
   await api(`/api/save?ep=${EP.ep}&part=${EP.parts[part].id}&n=${s.n}`,{method:'POST',headers:{'Content-Type':'audio/wav'},body:wav});
-  s.done=true;say(`Saved scene ${s.n} (${a.duration.toFixed(1)} s). Press → for the next scene, or Record to redo.`);draw()}
+  const L=loud(a);s.done=true;draw();if(L<-34)say(`Saved scene ${s.n}, but the voice is VERY quiet. Come closer to the microphone (one hand away) and record it again.`,1);
+  else say(`Saved scene ${s.n} (${a.duration.toFixed(1)} s, voice level ${L<-27?'a little quiet – the video makes it louder by itself':'good'}). Press → for the next scene, or Record to redo.`)}
  catch(e){say('Not saved: '+e.message,1)}busy=false}
 function toWav(a){const n=a.length,ch=a.numberOfChannels,d=new Float32Array(n);for(let c=0;c<ch;c++){const x=a.getChannelData(c);for(let i=0;i<n;i++)d[i]+=x[i]/ch}
  const v=new DataView(new ArrayBuffer(44+n*2)),w=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};
  w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,a.sampleRate,true);v.setUint32(28,a.sampleRate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
  for(let i=0;i<n;i++){const s=Math.max(-1,Math.min(1,d[i]));v.setInt16(44+i*2,s<0?s*32768:s*32767,true)}return v.buffer}
-function play(){const s=sc()[idx];if(!s.done)return;$('au').src=`/api/take?ep=${EP.ep}&part=${EP.parts[part].id}&n=${s.n}&t=${Date.now()}`;$('au').play().catch(()=>{})}
+function play(){const s=sc()[idx];if(!s.done)return;try{boost()}catch(e){}$('au').src=`/api/take?ep=${EP.ep}&part=${EP.parts[part].id}&n=${s.n}&t=${Date.now()}`;$('au').play().catch(()=>{})}
 async function del(){const s=sc()[idx];if(!s.done||mr||busy)return;await api(`/api/discard?ep=${EP.ep}&part=${EP.parts[part].id}&n=${s.n}`,{method:'POST'});s.done=false;say(`Take for scene ${s.n} removed – the AI voice will read it unless you record again.`);draw()}
 async function done(){if(mr||busy)return;const all=EP.parts[0].scenes,miss=all.filter(x=>!x.done).map(x=>x.n);
  try{const r=await api('/api/rerender?ep='+EP.ep,{method:'POST'});

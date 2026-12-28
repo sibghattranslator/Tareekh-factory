@@ -435,7 +435,7 @@ def add_music(joined, final):
 def long_slice(ep, spec, scenes, work):
     """A Short made from YOUR recording of the long video: sentences spec["from"] .. spec["to"]-1 (0-based) of scene spec["scene"]."""
     import v2, numpy as np
-    n = spec["scene"]; sc = scenes[n - 1]; rec = RECS / ep
+    n = spec["scene"]; sc = scenes[n - 1]; rec = RECS / ep; (work / "_long").mkdir(parents=True, exist_ok=True)
     a, who = v2.scene_voice(ep, n, sc, work / "_long", rec)
     sents = v2.split_sentences(sc["narration_ur"]); total = len(a) / v2.SR; starts = None
     try:
@@ -452,10 +452,12 @@ def long_slice(ep, spec, scenes, work):
     return out.astype(np.float32), who + " (cut from the long video)"
 
 
-def build_short_v2(ep, sh, k, work, rec_dir, final, long_scenes=None):
+def build_short_v2(ep, sh, k, work, rec_dir, final, long_scenes=None, data=None):
     """Shorts of format-2 episodes: same voice clean-up, mood colour, music beds, ducking and drum/guitar accents as the long video."""
     import v2, numpy as np
     work.mkdir(parents=True, exist_ok=True)
+    if v2.new_sound(ep): v2.use_sound(ep, data)                    # same own music as the long video, also when only the Shorts are made
+    elif v2.NEW_SOUND[0]: v2.use_sound(ep)
     clips, durs, voices, starts = [], [], [], []
     n = len(sh["scenes"]); t = 0.0
     for i, sc in enumerate(sh["scenes"], 1):
@@ -487,7 +489,7 @@ def build_short_v2(ep, sh, k, work, rec_dir, final, long_scenes=None):
     try: master = v2.build_master([(0, total, "calm")], total, voices, hits, [])
     finally: v2.MUSIC_GAIN = old
     mw = work / "master.wav"; v2.write_wav(mw, master)
-    run(["-i", joined, "-i", mw, "-map", "0:v", "-map", "1:a", "-af", "loudnorm=I=-14:TP=-1.5:LRA=9",
+    run(["-i", joined, "-i", mw, "-map", "0:v", "-map", "1:a", "-af", v2.final_sound(mw, -14, "loudnorm=I=-14:TP=-1.5:LRA=9"),
          "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", final])
 
 
@@ -549,7 +551,7 @@ def render(ep_file):
             print(f"  Short {k}: not recorded yet - skipped (record it in RECORD.bat, then run RENDER.bat again)"); continue
         sh_dir.mkdir(parents=True, exist_ok=True)
         if data.get("format") == 2:
-            build_short_v2(ep, sh, k, work / f"short{k}", RECS / ep / f"short{k}", sfinal, data["scenes"])
+            build_short_v2(ep, sh, k, work / f"short{k}", RECS / ep / f"short{k}", sfinal, data["scenes"], data)
         else:
             joined, _, _ = build(ep, sh["scenes"], work / f"short{k}", f"{ep} SHORT {k}", vertical=True,
                                  rec_dir=RECS / ep / f"short{k}")
