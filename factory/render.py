@@ -520,6 +520,9 @@ def render(ep_file):
     final = out_dir / (safe_name(data["title"]) + ".mp4")
     if old:
         print(f"  {ep}: long video already rendered - skipped")
+        if data.get("format") == 2:                                 # its thumbnail is made fresh (takes a second), unless the video is already uploaded
+            import v2
+            if v2.new_sound(ep) and not (out_dir / "uploaded.json").exists(): thumbnail(ep, data, out_dir / f"{ep}_thumbnail.jpg"); print(f"  {ep}: thumbnail made again")
     elif data.get("format") == 2:
         import v2
         rep = v2.render_episode(ep, data, work, final, out_dir)
