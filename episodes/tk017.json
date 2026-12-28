@@ -29,21 +29,34 @@
     {
      "file": "Fortress citadel ghazni watercolor.jpg",
      "search": "Ghazni",
-     "at": 1
+     "at": 1,
+     "img": "01a"
     },
     {
-     "file": "Gates of the tomb of Mahmud of Ghazni, by James Atkinson in 1842.jpg",
-     "search": "Mahmud of Ghazni",
-     "at": 2
+     "clip": "tomb_doors",
+     "at": 2,
+     "img": "v01_01"
     },
     {
      "file": "Tomb of Sultan Mahmud of Ghazni in 1839-40.jpg",
      "search": "Mahmud of Ghazni",
-     "at": 3
+     "at": 3,
+     "img": "01c"
     },
     {
      "search": "Edward Law, 1st Earl of Ellenborough",
-     "at": 4
+     "at": 4,
+     "img": "01d"
+    },
+    {
+     "clip": "tomb_doors",
+     "at": 4,
+     "on": "بے عزتی",
+     "zoom": 1.4,
+     "fx": 0.3,
+     "fy": 0.8,
+     "from": 4,
+     "img": "v01_04"
     },
     {
      "map": {
@@ -69,43 +82,80 @@
       ],
       "title": "1842: the doors leave Ghazni"
      },
-     "at": 5
+     "at": 5,
+     "img": "01e"
+    },
+    {
+     "clip": "carved_doors",
+     "at": 6,
+     "img": "v01_06"
     },
     {
      "file": "Detail of the Gates from the tomb of Mahmud of Ghazni stored in the Arsenal of Agra Fort - ILN 1872.jpg",
      "search": "Mahmud of Ghazni",
-     "at": 6
+     "at": 6,
+     "img": "01f",
+     "on": "ایک ایسی"
     },
     {
-     "file": "Mahmud in robe from the caliph.jpg",
-     "search": "Mahmud of Ghazni",
-     "at": 7
-    },
-    {
-     "card": {
-      "ur": "ہیرو یا لٹیرا؟",
-      "en": "Hero or looter?"
+     "clip": "robe_gift",
+     "at": 7,
+     "label": {
+      "ur": "محمود غزنوی",
+      "en": "MAHMUD OF GHAZNI"
      },
-     "at": 8
+     "img": "v01_08"
     },
     {
-     "card": {
-      "ur": "سترہ حملے • ہیروں والا بت • فردوسی • ایاز",
-      "en": "17 raids • The jewelled idol • Firdausi • Ayaz"
+     "clip": "cavalry",
+     "at": 8,
+     "img": "v01_09"
+    },
+    {
+     "clip": "temple_siege",
+     "at": 8,
+     "on": "مندر",
+     "img": "v01_10"
+    },
+    {
+     "clip": "army_march",
+     "at": 9,
+     "img": "v01_11"
+    },
+    {
+     "clip": "treasure",
+     "at": 9,
+     "on": "ہیروں",
+     "img": "v01_12"
+    },
+    {
+     "clip": "scribe",
+     "at": 9,
+     "on": "فردوسی",
+     "img": "v01_13"
+    },
+    {
+     "file": "Mahmud and Ayaz and Shah Abbas I.jpg",
+     "search": "Malik Ayaz",
+     "at": 9,
+     "img": "14a",
+     "on": "ایاز"
+    },
+    {
+     "clip": "old_book",
+     "at": 10,
+     "label": {
+      "ur": "سچ کتنا، کہانی کتنی؟",
+      "en": "How much is true?"
      },
-     "at": 9
+     "img": "v01_15"
     },
     {
-     "card": {
-      "ur": "سچ یا کہانی؟",
-      "en": "Fact or story?"
-     },
-     "at": 10
-    },
-    {
-     "file": "Agra 46 - Red Fort, Somnath gate aka Ghaznin gate (27195522917).jpg",
-     "search": "Agra Fort",
-     "at": 11
+     "clip": "carved_doors",
+     "at": 11,
+     "zoom": 1.4,
+     "from": 5,
+     "img": "v01_16"
     }
    ],
    "mood": "tense",
@@ -201,44 +251,61 @@
    ],
    "shots": [
     {
-     "card": {
+     "clip": "scribe",
+     "at": 1,
+     "label": {
       "ur": "ہمیں کس نے بتایا؟",
       "en": "Who told us?"
      },
-     "at": 1
+     "img": "v02_00"
     },
     {
-     "search": "Jami' al-tawarikh",
-     "at": 2
+     "clip": "court_trial",
+     "at": 2,
+     "img": "v02_01"
     },
     {
      "search": "Ghazni Minarets",
-     "at": 3
+     "at": 3,
+     "img": "02c"
     },
     {
      "search": "Al-Biruni",
-     "at": 4
+     "at": 4,
+     "img": "02d"
     },
     {
-     "card": {
+     "clip": "letter",
+     "at": 5,
+     "label": {
       "ur": "ایک چونکا دینے والا جملہ",
       "en": "One startling sentence"
      },
-     "at": 5
+     "img": "v02_04"
     },
     {
-     "card": {
-      "ur": "۱۰۰ سال بعد • ۶۰۰ سال بعد",
-      "en": "100 years later • 600 years later"
+     "clip": "night_camp",
+     "at": 7,
+     "img": "v02_05"
+    },
+    {
+     "clip": "old_book",
+     "at": 7,
+     "on": "چھ",
+     "label": {
+      "ur": "تقریباً ۶۰۰ سال بعد",
+      "en": "Almost 600 years later"
      },
-     "at": 7
+     "img": "v02_06"
     },
     {
-     "card": {
+     "clip": "mystery",
+     "at": 8,
+     "label": {
       "ur": "کس نے کہا؟ کب کہا؟",
       "en": "Who said it? When?"
      },
-     "at": 8
+     "img": "v02_07"
     }
    ],
    "mood": "calm",
@@ -316,23 +383,46 @@
    ],
    "shots": [
     {
-     "search": "Mamluk",
-     "at": 1
+     "clip": "captives",
+     "at": 1,
+     "label": {
+      "ur": "ایک غلام سے شروع",
+      "en": "It begins with a slave"
+     },
+     "img": "v03_00"
     },
     {
-     "search": "Samanid Empire",
-     "at": 2
+     "search": "Mamluk",
+     "at": 2,
+     "img": "03a"
+    },
+    {
+     "clip": "captives",
+     "at": 2,
+     "on": "خرید",
+     "from": 4,
+     "zoom": 1.3,
+     "img": "v03_02"
+    },
+    {
+     "clip": "robe_gift",
+     "at": 3,
+     "img": "v03_03"
     },
     {
      "search": "Ghazni",
-     "at": 3
+     "at": 3,
+     "img": "03c",
+     "on": "غزنی"
     },
     {
-     "card": {
+     "clip": "village",
+     "at": 4,
+     "label": {
       "ur": "۹۷۱: محمود کی پیدائش",
       "en": "971: Mahmud is born"
      },
-     "at": 4
+     "img": "v03_05"
     },
     {
      "map": {
@@ -347,18 +437,35 @@
       "routes": "none",
       "title": "Where Mahmud was born"
      },
-     "at": 5
+     "at": 5,
+     "img": "03e"
     },
     {
-     "search": "Sabuktigin",
-     "at": 7
+     "clip": "court_trial",
+     "at": 6,
+     "flip": true,
+     "from": 2,
+     "img": "v03_07"
     },
     {
-     "card": {
+     "clip": "battle",
+     "at": 7,
+     "img": "v03_08"
+    },
+    {
+     "clip": "cavalry",
+     "at": 8,
+     "from": 3,
+     "img": "v03_09"
+    },
+    {
+     "clip": "armies_face",
+     "at": 9,
+     "label": {
       "ur": "دو بھائی، ایک تخت",
       "en": "Two brothers, one throne"
      },
-     "at": 9
+     "img": "v03_10"
     }
    ],
    "mood": "calm",
@@ -448,43 +555,106 @@
    ],
    "shots": [
     {
-     "search": "Ghaznavids",
-     "at": 1
+     "clip": "funeral",
+     "at": 1,
+     "zoom": 1.3,
+     "fx": 0.85,
+     "fy": 0.8,
+     "img": "v04_00"
     },
     {
-     "card": {
+     "clip": "robe_gift",
+     "at": 1,
+     "on": "تخت",
+     "img": "v04_01"
+    },
+    {
+     "clip": "mystery",
+     "at": 2,
+     "label": {
       "ur": "محمود کو نہیں!",
       "en": "Not to Mahmud!"
      },
-     "at": 2
+     "img": "v04_02"
+    },
+    {
+     "clip": "old_book",
+     "at": 3,
+     "from": 2,
+     "img": "v04_03"
+    },
+    {
+     "clip": "armies_face",
+     "at": 4,
+     "from": 3,
+     "img": "v04_04"
+    },
+    {
+     "clip": "battle",
+     "at": 4,
+     "on": "ٹکرائیں",
+     "img": "v04_05"
+    },
+    {
+     "clip": "cavalry",
+     "at": 5,
+     "flip": true,
+     "img": "v04_06"
     },
     {
      "search": "Ghazni Citadel",
-     "at": 4
+     "at": 5,
+     "img": "04c",
+     "on": "غزنی"
     },
     {
-     "file": "Captured Indian Raja Brought to Sultan Mahmud of Ghazni, Folio from a Majma al-Tavarikh (World Histories) MET AD-37.193a (detail).jpg",
-     "search": "Mahmud of Ghazni",
-     "at": 5
+     "clip": "lonely",
+     "at": 6,
+     "img": "v04_08"
     },
     {
-     "card": {
-      "ur": "بھائی نگرانی میں",
-      "en": "The brother under guard"
-     },
-     "at": 6
+     "clip": "messenger",
+     "at": 7,
+     "img": "v04_09"
+    },
+    {
+     "clip": "robe_gift",
+     "at": 7,
+     "on": "شاہی",
+     "from": 3,
+     "img": "v04_10"
     },
     {
      "file": "Mahmud in robe from the caliph.jpg",
      "search": "Mahmud of Ghazni",
-     "at": 7
+     "at": 7,
+     "img": "04f",
+     "on": "لقب"
     },
     {
-     "card": {
-      "ur": "کمی صرف دولت کی",
+     "clip": "robe_gift",
+     "at": 8,
+     "zoom": 1.5,
+     "fx": 0.15,
+     "fy": 0.6,
+     "from": 6,
+     "img": "v04_12"
+    },
+    {
+     "clip": "army_march",
+     "at": 8,
+     "on": "فوج",
+     "from": 2,
+     "img": "v04_13"
+    },
+    {
+     "clip": "treasure",
+     "at": 9,
+     "label": {
+      "ur": "کمی صرف دولت کی تھی",
       "en": "Only wealth was missing"
      },
-     "at": 9
+     "img": "v04_14"
     },
     {
      "map": {
@@ -520,7 +690,8 @@
       ],
       "title": "Looking east"
      },
-     "at": 10
+     "at": 10,
+     "img": "04h"
     }
    ],
    "mood": "tense",
@@ -634,39 +805,86 @@
       ],
       "title": "1001: Ghazni to Peshawar"
      },
-     "at": 1
+     "at": 1,
+     "img": "05a"
     },
     {
-     "search": "War elephant",
-     "at": 2
+     "clip": "cavalry",
+     "at": 2,
+     "from": 1,
+     "img": "v05_01"
+    },
+    {
+     "clip": "elephants",
+     "at": 2,
+     "on": "راجا",
+     "img": "v05_02"
+    },
+    {
+     "clip": "scribe",
+     "at": 3,
+     "label": {
+      "ur": "درباری مؤرخ کی گنتی",
+      "en": "The court historian's numbers"
+     },
+     "img": "v05_03"
     },
     {
      "search": "Hindu Shahis",
-     "at": 4
+     "at": 4,
+     "img": "05c"
     },
     {
      "search": "Jayapala",
-     "at": 5
+     "at": 4,
+     "img": "05d",
+     "on": "کابل"
+    },
+    {
+     "clip": "battle",
+     "at": 5,
+     "from": 3,
+     "img": "v05_06"
+    },
+    {
+     "clip": "elephants",
+     "at": 6,
+     "zoom": 1.35,
+     "fx": 0.4,
+     "fy": 0.8,
+     "from": 3,
+     "img": "v05_07"
+    },
+    {
+     "clip": "captives",
+     "at": 6,
+     "on": "راجا",
+     "from": 2,
+     "img": "v05_08"
     },
     {
      "file": "Captured Indian Raja Brought to Sultan Mahmud of Ghazni, Folio from a Majma al-Tavarikh (World Histories) MET AD-37.193a (detail).jpg",
      "search": "Mahmud of Ghazni",
-     "at": 6
+     "at": 7,
+     "img": "05e"
     },
     {
-     "card": {
-      "ur": "کل بادشاہ، آج قیدی",
-      "en": "A king yesterday, a prisoner today"
-     },
-     "at": 7
+     "clip": "lonely",
+     "at": 8,
+     "from": 2,
+     "img": "v05_10"
     },
     {
-     "search": "Hund, Khyber Pakhtunkhwa",
-     "at": 8
+     "clip": "empty_throne",
+     "at": 9,
+     "img": "v05_11"
     },
     {
-     "search": "Khyber Pass",
-     "at": 10
+     "clip": "army_march",
+     "at": 10,
+     "flip": true,
+     "from": 5,
+     "img": "v05_12"
     }
    ],
    "mood": "epic",
@@ -763,15 +981,19 @@
    ],
    "shots": [
     {
-     "search": "Ghaznavid campaigns in India",
-     "at": 1
+     "clip": "army_march",
+     "at": 1,
+     "label": {
+      "ur": "۱۷ حملے؟",
+      "en": "17 raids?"
+     },
+     "img": "v06_00"
     },
     {
-     "card": {
-      "ur": "تقریباً سترہ: ٹھیک",
-      "en": "About seventeen: right"
-     },
-     "at": 3
+     "clip": "old_book",
+     "at": 3,
+     "from": 5,
+     "img": "v06_01"
     },
     {
      "map": {
@@ -837,33 +1059,80 @@
       ],
       "title": "The raids to the east"
      },
-     "at": 4
+     "at": 4,
+     "img": "06c"
     },
     {
-     "search": "Mathura",
-     "at": 5
+     "clip": "fortress_attack",
+     "at": 5,
+     "img": "v06_03"
     },
     {
-     "search": "Mahmud of Ghazni",
-     "at": 6
+     "clip": "city_burning",
+     "at": 5,
+     "on": "مندر",
+     "img": "v06_04"
     },
     {
-     "card": {
-      "ur": "حکومت نہیں، صرف لوٹ",
-      "en": "Not rule, only plunder"
-     },
-     "at": 7
+     "clip": "treasure",
+     "at": 6,
+     "from": 2,
+     "img": "v06_05"
+    },
+    {
+     "clip": "elephants",
+     "at": 6,
+     "on": "ہاتھی",
+     "from": 5,
+     "img": "v06_06"
+    },
+    {
+     "clip": "captives",
+     "at": 6,
+     "on": "قیدی",
+     "img": "v06_07"
+    },
+    {
+     "clip": "village",
+     "at": 7,
+     "from": 5,
+     "img": "v06_08"
+    },
+    {
+     "clip": "cavalry",
+     "at": 8,
+     "from": 4,
+     "img": "v06_09"
+    },
+    {
+     "clip": "city_burning",
+     "at": 8,
+     "on": "لوٹتا",
+     "from": 4,
+     "img": "v06_10"
+    },
+    {
+     "clip": "caravan",
+     "at": 8,
+     "on": "واپس",
+     "img": "v06_11"
     },
     {
      "search": "Walled City of Lahore",
-     "at": 9
+     "at": 9,
+     "img": "06g"
     },
     {
-     "card": {
+     "clip": "treasure",
+     "at": 10,
+     "label": {
       "ur": "دین یا خزانہ؟",
       "en": "Faith or treasure?"
      },
-     "at": 10
+     "zoom": 1.3,
+     "fy": 0.9,
+     "from": 5,
+     "img": "v06_13"
     }
    ],
    "mood": "epic",
@@ -960,26 +1229,46 @@
    ],
    "shots": [
     {
-     "card": {
-      "ur": "مؤرخ دو حصوں میں",
-      "en": "Historians in two camps"
+     "clip": "scribe",
+     "at": 1,
+     "from": 2,
+     "img": "v07_00"
+    },
+    {
+     "clip": "golden_city",
+     "at": 2,
+     "img": "v07_01"
+    },
+    {
+     "clip": "treasure",
+     "at": 3,
+     "img": "v07_02"
+    },
+    {
+     "clip": "army_march",
+     "at": 3,
+     "on": "فوج",
+     "from": 5,
+     "img": "v07_03"
+    },
+    {
+     "clip": "letter",
+     "at": 4,
+     "label": {
+      "ur": "آئیے ثبوت دیکھتے ہیں",
+      "en": "Let us see the evidence"
      },
-     "at": 1
+     "img": "v07_04"
     },
     {
-     "search": "Abbasid Caliphate",
-     "at": 2
-    },
-    {
-     "search": "Ghilman",
-     "at": 3
-    },
-    {
-     "card": {
-      "ur": "ثبوت نمبر ۱",
+     "clip": "fortress_attack",
+     "at": 5,
+     "label": {
+      "ur": "پہلا ثبوت",
       "en": "Evidence no. 1"
      },
-     "at": 5
+     "from": 3,
+     "img": "v07_05"
     },
     {
      "map": {
@@ -1025,26 +1314,60 @@
       ],
       "title": "Muslim rulers he removed"
      },
-     "at": 6
+     "at": 6,
+     "img": "07e"
     },
     {
-     "search": "War elephant",
-     "at": 7
+     "clip": "elephants",
+     "at": 7,
+     "label": {
+      "ur": "دوسرا ثبوت: اس کی فوج",
+      "en": "Evidence no. 2: his army"
+     },
+     "img": "v07_07"
+    },
+    {
+     "clip": "treasure",
+     "at": 8,
+     "label": {
+      "ur": "تیسرا ثبوت: ایک سکہ",
+      "en": "Evidence no. 3: one coin"
+     },
+     "zoom": 1.6,
+     "fx": 0.5,
+     "fy": 0.95,
+     "from": 4,
+     "img": "v07_08"
     },
     {
      "search": "Ghaznavid bilingual coinage",
-     "at": 8
+     "at": 9,
+     "img": "07g"
     },
     {
      "search": "Sharada script",
-     "at": 10
+     "at": 9,
+     "img": "07h",
+     "on": "سنسکرت"
     },
     {
-     "card": {
-      "ur": "اتنا سادہ نہیں",
-      "en": "Not so simple"
-     },
-     "at": 11
+     "clip": "temple_siege",
+     "at": 10,
+     "from": 2,
+     "img": "v07_11"
+    },
+    {
+     "clip": "court_trial",
+     "at": 10,
+     "on": "زبان",
+     "from": 4,
+     "img": "v07_12"
+    },
+    {
+     "clip": "mystery",
+     "at": 11,
+     "from": 4,
+     "img": "v07_13"
     }
    ],
    "mood": "tense",
@@ -1140,11 +1463,22 @@
    ],
    "shots": [
     {
-     "card": {
-      "ur": "وہ جملہ",
-      "en": "That sentence"
-     },
-     "at": 1
+     "clip": "letter",
+     "at": 1,
+     "from": 1,
+     "img": "v08_00"
+    },
+    {
+     "search": "Al-Biruni",
+     "at": 2,
+     "img": "08c"
+    },
+    {
+     "clip": "fortress_attack",
+     "at": 2,
+     "on": "فتح",
+     "from": 5,
+     "img": "v08_02"
     },
     {
      "map": {
@@ -1170,34 +1504,72 @@
       ],
       "title": "1017: al-Biruni is brought to Ghazni"
      },
-     "at": 2
+     "at": 2,
+     "img": "08b",
+     "on": "انہیں"
     },
     {
-     "search": "Al-Biruni",
-     "at": 3
+     "clip": "scribe",
+     "at": 3,
+     "img": "v08_04"
     },
     {
-     "card": {
+     "clip": "old_book",
+     "at": 3,
+     "on": "کتاب",
+     "img": "v08_05"
+    },
+    {
+     "clip": "city_burning",
+     "at": 4,
+     "img": "v08_06"
+    },
+    {
+     "clip": "captives",
+     "at": 4,
+     "on": "لوگ",
+     "label": {
       "ur": "خاک کے ذروں کی طرح",
       "en": "Like specks of dust"
      },
-     "at": 4
+     "img": "v08_07"
+    },
+    {
+     "clip": "mystery",
+     "at": 5,
+     "label": {
+      "ur": "یہ دشمن نے نہیں لکھا",
+      "en": "Not written by an enemy"
+     },
+     "flip": true,
+     "img": "v08_08"
     },
     {
      "search": "Al-Biruni",
-     "at": 5
+     "at": 6,
+     "img": "08e"
     },
     {
-     "card": {
-      "ur": "دلوں میں نفرت",
-      "en": "Hatred in their hearts"
+     "clip": "captives",
+     "at": 7,
+     "flip": true,
+     "from": 4,
+     "img": "v08_10"
+    },
+    {
+     "clip": "army_march",
+     "at": 8,
+     "from": 6,
+     "img": "v08_11"
+    },
+    {
+     "clip": "temple_sea",
+     "at": 9,
+     "label": {
+      "ur": "سومنات",
+      "en": "SOMNATH"
      },
-     "at": 7
-    },
-    {
-     "file": "Ruins somnath temple.jpg",
-     "search": "Somnath temple",
-     "at": 9
+     "img": "v08_12"
     }
    ],
    "mood": "calm",
@@ -1281,6 +1653,16 @@
    ],
    "shots": [
     {
+     "clip": "cavalry",
+     "at": 1,
+     "label": {
+      "ur": "۱۸ اکتوبر ۱۰۲۵",
+      "en": "18 October 1025"
+     },
+     "from": 2,
+     "img": "v09_00"
+    },
+    {
      "map": {
       "places": [
        [
@@ -1314,27 +1696,71 @@
       ],
       "title": "October 1025: Ghazni to Somnath"
      },
-     "at": 1
+     "at": 1,
+     "img": "09a",
+     "on": "فوج"
+    },
+    {
+     "clip": "temple_sea",
+     "at": 2,
+     "from": 2,
+     "img": "v09_02"
     },
     {
      "search": "Somnath temple",
-     "at": 2
+     "at": 2,
+     "img": "09b",
+     "on": "مشہور"
+    },
+    {
+     "clip": "caravan",
+     "at": 3,
+     "img": "v09_04"
+    },
+    {
+     "clip": "desert_army",
+     "at": 3,
+     "on": "صحرا",
+     "img": "v09_05"
     },
     {
      "search": "Thar Desert",
-     "at": 3
+     "at": 4,
+     "img": "09c"
     },
     {
-     "search": "Camel train",
-     "at": 5
+     "clip": "desert_army",
+     "at": 5,
+     "zoom": 1.3,
+     "fx": 0.4,
+     "fy": 0.7,
+     "from": 3,
+     "img": "v09_07"
     },
     {
-     "search": "Rann of Kutch",
-     "at": 6
+     "clip": "desert_army",
+     "at": 6,
+     "label": {
+      "ur": "ایک غلط موڑ، سب ختم",
+      "en": "One wrong turn, all lost"
+     },
+     "flip": true,
+     "from": 6,
+     "img": "v09_08"
+    },
+    {
+     "clip": "temple_sea",
+     "at": 7,
+     "zoom": 1.3,
+     "fx": 0.2,
+     "from": 5,
+     "img": "v09_09"
     },
     {
      "search": "Veraval",
-     "at": 7
+     "at": 7,
+     "img": "09f",
+     "on": "بندرگاہ"
     },
     {
      "map": {
@@ -1370,14 +1796,17 @@
       ],
       "title": "A port between Africa and China"
      },
-     "at": 8
+     "at": 8,
+     "img": "09g"
     },
     {
-     "card": {
+     "clip": "temple_siege",
+     "at": 9,
+     "label": {
       "ur": "جنوری ۱۰۲۶",
       "en": "January 1026"
      },
-     "at": 9
+     "img": "v09_12"
     }
    ],
    "mood": "epic",
@@ -1467,31 +1896,40 @@
    ],
    "shots": [
     {
-     "file": "Somnath temple ruins (1869).jpg",
-     "search": "Somnath temple",
-     "at": 1
+     "clip": "temple_siege",
+     "at": 1,
+     "from": 2,
+     "img": "v10_00"
     },
     {
-     "card": {
-      "ur": "مندر بچانے والے",
-      "en": "Those who defended the temple"
-     },
-     "at": 2
+     "clip": "temple_siege",
+     "at": 2,
+     "zoom": 1.4,
+     "fx": 0.9,
+     "fy": 0.6,
+     "from": 5,
+     "img": "v10_01"
     },
     {
-     "card": {
+     "clip": "old_book",
+     "at": 3,
+     "label": {
       "ur": "پچاس ہزار؟",
       "en": "Fifty thousand?"
      },
-     "at": 3
+     "from": 3,
+     "img": "v10_02"
     },
     {
+     "file": "Somnath temple ruins (1869).jpg",
      "search": "Somnath temple",
-     "at": 4
+     "at": 4,
+     "img": "10a"
     },
     {
      "search": "Lingam",
-     "at": 5
+     "at": 5,
+     "img": "10e"
     },
     {
      "map": {
@@ -1517,25 +1955,28 @@
       ],
       "title": "The pieces are taken to Ghazni"
      },
-     "at": 6
+     "at": 6,
+     "img": "10f"
     },
     {
-     "search": "Ghaznavids",
-     "at": 7
+     "clip": "treasure",
+     "at": 7,
+     "img": "v10_06"
     },
     {
-     "card": {
-      "ur": "یہاں تک سب متفق",
-      "en": "So far, all agree"
+     "clip": "scribe",
+     "at": 8,
+     "from": 4,
+     "img": "v10_07"
+    },
+    {
+     "clip": "mystery",
+     "at": 9,
+     "label": {
+      "ur": "پھر وہ قصہ کہاں سے آیا؟",
+      "en": "Then where is that tale from?"
      },
-     "at": 8
-    },
-    {
-     "card": {
-      "ur": "پھر وہ قصہ؟",
-      "en": "And that famous tale?"
-     },
-     "at": 9
+     "img": "v10_08"
     }
    ],
    "mood": "tense",
@@ -1619,53 +2060,106 @@
    ],
    "shots": [
     {
-     "search": "Gold coin",
-     "at": 1
+     "clip": "temple_sea",
+     "at": 1,
+     "from": 1,
+     "img": "v11_00"
     },
     {
-     "card": {
+     "clip": "treasure",
+     "at": 1,
+     "on": "سونا",
+     "img": "v11_01"
+    },
+    {
+     "clip": "cavalry",
+     "at": 2,
+     "label": {
       "ur": "بت فروش یا بت شکن؟",
       "en": "Idol-seller or idol-breaker?"
      },
-     "at": 2
+     "zoom": 1.4,
+     "fx": 0.3,
+     "fy": 0.8,
+     "img": "v11_02"
+    },
+    {
+     "clip": "treasure",
+     "at": 3,
+     "from": 4,
+     "flip": true,
+     "img": "v11_03"
     },
     {
      "search": "Diamond",
-     "at": 3
+     "at": 3,
+     "img": "11c",
+     "on": "ہیرے"
+    },
+    {
+     "clip": "night_camp",
+     "at": 4,
+     "from": 2,
+     "img": "v11_05"
+    },
+    {
+     "clip": "mystery",
+     "at": 5,
+     "label": {
+      "ur": "لیکن ایک مسئلہ ہے",
+      "en": "But there is a problem"
+     },
+     "from": 3,
+     "img": "v11_06"
     },
     {
      "file": "Ruins somnath temple.jpg",
      "search": "Somnath temple",
-     "at": 4
-    },
-    {
-     "card": {
-      "ur": "لیکن ایک مسئلہ ہے",
-      "en": "But there is a problem"
-     },
-     "at": 5
+     "at": 6,
+     "img": "11d"
     },
     {
      "search": "Lingam",
-     "at": 6
+     "at": 6,
+     "img": "11f",
+     "on": "پتھر"
     },
     {
-     "card": {
+     "clip": "treasure",
+     "at": 7,
+     "label": {
       "ur": "ہیرے کہاں سے نکلے؟",
       "en": "Where did the diamonds come from?"
      },
-     "at": 7
+     "zoom": 1.5,
+     "fy": 0.9,
+     "from": 6,
+     "img": "v11_09"
     },
     {
-     "card": {
-      "ur": "فرشتہ: ۶۰۰ سال بعد",
-      "en": "Firishta: 600 years later"
-     },
-     "at": 8
+     "clip": "scribe",
+     "at": 8,
+     "from": 1,
+     "img": "v11_10"
     },
     {
      "search": "Firishta",
-     "at": 9
+     "at": 8,
+     "img": "11i",
+     "on": "فرشتہ"
+    },
+    {
+     "clip": "old_book",
+     "at": 9,
+     "from": 4,
+     "img": "v11_12"
+    },
+    {
+     "clip": "treasure",
+     "at": 9,
+     "on": "سونا",
+     "from": 1,
+     "img": "v11_13"
     }
    ],
    "mood": "tense",
@@ -1754,15 +2248,33 @@
    ],
    "shots": [
     {
-     "card": {
-      "ur": "کم لوگ جانتے ہیں",
-      "en": "Few people know this"
+     "clip": "letter",
+     "at": 1,
+     "label": {
+      "ur": "بہت کم لوگ جانتے ہیں",
+      "en": "Very few people know this"
      },
-     "at": 1
+     "from": 2,
+     "img": "v12_00"
+    },
+    {
+     "clip": "temple_sea",
+     "at": 2,
+     "img": "v12_01"
     },
     {
      "search": "Somnath temple",
-     "at": 3
+     "at": 3,
+     "img": "12b"
+    },
+    {
+     "clip": "fleet",
+     "at": 4,
+     "from": 2,
+     "zoom": 1.3,
+     "fx": 0.4,
+     "fy": 0.9,
+     "img": "v12_03"
     },
     {
      "map": {
@@ -1788,33 +2300,55 @@
       ],
       "title": "1264: a merchant from Hormuz"
      },
-     "at": 4
+     "at": 4,
+     "img": "12c",
+     "on": "اسی"
     },
     {
      "search": "Hormuz Island",
-     "at": 5
+     "at": 5,
+     "img": "12d"
+    },
+    {
+     "clip": "court_trial",
+     "at": 6,
+     "from": 1,
+     "img": "v12_06"
     },
     {
      "search": "Jama Mosque, Khambhat",
-     "at": 6
+     "at": 6,
+     "img": "12e",
+     "on": "زمین دے"
     },
     {
-     "card": {
+     "clip": "old_book",
+     "at": 7,
+     "label": {
       "ur": "پتھر پر لکھا ہوا",
       "en": "Written on stone"
      },
-     "at": 7
+     "from": 1,
+     "img": "v12_08"
+    },
+    {
+     "clip": "temple_sea",
+     "at": 8,
+     "flip": true,
+     "from": 4,
+     "img": "v12_09"
+    },
+    {
+     "clip": "golden_city",
+     "at": 8,
+     "on": "مسجد",
+     "from": 3,
+     "img": "v12_10"
     },
     {
      "search": "Veraval",
-     "at": 8
-    },
-    {
-     "card": {
-      "ur": "پتھر کچھ اور بولتا ہے",
-      "en": "The stone says something else"
-     },
-     "at": 9
+     "at": 9,
+     "img": "12g"
     }
    ],
    "mood": "calm",
@@ -1902,74 +2436,115 @@
    "shots": [
     {
      "search": "Ferdowsi",
-     "at": 1
+     "at": 1,
+     "img": "13a"
     },
     {
-     "search": "Gold dinar",
-     "at": 2
+     "clip": "robe_gift",
+     "at": 2,
+     "from": 1,
+     "img": "v13_01"
     },
     {
-     "search": "Shahnameh",
-     "at": 3
+     "clip": "treasure",
+     "at": 2,
+     "on": "سونے",
+     "from": 3,
+     "img": "v13_02"
+    },
+    {
+     "clip": "scribe",
+     "at": 3,
+     "img": "v13_03"
+    },
+    {
+     "clip": "old_book",
+     "at": 3,
+     "on": "ہزاروں",
+     "img": "v13_04"
     },
     {
      "search": "Silver coin",
-     "at": 4
+     "at": 4,
+     "img": "13d"
     },
     {
-     "map": {
-      "places": [
-       [
-        "Ghazni",
-        33.55,
-        68.42,
-        "Afghanistan"
-       ],
-       [
-        "Tus",
-        36.48,
-        59.52,
-        "Iran"
-       ]
-      ],
-      "routes": [
-       [
-        0,
-        1
-       ]
-      ],
-      "title": "From Ghazni back to Tus"
-     },
-     "at": 5
+     "clip": "lonely",
+     "at": 5,
+     "from": 1,
+     "img": "v13_06"
     },
     {
-     "search": "Tomb of Ferdowsi",
-     "at": 6
+     "clip": "messenger",
+     "at": 5,
+     "on": "نکل",
+     "from": 3,
+     "img": "v13_07"
     },
     {
-     "card": {
-      "ur": "کیا یہ واقعی ہوا؟",
+     "clip": "caravan",
+     "at": 6,
+     "img": "v13_08"
+    },
+    {
+     "clip": "funeral",
+     "at": 6,
+     "on": "اونٹ",
+     "img": "v13_09"
+    },
+    {
+     "clip": "funeral",
+     "at": 7,
+     "label": {
+      "ur": "کیا ایسا واقعی ہوا تھا؟",
       "en": "Did it really happen?"
      },
-     "at": 7
+     "zoom": 1.4,
+     "fx": 0.75,
+     "fy": 0.8,
+     "from": 5,
+     "img": "v13_10"
     },
     {
-     "card": {
+     "clip": "scribe",
+     "at": 8,
+     "label": {
       "ur": "۱۰۰ سال سے بھی زیادہ بعد",
       "en": "More than 100 years later"
      },
-     "at": 8
+     "from": 5,
+     "img": "v13_11"
     },
     {
      "search": "Shahnameh",
-     "at": 9
+     "at": 9,
+     "img": "13c"
     },
     {
-     "card": {
+     "clip": "old_book",
+     "at": 10,
+     "from": 6,
+     "img": "v13_13"
+    },
+    {
+     "clip": "lonely",
+     "at": 11,
+     "zoom": 1.5,
+     "fx": 0.3,
+     "fy": 0.8,
+     "from": 5,
+     "img": "v13_14"
+    },
+    {
+     "clip": "funeral",
+     "at": 12,
+     "label": {
       "ur": "جنازے والا منظر: ثابت نہیں",
       "en": "The funeral scene: not proven"
      },
-     "at": 12
+     "flip": true,
+     "from": 2,
+     "img": "v13_15"
     }
    ],
    "mood": "tense",
@@ -2078,29 +2653,55 @@
     {
      "file": "Mahmud and Ayaz and Shah Abbas I.jpg",
      "search": "Malik Ayaz",
-     "at": 1
+     "at": 1,
+     "img": "14a"
     },
     {
      "search": "Muhammad Iqbal",
-     "at": 2
+     "at": 2,
+     "img": "14b"
     },
     {
-     "card": {
-      "ur": "غلام سے افسر تک",
-      "en": "From slave to officer"
-     },
-     "at": 3
+     "clip": "army_march",
+     "at": 2,
+     "on": "ایک ہی",
+     "from": 3,
+     "img": "v14_02"
+    },
+    {
+     "clip": "court_trial",
+     "at": 3,
+     "from": 5,
+     "img": "v14_03"
+    },
+    {
+     "clip": "robe_gift",
+     "at": 3,
+     "on": "بہت",
+     "from": 2,
+     "img": "v14_04"
+    },
+    {
+     "clip": "cavalry",
+     "at": 4,
+     "from": 5,
+     "img": "v14_05"
     },
     {
      "search": "Walled City of Lahore",
-     "at": 4
+     "at": 4,
+     "img": "14d",
+     "on": "حاکم"
     },
     {
-     "card": {
+     "clip": "letter",
+     "at": 5,
+     "label": {
       "ur": "پکا ثبوت نہیں",
       "en": "No solid proof"
      },
-     "at": 5
+     "from": 3,
+     "img": "v14_07"
     },
     {
      "map": {
@@ -2126,20 +2727,39 @@
       ],
       "title": "Ayaz: first Ghazni, later Lahore"
      },
-     "at": 6
+     "at": 6,
+     "img": "14f"
+    },
+    {
+     "clip": "scribe",
+     "at": 7,
+     "from": 3,
+     "img": "v14_09"
     },
     {
      "file": "Mahmud and Ayaz and Shah Abbas I.jpg",
      "search": "Malik Ayaz",
-     "at": 7
+     "at": 7,
+     "img": "14g",
+     "on": "مؤرخ"
     },
     {
      "search": "Lahore",
-     "at": 8
+     "at": 8,
+     "img": "14h"
     },
     {
+     "clip": "lonely",
+     "at": 9,
+     "from": 3,
+     "img": "v14_12"
+    },
+    {
+     "file": "Tomb of Sultan Mahmud of Ghazni in 1839-40.jpg",
      "search": "Mahmud of Ghazni",
-     "at": 9
+     "at": 9,
+     "img": "15i",
+     "on": "غسل"
     }
    ],
    "mood": "calm",
@@ -2227,11 +2847,17 @@
     {
      "file": "Exterior of the tomb of Sultan Mahmood (alt).jpg",
      "search": "Mahmud of Ghazni",
-     "at": 1
+     "at": 1,
+     "img": "15a"
     },
     {
-     "search": "Mahmud of Ghazni",
-     "at": 2
+     "clip": "funeral",
+     "at": 2,
+     "zoom": 1.3,
+     "fx": 0.8,
+     "fy": 0.8,
+     "from": 1,
+     "img": "v15_01"
     },
     {
      "map": {
@@ -2267,11 +2893,28 @@
       ],
       "title": "Mahmud's empire, from Iran to the Punjab"
      },
-     "at": 3
+     "at": 3,
+     "img": "15c"
     },
     {
-     "search": "Battle of Dandanaqan",
-     "at": 4
+     "clip": "battle",
+     "at": 4,
+     "flip": true,
+     "from": 2,
+     "img": "v15_03"
+    },
+    {
+     "clip": "retreat",
+     "at": 4,
+     "on": "خراسان",
+     "img": "v15_04"
+    },
+    {
+     "clip": "cavalry",
+     "at": 5,
+     "flip": true,
+     "from": 3,
+     "img": "v15_05"
     },
     {
      "map": {
@@ -2298,32 +2941,55 @@
       "title": "Ghor comes for revenge",
       "tight": false
      },
-     "at": 5
+     "at": 5,
+     "img": "15e",
+     "on": "علاء"
     },
     {
-     "card": {
+     "clip": "few_men",
+     "at": 6,
+     "from": 1,
+     "img": "v15_07"
+    },
+    {
+     "clip": "city_burning",
+     "at": 7,
+     "label": {
       "ur": "سات دن کی آگ",
       "en": "Seven days of fire"
      },
-     "at": 7
+     "img": "v15_08"
     },
     {
      "search": "Lashkari Bazar",
-     "at": 8
+     "at": 8,
+     "img": "15g"
     },
     {
-     "search": "Ghazni Minarets",
-     "at": 9
+     "clip": "city_burning",
+     "at": 8,
+     "on": "راکھ",
+     "flip": true,
+     "from": 5,
+     "img": "v15_10"
+    },
+    {
+     "clip": "kingdom_falls",
+     "at": 9,
+     "from": 2,
+     "img": "v15_11"
     },
     {
      "file": "Tomb of Sultan Mahmud of Ghazni in 1839-40.jpg",
      "search": "Mahmud of Ghazni",
-     "at": 10
+     "at": 10,
+     "img": "15i"
     },
     {
-     "file": "Gates of the tomb of Mahmud of Ghazni, by James Atkinson in 1842.jpg",
-     "search": "Mahmud of Ghazni",
-     "at": 11
+     "clip": "tomb_doors",
+     "at": 11,
+     "from": 1,
+     "img": "v15_13"
     }
    ],
    "mood": "epic",
@@ -2428,58 +3094,115 @@
    ],
    "shots": [
     {
-     "file": "Detail of the Gates from the tomb of Mahmud of Ghazni stored in the Arsenal of Agra Fort - ILN 1872.jpg",
-     "search": "Mahmud of Ghazni",
-     "at": 1
+     "clip": "carved_doors",
+     "at": 1,
+     "label": {
+      "ur": "دروازوں کا راز",
+      "en": "The secret of the doors"
+     },
+     "img": "v16_00"
+    },
+    {
+     "clip": "tomb_doors",
+     "at": 2,
+     "from": 2,
+     "img": "v16_01"
     },
     {
      "search": "Sandalwood",
-     "at": 2
+     "at": 2,
+     "img": "16b",
+     "on": "صندل"
     },
     {
      "search": "Cedrus deodara",
-     "at": 3
+     "at": 3,
+     "img": "16c"
     },
     {
-     "file": "Red Fort, Ghazni gate (photographic restoration).jpg",
-     "search": "Agra Fort",
-     "at": 4
+     "file": "Detail of the Gates from the tomb of Mahmud of Ghazni stored in the Arsenal of Agra Fort - ILN 1872.jpg",
+     "search": "Mahmud of Ghazni",
+     "at": 4,
+     "img": "16a"
     },
     {
-     "card": {
+     "clip": "carved_doors",
+     "at": 5,
+     "zoom": 1.6,
+     "fx": 0.45,
+     "from": 3,
+     "img": "v16_05"
+    },
+    {
+     "clip": "mystery",
+     "at": 6,
+     "label": {
       "ur": "کس کا نام؟",
       "en": "Whose name?"
      },
-     "at": 5
+     "img": "v16_06"
+    },
+    {
+     "clip": "robe_gift",
+     "at": 7,
+     "label": {
+      "ur": "خود محمود کا!",
+      "en": "Mahmud's own!"
+     },
+     "zoom": 1.3,
+     "fx": 0.15,
+     "fy": 0.6,
+     "img": "v16_07"
     },
     {
      "file": "Tomb of Sultan Mahmud of Ghazni in 1839-40.jpg",
      "search": "Mahmud of Ghazni",
-     "at": 7
-    },
-    {
-     "card": {
-      "ur": "مقبرے کے اپنے دروازے",
-      "en": "The tomb's own doors"
-     },
-     "at": 8
-    },
-    {
-     "search": "Thomas Babington Macaulay",
-     "at": 9
+     "at": 8,
+     "img": "16f"
     },
     {
      "search": "Palace of Westminster",
-     "at": 10
+     "at": 9,
+     "img": "16i"
+    },
+    {
+     "search": "Thomas Babington Macaulay",
+     "at": 9,
+     "img": "16h",
+     "on": "گورنر"
+    },
+    {
+     "clip": "old_book",
+     "at": 10,
+     "from": 3,
+     "img": "v16_11"
+    },
+    {
+     "clip": "temple_siege",
+     "at": 10,
+     "on": "زخم",
+     "from": 6,
+     "img": "v16_12"
+    },
+    {
+     "clip": "tomb_doors",
+     "at": 11,
+     "from": 5,
+     "zoom": 1.25,
+     "fx": 0.4,
+     "img": "v16_13"
     },
     {
      "search": "Agra Fort",
-     "at": 11
+     "at": 12,
+     "img": "16j"
     },
     {
      "file": "Agra 46 - Red Fort, Somnath gate aka Ghaznin gate (27195522917).jpg",
      "search": "Agra Fort",
-     "at": 12
+     "at": 12,
+     "img": "16k",
+     "on": "کمرے"
     }
    ],
    "mood": "tense",
@@ -2579,45 +3302,95 @@
    ],
    "shots": [
     {
-     "card": {
+     "clip": "cavalry",
+     "at": 1,
+     "label": {
       "ur": "ہیرو یا لٹیرا؟",
       "en": "Hero or looter?"
      },
-     "at": 1
+     "from": 5,
+     "img": "v17_00"
     },
     {
-     "card": {
-      "ur": "پاکستان: فاتح",
+     "clip": "army_march",
+     "at": 2,
+     "label": {
+      "ur": "پاکستان: ایک فاتح",
       "en": "Pakistan: a conqueror"
      },
-     "at": 2
+     "from": 1,
+     "img": "v17_01"
+    },
+    {
+     "clip": "temple_siege",
+     "at": 3,
+     "flip": true,
+     "from": 1,
+     "img": "v17_02"
     },
     {
      "search": "Somnath temple",
-     "at": 3
+     "at": 3,
+     "img": "17c",
+     "on": "انیس"
     },
     {
      "search": "Ghazni",
-     "at": 4
+     "at": 4,
+     "img": "17d"
     },
     {
-     "file": "Mahmud in robe from the caliph.jpg",
-     "search": "Mahmud of Ghazni",
-     "at": 5
+     "clip": "golden_city",
+     "at": 4,
+     "on": "علم",
+     "from": 2,
+     "img": "v17_05"
     },
     {
-     "card": {
-      "ur": "تباہی اصلی تھی",
-      "en": "The destruction was real"
-     },
-     "at": 6
+     "clip": "battle",
+     "at": 5,
+     "from": 6,
+     "img": "v17_06"
     },
     {
-     "card": {
-      "ur": "ثبوت سے زیادہ شوق",
-      "en": "More desire than evidence"
-     },
-     "at": 7
+     "clip": "scribe",
+     "at": 5,
+     "on": "عالموں",
+     "from": 2,
+     "img": "v17_07"
+    },
+    {
+     "clip": "treasure",
+     "at": 5,
+     "on": "شہروں",
+     "from": 2,
+     "img": "v17_08"
+    },
+    {
+     "clip": "city_burning",
+     "at": 6,
+     "from": 2,
+     "img": "v17_09"
+    },
+    {
+     "clip": "treasure",
+     "at": 7,
+     "from": 5,
+     "img": "v17_10"
+    },
+    {
+     "clip": "carved_doors",
+     "at": 7,
+     "on": "سومنات",
+     "from": 2,
+     "img": "v17_11"
+    },
+    {
+     "clip": "funeral",
+     "at": 7,
+     "on": "فردوسی",
+     "from": 4,
+     "img": "v17_12"
     }
    ],
    "mood": "calm",
@@ -2687,39 +3460,80 @@
    ],
    "shots": [
     {
-     "file": "Exterior of the tomb of Sultan Mahmood (alt).jpg",
-     "search": "Mahmud of Ghazni",
-     "at": 1
+     "clip": "captives",
+     "at": 1,
+     "from": 1,
+     "img": "v18_00"
     },
     {
-     "card": {
+     "clip": "temple_siege",
+     "at": 1,
+     "on": "سومنات",
+     "from": 4,
+     "img": "v18_01"
+    },
+    {
+     "clip": "tomb_doors",
+     "at": 1,
+     "on": "دروازے",
+     "from": 3,
+     "img": "v18_02"
+    },
+    {
+     "clip": "mystery",
+     "at": 2,
+     "label": {
       "ur": "کون سا قصہ سچ لگا تھا؟",
       "en": "Which tale did you believe?"
      },
-     "at": 2
+     "from": 2,
+     "img": "v18_03"
+    },
+    {
+     "clip": "scribe",
+     "at": 3,
+     "from": 6,
+     "img": "v18_04"
+    },
+    {
+     "clip": "elephants",
+     "at": 4,
+     "label": {
+      "ur": "اگلی ویڈیو: پانی پت",
+      "en": "Next: Panipat, 1526"
+     },
+     "img": "v18_05"
     },
     {
      "search": "First Battle of Panipat",
-     "at": 4
+     "at": 4,
+     "img": "18c",
+     "on": "بابر"
     },
     {
-     "card": {
+     "clip": "caravan",
+     "at": 5,
+     "label": {
       "ur": "پھر: حضرت عمرؓ کا دور",
       "en": "Then: the time of Hazrat Umar"
      },
-     "at": 5
+     "img": "v18_07"
     },
     {
-     "card": {
-      "ur": "سبسکرائب • بیل",
-      "en": "Subscribe • Bell"
+     "clip": "golden_city",
+     "at": 6,
+     "label": {
+      "ur": "سبسکرائب کریں • گھنٹی دبائیں",
+      "en": "SUBSCRIBE  •  BELL"
      },
-     "at": 6
+     "img": "v18_08"
     },
     {
-     "file": "Fortress citadel ghazni watercolor.jpg",
-     "search": "Ghazni",
-     "at": 7
+     "clip": "caravan",
+     "at": 7,
+     "flip": true,
+     "from": 5,
+     "img": "v18_09"
     }
    ],
    "mood": "calm",
@@ -2777,24 +3591,27 @@
  "shorts": [
   {
    "title": "The Doors That Fooled the British Empire #Shorts",
+   "ur": "وہ دروازے جنہوں نے انگریزوں کو دھوکا دیا",
    "scenes": [
     {
      "long": {
       "scene": 1,
       "from": 0,
-      "to": 1
+      "to": 2
      },
-     "image": "01a",
-     "text_on_screen": "Ghazni, 1842"
+     "text_on_screen": "Ghazni, 1842",
+     "clip": "tomb_doors",
+     "fx": 0.62
     },
     {
      "long": {
       "scene": 1,
-      "from": 1,
+      "from": 2,
       "to": 3
      },
-     "image": "01b",
-     "text_on_screen": "The doors of a dead king"
+     "text_on_screen": "A king dead for 800 years",
+     "clip": "funeral",
+     "fx": 0.72
     },
     {
      "long": {
@@ -2802,40 +3619,46 @@
       "from": 3,
       "to": 4
      },
-     "image": "01d",
-     "text_on_screen": "Revenge after 800 years?"
+     "text_on_screen": "Revenge after 800 years?",
+     "clip": "tomb_doors",
+     "fx": 0.35,
+     "from": 4
     },
     {
      "long": {
       "scene": 1,
       "from": 4,
-      "to": 5
-     },
-     "image": "01c",
-     "text_on_screen": "Carried to India"
-    },
-    {
-     "long": {
-      "scene": 1,
-      "from": 5,
       "to": 6
      },
-     "image": "01f",
-     "text_on_screen": "Then they looked at the wood…"
+     "text_on_screen": "Then they looked at the wood…",
+     "clip": "carved_doors",
+     "fx": 0.5
     }
-   ]
+   ],
+   "cover": 0
   },
   {
    "title": "Was the Somnath Idol Full of Diamonds? #Shorts",
+   "ur": "کیا سومنات کا بت ہیروں سے بھرا تھا؟",
    "scenes": [
     {
      "long": {
       "scene": 11,
       "from": 0,
+      "to": 1
+     },
+     "text_on_screen": "Take the gold, spare the idol",
+     "clip": "temple_sea",
+     "fx": 0.32
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 1,
       "to": 2
      },
-     "image": "11d",
-     "text_on_screen": "The idol-breaker"
+     "text_on_screen": "The idol-breaker?",
+     "clip": "cavalry"
     },
     {
      "long": {
@@ -2843,8 +3666,8 @@
       "from": 2,
       "to": 4
      },
-     "image": "11c",
-     "text_on_screen": "Diamonds from its belly?"
+     "text_on_screen": "Diamonds from its belly?",
+     "clip": "treasure"
     },
     {
      "long": {
@@ -2852,8 +3675,9 @@
       "from": 4,
       "to": 6
      },
-     "image": "11f",
-     "text_on_screen": "But there is a problem"
+     "text_on_screen": "But there is a problem",
+     "clip": "mystery",
+     "fx": 0.62
     },
     {
      "long": {
@@ -2861,31 +3685,45 @@
       "from": 6,
       "to": 7
      },
-     "image": "10a",
-     "text_on_screen": "So where did they come from?"
+     "text_on_screen": "So where did they come from?",
+     "clip": "treasure",
+     "from": 5
     }
-   ]
+   ],
+   "cover": 2
   },
   {
    "title": "Mahmud's Gold Arrived Too Late for Firdausi #Shorts",
+   "ur": "فردوسی کا سونا دیر سے کیوں پہنچا؟",
    "scenes": [
     {
      "long": {
       "scene": 13,
-      "from": 0,
+      "from": 1,
       "to": 2
      },
-     "image": "13a",
-     "text_on_screen": "A gold coin for every verse"
+     "text_on_screen": "One gold coin for every verse",
+     "clip": "treasure"
     },
     {
      "long": {
       "scene": 13,
       "from": 2,
+      "to": 3
+     },
+     "text_on_screen": "Thirty years of work",
+     "clip": "scribe",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 13,
+      "from": 3,
       "to": 5
      },
-     "image": "13c",
-     "text_on_screen": "Thirty years… for silver"
+     "text_on_screen": "But it was silver",
+     "clip": "messenger",
+     "fx": 0.42
     },
     {
      "long": {
@@ -2893,8 +3731,9 @@
       "from": 5,
       "to": 6
      },
-     "image": "13f",
-     "text_on_screen": "The camels and the funeral"
+     "text_on_screen": "The camels and the funeral",
+     "clip": "funeral",
+     "fx": 0.72
     },
     {
      "long": {
@@ -2902,10 +3741,339 @@
       "from": 6,
       "to": 7
      },
-     "image": "13d",
-     "text_on_screen": "Did it really happen?"
+     "text_on_screen": "Did it really happen?",
+     "clip": "lonely",
+     "fx": 0.33
     }
-   ]
+   ],
+   "cover": 3
+  },
+  {
+   "title": "The Sentence Al-Biruni Dared to Write About Mahmud #Shorts",
+   "ur": "البیرونی کا وہ جملہ جو آج بھی چونکاتا ہے",
+   "scenes": [
+    {
+     "long": {
+      "scene": 8,
+      "from": 2,
+      "to": 3
+     },
+     "text_on_screen": "The scholar who learned Sanskrit",
+     "clip": "scribe",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 3,
+      "to": 4
+     },
+     "text_on_screen": "\"He ruined its prosperity\"",
+     "clip": "city_burning"
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "Not written by an enemy",
+     "clip": "old_book",
+     "fx": 0.72
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "One raid still echoes: Somnath",
+     "clip": "temple_sea",
+     "fx": 0.32
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "The Slave's Son Who Became a Sultan #Shorts",
+   "ur": "غلام کا بیٹا سلطان کیسے بنا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 3,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "Bought as a slave soldier",
+     "clip": "captives"
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 2,
+      "to": 3
+     },
+     "text_on_screen": "Then he ruled Ghazni",
+     "clip": "robe_gift",
+     "fx": 0.18
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "His son: Mahmud",
+     "clip": "battle"
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 8,
+      "to": 9
+     },
+     "text_on_screen": "Two brothers, one throne",
+     "clip": "armies_face",
+     "fx": 0.2
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "A King Yesterday, a Prisoner Today: Raja Jayapala #Shorts",
+   "ur": "کل بادشاہ، آج قیدی: راجا جے پال",
+   "scenes": [
+    {
+     "long": {
+      "scene": 5,
+      "from": 0,
+      "to": 1
+     },
+     "text_on_screen": "Peshawar, 27 November 1001",
+     "clip": "army_march"
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 1,
+      "to": 2
+     },
+     "text_on_screen": "15,000 horsemen, 300 elephants",
+     "clip": "elephants",
+     "fx": 0.25
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "Over by noon",
+     "clip": "battle"
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "A prisoner today",
+     "clip": "captives",
+     "fx": 0.4
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "Mahmud's 17 Raids: For Faith or for Treasure? #Shorts",
+   "ur": "سترہ حملے: دین کے لیے یا خزانے کے لیے؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 6,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "17 raids: true?",
+     "clip": "army_march"
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 5,
+      "to": 6
+     },
+     "text_on_screen": "Gold, elephants, captives",
+     "clip": "treasure"
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "He came, plundered, left",
+     "clip": "city_burning"
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 9,
+      "to": 10
+     },
+     "text_on_screen": "Faith, or treasure?",
+     "clip": "cavalry"
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "One Wrong Turn and the Whole Army Was Finished #Shorts",
+   "ur": "ایک غلط موڑ، اور پوری فوج ختم",
+   "scenes": [
+    {
+     "long": {
+      "scene": 9,
+      "from": 0,
+      "to": 1
+     },
+     "text_on_screen": "18 October 1025",
+     "clip": "cavalry"
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 2,
+      "to": 4
+     },
+     "text_on_screen": "No water, no shade",
+     "clip": "desert_army"
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 4,
+      "to": 5
+     },
+     "text_on_screen": "Camels loaded only with water",
+     "clip": "caravan"
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 5,
+      "to": 6
+     },
+     "text_on_screen": "One wrong turn…",
+     "clip": "desert_army",
+     "flip": true,
+     "from": 5
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 8,
+      "to": 9
+     },
+     "text_on_screen": "January 1026: Somnath",
+     "clip": "temple_siege",
+     "fx": 0.75
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Town Whose Temple Mahmud Broke Gave Land for a Mosque #Shorts",
+   "ur": "جس شہر کا مندر ٹوٹا، اسی نے مسجد کو جگہ دی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 12,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Somnath did not end",
+     "clip": "temple_sea",
+     "fx": 0.32
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "A merchant from Hormuz",
+     "clip": "fleet"
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 5,
+      "to": 6
+     },
+     "text_on_screen": "He asked for land",
+     "clip": "court_trial",
+     "fx": 0.75
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "Written on stone",
+     "clip": "old_book",
+     "fx": 0.28
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Ghazni Burned for Seven Days, but One Grave Was Spared #Shorts",
+   "ur": "غزنی سات دن جلتا رہا، مگر ایک قبر بچ گئی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 15,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "He came for revenge",
+     "clip": "cavalry",
+     "flip": true
+    },
+    {
+     "long": {
+      "scene": 15,
+      "from": 6,
+      "to": 7
+     },
+     "text_on_screen": "Seven days of fire",
+     "clip": "city_burning"
+    },
+    {
+     "long": {
+      "scene": 15,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "Palaces and libraries: ash",
+     "clip": "kingdom_falls",
+     "from": 2
+    },
+    {
+     "long": {
+      "scene": 15,
+      "from": 9,
+      "to": 11
+     },
+     "text_on_screen": "Only three graves were spared",
+     "clip": "tomb_doors",
+     "fx": 0.62
+    }
+   ],
+   "cover": 1
   }
- ]
+ ],
+ "remake": 1798498923
 }

@@ -190,11 +190,11 @@ def build_targets(skip):
         ep = d.name
         meta = Y.parse_upload(d, ep)
         out.append(dict(ep=ep, dir=d, kind="long", name=longs[0].stem, norm=norm(longs[0].stem), size=longs[0].stat().st_size, index=0, meta=meta))
-        shorts = sorted((d / "Shorts").glob("*.mp4")) if (d / "Shorts").exists() else []
+        shorts = Y.short_order(ep, (d / "Shorts").glob("*.mp4")) if (d / "Shorts").exists() else []
         for i, f in enumerate(shorts):
             sm = dict(meta); sm["title"] = f.stem[:100]
             sm["desc"] = f"{re.sub(r'#Shorts', '', f.stem).strip(' -')} - full video on the channel.\n\n#Shorts #TareekhKiKahani"
-            out.append(dict(ep=ep, dir=d, kind="short", name=f.stem, norm=norm(f.stem), size=f.stat().st_size, index=i, meta=sm))
+            out.append(dict(ep=ep, dir=d, kind="short", name=f.stem, norm=norm(f.stem), size=f.stat().st_size, index=i, meta=sm, many=len(shorts) > 3))
     return out
 
 
@@ -272,6 +272,9 @@ def work_video(yt, v, t, when, done):
         for key, lang, nm, f in (("ur", "ur", "Urdu", ur), ("en", "en", "English", en)):
             if f.exists(): steps.append((key, lambda lang=lang, nm=nm, f=f: add_subs(yt, vid, lang, nm, f)))
             else: print(f"      [MISSING] {nm} subtitles file {f.name} - BOTH Urdu and English subtitles are required. Render this episode again.")
+    else:
+        cv = d / "Shorts" / f"{ep}_short{Y.short_number(ep, t['name'])}_cover.jpg"
+        if cv.exists(): steps.append(("thumb", lambda: set_thumb(yt, vid, cv)))
     names = {"meta": "title, description, tags, flags", "thumb": "thumbnail", "ur": "Urdu subtitles", "en": "English subtitles"}
     for key, fn in steps:
         if rec.get(key): print(f"      [done before] {names[key]}"); continue
@@ -311,6 +314,27 @@ def reschedule(yt, found):
         log(f"{t['ep']} {t['kind']} moved {cur:%b %d %H:%M} -> {new:%b %d %H:%M}   {v['snippet']['title'][:40]}")
 
 
+def new_thumbs(yt, found):
+    """THUMBNAILS.bat: the ready thumbnails and Shorts covers go on the videos that are on the channel. Titles, dates and texts are not touched."""
+    todo = []
+    for v, t in found:
+        k = Y.short_number(t["ep"], t["name"]) if t["kind"] == "short" else 0
+        p = ROOT / "thumbnails" / t["ep"] / (f"{t['ep']}_short{k}_cover.jpg" if t["kind"] == "short" else f"{t['ep']}_thumbnail.jpg")
+        f = t["dir"] / "thumb_done.json"; done = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        if p.exists() and done.get(v["id"]) != p.stat().st_size: todo.append((v, t, p, f))
+    if not todo: print("\n  All thumbnails are already the new ones."); return
+    print(f"\n  New thumbnails / covers for {len(todo)} videos:")
+    for v, t, p, f in todo: print(f"     {t['ep']} {t['kind']:5}  {v['snippet']['title'][:60]}")
+    if input("\n  Type YES to put them on the channel: ").strip().upper() != "YES": return
+    for v, t, p, f in todo:
+        try:
+            set_thumb(yt, v["id"], p); done = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+            done[v["id"]] = p.stat().st_size; f.write_text(json.dumps(done), encoding="utf-8"); print(f"     [OK] {t['ep']} {t['kind']}")
+        except Stop as s: print("\n  STOPPED: " + str(s)); return
+        except Exception as e: print(f"     [FAILED] {t['ep']} {t['kind']}: {str(e)[:150]}")
+    print("\n  DONE.")
+
+
 def main():
     try:
         sys.stdout = _Tee(sys.stdout, open(LOG_F, "a", encoding="utf-8")); print("\n===== " + dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S") + " " + " ".join(sys.argv[1:]))
@@ -318,6 +342,7 @@ def main():
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--plan", action="store_true", help="only show which videos were found and when they would go out")
+    ap.add_argument("--thumbs", action="store_true", help="only put the new thumbnails (folder 'thumbnails') on the videos that are already on the channel")
     a = ap.parse_args()
     st = Y.load_settings(); gap = int(st["gap_minutes"])
     targets = build_targets(Y.skipped_episodes())
@@ -358,6 +383,7 @@ def main():
             seen[k] = (keep, t); dup.append(drop)
         else: seen[k] = (v, t)
     found = sorted(seen.values(), key=lambda x: (x[1]["ep"], x[1]["kind"] != "long", x[1]["index"]))
+    if a.thumbs: return new_thumbs(yt, found)
     queued = sorted({t["ep"] for v, t in found
                      if (v["status"]["privacyStatus"] == "private" and not v["status"].get("publishAt")) or is_future(v)})
     now = dt.datetime.now()
@@ -365,19 +391,23 @@ def main():
     earliest += dt.timedelta(minutes=(30 - earliest.minute % 30) % 30)             # next half hour
     day = dt.date.today() + dt.timedelta(days=int(st["first_day_offset"]))
     slot = {}
+    live = {t["ep"] for v, t in found if t["kind"] == "long" and v["status"]["privacyStatus"] == "public"}
+    rest = {t["ep"] for v, t in found if t.get("many")} & live & set(queued)          # video is out, only its extra Shorts wait: they keep their dates and take no new day
+    queued = [e for e in queued if e not in rest]
     for ep in queued:                                                                # 1 episode per day, starting today
         sh = dt.datetime.combine(day, dt.datetime.strptime(st["shorts_time"], "%H:%M").time())
         lt = dt.datetime.combine(day, dt.datetime.strptime(st["long_time"], "%H:%M").time())
         if sh < earliest: sh = earliest                                              # today's passed slots -> next free time
-        nsh = max(1, sum(1 for v, t in found if t["ep"] == ep and t["kind"] == "short"))
+        nsh = min(3, max(1, sum(1 for v, t in found if t["ep"] == ep and t["kind"] == "short")))     # more than 3 Shorts: the others go out on the next days
         lt = max(lt, sh + dt.timedelta(minutes=gap * (nsh - 1) + 60))
         slot[ep] = (lt, sh); day += dt.timedelta(days=int(st["days_between_episodes"]))
     for v, t in found:
+        if t["ep"] in rest: t["when"] = pub_local(v) if is_future(v) else Y.short_when(earliest, gap, t["index"], now, True); continue
         if t["ep"] not in slot: t["when"] = dt.datetime.now(); continue          # already live: untouched
-        lt, sh = slot[t["ep"]]; t["when"] = lt if t["kind"] == "long" else sh + dt.timedelta(minutes=gap * t["index"])
+        lt, sh = slot[t["ep"]]; t["when"] = lt if t["kind"] == "long" else Y.short_when(sh, gap, t["index"], lt, t.get("many"))
     if a.plan:
         for v, t in found:
-            if t['ep'] not in slot: continue
+            if t['ep'] not in slot and t['ep'] not in rest: continue
             print(f"  {t['ep']} {t['kind']:5} -> {t['when']:%Y-%m-%d %H:%M}   {v['snippet']['title'][:60]}")
         return
     try:

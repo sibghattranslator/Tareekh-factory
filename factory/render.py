@@ -211,7 +211,7 @@ TRANSITIONS = ["fade", "smoothleft", "circleopen", "dissolve", "slideleft", "fad
 XF = 0.8  # seconds of each transition
 
 
-def join_with_transitions(clips, durs, out, work):
+def join_with_transitions(clips, durs, out, work, fade_in=True):
     """Join scene clips with a different smooth transition between every two scenes."""
     if len(clips) == 1: shutil.copy(clips[0], out); return
     v, a, parts, t = "[0:v]", "[0:a]", [], durs[0]
@@ -222,7 +222,7 @@ def join_with_transitions(clips, durs, out, work):
         parts.append(f"{a}[{i}:a]acrossfade=d={XF}[a{i}]")
         v, a = f"[v{i}]", f"[a{i}]"
         t = off + durs[i]
-    parts.append(f"{v}fade=t=in:st=0:d=0.6,fade=t=out:st={t-1:.2f}:d=1,format=yuv420p[vout]")
+    parts.append(f"{v}{'fade=t=in:st=0:d=0.6,' if fade_in else ''}fade=t=out:st={t-1:.2f}:d=1,format=yuv420p[vout]")
     script = work / "join_filter.txt"; script.write_text(";\n".join(parts), encoding="utf-8")
     args = []
     for c in clips: args += ["-i", c]
@@ -280,6 +280,7 @@ def fetch_pictures(ep):
 
 
 def thumbnail(ep, data, out):
+    if ready_art(ep, f"{ep}_thumbnail", out): return
     custom = IMGS / ep / "thumbnail.jpg"      # a ready-made thumbnail (e.g. with Urdu text) wins
     if custom.exists() and not data.get("thumb_ur"): shutil.copy(custom, out); return
     if data.get("thumb_ur"):                  # new episodes: Urdu + English thumbnail
@@ -432,11 +433,63 @@ def add_music(joined, final):
         shutil.copy(joined, final)
 
 
+READY_ART = ROOT / "thumbnails"          # finished thumbnails and Shorts covers that come with UPDATE.bat
+_VOICE = {}
+
+
+def ready_art(ep, name, out):
+    """thumbnails\\tkNNN\\name.jpg from the repo -> copied next to the video"""
+    p = READY_ART / ep / f"{name}.jpg"
+    if not p.exists(): return False
+    out.parent.mkdir(parents=True, exist_ok=True); shutil.copy(p, out); return True
+
+
+def short_text_v3(scene, ur, dst, last=False):
+    """text over a full-screen moving scene: Urdu title of the Short on top, a short English line below, Subscribe button at the bottom"""
+    import v2, numpy as np
+    y = np.mgrid[0:SH, 0:SW][0].astype(np.float32); a = np.maximum(np.clip(1 - y / 620, 0, 1) ** .8 * 190, np.clip((y - 1000) / 480, 0, 1) * 200)
+    img = Image.fromarray(np.dstack([np.zeros((SH, SW, 3), np.uint8), a.astype(np.uint8)]), "RGBA"); d = ImageDraw.Draw(img); name = "Tareekh Ki Kahani"; f2 = font(38)
+    d.text(((SW - d.textlength(name, font=f2)) / 2, 110), name, font=f2, fill=(255, 255, 255, 210))
+    if ur:
+        fu = v2.urdu(104); yy = 190
+        ls = v2.wrap(d, ur, fu, SW - 130, True); w_ = ur.split()
+        if len(ls) == 2: ls = min(([" ".join(w_[:c]), " ".join(w_[c:])] for c in range(1, len(w_))), key=lambda q: max(v2.tlen(d, x, fu, True) for x in q))      # two lines of equal length
+        for ln in ls[:2]: v2.draw_c(d, ln, fu, SW / 2, yy, (255, 255, 255, 255), True, stroke=6); yy += 165
+    sc_ = 1.15 if last else 1.0; cy = 1450; bw = subscribe_button(d, 0, cy, sc_, left=60); line = "Full video on the channel"; fs = 36      # above YouTube's own buttons and title
+    while fs > 22 and 60 + bw + 24 + d.textlength(line, font=font(fs)) > SW - 60: fs -= 1
+    d.text((60 + bw + 24, cy - fs * .62), line, font=font(fs), fill=(255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+    text = latin_part(scene.get("text_on_screen", ""))
+    if text:
+        f = font(70); yy = 1165
+        for ln in wrap(d, text, f, SW - 140)[:2]: d.text(((SW - d.textlength(ln, font=f)) / 2, yy), ln, font=f, fill=(255, 215, 80, 255), stroke_width=6, stroke_fill=(0, 0, 0, 255)); yy += 90
+    img.save(dst)
+
+
+def make_clip_v3(sc, pic, ov, wav, out, secs, idx, cover=None):
+    """one part of a Short: the scene fills the whole phone screen and glides slowly. cover = picture shown for the first half second (so it can be chosen as the cover on the phone)"""
+    import v2
+    fr = int(secs * FPS) + 1
+    if sc.get("clip") and v2.clip_file(sc["clip"]):
+        fx = float(sc.get("fx", .5)); parts = max(1, int(-(-secs // 9.6))); each = secs / parts; src = []; v = ""      # longer than the 10-second scene: another camera view, never a jump back
+        for j in range(parts):
+            t0 = max(0.0, min(float(sc.get("from", 0)) if j == 0 else 9.0, 9.9 - each)); f_ = (fx, .3, .7, .5)[j % 4]; a, b = max(0, f_ - .10), min(1, f_ + .10); fj = int(each * FPS) + 1; zh = int(SH * (1.22 if j % 2 else 1)) // 2 * 2
+            if (idx + j) % 2: a, b = b, a
+            v += f"[{j}:v]trim=start={t0:.2f}:duration={each + (1 if j == parts - 1 else 0):.3f},setpts=PTS-STARTPTS," + ("hflip," if bool(sc.get("flip")) != (j % 2 == 1) else "") + f"scale=-2:{zh}:flags=bicubic,crop={SW}:{SH}:x='(iw-{SW})*({a:.3f}+({b - a:.3f})*min(1,n/{fj}))':y=ih-{SH},fps={FPS},setsar=1[p{j}];"
+            src += ["-stream_loop", "-1", "-i", v2.clip_file(sc["clip"])]
+        v += "".join(f"[p{j}]" for j in range(parts)) + f"concat=n={parts}:v=1:a=0[bg]"
+    else:
+        im = Image.open(pic).convert("RGB"); r = max(SW * 1.25 / im.width, SH / im.height); im = im.resize((int(im.width * r) // 2 * 2, int(im.height * r) // 2 * 2), Image.LANCZOS); big = Path(str(out) + ".jpg"); im.save(big, quality=92)
+        parts = 1; a, b = (.25, .75) if idx % 2 == 0 else (.75, .25); v = f"[0:v]crop={SW}:{SH}:x='(iw-{SW})*({a}+({b - a})*min(1,n/{fr}))':y='(ih-{SH})/2',fps={FPS},setsar=1[bg]"; src = ["-loop", "1", "-framerate", FPS, "-i", big]
+    cv = cover and Path(cover).exists()
+    run(src + ["-i", ov, "-i", wav] + (["-loop", "1", "-framerate", FPS, "-t", "0.9", "-i", cover] if cv else []) + ["-filter_complex", v + (f";[{parts + 2}:v]scale={SW}:{SH},format=rgba,fade=t=out:st=0.55:d=0.3:alpha=1[cv];[bg][{parts}:v]overlay=0:0[b1];[b1][cv]overlay=0:0:eof_action=pass,format=yuv420p[v]" if cv else f";[bg][{parts}:v]overlay=0:0,format=yuv420p[v]") + f";[{parts + 1}:a]apad[a]", "-map", "[v]", "-map", "[a]", "-t", f"{secs:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", FPS, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", out])
+
+
 def long_slice(ep, spec, scenes, work):
     """A Short made from YOUR recording of the long video: sentences spec["from"] .. spec["to"]-1 (0-based) of scene spec["scene"]."""
     import v2, numpy as np
     n = spec["scene"]; sc = scenes[n - 1]; rec = RECS / ep; (work / "_long").mkdir(parents=True, exist_ok=True)
-    a, who = v2.scene_voice(ep, n, sc, work / "_long", rec)
+    if (ep, n) not in _VOICE: _VOICE[(ep, n)] = v2.scene_voice(ep, n, sc, work / "_long", rec)      # clean every scene only once for all Shorts
+    a, who = _VOICE[(ep, n)]
     sents = v2.split_sentences(sc["narration_ur"]); total = len(a) / v2.SR; starts = None
     try:
         import transcribe
@@ -462,21 +515,21 @@ def build_short_v2(ep, sh, k, work, rec_dir, final, long_scenes=None, data=None)
     n = len(sh["scenes"]); t = 0.0
     for i, sc in enumerate(sh["scenes"], 1):
         print(f"  {ep} SHORT {k} scene {i}/{n} ...", end=" ", flush=True)
-        pic = find_pic(ep, sc.get("image", i)); had = bool(pic)
-        if not pic:
+        full = bool(sc.get("clip")) or v2.new_sound(ep); pic = find_pic(ep, sc.get("image", i)); had = bool(pic) or bool(sc.get("clip"))
+        if not pic and not sc.get("clip"):
             pic = work / f"{i:02d}_placeholder.jpg"; placeholder(pic, sc, i)
         a, who = long_slice(ep, sc["long"], long_scenes, work) if sc.get("long") else v2.scene_voice(ep, i, sc, work, rec_dir)
         wav = work / f"{i:02d}.wav"; v2.write_wav(wav, a)
         secs = len(a) / v2.SR + 0.7
         img2x = work / f"{i:02d}_2x.jpg"; ov = work / f"{i:02d}_text.png"
-        short_frame(pic, img2x); short_text(sc, ov, last=(i == n))
         clip = work / f"{i:02d}.mp4"
-        make_clip(img2x, ov, wav, clip, secs + XF, i - 1, SW, SH)
+        if full: short_text_v3(sc, sh.get("ur", ""), ov, last=(i == n)); make_clip_v3(sc, pic, ov, wav, clip, secs + XF, i - 1, READY_ART / ep / f"{ep}_short{k}_cover.jpg" if i == 1 else None)
+        else: short_frame(pic, img2x); short_text(sc, ov, last=(i == n)); make_clip(img2x, ov, wav, clip, secs + XF, i - 1, SW, SH)
         clips.append(clip); durs.append(secs + XF); voices.append((int(round(t * v2.SR)) + int(0.15 * v2.SR), a))
         t += secs + XF - XF
         print(f"{secs:.0f}s ({who}{'' if had else ', NO PICTURE'})")
     joined = work / "joined.mp4"
-    join_with_transitions(clips, durs, joined, work)
+    join_with_transitions(clips, durs, joined, work, fade_in=not v2.new_sound(ep))      # new Shorts start at once with the cover: no black first moment
     total = int(round((sum(durs) - XF * (n - 1)) * v2.SR))
     hit = v2.load_music("hit"); fills = [v2.load_music(x) for x in ("fill_a", "fill_b", "fill_c")]
     hits = []
@@ -509,6 +562,10 @@ def render(ep_file):
     if old and any(s.get("script_date") and (RECS / ep / f"{i:02d}.wav").exists() and (RECS / ep / f"{i:02d}.wav").stat().st_mtime > max(f.stat().st_mtime for f in old)
                    for i, s in enumerate(data["scenes"], 1)):          # a changed scene was recorded again after this video was made
         print(f"  {ep}: newer recording found - making the video again")
+        for f in old: f.unlink()
+        shutil.rmtree(sh_dir, ignore_errors=True); old = []
+    if old and data.get("remake", 0) > max(f.stat().st_mtime for f in old):        # new scenes / Shorts were made for this video after it was rendered
+        print(f"  {ep}: new visuals and Shorts - making the video again")
         for f in old: f.unlink()
         shutil.rmtree(sh_dir, ignore_errors=True); old = []
     if fetch_pictures(ep) and old:
@@ -563,7 +620,7 @@ def render(ep_file):
     for k, sh in enumerate(data.get("shorts", []), 1):   # a cover picture for every Short
         cv = sh_dir / f"{ep}_short{k}_cover.jpg"
         sh_dir.mkdir(parents=True, exist_ok=True)                      # covers are always made, even before the Shorts are rendered
-        if not cv.exists():
+        if not ready_art(ep, f"{ep}_short{k}_cover", cv) and not cv.exists():
             try: short_cover(ep, data, sh, k, cv)
             except Exception as e: print(f"  (cover for Short {k} failed: {e})")
     shutil.rmtree(work, ignore_errors=True)

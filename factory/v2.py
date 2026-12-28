@@ -477,6 +477,55 @@ def video_clip(src, frames, out):
          "-crf", CRF, "-pix_fmt", "yuv420p", "-r", FPS, out])
 
 
+CLIPS = ROOT / "clips"                                    # our own animated scenes (army, ships, battle ...), drawn by art\\scenes.py
+
+
+def clip_file(name):
+    p = CLIPS / f"{name}.mp4"
+    return p if p.exists() else None
+
+
+def label_png(dst, ur, en):
+    """big words over a moving scene (instead of a plain text page)"""
+    y0 = int(H * 0.60); y, x = np.mgrid[0:H, 0:W].astype(np.float32); a = np.clip((y - y0) / (H - y0), 0, 1) ** 0.8 * 205
+    img = Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), a.astype(np.uint8)]), "RGBA"); d = ImageDraw.Draw(img); base = H - 70
+    if en: base -= 78; draw_c(d, en, latin(58), W / 2, base, (255, 214, 120, 255), False, stroke=4)
+    if ur:
+        sz = 132
+        while sz > 70 and tlen(d, ur, urdu(sz), True) > W - 260: sz -= 8
+        probe = Image.new("RGBA", (W, H + 300), (0, 0, 0, 0)); draw_c(ImageDraw.Draw(probe), ur, urdu(sz), W / 2, 400, (255, 255, 255, 255), True, stroke=6); bb = probe.getbbox()
+        if bb: draw_c(d, ur, urdu(sz), W / 2, 400 + (base - 14) - bb[3], (255, 255, 255, 255), True, stroke=6)
+    img.save(dst)
+
+
+def clip_shot(s, frames, out, tmp):
+    """{"clip": name, "from": seconds, "flip": true, "zoom": 1.4, "fx": 0-1, "fy": 0-1, "label": {"ur":..,"en":..}}  -> part of the video"""
+    z = max(1.0, float(s.get("zoom", 1))); fx, fy = float(s.get("fx", .5)), float(s.get("fy", .55)); t0 = max(0.0, min(float(s.get("from", 0)), 9.9 - frames / FPS))      # never jumps back to the start in the middle of a sentence
+    def view(t0, z, fx, flip, secs): return f"trim=start={t0:.3f}:duration={secs:.3f},setpts=PTS-STARTPTS," + ("hflip," if flip else "") + (f"crop=iw/{z}:ih/{z}:(iw-iw/{z})*{fx}:(ih-ih/{z})*{fy}," if z > 1.001 else "") + f"scale={W}:{H}:flags=bicubic,fps={FPS},setsar=1,noise=alls=4:allf=t,format=yuv420p"
+    np_ = max(1, int(math.ceil(frames / FPS / 9.6))); src = clip_file(s["clip"])
+    if np_ > 1:                                                 # the scene is 10 seconds long: a longer sentence gets a second (third) camera view, never a jump back
+        part = frames / FPS / np_ + 0.04; made = []
+        for j in range(np_):
+            g = Path(str(out)[:-4] + f"_v{j}.mp4"); odd = j % 2 == 1; fr = frames // np_ + (frames % np_ if j == np_ - 1 else 0)
+            run(["-i", src, "-vf", view(9.9 - part if odd else 0, max(z, 1.35) if odd else z, (.25, .75)[(j // 2) % 2] if odd else fx, bool(s.get("flip")) != odd, 99), "-frames:v", fr, "-an", "-c:v", "libx264", "-preset", PRESET, "-crf", CRF, "-pix_fmt", "yuv420p", "-r", FPS, g]); made.append(g)
+        lst = Path(str(out)[:-4] + "_v.txt"); lst.write_text("".join(f"file '{g.name}'\n" for g in made), encoding="utf-8"); src = Path(str(out)[:-4] + "_all.mp4"); run(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", src]); vf = "null"
+    else: vf = view(t0, z, fx, s.get("flip"), 99)
+    args = ["-stream_loop", "-1", "-i", src]; lab = s.get("label") or {}
+    if lab.get("ur") or lab.get("en"):
+        label_png(tmp, lab.get("ur", ""), lab.get("en", "")); args += ["-loop", "1", "-framerate", FPS, "-i", tmp]
+        fc = f"[0:v]{vf}[a];[1:v]format=rgba,fade=t=in:st=0.45:d=0.5:alpha=1[b];[a][b]overlay=0:0,format=yuv420p[v]"
+    else: fc = f"[0:v]{vf}[v]"
+    run(args + ["-filter_complex", fc, "-map", "[v]", "-frames:v", frames, "-an", "-c:v", "libx264", "-preset", PRESET, "-crf", CRF, "-pix_fmt", "yuv420p", "-r", FPS, out])
+
+
+def word_at(sc, s):
+    """"on": a word of the sentence -> how far into the sentence it is spoken (0..1)"""
+    if s.get("f") is not None: return float(s["f"])
+    if not s.get("on"): return 0.0
+    ss = split_sentences(sc.get("narration_ur", "")); t = ss[min(max(s["at"], 1), len(ss)) - 1] if ss else ""; i = t.find(s["on"])
+    return max(0.0, i / max(1, len(t)))
+
+
 def norm_shots(si, sc):
     """Every scene gets a list of shot dicts: {stem, search, kind, ur, en, w}."""
     out = []
@@ -562,7 +611,7 @@ def compose(clips, vis, overlays, out, ep_seed=0):
     and burn the overlays on top.  overlays: [(png, start_s, end_s, fade)].  Output has sum(vis) frames."""
     total = sum(vis); n = len(clips)
     args = []
-    for c in clips: args += ["-i", c]
+    for c in clips: args += (["-threads", "1"] if n > 8 else []) + ["-i", c]          # many shots in one scene: one thread each, so the laptop does not run out of memory
     for png, *_ in overlays: args += ["-loop", "1", "-framerate", FPS, "-i", png]
     wm = WM_PNG[0] if WM_PNG and WM_PNG[0] and Path(WM_PNG[0]).exists() else None
     if wm: args += ["-loop", "1", "-framerate", FPS, "-i", wm]
@@ -1453,7 +1502,10 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             and all(shots[k]["at"] <= shots[k + 1]["at"] for k in range(len(shots) - 1))
         if anchored:                                                    # "at": N = this picture appears when sentence N starts (picture matches the words)
             st = transcribe.sentence_starts(texts[i], len(a) / SR) if texts.get(i) else sentence_starts(sc, voiced_mask(a))
-            b = [0 if k == 0 or not st else int(round(st[min(max(s["at"], 1), len(st)) - 1] * FPS)) for k, s in enumerate(shots)]
+            en_ = list(st or []) + [len(a) / SR]
+            def when(s_):                                                # start of the sentence, or the moment of the word given in "on"
+                j_ = min(max(s_["at"], 1), len(st)) - 1; return st[j_] + word_at(sc, s_) * max(0.0, en_[j_ + 1] - st[j_])
+            b = [0 if k == 0 or not st else int(round(when(s) * FPS)) for k, s in enumerate(shots)]
             b = [min(x, body_fr - 2 * XF) for x in b]
             vis = np.array([b[k + 1] - b[k] if k + 1 < len(b) else body_fr - b[k] for k in range(len(b))], int)
             vis = np.maximum(vis, 2 * XF); vis[-1] += body_fr - vis.sum()
@@ -1462,7 +1514,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             if SPLIT_S > 0:                                             # a picture longer than SPLIT_S seconds gets a second, different move
                 s2, v2_ = [], []
                 for s_, v_ in zip(shots, vis):
-                    if s_.get("map") or find_vid(ep, s_["stem"]) or v_ <= SPLIT_S * FPS: s2.append(s_); v2_.append(int(v_)); continue
+                    if s_.get("map") or s_.get("clip") or find_vid(ep, s_["stem"]) or v_ <= SPLIT_S * FPS: s2.append(s_); v2_.append(int(v_)); continue
                     parts = int(math.ceil(v_ / (SPLIT_S * FPS))); base_ = int(v_ // parts)
                     for q in range(parts):
                         s2.append(s_ if q == 0 else dict(s_, _again=True)); v2_.append(int(base_ if q < parts - 1 else v_ - base_ * (parts - 1)))
@@ -1478,6 +1530,8 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             vid = find_vid(ep, s["stem"])
             if vid:
                 clip = sdir / f"shot{k}.mp4"; video_clip(vid, fr, clip); clips.append(clip); continue
+            if s.get("clip") and clip_file(s["clip"]):                  # our own animated scene that shows what is being said
+                clip = sdir / f"shot{k}.mp4"; clip_shot(s, fr, clip, sdir / f"lab{k}.png"); clips.append(clip); continue
             if s.get("map"):                                            # animated map: places light up, a line travels between them
                 try:
                     import mapanim
@@ -1509,7 +1563,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
         else: cues_ur, cues_en = make_cues(sc, mask) if sc.get("narration_ur") else ([], [])
         ov = []
         if OVERLAYS_ON:                                                 # name + title of every person, small locator map for every place
-            has_map = any(s.get("map") for s in shots); t0s = np.concatenate([[0], np.cumsum(vis)]) / FPS; loc_end = 0.0
+            has_map = any(s.get("map") or s.get("clip") for s in shots); t0s = np.concatenate([[0], np.cumsum(vis)]) / FPS; loc_end = 0.0
             for k, s in enumerate(shots):
                 if not s.get("search") or s.get("_again"): continue
                 ta, tb = float(t0s[k]), float(t0s[k + 1])

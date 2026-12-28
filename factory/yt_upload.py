@@ -173,6 +173,28 @@ def finish_draft(page, vid, when):
     schedule_in_dialog(page, when, vid); return True
 
 
+def short_number(ep, stem):
+    """number of this Short in the episode file (1, 2, 3 ...), 0 if unknown"""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent)); import render
+        for k, sh in enumerate(json.loads((render.EPIS / f"{ep}.json").read_text(encoding="utf-8")).get("shorts", []), 1):
+            if render.safe_name(sh["title"]) == stem: return k
+    except Exception as e: log(f"(number of Short {stem[:30]}: {e})")
+    return 0
+
+
+def short_order(ep, files):
+    """up to 3 Shorts: by name, as always. More Shorts: the best ones first, in the order of the episode file"""
+    files = sorted(files)
+    return files if len(files) <= 3 else sorted(files, key=lambda f: (short_number(ep, f.stem) or 99, f.name))
+
+
+def short_when(first, gap, i, long_at, many):
+    """publish time of Short number i (0-based). More than 3 Shorts: 3 on the day of the video, then 2 a day (11:00 and 21:00) on the next days"""
+    if not many or i < 3: return first + dt.timedelta(minutes=gap * i)
+    return dt.datetime.combine(long_at.date() + dt.timedelta(days=1 + (i - 3) // 2), dt.time(11 if (i - 3) % 2 == 0 else 21, 0))
+
+
 def short_cover_for(ep, ep_dir, f):
     """The cover picture of this Short (made by RENDER.bat / COVERS.bat); made now if it is missing. None if it cannot be made."""
     try:
@@ -360,7 +382,7 @@ def upload_episode(page, ep, ep_dir, long_at, shorts_at, gap):
     done_f = ep_dir / "uploaded.json"
     done = load_done(ep_dir, ep)
     longs = [x for x in ep_dir.glob("*.mp4")]
-    short_files = sorted((ep_dir / "Shorts").glob("*.mp4")) if (ep_dir / "Shorts").exists() else []
+    short_files = short_order(ep, (ep_dir / "Shorts").glob("*.mp4")) if (ep_dir / "Shorts").exists() else []
     subs = {"ur": ep_dir / f"{ep}_subtitles_Urdu.srt", "en": ep_dir / f"{ep}_subtitles_English.srt"}
     for key, val in list(done.items()):                  # drafts left by an earlier run: schedule them now
         if not str(val).startswith("draft:"): continue
@@ -368,7 +390,7 @@ def upload_episode(page, ep, ep_dir, long_at, shorts_at, gap):
         if dvid == "unknown": DRAFTS.append(f"{ep}  {key} (id unknown)"); continue
         if key == "long": when = long_at
         else:
-            names = [x.name for x in short_files]; when = shorts_at + dt.timedelta(minutes=gap * (names.index(key) if key in names else 0))
+            names = [x.name for x in short_files]; when = short_when(shorts_at, gap, names.index(key) if key in names else 0, long_at, len(names) > 3)
         log(f"FINISH DRAFT: {key}  ->  {when:%Y-%m-%d %H:%M}  (https://youtu.be/{dvid})")
         try:
             finish_draft(page, dvid, when)
@@ -391,12 +413,12 @@ def upload_episode(page, ep, ep_dir, long_at, shorts_at, gap):
                 done["long"] = "draft:" + (st.get("vid") or "unknown"); done_f.write_text(json.dumps(done))
                 DRAFTS.append(f"{ep}  long video: {f.name}")
     tag_line = "#Shorts #TareekhKiKahani"
-    for i, f in enumerate(sorted((ep_dir / "Shorts").glob("*.mp4")) if (ep_dir / "Shorts").exists() else []):
+    for i, f in enumerate(short_files):
         if f.name in done: continue
         title = f.stem
         sm = dict(meta); sm["title"] = title[:100]
         sm["desc"] = f"{re.sub(r'#Shorts', '', title).strip(' -')} - full video on the channel.\n\n{tag_line}"
-        when = shorts_at + dt.timedelta(minutes=gap * i)
+        when = short_when(shorts_at, gap, i, long_at, len(short_files) > 3)
         log(f"SHORT: {f.name}  ->  {when:%Y-%m-%d %H:%M}")
         st = {}
         try:

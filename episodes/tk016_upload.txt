@@ -45,6 +45,20 @@ SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
 - Urdu: tk016_subtitles_Urdu.srt
 - English: tk016_subtitles_English.srt
 
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk016_short1_cover.jpg ... tk016_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. Did Tariq Really Burn His Ships #Shorts  |  کیا طارق نے واقعی کشتیاں جلائی تھیں؟  |  day 1 13:00
+2. 19 July 711 The Day Spain's King Disappeared #Shorts  |  وہ دن جب اسپین کا بادشاہ غائب ہو گیا  |  day 1 15:00
+3. The Conqueror of Spain Was Summoned to Damascus #Shorts  |  اسپین کے فاتح کو دمشق کیوں بلایا گیا؟  |  day 1 17:00
+4. 7,000 Men Against a Whole Kingdom #Shorts  |  سات ہزار آدمی، سامنے پوری سلطنت  |  day 2 11:00
+5. Did a Father's Revenge Bring Down Spain #Shorts  |  کیا ایک باپ کے بدلے نے اسپین گرا دیا؟  |  day 2 21:00
+6. Why Is a Mountain in Europe Named After Tariq #Shorts  |  یورپ کا پہاڑ طارق کے نام پر کیوں؟  |  day 3 11:00
+7. From a Defeated People to Governor of Tangier #Shorts  |  ہاری ہوئی قوم کا آدمی گورنر کیسے بنا؟  |  day 3 21:00
+8. Spain Was Already Breaking Before Tariq Came #Shorts  |  طارق سے پہلے ہی اسپین ٹوٹ رہا تھا  |  day 4 11:00
+9. Two Conquerors Face to Face Musa and Tariq #Shorts  |  جب موسیٰ اور طارق آمنے سامنے آئے  |  day 4 21:00
+10. One Landing That Lasted 780 Years #Shorts  |  ایک سمندری سفر، ۷۸۰ سال کی حکومت  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
 FACT-CHECK TABLE
 Claim | Source | Confidence
 Gibraltar comes from Arabic Jabal Tariq, "mountain of Tariq" | Wikipedia (Tariq ibn Ziyad) | high

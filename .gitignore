@@ -20,3 +20,6 @@ factory/client_secret*.json
 factory/yt_token.json
 **/meta_done.json
 Phone recordings/
+
+# our own animated scenes are part of the factory
+!clips/*.mp4

@@ -46,6 +46,20 @@ SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
 - Urdu: tk017_subtitles_Urdu.srt
 - English: tk017_subtitles_English.srt
 
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk017_short1_cover.jpg ... tk017_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. The Doors That Fooled the British Empire #Shorts  |  وہ دروازے جنہوں نے انگریزوں کو دھوکا دیا  |  day 1 13:00
+2. Was the Somnath Idol Full of Diamonds #Shorts  |  کیا سومنات کا بت ہیروں سے بھرا تھا؟  |  day 1 15:00
+3. Mahmud's Gold Arrived Too Late for Firdausi #Shorts  |  فردوسی کا سونا دیر سے کیوں پہنچا؟  |  day 1 17:00
+4. The Sentence Al-Biruni Dared to Write About Mahmud #Shorts  |  البیرونی کا وہ جملہ جو آج بھی چونکاتا ہے  |  day 2 11:00
+5. The Slave's Son Who Became a Sultan #Shorts  |  غلام کا بیٹا سلطان کیسے بنا؟  |  day 2 21:00
+6. A King Yesterday, a Prisoner Today Raja Jayapala #Shorts  |  کل بادشاہ، آج قیدی: راجا جے پال  |  day 3 11:00
+7. Mahmud's 17 Raids For Faith or for Treasure #Shorts  |  سترہ حملے: دین کے لیے یا خزانے کے لیے؟  |  day 3 21:00
+8. One Wrong Turn and the Whole Army Was Finished #Shorts  |  ایک غلط موڑ، اور پوری فوج ختم  |  day 4 11:00
+9. The Town Whose Temple Mahmud Broke Gave Land for a Mosque #Shorts  |  جس شہر کا مندر ٹوٹا، اسی نے مسجد کو جگہ دی  |  day 4 21:00
+10. Ghazni Burned for Seven Days, but One Grave Was Spared #Shorts  |  غزنی سات دن جلتا رہا، مگر ایک قبر بچ گئی  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
 FACT-CHECK TABLE
 Claim | Source | Confidence
 Gates removed September 1842 by Gen. Nott on Lord Ellenborough's order; called the Somnath gates; "insult of 800 years" | Wikipedia (Proclamation of the Gates); Agra Fort plaque; V&A | high
