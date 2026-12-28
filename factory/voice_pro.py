@@ -56,7 +56,28 @@ def denoise(a):
     finally: L.rnnoise_destroy(st)
     y = o[960:960 + len(a)] / 32767                                                    # the remover answers 20 ms late
     if len(y) != len(a) or not np.isfinite(y).all() or np.mean(y ** 2) < .25 * np.mean(a ** 2): return a   # never lose words
-    return y
+    return _keep_consonants(a, y)
+
+
+def _keep_consonants(a, y, hop=480):
+    """s / sh / kh / ch at the start or end of a word look like noise to the remover: those short, sharp sounds that touch a word are put back.
+    Breaths (longer, softer, alone) stay removed."""
+    n = len(a) // hop
+    if n < 50: return y
+    hp = sosfiltfilt(butter(2, 2200, "high", fs=SR, output="sos"), a)
+    f = lambda z: _db(np.sqrt(np.mean(z[:n * hop].reshape(n, hop) ** 2, 1)))
+    A, Y, H = f(a), f(y), f(hp); top = np.percentile(A, 90)
+    cand = (A > top - 21) & (H > A - 3) & (Y < A - 4); word = Y > top - 20; m = np.zeros(n); i = 0
+    while i < n:
+        if cand[i]:
+            j = i
+            while j < n and cand[j]: j += 1
+            if (j - i <= 18 or (j - i <= 26 and A[i:j].mean() > top - 9)) and (word[max(0, i - 4):i].any() or word[j:j + 4].any()): m[max(0, i - 1):j + 1] = 1
+            i = j
+        else: i += 1
+    if not m.any(): return y
+    m = np.interp(np.arange(len(a)), np.arange(n) * hop + hop / 2, np.convolve(m, [.25, .5, .25], "same"))
+    return (y * (1 - .8 * m) + a * .8 * m).astype(np.float32)
 
 
 def _db(x): return 20 * np.log10(np.maximum(x, 1e-9))
