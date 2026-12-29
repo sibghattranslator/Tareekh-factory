@@ -301,6 +301,22 @@ def is_future(v):
     return bool(p and p > dt.datetime.now())
 
 
+def quick_times(found, ep, times):
+    """'now_tkNNN=2026-12-29 20:30, 2026-12-29 22:30, ...' in upload_settings.txt: the long video and Short 1 go out at once, the other
+    Shorts take these times in order (extra times at the end are only used when it is run late). Running it again changes nothing."""
+    now = dt.datetime.now(); slots = [Y.parse_when(x) for x in times.split(",") if x.strip()]
+    mine = [(v, t) for v, t in found if t["ep"] == ep]; wait, taken = [], set()
+    started = any(t["kind"] == "short" and v["status"]["privacyStatus"] == "public" for v, t in mine)
+    for v, t in mine:
+        if t["kind"] == "long" or v["status"]["privacyStatus"] == "public": t["when"], t["now"] = now, t["kind"] == "long"
+        elif started and is_future(v) and pub_local(v) in slots: t["when"] = pub_local(v); taken.add(t["when"])
+        else: wait.append(t)
+    if wait and not started: t = wait.pop(0); t["when"], t["now"] = now, True
+    free = [x for x in slots if x not in taken and x > now + dt.timedelta(minutes=12)]
+    while len(free) < len(wait): free.append(max(free + slots + [now]) + dt.timedelta(hours=4))
+    for t, x in zip(wait, free): t["when"] = x
+
+
 def quick_plan(found, ep, per_day, live, earliest):
     """'now_tkNNN=5' in upload_settings.txt: the long video goes out at once, its Shorts 5 a day from the next day (10:00 to 22:00).
     Shorts that already have a date keep it once the long video is out, so running it again changes nothing."""
@@ -332,6 +348,8 @@ def reschedule(yt, found):
                 "publicStatsViewable": st.get("publicStatsViewable", True), "selfDeclaredMadeForKids": False}}
         if t.get("now"): body["status"]["privacyStatus"] = "public"; body["status"].pop("publishAt")
         call(yt.videos().update(part="status", body=body))
+        v["status"]["privacyStatus"] = body["status"]["privacyStatus"]; v["status"].pop("publishAt")       # so the next step does not put the old date back
+        if "publishAt" in body["status"]: v["status"]["publishAt"] = body["status"]["publishAt"]
         log(f"{t['ep']} {t['kind']} moved {cur:%b %d %H:%M} -> {new:%b %d %H:%M}   {v['snippet']['title'][:40]}")
 
 
@@ -414,7 +432,9 @@ def main():
     slot = {}
     live = {t["ep"] for v, t in found if t["kind"] == "long" and v["status"]["privacyStatus"] == "public"}
     quick = [e for e in queued if st.get("now_" + e)]                                 # video out now, Shorts in the next days (upload_settings.txt)
-    for ep in quick: quick_plan(found, ep, int(st["now_" + ep]), live, earliest)
+    for ep in quick:
+        if ":" in st["now_" + ep]: quick_times(found, ep, st["now_" + ep])
+        else: quick_plan(found, ep, int(st["now_" + ep]), live, earliest)
     queued = [e for e in queued if e not in quick]
     rest = {t["ep"] for v, t in found if t.get("many")} & live & set(queued)          # video is out, only its extra Shorts wait: they keep their dates and take no new day
     queued = [e for e in queued if e not in rest]
