@@ -1,0 +1,90 @@
+TK018 - UPLOAD DETAILS  (topic: First Battle of Panipat, 1526 - Babur vs Ibrahim Lodi, roadmap 30)
+===========================================================
+
+TITLE (best, already used as the file name)
+First Battle of Panipat 1526 – पानीपत की पहली जंग – پانی پت کی پہلی جنگ
+
+OTHER TITLE OPTIONS
+2. Who Poisoned Babur? – बाबर को ज़हर किसने दिया? – بابر کو زہر کس نے دیا؟
+3. Babur vs Ibrahim Lodi – बाबर और इब्राहीम लोदी – بابر اور ابراہیم لودھی
+4. 700 Carts That Won Delhi – ७०० गाड़ियाँ – سات سو گاڑیاں اور دہلی کا تخت
+5. How the Mughals Began – मुग़ल सल्तनत की शुरुआत – مغل سلطنت کیسے شروع ہوئی؟
+
+THUMBNAIL
+Made before rendering: big Urdu words پانی پت کی پہلی جنگ + "BATTLE OF PANIPAT" over the pen drawing of horsemen and war elephants.
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk018_chapters.txt made by RENDER)
+-----------------------------------------------------------
+Agra, December 1526: someone puts poison in Babur's food. Eight months earlier, on 21 April 1526, he had defeated and killed Sultan Ibrahim Lodi at Panipat. How did about 12,000 men beat an army said to be 100,000 strong? Who really invited Babur to India? And did cannon win the battle, or arrows? The story from Babur's own book, checked against historians.
+आगरा, दिसंबर १५२६: बाबर के खाने में ज़हर। आठ महीने पहले, २१ अप्रैल १५२६ को, उसने पानीपत में सुल्तान इब्राहीम लोदी को हराया था। क़रीब बारह हज़ार आदमियों ने इतनी बड़ी फ़ौज को कैसे हराया? बाबर को हिंदुस्तान किसने बुलाया? और जंग तोपों ने जीती या तीरों ने?
+آگرہ، دسمبر ۱۵۲۶: بابر کے کھانے میں زہر۔ آٹھ مہینے پہلے، ۲۱ اپریل ۱۵۲۶ کو، اس نے پانی پت میں سلطان ابراہیم لودھی کو ہرایا تھا۔ تقریباً بارہ ہزار آدمیوں نے اتنی بڑی فوج کو کیسے ہرایا؟ بابر کو ہندوستان کس نے بلایا؟ اور جنگ توپوں نے جیتی یا تیروں نے؟
+
+CHAPTERS
+(paste from tk018_chapters.txt)
+
+SOURCES (main)
+- Babur, Baburnama, English translations by A. S. Beveridge (https://archive.org/details/baburnamainengli02babuuoft) and W. M. Thackston
+- Smithsonian, National Museum of Asian Art, "Babur Nama" essays VI and VII (Peshawar to Panipat; Agra): https://asia.si.edu/research/essays/
+- History of War, J. Rickard, "First battle of Panipat, 21 April 1526": https://www.historyofwar.org/articles/battles_panipat_first.html
+- Satish Chandra, Medieval India, vol. 2 (army sizes, carts, losses), as cited in Wikipedia "First Battle of Panipat"
+- World History Encyclopedia, "Babur": https://www.worldhistory.org/Babur/
+- District Panipat, Government of Haryana, "First Battle of Panipat": https://panipat.gov.in/first-battle/
+- W. Dalrymple and A. Anand, Koh-i-Noor (the diamond of 1526)
+- Wikipedia: Ibrahim Khan Lodi; Daulat Khan Lodi; Tomb of Ibrahim Lodi; Gardens of Babur
+
+#Panipat #Babur #IbrahimLodi #TareekhKiKahani #History
+
+TAGS (15)
+first battle of panipat, panipat ki pehli jang, babur, babur vs ibrahim lodi, ibrahim lodi, mughal empire history, baburnama, zaheeruddin babur, humayun, kohinoor diamond history, lodi dynasty, daulat khan lodi, panipat 1526, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ کے خیال میں ابراہیم لودھی کیوں ہارا: توپ، بابر کی چال، یا اپنوں کی بے وفائی؟ احترام کے ساتھ لکھیں، اور کسی قوم یا مذہب کی توہین سے بچیں۔
+Main sources: Baburnama, Smithsonian, Satish Chandra, History of War, World History Encyclopedia. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk018_subtitles_Urdu.srt
+- English: tk018_subtitles_English.srt
+
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk018_short1_cover.jpg ... tk018_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. Who Poisoned Emperor Babur? #Shorts  |  بابر کو زہر کس نے دیا؟  |  day 1 13:00
+2. 12,000 vs 100,000? The Truth About Panipat #Shorts  |  بارہ ہزار بمقابلہ ایک لاکھ؟  |  day 1 15:00
+3. The Order Nobody Understood: Bring Me Carts #Shorts  |  بابر کا عجیب حکم: گاڑیاں لاؤ  |  day 1 17:00
+4. The Boy Who Became King at Twelve #Shorts  |  بارہ سال کا بادشاہ، جس کا ملک چھن گیا  |  day 2 11:00
+5. Who Really Invited Babur to India? #Shorts  |  بابر کو ہندوستان کس نے بلایا؟  |  day 2 21:00
+6. The Night Raid That Almost Ended the Mughals #Shorts  |  وہ رات جب مغل ختم ہو سکتے تھے  |  day 3 11:00
+7. How a Huge Army Was Trapped by Its Own Size #Shorts  |  اتنی بڑی فوج کیسے پھنس گئی؟  |  day 3 21:00
+8. Did Cannons Really Win Panipat? #Shorts  |  کیا پانی پت توپوں نے جیتا؟  |  day 4 11:00
+9. The Sultan Who Did Not Run #Shorts  |  وہ سلطان جو بھاگا نہیں  |  day 4 21:00
+10. A Diamond That Could Feed the Whole World #Shorts  |  وہ ہیرا جس سے پوری دنیا کھانا کھا سکتی تھی  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Poisoning, Agra, December 1526; vomit given to a dog; dog swelled, could not rise until midday, did not die | Baburnama (quoted text); Smithsonian essay VII | high
+Plot by Ibrahim's mother; less than half the poison used, the rest thrown into the stove; property taken, kept under guard | Baburnama | high
+Babur king of Fergana 1494 aged about twelve; Timur on father's side, Genghis Khan on mother's | World History Encyclopedia; Wikipedia | high
+Samarkand 1497 after seven months, held about 100 days; lost again 1501; lost a third time | World History Encyclopedia; Wikipedia | high
+Kabul 1504; ruled 22 years | World History Encyclopedia | high
+Lodi sultans 1451, 1489, 1517; Ibrahim's harshness and revolts; brother Jalal Khan | Wikipedia; History of War | high
+Dilawar Khan shown nobles hanging in the dungeon | History of War (chroniclers' story) | medium (script says "the story goes")
+Daulat Khan and Alam Khan invited Babur | Wikipedia; History of War; New World Encyclopedia | high
+Rana Sanga's message | Baburnama only; disputed | script gives both sides
+1524 Lahore; Daulat given Jalandhar and Sultanpur | Wikipedia (Daulat Khan Lodi) | high
+Left Kabul 17 November 1525 | Baburnama (Beveridge) | high
+12,000 at the Indus, servants included | Baburnama; History of War | high
+Two swords hung round Daulat Khan's neck; he died a captive soon after | Baburnama | medium-high
+Humayun's first victory 26 February 1526 near Hisar Firoza | History of War | high
+100,000 men and 1,000 elephants = what people estimated | Baburnama | high; Chandra 50-70,000; panipat.gov.in 30-40,000 fighters
+700 carts tied with hide ropes in the Ottoman way; gaps for 100-150 horsemen; town on the right, ditch and branches on the left | Baburnama; Chandra; History of War | high
+A week of waiting; night raid of 4-5,000 men failed; Ibrahim did not pursue | History of War (from Baburnama) | high
+Battle from the sun a spear high until midday | Baburnama (Lane-Poole) | high
+Cannon frightened the elephants | Chandra; panipat.gov.in | medium ("it is said")
+Archers did most of the work | History of War, from Babur's own account | medium (an interpretation, said so)
+Ibrahim found in the afternoon among 5-6,000 dead; 15-16,000 or 40-50,000 dead in all | Baburnama | high as Babur's figures
+Raja Bikramajit of Gwalior died on Ibrahim's side | Baburnama | high
+Diamond = two and a half days' food for the world; given back to Humayun | Baburnama | high; that it is the Koh-i-Noor: not proven (Dalrymple and Anand)
+Treasure given away; a coin for every person in the Kabul province | Smithsonian essay VII | high
+Heat; commanders wanted to leave; Khwaja Kalan went; garden on the Jumna called "Kabul" | Smithsonian essay VII | high
+Babur died 26 December 1530 aged 47; later buried in Kabul | Wikipedia; Smithsonian | high
+Ibrahim's tomb in Panipat near the dargah of Bu Ali Shah Qalandar | Wikipedia | high

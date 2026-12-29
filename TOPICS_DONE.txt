@@ -37,6 +37,8 @@ tk016 | new order 6 | Tariq bin Ziyad – तारिक़ बिन ज़ि
 
 tk017 | roadmap 19 | Mahmud of Ghazni: facts vs myths – महमूद ग़ज़नवी का सच – محمود غزنوی کا سچ | 2026-12-29
 
+tk018 | roadmap 30 | First Battle of Panipat 1526 – पानीपत की पहली जंग – پانی پت کی پہلی جنگ | 2026-12-29
+
 PRIORITY LIST (user, 2026-12-09): Mahmud of Ghazni and ALL the Panipat battles must be in the queue. Order (2 region, then 1 Islamic):
   tk017 Mahmud of Ghazni - facts vs myths (roadmap 19)
   tk018 First Battle of Panipat (1526) - Babur vs Ibrahim Lodi (roadmap 30)
@@ -45,4 +47,4 @@ PRIORITY LIST (user, 2026-12-09): Mahmud of Ghazni and ALL the Panipat battles m
   tk021 Third Battle of Panipat (1761) - Durranis vs Marathas (roadmap 44)
   then East India Company, Third Anglo-Afghan War, etc.
 
-NEXT: tk018 = First Battle of Panipat (1526) - Babur vs Ibrahim Lodi
+NEXT: tk019 = Hazrat Umar (Islamic)

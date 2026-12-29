@@ -1,0 +1,3673 @@
+{
+ "id": "tk018",
+ "format": 2,
+ "style": "pen",
+ "music": "steppe",
+ "title": "First Battle of Panipat 1526 – पानीपत की पहली जंग – پانی پت کی پہلی جنگ",
+ "thumb_text": "Battle of Panipat",
+ "thumb_ur": "پانی پت کی پہلی جنگ",
+ "thumb_sub": "12,000 vs 100,000?",
+ "scenes": [
+  {
+   "text_on_screen": "Agra, December 1526",
+   "narration_ur": "آگرہ، دسمبر پندرہ سو چھبیس، جمعے کی شام۔ ایک بادشاہ کھانا کھا رہا ہے۔ چند لقمے، اور اس کی طبیعت بگڑ جاتی ہے۔ اسے زندگی میں کھانے کے بعد کبھی قے نہیں ہوئی تھی۔ وہ حکم دیتا ہے: باورچی کو پکڑ لو، اور یہ قے ایک کتے کے آگے ڈالو۔ تھوڑی دیر میں کتے کا پیٹ پھول جاتا ہے، اور وہ اٹھ نہیں پاتا۔ کھانے میں زہر تھا۔ زہر کس نے بھیجا تھا؟ ایک بوڑھی ماں نے، جس کا بیٹا آٹھ مہینے پہلے اسی بادشاہ سے لڑتے ہوئے مارا گیا تھا۔ بادشاہ کا نام تھا بابر۔ بیٹے کا نام تھا ابراہیم لودھی۔ اور وہ میدان تھا: پانی پت۔ کہتے ہیں وہاں بارہ ہزار آدمی ایک لاکھ کے سامنے کھڑے تھے، اور دوپہر تک فیصلہ ہو گیا۔ یہ کیسے ممکن ہوا، اور اس میں سچ کتنا ہے؟",
+   "narration_say": "آگرہ، دسمبر پندرہ سو چھبیس، جمعے کی شام۔ ایک بادشاہ کھانا کھا رہا ہے۔ چند لقمے، اور اس کی طبیعت بگڑ جاتی ہے۔ اسے زندگی میں کھانے کے بعد کبھی قے نہیں ہوئی تھی۔ وہ حکم دیتا ہے: باورچی کو پکڑ لو، اور یہ قے ایک کتے کے آگے ڈالو۔ تھوڑی دیر میں کتے کا پیٹ پھول جاتا ہے، اور وہ اٹھ نہیں پاتا۔ کھانے میں زہر تھا۔ زہر کس نے بھیجا تھا؟ ایک بوڑھی ماں نے، جس کا بیٹا آٹھ مہینے پہلے اسی بادشاہ سے لڑتے ہوئے مارا گیا تھا۔ بادشاہ کا نام تھا بابر۔ بیٹے کا نام تھا ابراہیم لودھی۔ اور وہ میدان تھا: پانی پت۔ کہتے ہیں وہاں بارہ ہزار آدمی ایک لاکھ کے سامنے کھڑے تھے، اور دوپہر تک فیصلہ ہو گیا۔ یہ کیسے ممکن ہوا، اور اس میں سچ کتنا ہے؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Agra, December 1526, a Friday evening.",
+    "A king is eating his dinner.",
+    "A few bites, and he falls violently ill.",
+    "Never in his life had he vomited after a meal.",
+    "He gives an order: seize the cook, and put this vomit before a dog.",
+    "Soon the dog's belly swells, and it cannot get up.",
+    "There was poison in the food.",
+    "Who had sent the poison?",
+    "An old mother, whose son had been killed eight months earlier fighting this very king.",
+    "The king's name was Babur.",
+    "The son's name was Ibrahim Lodi.",
+    "And the field was Panipat.",
+    "They say that twelve thousand men stood there against a hundred thousand, and by noon it was decided.",
+    "How was that possible, and how much of it is true?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_golden_city",
+     "at": 1,
+     "img": "p01_00",
+     "label": {
+      "ur": "آگرہ، دسمبر ۱۵۲۶",
+      "en": "Agra, December 1526"
+     }
+    },
+    {
+     "clip": "pen_poison_plate",
+     "at": 2,
+     "img": "p01_01"
+    },
+    {
+     "clip": "pen_poison_plate",
+     "at": 3,
+     "img": "p01_02",
+     "from": 4,
+     "zoom": 1.3,
+     "fx": 0.45
+    },
+    {
+     "clip": "pen_court_trial",
+     "at": 5,
+     "img": "p01_03",
+     "from": 2
+    },
+    {
+     "clip": "pen_sick_dog",
+     "at": 5,
+     "img": "p01_04",
+     "on": "کتے"
+    },
+    {
+     "clip": "pen_sick_dog",
+     "at": 6,
+     "img": "p01_05",
+     "from": 4,
+     "zoom": 1.25
+    },
+    {
+     "clip": "pen_poison_plate",
+     "at": 7,
+     "img": "p01_06",
+     "label": {
+      "ur": "کھانے میں زہر تھا",
+      "en": "The food was poisoned"
+     },
+     "from": 6
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 9,
+     "img": "p01_07",
+     "flip": true,
+     "from": 2
+    },
+    {
+     "clip": "pen_battle",
+     "at": 9,
+     "img": "p01_08",
+     "on": "مارا"
+    },
+    {
+     "search": "Babur",
+     "at": 10,
+     "img": "p01_09"
+    },
+    {
+     "search": "Ibrahim Khan Lodi",
+     "at": 11,
+     "img": "p01_10"
+    },
+    {
+     "ink": "elephants",
+     "at": 12,
+     "img": "p01_11",
+     "label": {
+      "ur": "پانی پت",
+      "en": "PANIPAT, 1526"
+     }
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 13,
+     "img": "p01_12",
+     "on": "ایک لاکھ"
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 14,
+     "img": "p01_13",
+     "label": {
+      "ur": "یہ کیسے ممکن ہوا؟",
+      "en": "How was it possible?"
+     }
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Who poisoned the king?",
+    "ur": "بادشاہ کو زہر کس نے دیا؟"
+   },
+   "feel": "بہت دھیمی، راز بھری آواز سے شروع کریں۔ 'کھانے میں زہر تھا' پر رکیں۔ آخری سوالوں پر آواز اوپر۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آگرہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "لقمے"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بگڑ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "زہر"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "کس"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ماں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بابر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لودھی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "ممکن"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "How do we know?",
+   "narration_ur": "اس جنگ کی سب سے بڑی گواہی ایک کتاب ہے: بابر نامہ۔ یہ کتاب کسی درباری نے نہیں، خود بابر نے لکھی، اپنی ترکی زبان میں۔ اس میں وہ اپنی جیت بھی لکھتا ہے، اور اپنی غلطیاں بھی۔ مگر ایک بات یاد رکھیں: یہ جیتنے والے کی کتاب ہے۔ ابراہیم لودھی کی اپنی لکھی ہوئی کوئی کہانی ہمارے پاس نہیں ہے۔ اس لیے آج ہم بابر کی بات سنیں گے، مگر اس کی ہر گنتی پر سوال بھی کریں گے۔ تو بابر تھا کون، اور وہ کابل سے دہلی کیوں آیا؟",
+   "narration_say": "اس جنگ کی سب سے بڑی گواہی ایک کتاب ہے: بابر نامہ۔ یہ کتاب کسی درباری نے نہیں، خود بابر نے لکھی، اپنی ترکی زبان میں۔ اس میں وہ اپنی جیت بھی لکھتا ہے، اور اپنی غلطیاں بھی۔ مگر ایک بات یاد رکھیں: یہ جیتنے والے کی کتاب ہے۔ ابراہیم لودھی کی اپنی لکھی ہوئی کوئی کہانی ہمارے پاس نہیں ہے۔ اس لیے آج ہم بابر کی بات سنیں گے، مگر اس کی ہر گنتی پر سوال بھی کریں گے۔ تو بابر تھا کون، اور وہ کابل سے دہلی کیوں آیا؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The greatest witness of this battle is a book: the Baburnama.",
+    "It was written not by a courtier but by Babur himself, in his own Turkic language.",
+    "In it he writes down his victories, and also his mistakes.",
+    "But remember one thing: this is the winner's book.",
+    "We have no story written by Ibrahim Lodi himself.",
+    "So today we will listen to Babur, but we will also question every number he gives.",
+    "So who was Babur, and why did he come from Kabul to Delhi?"
+   ],
+   "shots": [
+    {
+     "search": "Baburnama",
+     "at": 1,
+     "img": "p02_00"
+    },
+    {
+     "ink": "historian",
+     "at": 2,
+     "img": "p02_01",
+     "draw": 1.8
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 2,
+     "img": "p02_02",
+     "on": "ترکی"
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 3,
+     "img": "p02_03"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 3,
+     "img": "p02_04",
+     "on": "غلطیاں"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 4,
+     "img": "p02_05",
+     "label": {
+      "ur": "جیتنے والے کی کتاب",
+      "en": "The winner's book"
+     },
+     "from": 5,
+     "zoom": 1.2
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 5,
+     "img": "p02_06"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 6,
+     "img": "p02_07"
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 6,
+     "img": "p02_08",
+     "on": "گنتی"
+    },
+    {
+     "search": "Babur",
+     "at": 7,
+     "img": "p02_09"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Kabul to Delhi"
+     },
+     "at": 7,
+     "img": "p02_10",
+     "on": "کابل"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "The winner's own book",
+    "ur": "جیتنے والے کی اپنی کتاب"
+   },
+   "feel": "استاد کی طرح، صاف اور آرام سے۔ 'جیتنے والے کی کتاب' پر زور۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بابر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خود"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "غلطیاں"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "یاد"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جیتنے"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "کہانی"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کون"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The boy king",
+   "narration_ur": "سن چودہ سو چورانوے، فرغانہ، جو آج زیادہ تر ازبکستان میں ہے۔ ایک لڑکا بادشاہ بنتا ہے، اور اس کی عمر صرف بارہ سال کے قریب ہے۔ باپ کی طرف سے وہ تیمور کی اولاد ہے، اور ماں کی طرف سے چنگیز خان کی۔ مگر یہ خون اسے امن نہیں، دشمن دیتا ہے، اور ان میں اس کے اپنے رشتہ دار بھی ہیں۔ چودہ سال کی عمر میں، سات مہینے کے گھیرے کے بعد، وہ تیمور کا شہر سمرقند جیت لیتا ہے۔ صرف سو دن بعد سمرقند ہاتھ سے نکل گیا، اور پیچھے سے فرغانہ بھی چھن گیا۔ اب وہ ایک ایسا بادشاہ تھا، جس کے پاس کوئی ملک نہیں تھا۔",
+   "narration_say": "سن چودہ سو چورانوے، فرغانہ {فَر-غا-نہ}، جو آج زیادہ تر ازبکستان میں ہے۔ ایک لڑکا بادشاہ بنتا ہے، اور اس کی عمر صرف بارہ سال کے قریب ہے۔ باپ کی طرف سے وہ تیمور کی اولاد ہے، اور ماں کی طرف سے چنگیز خان کی۔ مگر یہ خون اسے امن نہیں، دشمن دیتا ہے، اور ان میں اس کے اپنے رشتہ دار بھی ہیں۔ چودہ سال کی عمر میں، سات مہینے کے گھیرے کے بعد، وہ تیمور کا شہر سمرقند {سَ-مَر-قَند} جیت لیتا ہے۔ صرف سو دن بعد سمرقند ہاتھ سے نکل گیا، اور پیچھے سے فرغانہ بھی چھن گیا۔ اب وہ ایک ایسا بادشاہ تھا، جس کے پاس کوئی ملک نہیں تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The year 1494, Fergana, which today lies mostly in Uzbekistan.",
+    "A boy becomes king, and he is only about twelve years old.",
+    "On his father's side he descends from Timur, and on his mother's side from Genghis Khan.",
+    "But this blood brings him not peace but enemies, and some of them are his own relatives.",
+    "At fourteen, after a siege of seven months, he wins Samarkand, the city of Timur.",
+    "Only a hundred days later Samarkand was gone, and behind his back Fergana was taken too.",
+    "Now he was a king without a country."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Fergana",
+        40.39,
+        71.78,
+        "Uzbekistan"
+       ]
+      ],
+      "routes": "none",
+      "title": "Fergana, 1494"
+     },
+     "at": 1,
+     "img": "p03_00"
+    },
+    {
+     "clip": "pen_boy_king",
+     "at": 2,
+     "img": "p03_01",
+     "label": {
+      "ur": "تقریباً بارہ سال کا بادشاہ",
+      "en": "A king at about twelve"
+     }
+    },
+    {
+     "search": "Timur",
+     "at": 3,
+     "img": "p03_02"
+    },
+    {
+     "search": "Genghis Khan",
+     "at": 3,
+     "img": "p03_03",
+     "on": "ماں"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 4,
+     "img": "p03_04"
+    },
+    {
+     "search": "Samarkand",
+     "at": 5,
+     "img": "p03_05"
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 5,
+     "img": "p03_06",
+     "on": "گھیرے"
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 5,
+     "img": "p03_07",
+     "on": "جیت"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 6,
+     "img": "p03_08"
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 6,
+     "img": "p03_09",
+     "on": "فرغانہ",
+     "flip": true
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 7,
+     "img": "p03_10",
+     "label": {
+      "ur": "بادشاہ، مگر ملک کوئی نہیں",
+      "en": "A king without a country"
+     }
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "A king at about twelve",
+    "ur": "تقریباً بارہ سال کا بادشاہ"
+   },
+   "chapter": {
+    "n": 1,
+    "ur": "بے وطن بادشاہ",
+    "en": "The king without a country"
+   },
+   "feel": "کہانی کی طرح، نرم آواز۔ 'کوئی ملک نہیں تھا' آہستہ اور دکھ سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فرغانہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بارہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تیمور"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چنگیز"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دشمن"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سمرقند"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "سو"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ملک"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Kabul, 1504",
+   "narration_ur": "اگلے کچھ سال بابر پہاڑوں میں بھٹکتا رہا، تھوڑے سے ساتھیوں کے ساتھ۔ ازبک سردار شیبانی خان نے اسے سمرقند سے دوسری بار بھی نکال دیا۔ پھر سن پندرہ سو چار میں اس نے ہندوکش پار کیا، اور کابل لے لیا۔ اس وقت اس کی عمر صرف اکیس سال تھی۔ کابل بائیس سال اس کا گھر رہا، مگر اس کا دل سمرقند میں اٹکا رہا۔ اس نے تیسری بار کوشش کی، اور تیسری بار بھی سمرقند کھو دیا۔ جب شمال کا دروازہ بند ہو گیا، تو بابر نے جنوب کی طرف دیکھا۔ وہاں ایک بہت امیر سلطنت تھی: دہلی۔ اور اس سلطنت کے اندر آگ لگی ہوئی تھی۔",
+   "narration_say": "اگلے کچھ سال بابر پہاڑوں میں بھٹکتا رہا، تھوڑے سے ساتھیوں کے ساتھ۔ ازبک سردار شیبانی {شَے-با-نی} خان نے اسے سمرقند سے دوسری بار بھی نکال دیا۔ پھر سن پندرہ سو چار میں اس نے ہندوکش {ہِن-دو-کُش} پار کیا، اور کابل لے لیا۔ اس وقت اس کی عمر صرف اکیس سال تھی۔ کابل بائیس سال اس کا گھر رہا، مگر اس کا دل سمرقند میں اٹکا رہا۔ اس نے تیسری بار کوشش کی، اور تیسری بار بھی سمرقند کھو دیا۔ جب شمال کا دروازہ بند ہو گیا، تو بابر نے جنوب کی طرف دیکھا۔ وہاں ایک بہت امیر سلطنت تھی: دہلی۔ اور اس سلطنت کے اندر آگ لگی ہوئی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "For the next few years Babur wandered in the mountains with a handful of companions.",
+    "The Uzbek leader Shaybani Khan drove him out of Samarkand a second time.",
+    "Then in 1504 he crossed the Hindu Kush and took Kabul.",
+    "He was only twenty-one years old.",
+    "Kabul was his home for twenty-two years, but his heart stayed in Samarkand.",
+    "He tried a third time, and a third time he lost Samarkand.",
+    "When the door to the north closed, Babur looked to the south.",
+    "There lay a very rich empire: Delhi.",
+    "And inside that empire a fire was burning."
+   ],
+   "shots": [
+    {
+     "clip": "pen_snow_pass",
+     "at": 1,
+     "img": "p04_00"
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 1,
+     "img": "p04_01",
+     "on": "ساتھیوں",
+     "flip": true
+    },
+    {
+     "search": "Muhammad Shaybani",
+     "at": 2,
+     "img": "p04_02"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 2,
+     "img": "p04_03",
+     "on": "نکال",
+     "flip": true
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Samarkand",
+        39.65,
+        66.96,
+        "Uzbekistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "1504: over the Hindu Kush to Kabul"
+     },
+     "at": 3,
+     "img": "p04_04"
+    },
+    {
+     "clip": "pen_snow_pass",
+     "at": 3,
+     "img": "p04_05",
+     "on": "ہندوکش",
+     "from": 4
+    },
+    {
+     "clip": "pen_village",
+     "at": 4,
+     "img": "p04_06"
+    },
+    {
+     "search": "Kabul",
+     "at": 5,
+     "img": "p04_07"
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 5,
+     "img": "p04_08",
+     "on": "دل"
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 5,
+     "img": "p04_09",
+     "on": "سمرقند",
+     "flip": true
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 6,
+     "img": "p04_10"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 6,
+     "img": "p04_11",
+     "on": "کھو",
+     "from": 4
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 7,
+     "img": "p04_12"
+    },
+    {
+     "ink": "treasure",
+     "at": 8,
+     "img": "p04_13",
+     "label": {
+      "ur": "دہلی: ایک امیر سلطنت",
+      "en": "Delhi: a rich empire"
+     }
+    },
+    {
+     "clip": "pen_city_burning",
+     "at": 9,
+     "img": "p04_14"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "22 years in Kabul",
+    "ur": "کابل میں بائیس سال"
+   },
+   "feel": "سفر کا احساس، پھر امید۔ آخری جملہ دھیما اور معنی خیز۔",
+   "delivery": [
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "بھٹکتا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شیبانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کابل"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "گھر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "سمرقند"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "تیسری"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جنوب"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دہلی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "آگ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The angry court of Delhi",
+   "narration_ur": "دہلی پر ایک افغان خاندان کی حکومت تھی: لودھی۔ سن چودہ سو اکیاون میں بہلول لودھی نے تخت لیا، پھر سکندر لودھی آیا، اور پندرہ سو سترہ میں ابراہیم۔ ابراہیم نے بڑے افغان سرداروں پر سختی شروع کی، اور ایک کے بعد ایک بغاوت ہونے لگی۔ اس کا اپنا بھائی جلال خان بھی اس کے خلاف کھڑا ہو گیا۔ ابراہیم نے تلوار سے ڈر تو پیدا کر لیا، مگر وفاداری نہیں۔ اور لاہور میں بیٹھا ایک آدمی یہ سب دیکھ رہا تھا۔",
+   "narration_say": "دہلی پر ایک افغان خاندان کی حکومت تھی: لودھی۔ سن چودہ سو اکیاون میں بہلول {بَہ-لول} لودھی نے تخت لیا، پھر سکندر لودھی آیا، اور پندرہ سو سترہ میں ابراہیم۔ ابراہیم نے بڑے افغان سرداروں پر سختی شروع کی، اور ایک کے بعد ایک بغاوت ہونے لگی۔ اس کا اپنا بھائی جلال خان بھی اس کے خلاف کھڑا ہو گیا۔ ابراہیم نے تلوار سے ڈر تو پیدا کر لیا، مگر وفاداری نہیں۔ اور لاہور میں بیٹھا ایک آدمی یہ سب دیکھ رہا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Delhi was ruled by an Afghan family: the Lodis.",
+    "In 1451 Bahlul Lodi took the throne, then came Sikandar Lodi, and in 1517 Ibrahim.",
+    "Ibrahim began to treat the great Afghan nobles harshly, and one revolt followed another.",
+    "Even his own brother Jalal Khan stood up against him.",
+    "With the sword Ibrahim created fear, but not loyalty.",
+    "And a man sitting in Lahore was watching all this."
+   ],
+   "shots": [
+    {
+     "search": "Bahlul Khan Lodi",
+     "at": 1,
+     "img": "p05_00"
+    },
+    {
+     "ink": "throne",
+     "at": 2,
+     "img": "p05_01",
+     "label": {
+      "ur": "لودھی: دہلی کے افغان سلطان",
+      "en": "The Lodis, Afghan sultans of Delhi"
+     }
+    },
+    {
+     "search": "Sikandar Khan Lodi",
+     "at": 2,
+     "img": "p05_02",
+     "on": "سکندر"
+    },
+    {
+     "search": "Ibrahim Khan Lodi",
+     "at": 2,
+     "img": "p05_03",
+     "on": "ابراہیم"
+    },
+    {
+     "clip": "pen_court_trial",
+     "at": 3,
+     "img": "p05_04"
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 3,
+     "img": "p05_05",
+     "on": "بغاوت"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 4,
+     "img": "p05_06"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 5,
+     "img": "p05_07"
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 5,
+     "img": "p05_08",
+     "on": "وفاداری"
+    },
+    {
+     "clip": "pen_tower_lord",
+     "at": 6,
+     "img": "p05_09",
+     "label": {
+      "ur": "لاہور",
+      "en": "Lahore"
+     }
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The last Lodi sultan",
+    "ur": "آخری لودھی سلطان"
+   },
+   "chapter": {
+    "n": 2,
+    "ur": "دہلی کا ناراض دربار",
+    "en": "The angry court of Delhi"
+   },
+   "feel": "درباری ماحول، سنجیدہ۔ 'وفاداری نہیں' پر زور، پھر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لودھی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ابراہیم"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بغاوت"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بھائی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ڈر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "وفاداری"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "لاہور"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who invited Babur?",
+   "narration_ur": "اس آدمی کا نام تھا دولت خان لودھی، پنجاب کا گورنر۔ ابراہیم نے اسے دربار میں بلایا، مگر وہ ڈر گیا، اور اپنے بیٹے دلاور خان کو بھیج دیا۔ روایت ہے کہ سلطان دلاور کو قید خانے میں لے گیا، اور دیواروں سے لٹکے ہوئے سردار دکھائے۔ پیغام صاف تھا۔ دلاور بھاگ کر لاہور پہنچا، اور باپ کو سب بتا دیا۔ اب دولت خان نے وہ کام کیا، جس نے ہندوستان کی تاریخ بدل دی۔ اس نے کابل پیغام بھیجا: آئیے، ابراہیم کو ہٹا دیں۔ ابراہیم کا اپنا چچا عالم خان بھی بابر سے جا ملا۔ بابر لکھتا ہے کہ میواڑ کے رانا سانگا نے بھی ایسا ہی پیغام بھیجا تھا، مگر کچھ مؤرخ یہ بات نہیں مانتے۔ تو یہ یاد رکھیں: بابر کو بلانے والے خود لودھی تھے۔",
+   "narration_say": "اس آدمی کا نام تھا دولت خان لودھی، پنجاب کا گورنر۔ ابراہیم نے اسے دربار میں بلایا، مگر وہ ڈر گیا، اور اپنے بیٹے دلاور خان کو بھیج دیا۔ روایت ہے کہ سلطان دلاور کو قید خانے میں لے گیا، اور دیواروں سے لٹکے ہوئے سردار دکھائے۔ پیغام صاف تھا۔ دلاور بھاگ کر لاہور پہنچا، اور باپ کو سب بتا دیا۔ اب دولت خان نے وہ کام کیا، جس نے ہندوستان کی تاریخ بدل دی۔ اس نے کابل پیغام بھیجا: آئیے، ابراہیم کو ہٹا دیں۔ ابراہیم کا اپنا چچا عالم خان بھی بابر سے جا ملا۔ بابر لکھتا ہے کہ میواڑ {مے-واڑ} کے رانا سانگا {را-نا سان-گا} نے بھی ایسا ہی پیغام بھیجا تھا، مگر کچھ مؤرخ یہ بات نہیں مانتے۔ تو یہ یاد رکھیں: بابر کو بلانے والے خود لودھی تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "His name was Daulat Khan Lodi, the governor of the Punjab.",
+    "Ibrahim summoned him to court, but he was afraid, and sent his son Dilawar Khan instead.",
+    "The story goes that the sultan took Dilawar into a dungeon and showed him nobles hanging from the walls.",
+    "The message was clear.",
+    "Dilawar fled to Lahore and told his father everything.",
+    "Now Daulat Khan did the thing that changed the history of India.",
+    "He sent a message to Kabul: come, let us remove Ibrahim.",
+    "Ibrahim's own uncle, Alam Khan, also joined Babur.",
+    "Babur writes that Rana Sanga of Mewar sent a similar message, but some historians do not accept this.",
+    "So remember this: the men who invited Babur were Lodis themselves."
+   ],
+   "shots": [
+    {
+     "clip": "pen_tower_lord",
+     "at": 1,
+     "img": "p06_00",
+     "label": {
+      "ur": "دولت خان لودھی",
+      "en": "Daulat Khan Lodi, governor of the Punjab"
+     }
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 2,
+     "img": "p06_01"
+    },
+    {
+     "clip": "pen_village",
+     "at": 2,
+     "img": "p06_02",
+     "on": "بیٹے",
+     "flip": true
+    },
+    {
+     "clip": "pen_dungeon",
+     "at": 3,
+     "img": "p06_03"
+    },
+    {
+     "clip": "pen_dungeon",
+     "at": 4,
+     "img": "p06_04",
+     "label": {
+      "ur": "پیغام صاف تھا",
+      "en": "The message was clear"
+     },
+     "from": 5,
+     "zoom": 1.2
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 5,
+     "img": "p06_05",
+     "flip": true,
+     "from": 3
+    },
+    {
+     "clip": "pen_letter",
+     "at": 6,
+     "img": "p06_06"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Lahore",
+        31.55,
+        74.34,
+        "Pakistan"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "The invitation to Kabul"
+     },
+     "at": 7,
+     "img": "p06_07"
+    },
+    {
+     "ink": "robe",
+     "at": 7,
+     "img": "p06_08",
+     "on": "آئیے",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 8,
+     "img": "p06_09"
+    },
+    {
+     "search": "Rana Sanga",
+     "at": 9,
+     "img": "p06_10"
+    },
+    {
+     "ink": "historian",
+     "at": 9,
+     "img": "p06_11",
+     "on": "مؤرخ",
+     "draw": 0
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 10,
+     "img": "p06_12",
+     "label": {
+      "ur": "بلانے والے خود لودھی تھے",
+      "en": "The Lodis invited him"
+     }
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Come and remove Ibrahim",
+    "ur": "آئیے، ابراہیم کو ہٹا دیں"
+   },
+   "feel": "سسپنس کے ساتھ۔ قید خانے والا جملہ دھیما۔ 'خود لودھی تھے' پر پورا زور۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دولت"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "ڈر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "قید"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "صاف"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بھاگ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کابل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چچا"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "مؤرخ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خود"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who was using whom?",
+   "narration_ur": "شاید دولت خان سمجھتا تھا کہ بابر آئے گا، ابراہیم کو ہرائے گا، اور واپس چلا جائے گا۔ بابر کا خیال کچھ اور تھا۔ سن پندرہ سو چوبیس میں وہ آیا، ابراہیم کی فوج کو لاہور کے پاس ہرایا، اور لاہور اپنے پاس رکھ لیا۔ دولت خان کو لاہور کی جگہ جالندھر اور سلطان پور دیے گئے۔ کل کا دوست آج کا دشمن بن گیا۔ بابر کابل لوٹا، تو دولت خان نے پیچھے سے پنجاب واپس لینا شروع کر دیا۔ عالم خان نے اپنے بل پر دہلی پر حملہ کیا، اور بری طرح ہارا۔ اب بابر کے سامنے ایک ہی سوال تھا: ہندوستان چھوڑ دوں، یا سب کچھ داؤ پر لگا دوں؟",
+   "narration_say": "شاید دولت خان سمجھتا تھا کہ بابر آئے گا، ابراہیم کو ہرائے گا، اور واپس چلا جائے گا۔ بابر کا خیال کچھ اور تھا۔ سن پندرہ سو چوبیس میں وہ آیا، ابراہیم کی فوج کو لاہور کے پاس ہرایا، اور لاہور اپنے پاس رکھ لیا۔ دولت خان کو لاہور کی جگہ جالندھر اور سلطان پور دیے گئے۔ کل کا دوست آج کا دشمن بن گیا۔ بابر کابل لوٹا، تو دولت خان نے پیچھے سے پنجاب واپس لینا شروع کر دیا۔ عالم خان نے اپنے بل پر دہلی پر حملہ کیا، اور بری طرح ہارا۔ اب بابر کے سامنے ایک ہی سوال تھا: ہندوستان چھوڑ دوں، یا سب کچھ داؤ پر لگا دوں؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Perhaps Daulat Khan thought that Babur would come, defeat Ibrahim, and go home.",
+    "Babur had something else in mind.",
+    "In 1524 he came, beat Ibrahim's army near Lahore, and kept Lahore for himself.",
+    "Instead of Lahore, Daulat Khan was given Jalandhar and Sultanpur.",
+    "Yesterday's friend became today's enemy.",
+    "When Babur went back to Kabul, Daulat Khan began to take back the Punjab behind him.",
+    "Alam Khan attacked Delhi on his own, and was badly beaten.",
+    "Now Babur faced a single question: give up India, or stake everything?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_tower_lord",
+     "at": 1,
+     "img": "p07_00",
+     "flip": true
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 1,
+     "img": "p07_01",
+     "on": "واپس"
+    },
+    {
+     "search": "Babur",
+     "at": 2,
+     "img": "p07_02"
+    },
+    {
+     "clip": "pen_battle",
+     "at": 3,
+     "img": "p07_03"
+    },
+    {
+     "search": "Lahore Fort",
+     "at": 3,
+     "img": "p07_04",
+     "on": "لاہور اپنے"
+    },
+    {
+     "clip": "pen_robe_gift",
+     "at": 4,
+     "img": "p07_05"
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 5,
+     "img": "p07_06",
+     "label": {
+      "ur": "دوست سے دشمن",
+      "en": "From friend to enemy"
+     },
+     "from": 4
+    },
+    {
+     "clip": "pen_army_march",
+     "at": 6,
+     "img": "p07_07"
+    },
+    {
+     "ink": "siege",
+     "at": 7,
+     "img": "p07_08"
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 7,
+     "img": "p07_09",
+     "on": "ہارا"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 8,
+     "img": "p07_10",
+     "label": {
+      "ur": "چھوڑ دوں، یا داؤ پر لگا دوں؟",
+      "en": "Give up, or stake everything?"
+     }
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Friends become enemies",
+    "ur": "دوست دشمن بن گئے"
+   },
+   "feel": "تیز رفتار کہانی۔ 'بابر کا خیال کچھ اور تھا' سے پہلے رکیں۔ آخری سوال بھاری آواز میں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شاید"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "کچھ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "لاہور"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جالندھر"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "دشمن"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "پنجاب"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "داؤ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The fifth journey",
+   "narration_ur": "سترہ نومبر، پندرہ سو پچیس: بابر کابل سے نکلا۔ یہ ہندوستان کی طرف اس کا پانچواں سفر تھا۔ دریائے سندھ پار کرتے وقت گنتی ہوئی: کل بارہ ہزار آدمی، اور ان میں نوکر چاکر بھی شامل تھے۔ پنجاب میں بوڑھے دولت خان نے ہتھیار ڈال دیے۔ بابر لکھتا ہے کہ جو دو تلواریں اس نے لڑنے کے لیے کمر سے باندھی تھیں، وہی اس کے گلے میں لٹکا دی گئیں۔ پھر بابر کا سترہ سال کا بیٹا ہمایوں آگے بڑھا، اور حصار فیروزہ کے پاس اپنی پہلی جنگ جیت لی۔ دہلی کا راستہ کھل گیا تھا۔ مگر اسی راستے پر ایک بہت بڑی فوج چل پڑی تھی۔",
+   "narration_say": "سترہ نومبر، پندرہ سو پچیس: بابر کابل سے نکلا۔ یہ ہندوستان کی طرف اس کا پانچواں سفر تھا۔ دریائے سندھ پار کرتے وقت گنتی ہوئی: کل بارہ ہزار آدمی، اور ان میں نوکر چاکر بھی شامل تھے۔ پنجاب میں بوڑھے دولت خان نے ہتھیار ڈال دیے۔ بابر لکھتا ہے کہ جو دو تلواریں اس نے لڑنے کے لیے کمر سے باندھی تھیں، وہی اس کے گلے میں لٹکا دی گئیں۔ پھر بابر کا سترہ سال کا بیٹا ہمایوں آگے بڑھا، اور حصار فیروزہ {حِ-صار فی-رو-زہ} کے پاس اپنی پہلی جنگ جیت لی۔ دہلی کا راستہ کھل گیا تھا۔ مگر اسی راستے پر ایک بہت بڑی فوج چل پڑی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "17 November 1525: Babur set out from Kabul.",
+    "It was his fifth expedition towards India.",
+    "A count was made while crossing the Indus: twelve thousand men in all, servants included.",
+    "In the Punjab old Daulat Khan surrendered.",
+    "Babur writes that the two swords he had girded on to fight were hung around his neck.",
+    "Then Babur's seventeen-year-old son Humayun went ahead and won his first battle near Hisar Firoza.",
+    "The road to Delhi was open.",
+    "But on that same road a very great army had started to move."
+   ],
+   "shots": [
+    {
+     "ink": "army",
+     "at": 1,
+     "img": "p08_00",
+     "label": {
+      "ur": "۱۷ نومبر ۱۵۲۵",
+      "en": "17 November 1525"
+     }
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Lahore",
+        31.55,
+        74.34,
+        "Pakistan"
+       ],
+       [
+        "Panipat",
+        29.39,
+        76.97,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "November 1525: the fifth journey"
+     },
+     "at": 2,
+     "img": "p08_01"
+    },
+    {
+     "search": "Indus River",
+     "at": 3,
+     "img": "p08_02"
+    },
+    {
+     "clip": "pen_landing",
+     "at": 3,
+     "img": "p08_03",
+     "on": "بارہ"
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 3,
+     "img": "p08_04",
+     "on": "نوکر"
+    },
+    {
+     "ink": "captive_king",
+     "at": 4,
+     "img": "p08_05",
+     "draw": 1.5
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 5,
+     "img": "p08_06",
+     "on": "کمر",
+     "from": 2,
+     "zoom": 1.25
+    },
+    {
+     "search": "Humayun",
+     "at": 6,
+     "img": "p08_07"
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 6,
+     "img": "p08_08",
+     "on": "پہلی"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Lahore",
+        31.55,
+        74.34,
+        "Pakistan"
+       ],
+       [
+        "Panipat",
+        29.39,
+        76.97,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "The road to Delhi"
+     },
+     "at": 7,
+     "img": "p08_09"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 8,
+     "img": "p08_10"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "12,000 at the Indus",
+    "ur": "دریائے سندھ پر بارہ ہزار"
+   },
+   "chapter": {
+    "n": 3,
+    "ur": "پانچواں سفر",
+    "en": "The fifth journey"
+   },
+   "sfx": "hit",
+   "feel": "فوج کے چلنے کا جوش۔ دو تلواروں والی بات مزے سے سنائیں۔ آخری جملہ خبردار کرنے والا۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کابل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پانچواں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بارہ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "نوکر"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "تلواریں"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "ہمایوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حصار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بہت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "A hundred thousand?",
+   "narration_ur": "بارہ اپریل، پندرہ سو چھبیس: بابر پانی پت پہنچا، دہلی سے تقریباً نوے کلومیٹر شمال میں۔ خبر ملی کہ سامنے ایک لاکھ آدمی ہیں، اور ایک ہزار ہاتھی۔ بابر کے کچھ سپاہی ڈر گئے۔ مگر کیا یہ گنتی سچ تھی؟ بابر خود لکھتا ہے کہ یہ لوگوں کا اندازہ تھا۔ مؤرخ ستیش چندر پچاس سے ستر ہزار بتاتے ہیں، اور کچھ لوگ لڑنے والے صرف تیس چالیس ہزار گنتے ہیں۔ پھر بھی ابراہیم کی فوج بابر سے کئی گنا بڑی تھی۔ ابراہیم کے پاس وہ چیز تھی، جو بابر کے پاس نہیں تھی: جنگی ہاتھی۔ اور بابر کے پاس وہ چیز تھی، جو ابراہیم کے پاس نہیں تھی: توپ۔",
+   "narration_say": "بارہ اپریل، پندرہ سو چھبیس: بابر پانی پت پہنچا، دہلی سے تقریباً نوے کلومیٹر شمال میں۔ خبر ملی کہ سامنے ایک لاکھ آدمی ہیں، اور ایک ہزار ہاتھی۔ بابر کے کچھ سپاہی ڈر گئے۔ مگر کیا یہ گنتی سچ تھی؟ بابر خود لکھتا ہے کہ یہ لوگوں کا اندازہ تھا۔ مؤرخ ستیش چندر {سَ-تیش چَن-در} پچاس سے ستر ہزار بتاتے ہیں، اور کچھ لوگ لڑنے والے صرف تیس چالیس ہزار گنتے ہیں۔ پھر بھی ابراہیم کی فوج بابر سے کئی گنا بڑی تھی۔ ابراہیم کے پاس وہ چیز تھی، جو بابر کے پاس نہیں تھی: جنگی ہاتھی۔ اور بابر کے پاس وہ چیز تھی، جو ابراہیم کے پاس نہیں تھی: توپ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "12 April 1526: Babur reached Panipat, about ninety kilometres north of Delhi.",
+    "Word came that ahead were a hundred thousand men and a thousand elephants.",
+    "Some of Babur's soldiers were afraid.",
+    "But was this number true?",
+    "Babur himself writes that it was people's estimate.",
+    "The historian Satish Chandra gives fifty to seventy thousand, and some count only thirty to forty thousand fighting men.",
+    "Even so, Ibrahim's army was several times larger than Babur's.",
+    "Ibrahim had something that Babur did not have: war elephants.",
+    "And Babur had something that Ibrahim did not have: cannon."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Panipat",
+        29.39,
+        76.97,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "12 April 1526: Panipat"
+     },
+     "at": 1,
+     "img": "p09_00"
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 2,
+     "img": "p09_01",
+     "label": {
+      "ur": "ایک لاکھ؟",
+      "en": "100,000 men?"
+     }
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 2,
+     "img": "p09_02",
+     "on": "ہزار ہاتھی"
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 3,
+     "img": "p09_03"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 4,
+     "img": "p09_04",
+     "label": {
+      "ur": "کیا یہ سچ تھا؟",
+      "en": "Was it true?"
+     }
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 5,
+     "img": "p09_05"
+    },
+    {
+     "ink": "historian",
+     "at": 6,
+     "img": "p09_06",
+     "draw": 0,
+     "cam": [
+      [
+       0.45,
+       0.45,
+       1.25
+      ],
+      [
+       0.4,
+       0.55,
+       1.5
+      ]
+     ]
+    },
+    {
+     "clip": "pen_army_march",
+     "at": 6,
+     "img": "p09_07",
+     "on": "ستر"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 7,
+     "img": "p09_08"
+    },
+    {
+     "ink": "elephants",
+     "at": 8,
+     "img": "p09_09",
+     "draw": 1.5,
+     "cam": [
+      [
+       0.7,
+       0.45,
+       1.35
+      ],
+      [
+       0.66,
+       0.5,
+       1.6
+      ]
+     ]
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 9,
+     "img": "p09_10",
+     "label": {
+      "ur": "توپ",
+      "en": "Cannon"
+     }
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Was the number true?",
+    "ur": "کیا یہ گنتی سچ تھی؟"
+   },
+   "feel": "پہلے ڈر، پھر عقل کی بات۔ 'ہاتھی' اور 'توپ' پر الگ الگ زور۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "لاکھ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ڈر"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "سچ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اندازہ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "مؤرخ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہاتھی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "چیز"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "توپ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Seven hundred carts",
+   "narration_ur": "بابر نے اپنے سپاہیوں کو ایک عجیب حکم دیا: گاڑیاں لاؤ۔ آس پاس سے سات سو گاڑیاں جمع کی گئیں۔ انہیں چمڑے کے رسوں سے ایک دوسرے کے ساتھ باندھ دیا گیا، جیسے عثمانی ترک کرتے تھے۔ ہر دو گاڑیوں کے بیچ ڈھالیں رکھی گئیں، اور ان کے پیچھے بندوق والے بیٹھ گئے۔ کھلے میدان میں ایک دیوار کھڑی ہو گئی۔ دائیں طرف پانی پت کا شہر تھا، اور بائیں طرف کھائی اور کٹی ہوئی شاخیں۔ دیوار میں راستے چھوڑے گئے، اتنے چوڑے کہ سو ڈیڑھ سو گھڑ سوار ایک ساتھ نکل سکیں۔ توپیں دو ماہر آدمیوں کے ہاتھ میں تھیں: استاد علی قلی، اور مصطفیٰ۔ جال تیار تھا۔ اب صرف شکار کا انتظار تھا۔",
+   "narration_say": "بابر نے اپنے سپاہیوں کو ایک عجیب حکم دیا: گاڑیاں لاؤ۔ آس پاس سے سات سو گاڑیاں جمع کی گئیں۔ انہیں چمڑے کے رسوں سے ایک دوسرے کے ساتھ باندھ دیا گیا، جیسے عثمانی ترک کرتے تھے۔ ہر دو گاڑیوں کے بیچ ڈھالیں رکھی گئیں، اور ان کے پیچھے بندوق والے بیٹھ گئے۔ کھلے میدان میں ایک دیوار کھڑی ہو گئی۔ دائیں طرف پانی پت کا شہر تھا، اور بائیں طرف کھائی اور کٹی ہوئی شاخیں۔ دیوار میں راستے چھوڑے گئے، اتنے چوڑے کہ سو ڈیڑھ سو گھڑ سوار ایک ساتھ نکل سکیں۔ توپیں دو ماہر آدمیوں کے ہاتھ میں تھیں: استاد علی قلی {عَ-لی قُ-لی}، اور مصطفیٰ۔ جال تیار تھا۔ اب صرف شکار کا انتظار تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Babur gave his soldiers a strange order: bring carts.",
+    "Seven hundred carts were gathered from the country around.",
+    "They were tied together with ropes of hide, the way the Ottoman Turks did it.",
+    "Between every two carts shields were set up, and behind them sat the matchlock men.",
+    "A wall had risen in the open field.",
+    "On the right was the town of Panipat, and on the left a ditch and cut branches.",
+    "Gaps were left in the wall, wide enough for a hundred to a hundred and fifty horsemen to ride out together.",
+    "The guns were in the hands of two experts: Ustad Ali Quli, and Mustafa.",
+    "The trap was ready.",
+    "Now they only had to wait for the prey."
+   ],
+   "shots": [
+    {
+     "search": "Babur",
+     "at": 1,
+     "img": "p10_00"
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 1,
+     "img": "p10_01",
+     "on": "گاڑیاں"
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 2,
+     "img": "p10_02",
+     "label": {
+      "ur": "سات سو گاڑیاں",
+      "en": "700 carts"
+     },
+     "from": 3
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 3,
+     "img": "p10_03",
+     "zoom": 1.4,
+     "fx": 0.3,
+     "fy": 0.8,
+     "from": 5
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 4,
+     "img": "p10_04",
+     "zoom": 1.45,
+     "fx": 0.7,
+     "fy": 0.8,
+     "flip": true
+    },
+    {
+     "clip": "pen_battle_plan",
+     "at": 5,
+     "img": "p10_05"
+    },
+    {
+     "clip": "pen_battle_plan",
+     "at": 6,
+     "img": "p10_06",
+     "from": 2
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 7,
+     "img": "p10_07"
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 8,
+     "img": "p10_08",
+     "label": {
+      "ur": "استاد علی قلی، اور مصطفیٰ",
+      "en": "Ustad Ali Quli and Mustafa"
+     }
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 9,
+     "img": "p10_09",
+     "label": {
+      "ur": "جال تیار تھا",
+      "en": "The trap was ready"
+     },
+     "from": 6
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 10,
+     "img": "p10_10"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "A wall of carts",
+    "ur": "گاڑیوں کی دیوار"
+   },
+   "chapter": {
+    "n": 4,
+    "ur": "سات سو گاڑیاں",
+    "en": "Seven hundred carts"
+   },
+   "feel": "تیاری کا جوش، ہر چیز الگ الگ گنوائیں۔ 'جال تیار تھا' آہستہ، پھر لمبا وقفہ۔",
+   "delivery": [
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "عجیب"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سات"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چمڑے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "عثمانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بندوق"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کھائی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "راستے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "استاد"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "جال"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "شکار"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "A week of silence",
+   "narration_ur": "مگر ابراہیم نہیں آیا۔ ایک دن، دو دن، پورا ایک ہفتہ۔ بابر کے سوار روز دشمن کے خیموں تک جاتے، تیر چلاتے، اور للکارتے۔ کوئی جواب نہیں۔ پھر بابر نے خطرہ مول لیا: رات کے اندھیرے میں چار پانچ ہزار آدمی حملے کے لیے بھیج دیے۔ وہ راستے میں بکھر گئے، اور صبح ہوئی تو دشمن کے بالکل سامنے کھڑے تھے۔ بابر کی پوری مہم اسی صبح ختم ہو سکتی تھی۔ مگر ابراہیم نے پیچھا نہیں کیا۔ کیا یہی اس کی سب سے بڑی غلطی تھی؟ کیونکہ اگلا موقع اسے پھر کبھی نہیں ملا۔",
+   "narration_say": "مگر ابراہیم نہیں آیا۔ ایک دن، دو دن، پورا ایک ہفتہ۔ بابر کے سوار روز دشمن کے خیموں تک جاتے، تیر چلاتے، اور للکارتے۔ کوئی جواب نہیں۔ پھر بابر نے خطرہ مول لیا: رات کے اندھیرے میں چار پانچ ہزار آدمی حملے کے لیے بھیج دیے۔ وہ راستے میں بکھر گئے، اور صبح ہوئی تو دشمن کے بالکل سامنے کھڑے تھے۔ بابر کی پوری مہم اسی صبح ختم ہو سکتی تھی۔ مگر ابراہیم نے پیچھا نہیں کیا۔ کیا یہی اس کی سب سے بڑی غلطی تھی؟ کیونکہ اگلا موقع اسے پھر کبھی نہیں ملا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "But Ibrahim did not come.",
+    "One day, two days, a whole week.",
+    "Every day Babur's horsemen rode up to the enemy tents, shot arrows, and shouted challenges.",
+    "No answer.",
+    "Then Babur took a risk: in the dark of night he sent four to five thousand men to attack.",
+    "They lost their order on the way, and when morning came they stood right in front of the enemy.",
+    "Babur's whole campaign could have ended that very morning.",
+    "But Ibrahim did not pursue them.",
+    "Was this his greatest mistake?",
+    "Because he never got another chance."
+   ],
+   "shots": [
+    {
+     "clip": "pen_tower_lord",
+     "at": 1,
+     "img": "p11_00"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 2,
+     "img": "p11_01",
+     "label": {
+      "ur": "ایک ہفتہ خاموشی",
+      "en": "A week of silence"
+     },
+     "from": 3
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 3,
+     "img": "p11_02"
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 3,
+     "img": "p11_03",
+     "on": "تیر"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 4,
+     "img": "p11_04",
+     "zoom": 1.3
+    },
+    {
+     "clip": "pen_night_raid",
+     "at": 5,
+     "img": "p11_05"
+    },
+    {
+     "clip": "pen_night_raid",
+     "at": 6,
+     "img": "p11_06",
+     "zoom": 1.25,
+     "from": 4
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 6,
+     "img": "p11_07",
+     "on": "سامنے"
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 7,
+     "img": "p11_08"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 8,
+     "img": "p11_09",
+     "flip": true
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 9,
+     "img": "p11_10",
+     "label": {
+      "ur": "سب سے بڑی غلطی؟",
+      "en": "His greatest mistake?"
+     }
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 10,
+     "img": "p11_11",
+     "from": 4
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "He does not come",
+    "ur": "وہ آتا ہی نہیں"
+   },
+   "feel": "خاموشی کو محسوس کرائیں: چھوٹے جملے، لمبے وقفے۔ رات کا حملہ تیز اور دھیمی آواز میں۔",
+   "delivery": [
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "نہیں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہفتہ"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "جواب"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "رات"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بکھر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ختم"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "پیچھا"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "غلطی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "21 April 1526",
+   "narration_ur": "اکیس اپریل، پندرہ سو چھبیس، صبح سویرے۔ خبر آتی ہے: ابراہیم کی پوری فوج چل پڑی ہے۔ سورج نیزہ بھر اوپر آیا تھا کہ جنگ شروع ہو گئی۔ ابراہیم کے سوار پوری رفتار سے آگے بڑھے۔ پھر انہیں گاڑیوں کی دیوار نظر آئی، اور ان کے قدم سست پڑ گئے۔ پیچھے والے دھکیل رہے تھے، آگے والے رک رہے تھے۔ اتنی بڑی فوج ایک تنگ جگہ میں پھنس گئی۔ جو تعداد ابراہیم کی طاقت تھی، وہی اب اس کی مصیبت بن گئی۔ اور اسی لمحے بابر نے اپنی چھپی ہوئی چال چلی۔",
+   "narration_say": "اکیس اپریل، پندرہ سو چھبیس، صبح سویرے۔ خبر آتی ہے: ابراہیم کی پوری فوج چل پڑی ہے۔ سورج نیزہ بھر اوپر آیا تھا کہ جنگ شروع ہو گئی۔ ابراہیم کے سوار پوری رفتار سے آگے بڑھے۔ پھر انہیں گاڑیوں کی دیوار نظر آئی، اور ان کے قدم سست پڑ گئے۔ پیچھے والے دھکیل رہے تھے، آگے والے رک رہے تھے۔ اتنی بڑی فوج ایک تنگ جگہ میں پھنس گئی۔ جو تعداد ابراہیم کی طاقت تھی، وہی اب اس کی مصیبت بن گئی۔ اور اسی لمحے بابر نے اپنی چھپی ہوئی چال چلی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "21 April 1526, early morning.",
+    "News comes: Ibrahim's whole army is on the move.",
+    "The sun had risen a spear's height when the battle began.",
+    "Ibrahim's horsemen came on at full speed.",
+    "Then they saw the wall of carts, and they slowed down.",
+    "Those behind were pushing, those in front were stopping.",
+    "So large an army was stuck in a narrow place.",
+    "The numbers that were Ibrahim's strength had now become his misfortune.",
+    "And at that moment Babur played his hidden move."
+   ],
+   "shots": [
+    {
+     "clip": "pen_village",
+     "at": 1,
+     "img": "p12_00",
+     "label": {
+      "ur": "۲۱ اپریل ۱۵۲۶",
+      "en": "21 April 1526"
+     }
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 2,
+     "img": "p12_01"
+    },
+    {
+     "clip": "pen_army_march",
+     "at": 2,
+     "img": "p12_02",
+     "on": "پوری فوج"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 3,
+     "img": "p12_03"
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 4,
+     "img": "p12_04"
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 5,
+     "img": "p12_05",
+     "from": 2
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 6,
+     "img": "p12_06"
+    },
+    {
+     "clip": "pen_battle_plan",
+     "at": 7,
+     "img": "p12_07",
+     "from": 3
+    },
+    {
+     "clip": "pen_battle",
+     "at": 7,
+     "img": "p12_08",
+     "on": "پھنس"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 8,
+     "img": "p12_09",
+     "label": {
+      "ur": "طاقت ہی مصیبت بن گئی",
+      "en": "His strength became his ruin"
+     },
+     "from": 4
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 9,
+     "img": "p12_10"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Trapped by his own numbers",
+    "ur": "اپنی ہی تعداد میں پھنسا ہوا"
+   },
+   "chapter": {
+    "n": 5,
+    "ur": "اکیس اپریل کی صبح",
+    "en": "The morning of 21 April"
+   },
+   "sfx": "hit",
+   "feel": "جنگ کا منظر۔ شروع دھیما، پھر رفتار تیز ہوتی جائے۔ 'مصیبت بن گئی' پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اکیس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سورج"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "سوار"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دیوار"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دھکیل"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تنگ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "مصیبت"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "چھپی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Tulughma",
+   "narration_ur": "بابر کی فوج کے دونوں کناروں پر خاص دستے کھڑے تھے۔ ان کا کام سامنے سے لڑنا نہیں، گھوم کر دشمن کے پیچھے پہنچنا تھا۔ اس چال کا نام تھا تلغمہ۔ دائیں طرف سے ایک دستہ نکلا، بائیں طرف سے دوسرا، اور دونوں ابراہیم کی فوج کے پیچھے جا پہنچے۔ اب تیر سامنے سے بھی آ رہے تھے، دائیں بائیں سے بھی، اور پیچھے سے بھی۔ بیچ میں علی قلی اور مصطفیٰ کی توپیں گرج رہی تھیں۔ کہا جاتا ہے کہ دھماکوں سے ہاتھی بدک گئے، اور اپنے ہی سپاہیوں کو روندنے لگے۔ تو کیا یہ جنگ توپوں نے جیتی؟ بابر کی اپنی کتاب پڑھیں، تو زیادہ کام تیر اندازوں کا نظر آتا ہے۔ توپ نے ڈرایا، گھیرے نے ہرایا۔ دوپہر تک سب ختم ہو چکا تھا۔",
+   "narration_say": "بابر کی فوج کے دونوں کناروں پر خاص دستے کھڑے تھے۔ ان کا کام سامنے سے لڑنا نہیں، گھوم کر دشمن کے پیچھے پہنچنا تھا۔ اس چال کا نام تھا تلغمہ {تُ-لُغ-مہ}۔ دائیں طرف سے ایک دستہ نکلا، بائیں طرف سے دوسرا، اور دونوں ابراہیم کی فوج کے پیچھے جا پہنچے۔ اب تیر سامنے سے بھی آ رہے تھے، دائیں بائیں سے بھی، اور پیچھے سے بھی۔ بیچ میں علی قلی اور مصطفیٰ کی توپیں گرج رہی تھیں۔ کہا جاتا ہے کہ دھماکوں سے ہاتھی بدک گئے، اور اپنے ہی سپاہیوں کو روندنے لگے۔ تو کیا یہ جنگ توپوں نے جیتی؟ بابر کی اپنی کتاب پڑھیں، تو زیادہ کام تیر اندازوں کا نظر آتا ہے۔ توپ نے ڈرایا، گھیرے نے ہرایا۔ دوپہر تک سب ختم ہو چکا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On both ends of Babur's army stood special troops.",
+    "Their task was not to fight from the front but to wheel around behind the enemy.",
+    "This manoeuvre was called the tulughma.",
+    "One troop rode out from the right, another from the left, and both reached the rear of Ibrahim's army.",
+    "Now arrows came from the front, from the left and right, and from behind.",
+    "In the centre the guns of Ali Quli and Mustafa were thundering.",
+    "It is said that the explosions frightened the elephants, and they began to trample their own men.",
+    "So was this battle won by the cannon?",
+    "If you read Babur's own book, most of the work seems to have been done by the archers.",
+    "The cannon frightened them; the encirclement defeated them.",
+    "By noon it was all over."
+   ],
+   "shots": [
+    {
+     "clip": "pen_battle_plan",
+     "at": 1,
+     "img": "p13_00",
+     "from": 4
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 2,
+     "img": "p13_01",
+     "flip": true
+    },
+    {
+     "clip": "pen_battle_plan",
+     "at": 3,
+     "img": "p13_02",
+     "label": {
+      "ur": "تلغمہ",
+      "en": "The tulughma"
+     },
+     "from": 5
+    },
+    {
+     "clip": "pen_battle_plan",
+     "at": 4,
+     "img": "p13_03",
+     "zoom": 1.15,
+     "from": 5
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 5,
+     "img": "p13_04"
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 6,
+     "img": "p13_05"
+    },
+    {
+     "ink": "elephants",
+     "at": 7,
+     "img": "p13_06",
+     "draw": 1.3,
+     "cam": [
+      [
+       0.78,
+       0.5,
+       1.25
+      ],
+      [
+       0.66,
+       0.55,
+       1.5
+      ]
+     ]
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 7,
+     "img": "p13_07",
+     "on": "روندنے",
+     "zoom": 1.3
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 8,
+     "img": "p13_08",
+     "label": {
+      "ur": "کیا توپوں نے جیتا؟",
+      "en": "Did the cannon win it?"
+     }
+    },
+    {
+     "search": "First Battle of Panipat",
+     "at": 9,
+     "img": "p13_09"
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 9,
+     "img": "p13_10",
+     "on": "تیر",
+     "from": 4
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 10,
+     "img": "p13_11",
+     "from": 4
+    },
+    {
+     "clip": "pen_battle",
+     "at": 10,
+     "img": "p13_12",
+     "on": "گھیرے"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 11,
+     "img": "p13_13"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Surrounded",
+    "ur": "چاروں طرف سے گھیرا"
+   },
+   "feel": "سب سے پرجوش سین۔ 'تلغمہ' صاف بولیں۔ آخر میں آواز نیچے لائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کناروں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پیچھے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تلغمہ"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دائیں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "توپیں"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "ہاتھی"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "جیتی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "ڈرایا"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دوپہر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The sultan who did not run",
+   "narration_ur": "سہ پہر کو لاشوں کے ایک ڈھیر میں ایک چہرہ پہچانا گیا۔ یہ سلطان ابراہیم لودھی تھا۔ وہ بھاگا نہیں تھا۔ بابر لکھتا ہے کہ اس کے آس پاس پانچ چھ ہزار آدمی مرے پڑے تھے۔ گوالیار کے راجا بکرماجیت بھی اسی دن ابراہیم کی طرف سے لڑتے ہوئے مارے گئے۔ یعنی یہ ہندو اور مسلمان کی جنگ نہیں تھی۔ دونوں بادشاہ مسلمان تھے، اور لڑائی تخت کی تھی۔ بابر کے لوگوں نے مرنے والوں کا اندازہ پندرہ سولہ ہزار لگایا، مگر آگرے والوں نے چالیس پچاس ہزار بتایا۔ سچی گنتی کوئی نہیں جانتا۔ تین سو سال پرانی دہلی سلطنت آدھے دن میں ختم ہو گئی۔",
+   "narration_say": "سہ پہر کو لاشوں کے ایک ڈھیر میں ایک چہرہ پہچانا گیا۔ یہ سلطان ابراہیم لودھی تھا۔ وہ بھاگا نہیں تھا۔ بابر لکھتا ہے کہ اس کے آس پاس پانچ چھ ہزار آدمی مرے پڑے تھے۔ گوالیار کے راجا بکرماجیت {بِک-رَ-ما-جیت} بھی اسی دن ابراہیم کی طرف سے لڑتے ہوئے مارے گئے۔ یعنی یہ ہندو اور مسلمان کی جنگ نہیں تھی۔ دونوں بادشاہ مسلمان تھے، اور لڑائی تخت کی تھی۔ بابر کے لوگوں نے مرنے والوں کا اندازہ پندرہ سولہ ہزار لگایا، مگر آگرے والوں نے چالیس پچاس ہزار بتایا۔ سچی گنتی کوئی نہیں جانتا۔ تین سو سال پرانی دہلی سلطنت آدھے دن میں ختم ہو گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In the afternoon one face was recognised in a heap of the dead.",
+    "It was Sultan Ibrahim Lodi.",
+    "He had not run away.",
+    "Babur writes that five or six thousand men lay dead around him.",
+    "Raja Bikramajit of Gwalior also died that day, fighting on Ibrahim's side.",
+    "So this was not a war of Hindu against Muslim.",
+    "Both kings were Muslims, and the fight was for a throne.",
+    "Babur's men estimated fifteen to sixteen thousand dead, but the people of Agra said forty to fifty thousand.",
+    "Nobody knows the true count.",
+    "The Delhi Sultanate, three hundred years old, ended in half a day."
+   ],
+   "shots": [
+    {
+     "clip": "pen_retreat",
+     "at": 1,
+     "img": "p14_00",
+     "flip": true
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 1,
+     "img": "p14_01",
+     "on": "چہرہ"
+    },
+    {
+     "search": "Ibrahim Khan Lodi",
+     "at": 2,
+     "img": "p14_02"
+    },
+    {
+     "clip": "pen_kingdom_falls",
+     "at": 3,
+     "img": "p14_03",
+     "label": {
+      "ur": "وہ بھاگا نہیں تھا",
+      "en": "He had not run away"
+     }
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 4,
+     "img": "p14_04",
+     "from": 4
+    },
+    {
+     "search": "Gwalior Fort",
+     "at": 5,
+     "img": "p14_05"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 6,
+     "img": "p14_06"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 7,
+     "img": "p14_07",
+     "on": "تخت"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 8,
+     "img": "p14_08"
+    },
+    {
+     "clip": "pen_village",
+     "at": 8,
+     "img": "p14_09",
+     "on": "آگرے"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 9,
+     "img": "p14_10",
+     "zoom": 1.2
+    },
+    {
+     "search": "Delhi Sultanate",
+     "at": 10,
+     "img": "p14_11"
+    },
+    {
+     "clip": "pen_kingdom_falls",
+     "at": 10,
+     "img": "p14_12",
+     "on": "ختم",
+     "from": 5
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "He did not run",
+    "ur": "وہ بھاگا نہیں تھا"
+   },
+   "feel": "بہت نرم اور احترام کے ساتھ۔ 'وہ بھاگا نہیں تھا' پر لمبا وقفہ۔",
+   "delivery": [
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "لاشوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ابراہیم"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "بھاگا"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "مرے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بکرماجیت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تخت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اندازہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "سچی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "ختم"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The diamond",
+   "narration_ur": "اسی دن بابر نے ہمایوں کو آگرے دوڑایا، تاکہ وہ خزانے پر قبضہ کر لے۔ وہاں راجا بکرماجیت کا خاندان موجود تھا۔ انہوں نے ہمایوں کو جواہرات پیش کیے، اور ان میں ایک بہت بڑا ہیرا تھا۔ بابر لکھتا ہے کہ جوہریوں کے حساب سے اس کی قیمت میں پوری دنیا کو ڈھائی دن کھانا کھلایا جا سکتا تھا۔ ہمایوں نے ہیرا باپ کو پیش کیا، اور باپ نے بیٹے کو واپس دے دیا۔ کیا یہی کوہِ نور تھا؟ بہت سے لوگ یہی مانتے ہیں، مگر پکا ثبوت کسی کے پاس نہیں۔ پھر بابر نے لودھیوں کا خزانہ بانٹ دیا: ہر سپاہی کو حصہ ملا، اور کابل کے ہر آدمی کے لیے ایک سکہ بھیجا گیا۔ تھوڑے ہی وقت میں خزانہ خالی ہو گیا۔",
+   "narration_say": "اسی دن بابر نے ہمایوں کو آگرے دوڑایا، تاکہ وہ خزانے پر قبضہ کر لے۔ وہاں راجا بکرماجیت کا خاندان موجود تھا۔ انہوں نے ہمایوں کو جواہرات پیش کیے، اور ان میں ایک بہت بڑا ہیرا تھا۔ بابر لکھتا ہے کہ جوہریوں کے حساب سے اس کی قیمت میں پوری دنیا کو ڈھائی دن کھانا کھلایا جا سکتا تھا۔ ہمایوں نے ہیرا باپ کو پیش کیا، اور باپ نے بیٹے کو واپس دے دیا۔ کیا یہی کوہِ نور {کو-ہے نور} تھا؟ بہت سے لوگ یہی مانتے ہیں، مگر پکا ثبوت کسی کے پاس نہیں۔ پھر بابر نے لودھیوں کا خزانہ بانٹ دیا: ہر سپاہی کو حصہ ملا، اور کابل کے ہر آدمی کے لیے ایک سکہ بھیجا گیا۔ تھوڑے ہی وقت میں خزانہ خالی ہو گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The same day Babur sent Humayun racing to Agra to seize the treasury.",
+    "There he found the family of Raja Bikramajit.",
+    "They offered Humayun jewels, and among them was a very great diamond.",
+    "Babur writes that, by the jewellers' reckoning, its price could feed the whole world for two and a half days.",
+    "Humayun offered the diamond to his father, and the father gave it back to his son.",
+    "Was this the Koh-i-Noor?",
+    "Many people believe so, but nobody has firm proof.",
+    "Then Babur gave away the Lodi treasure: every soldier got a share, and a coin was sent for every person in Kabul.",
+    "In a short time the treasury was empty."
+   ],
+   "shots": [
+    {
+     "clip": "pen_messenger",
+     "at": 1,
+     "img": "p15_00"
+    },
+    {
+     "search": "Agra Fort",
+     "at": 1,
+     "img": "p15_01",
+     "on": "آگرے"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 2,
+     "img": "p15_02",
+     "flip": true
+    },
+    {
+     "clip": "pen_diamond",
+     "at": 3,
+     "img": "p15_03",
+     "on": "ہیرا"
+    },
+    {
+     "clip": "pen_diamond",
+     "at": 4,
+     "img": "p15_04",
+     "label": {
+      "ur": "پوری دنیا کا ڈھائی دن کا کھانا",
+      "en": "2½ days of food for the whole world"
+     },
+     "from": 3
+    },
+    {
+     "clip": "pen_robe_gift",
+     "at": 5,
+     "img": "p15_05"
+    },
+    {
+     "search": "Koh-i-Noor",
+     "at": 6,
+     "img": "p15_06"
+    },
+    {
+     "clip": "pen_diamond",
+     "at": 7,
+     "img": "p15_07",
+     "from": 6
+    },
+    {
+     "ink": "treasure",
+     "at": 8,
+     "img": "p15_08",
+     "draw": 1.3
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 8,
+     "img": "p15_09",
+     "on": "کابل"
+    },
+    {
+     "clip": "pen_treasure",
+     "at": 9,
+     "img": "p15_10"
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 9,
+     "img": "p15_11",
+     "on": "خالی"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Food for the whole world",
+    "ur": "پوری دنیا کا کھانا"
+   },
+   "chapter": {
+    "n": 6,
+    "ur": "ہیرا، گرمی اور زہر",
+    "en": "Diamond, heat and poison"
+   },
+   "feel": "حیرت اور چمک۔ 'ڈھائی دن' پر زور، کوہِ نور والا سوال راز بھری آواز میں۔",
+   "delivery": [
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "ہمایوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خاندان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہیرا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ڈھائی"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "واپس"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کوہِ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ثبوت"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "حصہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خالی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Let us go home",
+   "narration_ur": "مگر اب ایک نیا دشمن سامنے تھا: گرمی۔ سپاہی بیمار پڑنے لگے، لوگ شہر چھوڑ گئے، اور اناج ملنا مشکل ہو گیا۔ بابر کے اپنے سردار کہنے لگے: بس، اب کابل چلتے ہیں۔ یہاں تاریخ کسی اور راستے پر جا سکتی تھی۔ محمود غزنوی آیا تھا، اور واپس چلا گیا تھا۔ تیمور نے دہلی کو لوٹا تھا، اور واپس چلا گیا تھا۔ بابر نے سرداروں کو جمع کیا، پرانے دن یاد دلائے، اور بتا دیا کہ وہ نہیں جا رہا۔ اس کا پرانا دوست خواجہ کلاں پھر بھی کابل لوٹ گیا۔ بابر کو یہاں کی گرمی اور دھول پسند نہیں تھی، مگر یہاں کے کاریگر اسے بہت پسند آئے۔ اس نے جمنا کے کنارے باغ لگایا، اور لوگ اس محلے کو کابل کہنے لگے۔",
+   "narration_say": "مگر اب ایک نیا دشمن سامنے تھا: گرمی۔ سپاہی بیمار پڑنے لگے، لوگ شہر چھوڑ گئے، اور اناج ملنا مشکل ہو گیا۔ بابر کے اپنے سردار کہنے لگے: بس، اب کابل چلتے ہیں۔ یہاں تاریخ کسی اور راستے پر جا سکتی تھی۔ محمود غزنوی آیا تھا، اور واپس چلا گیا تھا۔ تیمور نے دہلی کو لوٹا تھا، اور واپس چلا گیا تھا۔ بابر نے سرداروں کو جمع کیا، پرانے دن یاد دلائے، اور بتا دیا کہ وہ نہیں جا رہا۔ اس کا پرانا دوست خواجہ کلاں {خوا-جہ کَ-لاں} پھر بھی کابل لوٹ گیا۔ بابر کو یہاں کی گرمی اور دھول پسند نہیں تھی، مگر یہاں کے کاریگر اسے بہت پسند آئے۔ اس نے جمنا کے کنارے باغ لگایا، اور لوگ اس محلے کو کابل کہنے لگے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "But now there was a new enemy: the heat.",
+    "Soldiers fell ill, people left the city, and grain was hard to find.",
+    "Babur's own commanders began to say: enough, let us go back to Kabul.",
+    "Here history could have taken another road.",
+    "Mahmud of Ghazni had come, and gone back.",
+    "Timur had plundered Delhi, and gone back.",
+    "Babur gathered his commanders, reminded them of the old days, and told them that he was not leaving.",
+    "His old friend Khwaja Kalan went back to Kabul all the same.",
+    "Babur disliked the heat and dust here, but he greatly admired the craftsmen.",
+    "He laid out a garden on the bank of the Jumna, and people began to call that quarter Kabul."
+   ],
+   "shots": [
+    {
+     "clip": "pen_desert_army",
+     "at": 1,
+     "img": "p16_00",
+     "label": {
+      "ur": "نیا دشمن: گرمی",
+      "en": "A new enemy: the heat"
+     }
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 2,
+     "img": "p16_01"
+    },
+    {
+     "ink": "gate_funeral",
+     "at": 2,
+     "img": "p16_02",
+     "on": "شہر",
+     "draw": 1.3
+    },
+    {
+     "clip": "pen_court_trial",
+     "at": 3,
+     "img": "p16_03"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Agra",
+        27.18,
+        78.02,
+        "India"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Home: Kabul"
+     },
+     "at": 3,
+     "img": "p16_04",
+     "on": "کابل"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 4,
+     "img": "p16_05"
+    },
+    {
+     "ink": "desert",
+     "at": 5,
+     "img": "p16_06",
+     "label": {
+      "ur": "محمود آیا، اور چلا گیا",
+      "en": "Mahmud came, and went back"
+     }
+    },
+    {
+     "ink": "burning",
+     "at": 6,
+     "img": "p16_07",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_speech",
+     "at": 7,
+     "img": "p16_08"
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 8,
+     "img": "p16_09",
+     "flip": true
+    },
+    {
+     "search": "Agra",
+     "at": 9,
+     "img": "p16_10"
+    },
+    {
+     "clip": "pen_babur_garden",
+     "at": 10,
+     "img": "p16_11"
+    },
+    {
+     "clip": "pen_babur_garden",
+     "at": 10,
+     "img": "p16_12",
+     "on": "کابل",
+     "from": 5
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Stay or go back?",
+    "ur": "رکیں یا واپس جائیں؟"
+   },
+   "feel": "تھکن کا احساس، پھر پختہ ارادہ۔ 'وہ نہیں جا رہا' مضبوط آواز میں۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "گرمی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "بیمار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کابل"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "تاریخ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "محمود"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تیمور"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "نہیں"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "خواجہ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "کاریگر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "باغ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The mother's revenge",
+   "narration_ur": "اب واپس اسی زہر والی شام پر آتے ہیں۔ بابر نے ابراہیم کی ماں کے ساتھ اچھا سلوک کیا تھا، اور اسے جاگیر بھی دی تھی۔ مگر ماں کا دل کچھ نہیں بھولا تھا۔ بابر کو ہندوستانی کھانا چکھنے کا شوق ہوا، اور اس نے ابراہیم کے باورچی بلا لیے۔ بس یہی موقع تھا۔ زہر منگوایا گیا، ایک خادمہ کے ہاتھ باورچی خانے تک پہنچا، اور روٹی پر چھڑک دیا گیا۔ مگر باورچی نے آدھے سے کم زہر ڈالا، اور باقی چولہے میں پھینک دیا۔ شاید اسی لیے بابر بچ گیا، اور وہ کتا بھی نہیں مرا۔ زہر دینے والوں کو بہت سخت سزائیں ملیں، اور ابراہیم کی ماں کی جائیداد چھین کر اسے پہرے میں رکھا گیا۔ بابر نے لکھا: مجھے پہلے معلوم نہیں تھا کہ زندگی اتنی پیاری چیز ہے۔",
+   "narration_say": "اب واپس اسی زہر والی شام پر آتے ہیں۔ بابر نے ابراہیم کی ماں کے ساتھ اچھا سلوک کیا تھا، اور اسے جاگیر بھی دی تھی۔ مگر ماں کا دل کچھ نہیں بھولا تھا۔ بابر کو ہندوستانی کھانا چکھنے کا شوق ہوا، اور اس نے ابراہیم کے باورچی بلا لیے۔ بس یہی موقع تھا۔ زہر منگوایا گیا، ایک خادمہ کے ہاتھ باورچی خانے تک پہنچا، اور روٹی پر چھڑک دیا گیا۔ مگر باورچی نے آدھے سے کم زہر ڈالا، اور باقی چولہے میں پھینک دیا۔ شاید اسی لیے بابر بچ گیا، اور وہ کتا بھی نہیں مرا۔ زہر دینے والوں کو بہت سخت سزائیں ملیں، اور ابراہیم کی ماں کی جائیداد چھین کر اسے پہرے میں رکھا گیا۔ بابر نے لکھا: مجھے پہلے معلوم نہیں تھا کہ زندگی اتنی پیاری چیز ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now let us return to that evening of poison.",
+    "Babur had treated Ibrahim's mother well, and had even given her an estate.",
+    "But a mother's heart had forgotten nothing.",
+    "Babur wished to taste Indian food, and he sent for Ibrahim's cooks.",
+    "That was the chance.",
+    "Poison was brought, a maidservant carried it towards the kitchen, and it was sprinkled on the bread.",
+    "But the cook used less than half of it, and threw the rest into the stove.",
+    "Perhaps that is why Babur survived, and the dog did not die either.",
+    "Those who gave the poison were punished very harshly, and Ibrahim's mother lost her property and was put under guard.",
+    "Babur wrote that he had not known before how sweet a thing life is."
+   ],
+   "shots": [
+    {
+     "clip": "pen_poison_plate",
+     "at": 1,
+     "img": "p17_00"
+    },
+    {
+     "clip": "pen_robe_gift",
+     "at": 2,
+     "img": "p17_01",
+     "flip": true
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 3,
+     "img": "p17_02",
+     "from": 3
+    },
+    {
+     "clip": "pen_poison_plate",
+     "at": 4,
+     "img": "p17_03",
+     "from": 3
+    },
+    {
+     "clip": "pen_scouts",
+     "at": 5,
+     "img": "p17_04"
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 6,
+     "img": "p17_05"
+    },
+    {
+     "clip": "pen_poison_plate",
+     "at": 6,
+     "img": "p17_06",
+     "on": "روٹی",
+     "zoom": 1.35,
+     "fx": 0.5,
+     "fy": 0.6,
+     "from": 5
+    },
+    {
+     "clip": "pen_poison_plate",
+     "at": 7,
+     "img": "p17_07",
+     "on": "چولہے",
+     "flip": true
+    },
+    {
+     "clip": "pen_sick_dog",
+     "at": 8,
+     "img": "p17_08",
+     "from": 5
+    },
+    {
+     "clip": "pen_dungeon",
+     "at": 9,
+     "img": "p17_09"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 9,
+     "img": "p17_10",
+     "on": "جائیداد"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 10,
+     "img": "p17_11"
+    },
+    {
+     "clip": "pen_babur_garden",
+     "at": 10,
+     "img": "p17_12",
+     "on": "زندگی",
+     "label": {
+      "ur": "زندگی کتنی پیاری چیز ہے",
+      "en": "How sweet a thing life is"
+     },
+     "from": 3
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Back to the poisoned plate",
+    "ur": "پھر وہی زہر والی پلیٹ"
+   },
+   "feel": "پہلے سین والی راز بھری آواز۔ ماں کا ذکر نرمی سے۔ آخری جملہ دل سے، آہستہ۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "زہر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "جاگیر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ماں"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "باورچی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "موقع"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "چھڑک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چولہے"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "کتا"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "سزائیں"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "زندگی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "What did Panipat change?",
+   "narration_ur": "تو پانی پت نے کیا بدلا؟ مغل سلطنت شروع ہوئی، جو اٹھارہ سو ستاون تک، یعنی تین سو سال سے زیادہ چلی۔ مگر بابر نے اس کے پانچ سال بھی نہیں دیکھے۔ چھبیس دسمبر، پندرہ سو تیس کو آگرے میں اس کا انتقال ہوا، سینتالیس سال کی عمر میں۔ بعد میں اس کی میت کابل لے جائی گئی، اسی شہر میں جس سے اسے محبت تھی۔ اور ابراہیم کی سادہ سی قبر آج بھی پانی پت میں ہے، صوفی بو علی شاہ قلندر کی درگاہ کے پاس۔ ابراہیم کیوں ہارا؟ صرف توپ کی وجہ سے نہیں۔ اس کے کئی سردار اس کے ساتھ نہیں تھے، اس نے ایک ہفتہ ضائع کیا، اور اپنی بڑی فوج کو ایک تنگ جگہ میں دھکیل دیا۔ اور جس نے بابر کو بلایا تھا، اسے بھی کچھ نہیں ملا: دولت خان قید میں مر گیا۔",
+   "narration_say": "تو پانی پت نے کیا بدلا؟ مغل سلطنت شروع ہوئی، جو اٹھارہ سو ستاون تک، یعنی تین سو سال سے زیادہ چلی۔ مگر بابر نے اس کے پانچ سال بھی نہیں دیکھے۔ چھبیس دسمبر، پندرہ سو تیس کو آگرے میں اس کا انتقال ہوا، سینتالیس سال کی عمر میں۔ بعد میں اس کی میت کابل لے جائی گئی، اسی شہر میں جس سے اسے محبت تھی۔ اور ابراہیم کی سادہ سی قبر آج بھی پانی پت میں ہے، صوفی بو علی شاہ قلندر {بُو عَ-لی شاہ قَ-لَن-دَر} کی درگاہ کے پاس۔ ابراہیم کیوں ہارا؟ صرف توپ کی وجہ سے نہیں۔ اس کے کئی سردار اس کے ساتھ نہیں تھے، اس نے ایک ہفتہ ضائع کیا، اور اپنی بڑی فوج کو ایک تنگ جگہ میں دھکیل دیا۔ اور جس نے بابر کو بلایا تھا، اسے بھی کچھ نہیں ملا: دولت خان قید میں مر گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So what did Panipat change?",
+    "The Mughal Empire began, and it lasted until 1857, more than three hundred years.",
+    "But Babur did not see even five years of it.",
+    "On 26 December 1530 he died in Agra, at the age of forty-seven.",
+    "Later his body was taken to Kabul, the city he had loved.",
+    "And Ibrahim's simple grave is still in Panipat today, near the shrine of the Sufi Bu Ali Shah Qalandar.",
+    "Why did Ibrahim lose?",
+    "Not only because of the cannon.",
+    "Many of his nobles were not with him, he wasted a week, and he pushed his great army into a narrow space.",
+    "And the man who had invited Babur gained nothing either: Daulat Khan died a captive."
+   ],
+   "shots": [
+    {
+     "clip": "pen_battle",
+     "at": 1,
+     "img": "p18_00"
+    },
+    {
+     "search": "Mughal Empire",
+     "at": 2,
+     "img": "p18_01"
+    },
+    {
+     "search": "Bahadur Shah Zafar",
+     "at": 2,
+     "img": "p18_02",
+     "on": "ستاون"
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 3,
+     "img": "p18_03"
+    },
+    {
+     "search": "Agra Fort",
+     "at": 4,
+     "img": "p18_04"
+    },
+    {
+     "ink": "gate_funeral",
+     "at": 5,
+     "img": "p18_05",
+     "draw": 0
+    },
+    {
+     "search": "Gardens of Babur",
+     "at": 5,
+     "img": "p18_06",
+     "on": "شہر"
+    },
+    {
+     "clip": "pen_lodi_tomb",
+     "at": 6,
+     "img": "p18_07"
+    },
+    {
+     "search": "Bu Ali Shah Qalandar",
+     "at": 6,
+     "img": "p18_08",
+     "on": "صوفی"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 7,
+     "img": "p18_09",
+     "label": {
+      "ur": "ابراہیم کیوں ہارا؟",
+      "en": "Why did Ibrahim lose?"
+     }
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 8,
+     "img": "p18_10"
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 9,
+     "img": "p18_11"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 9,
+     "img": "p18_12",
+     "on": "ہفتہ"
+    },
+    {
+     "clip": "pen_battle_plan",
+     "at": 9,
+     "img": "p18_13",
+     "on": "تنگ",
+     "from": 4
+    },
+    {
+     "clip": "pen_dungeon",
+     "at": 10,
+     "img": "p18_14",
+     "on": "قید",
+     "from": 3
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Why did Ibrahim lose?",
+    "ur": "ابراہیم کیوں ہارا؟"
+   },
+   "chapter": {
+    "n": 7,
+    "ur": "کون جیتا، کون ہارا",
+    "en": "Who won, who lost"
+   },
+   "feel": "نتیجہ: صاف، پر اعتماد۔ قبر والے جملے نرم۔ تینوں وجہیں گن کر بتائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "بدلا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مغل"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "پانچ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کابل"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "ابراہیم"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "قبر"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کیوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سردار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہفتہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تنگ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "قید"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Next videos",
+   "narration_ur": "تو یہ تھی پانی پت کی پہلی جنگ: ایک بے وطن شہزادہ، سات سو گاڑیاں، اور ایک ماں کا زہر۔ آپ کے خیال میں ابراہیم کیوں ہارا: توپ، چال، یا اپنوں کی بے وفائی؟ کمنٹ میں لکھیں، مگر احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ اگلی ویڈیو میں ہم حضرت عمر رضی اللہ عنہ کے دور کی کہانی سنائیں گے۔ اور تیس سال بعد اسی پانی پت میں پھر ایک جنگ ہوئی، جہاں ایک تیر نے سب کچھ بدل دیا۔ وہ کہانی بھی آ رہی ہے۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_say": "تو یہ تھی پانی پت کی پہلی جنگ: ایک بے وطن شہزادہ، سات سو گاڑیاں، اور ایک ماں کا زہر۔ آپ کے خیال میں ابراہیم کیوں ہارا: توپ، چال، یا اپنوں کی بے وفائی؟ کمنٹ میں لکھیں، مگر احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ اگلی ویڈیو میں ہم حضرت عمر رضی اللہ عنہ کے دور کی کہانی سنائیں گے۔ اور تیس سال بعد اسی پانی پت میں پھر ایک جنگ ہوئی، جہاں ایک تیر نے سب کچھ بدل دیا۔ وہ کہانی بھی آ رہی ہے۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So that was the First Battle of Panipat: a prince without a country, seven hundred carts, and a mother's poison.",
+    "Why do you think Ibrahim lost: the cannon, the tactics, or the disloyalty of his own people?",
+    "Write in the comments, but respectfully, without insulting any people or religion.",
+    "In the next video we will tell the story of the time of Hazrat Umar, may God be pleased with him.",
+    "And thirty years later there was another battle at this same Panipat, where a single arrow changed everything.",
+    "That story is coming too.",
+    "If you liked the video, subscribe to the channel, press the bell, and send it to your friends.",
+    "We will meet again on Tareekh Ki Kahani, goodbye."
+   ],
+   "shots": [
+    {
+     "clip": "pen_carts_guns",
+     "at": 1,
+     "img": "p19_00"
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 1,
+     "img": "p19_01",
+     "on": "شہزادہ"
+    },
+    {
+     "clip": "pen_poison_plate",
+     "at": 1,
+     "img": "p19_02",
+     "on": "زہر"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 2,
+     "img": "p19_03",
+     "label": {
+      "ur": "ابراہیم کیوں ہارا؟",
+      "en": "Why did Ibrahim lose?"
+     }
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 3,
+     "img": "p19_04"
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 4,
+     "img": "p19_05",
+     "label": {
+      "ur": "اگلی ویڈیو: حضرت عمرؓ کا دور",
+      "en": "Next: the time of Hazrat Umar"
+     }
+    },
+    {
+     "clip": "pen_battle",
+     "at": 5,
+     "img": "p19_06",
+     "label": {
+      "ur": "پھر: پانی پت کی دوسری جنگ",
+      "en": "Then: the Second Battle of Panipat"
+     }
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 5,
+     "img": "p19_07",
+     "on": "تیر"
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 6,
+     "img": "p19_08"
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 7,
+     "img": "p19_09",
+     "label": {
+      "ur": "سبسکرائب کریں • گھنٹی دبائیں",
+      "en": "SUBSCRIBE  •  BELL"
+     }
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 8,
+     "img": "p19_10",
+     "flip": true,
+     "from": 5
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Next videos",
+    "ur": "اگلی ویڈیوز"
+   },
+   "feel": "گرمجوشی کے ساتھ، سبسکرائب اور بیل پر مسکراہٹ۔ خدا حافظ آہستہ اور پیار سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بے"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کیوں"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "عمر"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "سبسکرائب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خدا"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Who Poisoned Emperor Babur? #Shorts",
+   "ur": "بابر کو زہر کس نے دیا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 1,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Agra, December 1526",
+     "clip": "pen_poison_plate",
+     "fx": 0.45
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "Give it to the dog",
+     "clip": "pen_sick_dog",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "An old mother…",
+     "clip": "pen_lonely",
+     "fx": 0.33
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 9,
+      "to": 12
+     },
+     "text_on_screen": "Babur · Ibrahim Lodi · Panipat",
+     "ink": "elephants",
+     "fx": 0.66
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 13,
+      "to": 14
+     },
+     "text_on_screen": "How much of it is true?",
+     "clip": "pen_carts_guns",
+     "fx": 0.5
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "12,000 vs 100,000? The Truth About Panipat #Shorts",
+   "ur": "بارہ ہزار بمقابلہ ایک لاکھ؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 9,
+      "from": 1,
+      "to": 4
+     },
+     "text_on_screen": "100,000 men, 1,000 elephants?",
+     "clip": "pen_big_army",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "Only people's estimate",
+     "ink": "historian",
+     "fx": 0.45
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "Elephants or cannon?",
+     "clip": "pen_cannon_fire",
+     "fx": 0.5
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Order Nobody Understood: Bring Me Carts #Shorts",
+   "ur": "بابر کا عجیب حکم: گاڑیاں لاؤ",
+   "scenes": [
+    {
+     "long": {
+      "scene": 10,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "Bring carts!",
+     "clip": "pen_carts_guns",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 10,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "700 carts, tied together",
+     "clip": "pen_carts_guns",
+     "fx": 0.3
+    },
+    {
+     "long": {
+      "scene": 10,
+      "from": 6,
+      "to": 7
+     },
+     "text_on_screen": "Gaps for the horsemen",
+     "clip": "pen_cavalry",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 10,
+      "from": 8,
+      "to": 10
+     },
+     "text_on_screen": "The trap is ready",
+     "clip": "pen_night_camp",
+     "fx": 0.45
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "The Boy Who Became King at Twelve #Shorts",
+   "ur": "بارہ سال کا بادشاہ، جس کا ملک چھن گیا",
+   "scenes": [
+    {
+     "long": {
+      "scene": 3,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "Fergana, 1494",
+     "clip": "pen_boy_king",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 2,
+      "to": 4
+     },
+     "text_on_screen": "Timur + Genghis Khan",
+     "clip": "pen_armies_face",
+     "fx": 0.28
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "A king without a country",
+     "clip": "pen_few_men",
+     "fx": 0.35
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Who Really Invited Babur to India? #Shorts",
+   "ur": "بابر کو ہندوستان کس نے بلایا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 6,
+      "from": 1,
+      "to": 4
+     },
+     "text_on_screen": "The dungeon",
+     "clip": "pen_dungeon",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "A message to Kabul",
+     "clip": "pen_messenger",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 7,
+      "to": 8
+     },
+     "text_on_screen": "Even his uncle",
+     "clip": "pen_two_commanders",
+     "fx": 0.3
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 9,
+      "to": 10
+     },
+     "text_on_screen": "The Lodis themselves!",
+     "ink": "throne",
+     "fx": 0.39
+    }
+   ],
+   "cover": 2
+  },
+  {
+   "title": "The Night Raid That Almost Ended the Mughals #Shorts",
+   "ur": "وہ رات جب مغل ختم ہو سکتے تھے",
+   "scenes": [
+    {
+     "long": {
+      "scene": 11,
+      "from": 0,
+      "to": 4
+     },
+     "text_on_screen": "A week of silence",
+     "clip": "pen_night_camp",
+     "fx": 0.45
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "4-5,000 men in the dark",
+     "clip": "pen_night_raid",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 6,
+      "to": 9
+     },
+     "text_on_screen": "It could have ended here",
+     "clip": "pen_deserters",
+     "fx": 0.42
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "How a Huge Army Was Trapped by Its Own Size #Shorts",
+   "ur": "اتنی بڑی فوج کیسے پھنس گئی؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 12,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "21 April 1526",
+     "clip": "pen_cavalry",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 5,
+      "to": 8
+     },
+     "text_on_screen": "Trapped by its own numbers",
+     "clip": "pen_battle",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 8,
+      "to": 9
+     },
+     "text_on_screen": "Babur's hidden move…",
+     "ink": "elephants",
+     "fx": 0.66
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Did Cannons Really Win Panipat? #Shorts",
+   "ur": "کیا پانی پت توپوں نے جیتا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 13,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "Surrounded",
+     "clip": "pen_battle_plan",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 13,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "The elephants panic",
+     "ink": "elephants",
+     "fx": 0.7
+    },
+    {
+     "long": {
+      "scene": 13,
+      "from": 8,
+      "to": 11
+     },
+     "text_on_screen": "Cannon or arrows?",
+     "clip": "pen_arrow_storm",
+     "fx": 0.5
+    }
+   ],
+   "cover": 2
+  },
+  {
+   "title": "The Sultan Who Did Not Run #Shorts",
+   "ur": "وہ سلطان جو بھاگا نہیں",
+   "scenes": [
+    {
+     "long": {
+      "scene": 14,
+      "from": 0,
+      "to": 4
+     },
+     "text_on_screen": "Among the dead",
+     "clip": "pen_riderless",
+     "fx": 0.72
+    },
+    {
+     "long": {
+      "scene": 14,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "Not Hindu vs Muslim",
+     "clip": "pen_kingdom_falls",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 14,
+      "from": 8,
+      "to": 10
+     },
+     "text_on_screen": "300 years ended in half a day",
+     "clip": "pen_empty_throne",
+     "fx": 0.42
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "A Diamond That Could Feed the Whole World #Shorts",
+   "ur": "وہ ہیرا جس سے پوری دنیا کھانا کھا سکتی تھی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 15,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "The race to Agra",
+     "clip": "pen_messenger",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 15,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "2½ days of food for the world",
+     "clip": "pen_diamond",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 15,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "Was it the Koh-i-Noor?",
+     "clip": "pen_diamond",
+     "fx": 0.5
+    }
+   ],
+   "cover": 2
+  }
+ ]
+}

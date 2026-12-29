@@ -887,5 +887,47 @@
 "role_ur": "فاتحِ اندلس، اسلامی سپہ سالار",
 "years": "d. c. 720",
 "sketch": 0
+},
+"ibrahim khan lodi": {
+"ur": "ابراہیم لودھی",
+"role": "Last sultan of Delhi",
+"role_ur": "دہلی کا آخری سلطان",
+"years": "r. 1517–1526"
+},
+"bahlul khan lodi": {
+"ur": "بہلول لودھی",
+"role": "Founder of the Lodi dynasty of Delhi",
+"role_ur": "دہلی کی لودھی سلطنت کا بانی",
+"years": "d. 1489"
+},
+"sikandar khan lodi": {
+"ur": "سکندر لودھی",
+"role": "Second Lodi sultan of Delhi",
+"role_ur": "دہلی کا دوسرا لودھی سلطان",
+"years": "r. 1489–1517"
+},
+"muhammad shaybani": {
+"ur": "شیبانی خان",
+"role": "Uzbek ruler who took Samarkand",
+"role_ur": "ازبک سردار، سمرقند کا فاتح",
+"years": "c. 1451–1510"
+},
+"rana sanga": {
+"ur": "رانا سانگا",
+"role": "Ruler of Mewar",
+"role_ur": "میواڑ کا رانا",
+"years": "d. 1528"
+},
+"bahadur shah zafar": {
+"ur": "بہادر شاہ ظفر",
+"role": "Last Mughal emperor",
+"role_ur": "آخری مغل بادشاہ",
+"years": "1775–1862"
+},
+"timur": {
+"ur": "امیر تیمور",
+"role": "Founder of the Timurid Empire",
+"role_ur": "تیموری سلطنت کا بانی",
+"years": "1336–1405"
 }
 }

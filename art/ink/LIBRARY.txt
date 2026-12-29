@@ -1,0 +1,44 @@
+PEN DRAWINGS OF THE CHANNEL (art\ink\NAME.jpg)
+Before a new script is illustrated: read this list and use every drawing that fits the sentence. Use in a shot: {"ink": "NAME", "at": 4}
+
+army          SHOWS: A sultan in chain mail rides at the head of a great army of horsemen, mountains behind
+              USE FOR: any march or campaign: Mahmud, Babur, Ghaznavids, Ghurids, Mongols, Durranis
+
+burning       SHOWS: A medieval Muslim city with domes and minarets burns, horsemen watch, people flee
+              USE FOR: Ghazni 1151, sack of a city, Timur in Delhi, Mongol invasion, Nadir Shah
+
+captive_king  SHOWS: An old captured king with pearls stands before a sultan sitting under a red tent
+              USE FOR: Jayapala 1001, surrender of a ruler, Daulat Khan before Babur, peace talks
+
+desert        SHOWS: A sultan on horseback leads tired soldiers and camels with water through the desert
+              USE FOR: road to Somnath 1025, any desert march, heat and thirst
+
+doors         SHOWS: British redcoats pull the carved doors off an old tomb with ropes, ox cart waits
+              USE FOR: Somnath gates 1842, First Anglo-Afghan War, British looting
+
+elephants     SHOWS: Horsemen with lances charge huge war elephants with wooden towers
+              USE FOR: Peshawar 1001, Panipat 1526, any Indian elephant battle
+
+gate_funeral  SHOWS: Camels with royal chests and a group of men at the gate of a walled city, bare tree
+              USE FOR: Firdausi's gold and funeral, leaving a city, caravans, a body taken home
+
+historian     SHOWS: An old court historian writes by an oil lamp, scrolls and books around him
+              USE FOR: al-Utbi, Bayhaqi, Firishta, any writer of history, 'the books say'
+
+poet          SHOWS: An old poet with a white beard writes with a quill between high piles of pages
+              USE FOR: Firdausi and the Shahnameh, any poet or scholar, 'thirty years of work'
+
+robe          SHOWS: An envoy in black presents a golden robe to a white-bearded king on a throne
+              USE FOR: robe of honour from the caliph, embassies, gifts, invitations, a court
+
+siege         SHOWS: Soldiers with spears stand before the walls of a seaside fortress, archers and ladders
+              USE FOR: Somnath 1026, sieges, attack on a fort by the sea
+
+temple        SHOWS: The stone temple of Somnath on the seashore, waves on the steps, pilgrims, dhows, gulls
+              USE FOR: Somnath, Gujarat, sea trade, Hindu temples
+
+throne        SHOWS: A powerful sultan with a white turban sits on a carved throne, two guards, light from a window
+              USE FOR: Mahmud, Lodi, Ghurid, Mughal or any sultan of the region
+
+treasure      SHOWS: Two chests full of gold coins and pearls, clerks weigh gold, a guard at the door
+              USE FOR: loot, taxes, wealth of a kingdom, rewards
