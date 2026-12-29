@@ -5,3 +5,5 @@ shorts_time=13:00
 gap_minutes=120
 days_between_episodes=1
 first_day_offset=0
+# Only for the video named here: the long video goes public at once, its Shorts go out this many per day from tomorrow (10:00 to 22:00).
+now_tk016=5

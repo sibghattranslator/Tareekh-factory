@@ -275,12 +275,13 @@ def work_video(yt, v, t, when, done):
     else:
         cv = d / "Shorts" / f"{ep}_short{Y.short_number(ep, t['name'])}_cover.jpg"
         if cv.exists(): steps.append(("thumb", lambda: set_thumb(yt, vid, cv)))
+    if t.get("now"): steps = steps[1:] + steps[:1]        # goes public at once: thumbnail and subtitles first, public last
     names = {"meta": "title, description, tags, flags", "thumb": "thumbnail", "ur": "Urdu subtitles", "en": "English subtitles"}
     for key, fn in steps:
         if rec.get(key): print(f"      [done before] {names[key]}"); continue
         try:
             r = fn(); rec[key] = True
-            extra = f", scheduled {when:%Y-%m-%d %H:%M}" if key == "meta" and r else ""
+            extra = (", PUBLISHED" if t.get("now") else f", scheduled {when:%Y-%m-%d %H:%M}") if key == "meta" and r else ""
             print(f"      [OK] {names[key]}{extra}")
         except Stop: raise
         except Exception as e:
@@ -300,6 +301,25 @@ def is_future(v):
     return bool(p and p > dt.datetime.now())
 
 
+def quick_plan(found, ep, per_day, live, earliest):
+    """'now_tkNNN=5' in upload_settings.txt: the long video goes out at once, its Shorts 5 a day from the next day (10:00 to 22:00).
+    Shorts that already have a date keep it once the long video is out, so running it again changes nothing."""
+    mine = [(v, t) for v, t in found if t["ep"] == ep]
+    taken, wait = set(), []
+    for v, t in mine:
+        t["now"] = t["kind"] == "long"
+        if t["now"]: t["when"] = dt.datetime.now()
+        elif v["status"]["privacyStatus"] == "public": t["when"] = dt.datetime.now()                  # already out: untouched
+        elif is_future(v) and ep in live: t["when"] = pub_local(v); taken.add(t["when"])
+        else: wait.append(t)
+    step = 12 / max(1, per_day - 1); day = dt.date.today() + dt.timedelta(days=1)
+    while wait:
+        for k in range(per_day):
+            at = dt.datetime.combine(day, dt.time(10)) + dt.timedelta(minutes=round(step * k * 2) * 30)
+            if wait and at >= earliest and at not in taken: wait.pop(0)["when"] = at
+        day += dt.timedelta(days=1)
+
+
 def reschedule(yt, found):
     """Videos that are already scheduled (not yet live) are moved to the plan: 1 episode per day from today."""
     for v, t in found:
@@ -310,6 +330,7 @@ def reschedule(yt, found):
         body = {"id": v["id"], "status": {"privacyStatus": "private", "publishAt": utc_iso(new.astimezone()),
                 "embeddable": st.get("embeddable", True), "license": st.get("license", "youtube"),
                 "publicStatsViewable": st.get("publicStatsViewable", True), "selfDeclaredMadeForKids": False}}
+        if t.get("now"): body["status"]["privacyStatus"] = "public"; body["status"].pop("publishAt")
         call(yt.videos().update(part="status", body=body))
         log(f"{t['ep']} {t['kind']} moved {cur:%b %d %H:%M} -> {new:%b %d %H:%M}   {v['snippet']['title'][:40]}")
 
@@ -392,6 +413,9 @@ def main():
     day = dt.date.today() + dt.timedelta(days=int(st["first_day_offset"]))
     slot = {}
     live = {t["ep"] for v, t in found if t["kind"] == "long" and v["status"]["privacyStatus"] == "public"}
+    quick = [e for e in queued if st.get("now_" + e)]                                 # video out now, Shorts in the next days (upload_settings.txt)
+    for ep in quick: quick_plan(found, ep, int(st["now_" + ep]), live, earliest)
+    queued = [e for e in queued if e not in quick]
     rest = {t["ep"] for v, t in found if t.get("many")} & live & set(queued)          # video is out, only its extra Shorts wait: they keep their dates and take no new day
     queued = [e for e in queued if e not in rest]
     for ep in queued:                                                                # 1 episode per day, starting today
@@ -402,12 +426,19 @@ def main():
         lt = max(lt, sh + dt.timedelta(minutes=gap * (nsh - 1) + 60))
         slot[ep] = (lt, sh); day += dt.timedelta(days=int(st["days_between_episodes"]))
     for v, t in found:
+        if t["ep"] in quick: continue
         if t["ep"] in rest: t["when"] = pub_local(v) if is_future(v) else Y.short_when(earliest, gap, t["index"], now, True); continue
         if t["ep"] not in slot: t["when"] = dt.datetime.now(); continue          # already live: untouched
         lt, sh = slot[t["ep"]]; t["when"] = lt if t["kind"] == "long" else Y.short_when(sh, gap, t["index"], lt, t.get("many"))
     if a.plan:
         for v, t in found:
-            if t['ep'] not in slot and t['ep'] not in rest: continue
+            if t["ep"] in quick and (t.get("now") or v["status"]["privacyStatus"] == "public"):
+                out = v["status"]["privacyStatus"] == "public"
+                print(f"  {t['ep']} {t['kind']:5} -> {'already public  ' if out else 'NOW (public)    '}   {v['snippet']['title'][:60]}")
+                if not out and (v["status"].get("uploadStatus") != "processed" or v.get("contentDetails", {}).get("definition") != "hd"):
+                    print("        (!) YouTube has not finished the HD version of this video yet. Better close this and run it again in 30-60 minutes.")
+                continue
+            if t['ep'] not in slot and t['ep'] not in rest and t['ep'] not in quick: continue
             print(f"  {t['ep']} {t['kind']:5} -> {t['when']:%Y-%m-%d %H:%M}   {v['snippet']['title'][:60]}")
         return
     try:

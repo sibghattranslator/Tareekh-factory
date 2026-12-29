@@ -375,4 +375,4 @@ RULES ADDED 4 DEC 2026 (part 2, from tk015 on) - HIS OWN VOICE, HD PICTURES, MOT
 3. THUMBNAILS AND COVERS are made here, before rendering: add the episode to T in art\posters.py, run "python posters.py tkNNN" -> thumbnails\tkNNN\.
    Big Urdu words, Urdu small line, English line, a strong figure. RENDER copies them next to the video; the cover is the first half second of every Short.
 4. "remake": epoch seconds in the episode file = a video rendered before that moment is made again (only when he asked for a change).
-5. More than 3 Shorts: DAILY_2_PUBLISH puts 3 on the day of the video, then 2 a day (11:00 and 21:00). THUMBNAILS.bat puts new thumbnails on videos already on the channel.
+5. More than 3 Shorts: DAILY_2_PUBLISH puts 3 on the day of the video, then 2 a day (11:00 and 21:00). To publish one video at once with its Shorts N a day from tomorrow: line now_tkNNN=N in factory\upload_settings.txt. THUMBNAILS.bat puts new thumbnails on videos already on the channel.
