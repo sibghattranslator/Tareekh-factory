@@ -338,8 +338,7 @@ def film(name):
 def make_hand(name): pen.write(name, film(name))
 
 
-if __name__ == "__main__":
-    a = sys.argv[1:]
+def cli(a):
     if a[0] == "list": print(*sorted(HD), sep="\n")
     elif a[0] == "sheet":
         L = []
@@ -350,3 +349,8 @@ if __name__ == "__main__":
         while len(L) % 4: L.append(np.zeros_like(L[0]))
         cv2.imwrite(a[1], np.vstack([np.hstack(L[i:i + 4]) for i in range(0, len(L), 4)]))
     else: [make_hand(n) for n in (sorted(HD) if a[0] == "all" else a[1:] if a[0] == "make" else a)]
+
+
+if __name__ == "__main__":
+    import hand, hand19, hand20, hand21                 # the scenes of the later videos (same tools, one file per video)
+    hand.cli(sys.argv[1:])

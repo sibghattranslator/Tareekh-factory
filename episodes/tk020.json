@@ -1,0 +1,3251 @@
+{
+ "id": "tk020",
+ "format": 2,
+ "style": "pen",
+ "music": "empire",
+ "title": "Second Battle of Panipat 1556 – पानीपत की दूसरी जंग – پانی پت کی دوسری جنگ",
+ "thumb_text": "One Arrow",
+ "thumb_ur": "ایک تیر، پوری سلطنت",
+ "thumb_sub": "Hemu vs Akbar, Panipat 1556",
+ "scenes": [
+  {
+   "text_on_screen": "Panipat, 5 November 1556",
+   "narration_ur": "پانچ نومبر، پندرہ سو چھپن، پانی پت۔ ایک آدمی اپنے سب سے بڑے ہاتھی پر کھڑا ہے، اور جنگ جیت رہا ہے۔ ہاتھی کا نام ہے ہوائی۔ کہا جاتا ہے کہ یہ آدمی اس سے پہلے بائیس لڑائیاں جیت چکا تھا۔ سامنے مغل فوج کے دونوں بازو ٹوٹ رہے ہیں۔ پھر ایک تیر آتا ہے۔ وہ سیدھا اس کی آنکھ میں لگتا ہے۔ ہزاروں سپاہی اوپر دیکھتے ہیں، اور ہاتھی پر ان کا سردار نظر نہیں آتا۔ چند لمحوں میں پوری فوج بھاگ رہی تھی۔ آٹھ میل پیچھے ایک چودہ سال کا لڑکا خبر کا انتظار کر رہا تھا: اکبر۔ ہاتھی والا آدمی کون تھا، اور بازار کا ایک تاجر دہلی کے تخت تک کیسے پہنچا؟",
+   "narration_say": "پانچ نومبر، پندرہ سو چھپن، پانی پت۔ ایک آدمی اپنے سب سے بڑے ہاتھی پر کھڑا ہے، اور جنگ جیت رہا ہے۔ ہاتھی کا نام ہے ہوائی۔ کہا جاتا ہے کہ یہ آدمی اس سے پہلے بائیس لڑائیاں جیت چکا تھا۔ سامنے مغل فوج کے دونوں بازو ٹوٹ رہے ہیں۔ پھر ایک تیر آتا ہے۔ وہ سیدھا اس کی آنکھ میں لگتا ہے۔ ہزاروں سپاہی اوپر دیکھتے ہیں، اور ہاتھی پر ان کا سردار نظر نہیں آتا۔ چند لمحوں میں پوری فوج بھاگ رہی تھی۔ آٹھ میل پیچھے ایک چودہ سال کا لڑکا خبر کا انتظار کر رہا تھا: اکبر۔ ہاتھی والا آدمی کون تھا، اور بازار کا ایک تاجر دہلی کے تخت تک کیسے پہنچا؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "5 November 1556, Panipat.",
+    "A man stands on his greatest elephant, and he is winning the battle.",
+    "The elephant's name is Hawai, 'like the wind'.",
+    "It is said that this man had already won twenty-two battles.",
+    "Before him both wings of the Mughal army are breaking.",
+    "Then comes one arrow.",
+    "It strikes him straight in the eye.",
+    "Thousands of soldiers look up, and they cannot see their commander on the elephant.",
+    "Within moments the whole army was running.",
+    "Eight miles behind, a boy of fourteen was waiting for news: Akbar.",
+    "Who was the man on the elephant, and how had a trader from the market come to the throne of Delhi?"
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Panipat",
+        29.39,
+        76.97,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Panipat, 5 November 1556"
+     },
+     "at": 1,
+     "img": "p01_00"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 2,
+     "img": "p01_01",
+     "label": {
+      "ur": "ہیمو، اپنے ہاتھی پر",
+      "en": "Hemu on his elephant"
+     }
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 3,
+     "img": "p01_02"
+    },
+    {
+     "clip": "pen_battle",
+     "at": 4,
+     "img": "p01_03"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 5,
+     "img": "p01_04",
+     "flip": true,
+     "from": 4
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 6,
+     "img": "p01_05",
+     "zoom": 1.15,
+     "fx": 0.42,
+     "fy": 0.35,
+     "from": 3.8
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 7,
+     "img": "p01_06"
+    },
+    {
+     "clip": "pen_empty_howdah",
+     "at": 8,
+     "img": "p01_07",
+     "label": {
+      "ur": "سردار کہاں ہے؟",
+      "en": "Where is the commander?"
+     }
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 9,
+     "img": "p01_08"
+    },
+    {
+     "search": "Akbar",
+     "at": 10,
+     "img": "p01_09"
+    },
+    {
+     "clip": "pen_garden_crown",
+     "at": 10,
+     "img": "p01_10",
+     "on": "چودہ",
+     "zoom": 1.25,
+     "fx": 0.5,
+     "fy": 0.55
+    },
+    {
+     "clip": "pen_bazaar",
+     "at": 11,
+     "img": "p01_11"
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 11,
+     "img": "p01_12",
+     "on": "تخت"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "One arrow",
+    "ur": "ایک تیر"
+   },
+   "feel": "تیز اور بھاری شروعات۔ 'ایک تیر' پر پوری خاموشی۔ آخری سوال پر آواز اوپر۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پانچ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہاتھی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہوائی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بائیس"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بھاگ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "نظر"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "لمحوں"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "چودہ"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کون"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تاجر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who tells the story?",
+   "narration_ur": "اس آدمی کا نام تھا ہیمو، یا ہیم چندر۔ اس کی کہانی ہمیں زیادہ تر اس کے دشمنوں کی کتابوں سے ملتی ہے۔ ابوالفضل اکبر کا درباری تھا، اور اس کی کتاب ہے اکبر نامہ۔ بدایونی اور عارف قندھاری نے بھی اسی زمانے میں لکھا، اور کئی جگہ ان کی بات ابوالفضل سے نہیں ملتی۔ ہیمو کی اپنی آواز کہیں محفوظ نہیں۔ اس لیے جہاں کتابیں لڑتی ہیں، ہم آپ کو دونوں باتیں بتائیں گے۔ کہانی ایک سیڑھی سے شروع ہوتی ہے۔",
+   "narration_say": "اس آدمی کا نام تھا ہیمو، یا ہیم چندر {ہیم چَن-در}۔ اس کی کہانی ہمیں زیادہ تر اس کے دشمنوں کی کتابوں سے ملتی ہے۔ ابوالفضل {اَ-بُل فَضل} اکبر کا درباری تھا، اور اس کی کتاب ہے اکبر نامہ۔ بدایونی {بَ-دا-یو-نی} اور عارف قندھاری {عا-رِف قَن-دھا-ری} نے بھی اسی زمانے میں لکھا، اور کئی جگہ ان کی بات ابوالفضل سے نہیں ملتی۔ ہیمو کی اپنی آواز کہیں محفوظ نہیں۔ اس لیے جہاں کتابیں لڑتی ہیں، ہم آپ کو دونوں باتیں بتائیں گے۔ کہانی ایک سیڑھی سے شروع ہوتی ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The man's name was Hemu, or Hem Chandra.",
+    "His story comes to us mostly from the books of his enemies.",
+    "Abu'l-Fazl was Akbar's courtier, and his book is the Akbarnama.",
+    "Badauni and Arif Qandhari also wrote in that age, and in several places they do not agree with Abu'l-Fazl.",
+    "Hemu's own voice has not been preserved anywhere.",
+    "So wherever the books disagree, we will tell you both versions.",
+    "The story begins on a staircase."
+   ],
+   "shots": [
+    {
+     "search": "Hemu",
+     "at": 1,
+     "img": "p02_00"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 2,
+     "img": "p02_01"
+    },
+    {
+     "search": "Akbarnama",
+     "at": 3,
+     "img": "p02_02"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 4,
+     "img": "p02_03"
+    },
+    {
+     "ink": "historian",
+     "at": 4,
+     "img": "p02_04",
+     "on": "قندھاری",
+     "draw": 1.5
+    },
+    {
+     "clip": "pen_empty_howdah",
+     "at": 5,
+     "img": "p02_05",
+     "from": 5
+    },
+    {
+     "clip": "pen_letter",
+     "at": 6,
+     "img": "p02_06"
+    },
+    {
+     "clip": "pen_library_stairs",
+     "at": 7,
+     "img": "p02_07",
+     "label": {
+      "ur": "ایک سیڑھی",
+      "en": "A staircase"
+     }
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "The winners wrote it",
+    "ur": "جیتنے والوں کی کتابیں"
+   },
+   "feel": "صاف اور پر اعتماد۔ 'اس کی اپنی آواز' پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہیمو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ابوالفضل"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "درباری"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بدایونی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قندھاری"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "آواز"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سیڑھی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The emperor falls",
+   "narration_ur": "جنوری پندرہ سو چھپن، دہلی۔ مغل بادشاہ ہمایوں اپنے کتب خانے کی چھت سے نیچے اتر رہا تھا۔ اذان کی آواز آئی، وہ ادب سے رکا، اور اس کا پاؤں اپنے ہی لباس میں الجھ گیا۔ وہ پتھر کی سیڑھیوں سے نیچے گرا، اور چند دن بعد مر گیا۔ صرف چھ مہینے پہلے اس نے پندرہ سال کی جلاوطنی کے بعد دہلی واپس لی تھی۔ بادشاہ کی موت سترہ دن تک چھپائی گئی۔ روایت ہے کہ ایک آدمی کو شاہی کپڑے پہنا کر دور سے لوگوں کو دکھایا جاتا رہا۔ اس کا بیٹا اکبر اس وقت پنجاب میں تھا، اور اس کی عمر صرف تیرہ سال تھی۔ چودہ فروری کو کلانور کے ایک باغ میں، اینٹوں کے ایک چبوترے پر، اسے بادشاہ بنا دیا گیا۔ تخت تو مل گیا، مگر سلطنت ابھی جیتنی تھی۔",
+   "narration_say": "جنوری پندرہ سو چھپن، دہلی۔ مغل بادشاہ ہمایوں اپنے کتب خانے کی چھت سے نیچے اتر رہا تھا۔ اذان کی آواز آئی، وہ ادب سے رکا، اور اس کا پاؤں اپنے ہی لباس میں الجھ گیا۔ وہ پتھر کی سیڑھیوں سے نیچے گرا، اور چند دن بعد مر گیا۔ صرف چھ مہینے پہلے اس نے پندرہ سال کی جلاوطنی کے بعد دہلی واپس لی تھی۔ بادشاہ کی موت سترہ دن تک چھپائی گئی۔ روایت ہے کہ ایک آدمی کو شاہی کپڑے پہنا کر دور سے لوگوں کو دکھایا جاتا رہا۔ اس کا بیٹا اکبر اس وقت پنجاب میں تھا، اور اس کی عمر صرف تیرہ سال تھی۔ چودہ فروری کو کلانور {کَ-لا-نور} کے ایک باغ میں، اینٹوں کے ایک چبوترے پر، اسے بادشاہ بنا دیا گیا۔ تخت تو مل گیا، مگر سلطنت ابھی جیتنی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "January 1556, Delhi.",
+    "The Mughal emperor Humayun was coming down from the roof of his library.",
+    "The call to prayer sounded, he stopped in respect, and his foot was caught in his own robe.",
+    "He fell down the stone stairs, and a few days later he died.",
+    "Only six months earlier he had won Delhi back, after fifteen years of exile.",
+    "The emperor's death was kept secret for seventeen days.",
+    "The story goes that a man was dressed in royal clothes and shown to the people from a distance.",
+    "His son Akbar was in the Punjab at the time, and he was only thirteen.",
+    "On 14 February, in a garden at Kalanaur, on a platform of bricks, he was made emperor.",
+    "He had the throne, but the empire still had to be won."
+   ],
+   "shots": [
+    {
+     "search": "Purana Qila",
+     "at": 1,
+     "img": "p03_00"
+    },
+    {
+     "search": "Humayun",
+     "at": 2,
+     "img": "p03_01"
+    },
+    {
+     "clip": "pen_library_stairs",
+     "at": 2,
+     "img": "p03_02",
+     "on": "اتر",
+     "zoom": 1.15,
+     "fx": 0.3,
+     "fy": 0.2
+    },
+    {
+     "clip": "pen_library_stairs",
+     "at": 3,
+     "img": "p03_03",
+     "on": "الجھ",
+     "from": 0.8
+    },
+    {
+     "clip": "pen_library_stairs",
+     "at": 4,
+     "img": "p03_04",
+     "on": "نیچے",
+     "zoom": 1.1,
+     "from": 4
+    },
+    {
+     "search": "Sher Mandal",
+     "at": 4,
+     "img": "p03_05",
+     "on": "چند"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ],
+       [
+        "Qazvin",
+        36.27,
+        50.0,
+        "Iran"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "title": "Fifteen years of exile"
+     },
+     "at": 5,
+     "img": "p03_06"
+    },
+    {
+     "clip": "pen_carved_doors",
+     "at": 6,
+     "img": "p03_07",
+     "label": {
+      "ur": "موت چھپائی گئی",
+      "en": "The death is kept secret"
+     }
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 7,
+     "img": "p03_08"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ],
+       [
+        "Kalanaur",
+        32.01,
+        75.15,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Akbar is in the Punjab"
+     },
+     "at": 8,
+     "img": "p03_09"
+    },
+    {
+     "clip": "pen_garden_crown",
+     "at": 9,
+     "img": "p03_10",
+     "on": "باغ",
+     "label": {
+      "ur": "کلانور، ۱۴ فروری ۱۵۵۶",
+      "en": "Kalanaur, 14 February 1556"
+     }
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 10,
+     "img": "p03_11"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Seventeen days of silence",
+    "ur": "سترہ دن کی خاموشی"
+   },
+   "chapter": {
+    "n": 1,
+    "ur": "سیڑھی سے گرا بادشاہ",
+    "en": "The emperor who fell"
+   },
+   "feel": "راز بھری آواز۔ گرنے والا جملہ اچانک۔ 'سترہ دن' آہستہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جنوری"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "کتب"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "اذان"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "الجھ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "گرا"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ہمایوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سترہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کپڑے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کلانور"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیرہ"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "تخت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The uncle and the boy king",
+   "narration_ur": "دوسری طرف سوری تھے، شیر شاہ سوری کا افغان خاندان۔ انہی نے پندرہ سو چالیس میں ہمایوں کو ہندوستان سے نکالا تھا۔ شیر شاہ کے بعد اس کے بیٹے اسلام شاہ نے حکومت کی۔ اسلام شاہ مرا، تو اس کا بارہ سال کا بیٹا فیروز تخت پر بیٹھا۔ وہ صرف تین دن بادشاہ رہا۔ اس کے اپنے ماموں نے اسے قتل کر دیا، اور عادل شاہ کے نام سے خود بادشاہ بن گیا۔ افغان سردار بگڑ گئے، اور سلطنت ٹکڑوں میں بٹنے لگی۔ عادل شاہ کو ایک ایسے آدمی کی ضرورت تھی، جو یہ سب سنبھال لے۔ وہ آدمی اسے کسی محل میں نہیں، بازار میں ملا تھا۔",
+   "narration_say": "دوسری طرف سوری تھے، شیر شاہ سوری کا افغان خاندان۔ انہی نے پندرہ سو چالیس میں ہمایوں کو ہندوستان سے نکالا تھا۔ شیر شاہ کے بعد اس کے بیٹے اسلام شاہ نے حکومت کی۔ اسلام شاہ مرا، تو اس کا بارہ سال کا بیٹا فیروز تخت پر بیٹھا۔ وہ صرف تین دن بادشاہ رہا۔ اس کے اپنے ماموں نے اسے قتل کر دیا، اور عادل شاہ کے نام سے خود بادشاہ بن گیا۔ افغان سردار بگڑ گئے، اور سلطنت ٹکڑوں میں بٹنے لگی۔ عادل شاہ کو ایک ایسے آدمی کی ضرورت تھی، جو یہ سب سنبھال لے۔ وہ آدمی اسے کسی محل میں نہیں، بازار میں ملا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On the other side were the Surs, the Afghan family of Sher Shah Suri.",
+    "It was they who had driven Humayun out of India in 1540.",
+    "After Sher Shah, his son Islam Shah ruled.",
+    "When Islam Shah died, his twelve-year-old son Firoz sat on the throne.",
+    "He was king for only three days.",
+    "His own uncle murdered him, and became king himself under the name Adil Shah.",
+    "The Afghan nobles turned against him, and the empire began to fall to pieces.",
+    "Adil Shah needed a man who could hold it all together.",
+    "That man had come not from a palace but from the market."
+   ],
+   "shots": [
+    {
+     "search": "Sher Shah Suri",
+     "at": 1,
+     "img": "p04_00"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 2,
+     "img": "p04_01"
+    },
+    {
+     "search": "Islam Shah Suri",
+     "at": 3,
+     "img": "p04_02"
+    },
+    {
+     "clip": "pen_boy_king",
+     "at": 4,
+     "img": "p04_03",
+     "label": {
+      "ur": "فیروز، بارہ سال",
+      "en": "Firoz, aged twelve"
+     }
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 5,
+     "img": "p04_04"
+    },
+    {
+     "clip": "pen_tent_shadow",
+     "at": 6,
+     "img": "p04_05"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 6,
+     "img": "p04_06",
+     "on": "بادشاہ"
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 7,
+     "img": "p04_07"
+    },
+    {
+     "clip": "pen_kingdom_falls",
+     "at": 7,
+     "img": "p04_08",
+     "on": "ٹکڑوں"
+    },
+    {
+     "ink": "throne",
+     "at": 8,
+     "img": "p04_09"
+    },
+    {
+     "clip": "pen_bazaar",
+     "at": 9,
+     "img": "p04_10",
+     "on": "بازار"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Three days a king",
+    "ur": "تین دن کا بادشاہ"
+   },
+   "feel": "خاندانی سازش کا ماحول۔ 'تین دن' پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شیر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "افغان"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اسلام"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "بارہ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ماموں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ٹکڑوں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "عادل"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The trader Hemu",
+   "narration_ur": "ہیمو دہلی کے قریب ریواڑی کے علاقے میں بڑا ہوا۔ وہ کہاں پیدا ہوا، اور کس خاندان سے تھا، اس پر کتابیں متفق نہیں۔ گھر کی غربت کی وجہ سے اس نے شورے کی تجارت شروع کی، وہی چیز جس سے بارود بنتا ہے۔ پھر وہ دہلی کے بازار کا داروغہ بنا، یعنی تول اور قیمتوں کا نگران۔ پھر ڈاک اور جاسوسی کا محکمہ اس کے ہاتھ میں آیا۔ اور آخر میں عادل شاہ نے اسے اپنا وزیرِ اعظم بنا دیا۔ کہا جاتا ہے کہ اس نے عادل شاہ کے لیے بائیس لڑائیاں لڑیں، اور ایک بھی نہیں ہاری۔ ان میں سے زیادہ تر لڑائیاں خود باغی افغان سرداروں کے خلاف تھیں۔ جنوری میں وہ بنگال میں تھا، جب اسے خبر ملی کہ ہمایوں مر چکا ہے۔ ہیمو نے اپنی فوج کا رخ دہلی کی طرف موڑ دیا۔",
+   "narration_say": "ہیمو دہلی کے قریب ریواڑی {رے-وا-ڑی} کے علاقے میں بڑا ہوا۔ وہ کہاں پیدا ہوا، اور کس خاندان سے تھا، اس پر کتابیں متفق نہیں۔ گھر کی غربت کی وجہ سے اس نے شورے {شو-رے} کی تجارت شروع کی، وہی چیز جس سے بارود بنتا ہے۔ پھر وہ دہلی کے بازار کا داروغہ {دا-رو-غہ} بنا، یعنی تول اور قیمتوں کا نگران۔ پھر ڈاک اور جاسوسی کا محکمہ اس کے ہاتھ میں آیا۔ اور آخر میں عادل شاہ نے اسے اپنا وزیرِ اعظم بنا دیا۔ کہا جاتا ہے کہ اس نے عادل شاہ کے لیے بائیس لڑائیاں لڑیں، اور ایک بھی نہیں ہاری۔ ان میں سے زیادہ تر لڑائیاں خود باغی افغان سرداروں کے خلاف تھیں۔ جنوری میں وہ بنگال میں تھا، جب اسے خبر ملی کہ ہمایوں مر چکا ہے۔ ہیمو نے اپنی فوج کا رخ دہلی کی طرف موڑ دیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Hemu grew up in the area of Rewari, near Delhi.",
+    "Where he was born, and to which family, the books do not agree.",
+    "Because the family was poor, he began to trade in saltpetre, the stuff that gunpowder is made of.",
+    "Then he became superintendent of the Delhi market, watching over weights and prices.",
+    "Then the posts and the intelligence service came into his hands.",
+    "And finally Adil Shah made him his chief minister.",
+    "It is said that he fought twenty-two battles for Adil Shah and did not lose a single one.",
+    "Many of them were against rebel Afghan nobles.",
+    "In January he was in Bengal when the news came that Humayun was dead.",
+    "Hemu turned his army towards Delhi."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Rewari",
+        28.2,
+        76.62,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Rewari, near Delhi"
+     },
+     "at": 1,
+     "img": "p05_00"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 2,
+     "img": "p05_01"
+    },
+    {
+     "clip": "pen_bazaar",
+     "at": 3,
+     "img": "p05_02",
+     "label": {
+      "ur": "شورے کا تاجر",
+      "en": "A trader in saltpetre"
+     }
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 3,
+     "img": "p05_03",
+     "on": "بارود"
+    },
+    {
+     "clip": "pen_bazaar",
+     "at": 4,
+     "img": "p05_04",
+     "zoom": 1.35,
+     "fx": 0.55,
+     "fy": 0.7,
+     "from": 4
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 5,
+     "img": "p05_05"
+    },
+    {
+     "clip": "pen_scouts",
+     "at": 5,
+     "img": "p05_06",
+     "on": "جاسوسی"
+    },
+    {
+     "clip": "pen_robe_gift",
+     "at": 6,
+     "img": "p05_07"
+    },
+    {
+     "clip": "pen_battle",
+     "at": 7,
+     "img": "p05_08"
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 7,
+     "img": "p05_09",
+     "on": "ایک"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 8,
+     "img": "p05_10"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Bengal (Gaur)",
+        24.87,
+        88.14,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Hemu is in Bengal"
+     },
+     "at": 9,
+     "img": "p05_11",
+     "on": "بنگال"
+    },
+    {
+     "clip": "pen_army_march",
+     "at": 10,
+     "img": "p05_12"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "From the market to the ministry",
+    "ur": "بازار سے وزارت تک"
+   },
+   "chapter": {
+    "n": 2,
+    "ur": "بازار کا تاجر",
+    "en": "The trader from the market"
+   },
+   "feel": "کہانی کی طرح، حیرت بڑھتی جائے۔ ہر عہدہ الگ وقفے کے ساتھ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ریواڑی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "متفق"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "شورے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تول"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "داروغہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جاسوسی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وزیر"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بائیس"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بنگال"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "خبر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The road to Delhi",
+   "narration_ur": "بنگال سے دہلی تک ایک کے بعد ایک شہر گرتا گیا: کالپی، اٹاوہ، بیانہ۔ آگرہ کا مغل گورنر لڑے بغیر بھاگ گیا۔ اب دہلی سامنے تھی، اور وہاں مغل گورنر تردی بیگ خان بیٹھا تھا۔ سات اکتوبر کو تغلق آباد کے پاس دونوں فوجیں ٹکرائیں۔ پہلے مغل جیتتے نظر آئے: انہوں نے چار سو ہاتھی پکڑ لیے، اور ہزاروں افغان مارے گئے۔ مغل سپاہی دشمن کا پیچھا کرنے اور لوٹنے نکل گئے۔ ہیمو اسی لمحے کا انتظار کر رہا تھا۔ اس نے تین سو ہاتھی الگ چھپا کر رکھے تھے، اور اب وہ سیدھے مغل سردار پر چڑھ دوڑے۔ تردی بیگ میدان چھوڑ گیا، اور دہلی ہیمو کی ہو گئی۔",
+   "narration_say": "بنگال سے دہلی تک ایک کے بعد ایک شہر گرتا گیا: کالپی {کال-پی}، اٹاوہ {اِ-ٹا-وہ}، بیانہ {بَ-یا-نہ}۔ آگرہ کا مغل گورنر لڑے بغیر بھاگ گیا۔ اب دہلی سامنے تھی، اور وہاں مغل گورنر تردی بیگ {تَر-دی بیگ} خان بیٹھا تھا۔ سات اکتوبر کو تغلق آباد {تُغ-لَق آ-باد} کے پاس دونوں فوجیں ٹکرائیں۔ پہلے مغل جیتتے نظر آئے: انہوں نے چار سو ہاتھی پکڑ لیے، اور ہزاروں افغان مارے گئے۔ مغل سپاہی دشمن کا پیچھا کرنے اور لوٹنے نکل گئے۔ ہیمو اسی لمحے کا انتظار کر رہا تھا۔ اس نے تین سو ہاتھی الگ چھپا کر رکھے تھے، اور اب وہ سیدھے مغل سردار پر چڑھ دوڑے۔ تردی بیگ میدان چھوڑ گیا، اور دہلی ہیمو کی ہو گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "From Bengal to Delhi one town after another fell: Kalpi, Etawah, Bayana.",
+    "The Mughal governor of Agra fled without a fight.",
+    "Now Delhi lay ahead, and there sat the Mughal governor Tardi Beg Khan.",
+    "On 7 October the two armies clashed near Tughlaqabad.",
+    "At first the Mughals seemed to be winning: they captured four hundred elephants, and thousands of Afghans were killed.",
+    "The Mughal soldiers went off to chase the enemy and to plunder.",
+    "Hemu was waiting for exactly that moment.",
+    "He had kept three hundred elephants hidden in reserve, and now they charged straight at the Mughal commander.",
+    "Tardi Beg left the field, and Delhi was Hemu's."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Bengal (Gaur)",
+        24.87,
+        88.14,
+        "India"
+       ],
+       [
+        "Kalpi",
+        26.12,
+        79.74,
+        "India"
+       ],
+       [
+        "Etawah",
+        26.78,
+        79.02,
+        "India"
+       ],
+       [
+        "Agra",
+        27.18,
+        78.02,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "title": "Hemu's march, 1556"
+     },
+     "at": 1,
+     "img": "p06_00"
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 1,
+     "img": "p06_01",
+     "on": "گرتا"
+    },
+    {
+     "search": "Agra Fort",
+     "at": 2,
+     "img": "p06_02"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 2,
+     "img": "p06_03",
+     "on": "بھاگ",
+     "flip": true
+    },
+    {
+     "clip": "pen_tower_lord",
+     "at": 3,
+     "img": "p06_04"
+    },
+    {
+     "search": "Tughlaqabad Fort",
+     "at": 4,
+     "img": "p06_05"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 4,
+     "img": "p06_06",
+     "on": "دونوں"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 5,
+     "img": "p06_07"
+    },
+    {
+     "clip": "pen_captives",
+     "at": 5,
+     "img": "p06_08",
+     "on": "ہزاروں"
+    },
+    {
+     "clip": "pen_treasure",
+     "at": 6,
+     "img": "p06_09",
+     "on": "لوٹنے"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 7,
+     "img": "p06_10",
+     "from": 1
+    },
+    {
+     "ink": "elephants",
+     "at": 8,
+     "img": "p06_11",
+     "draw": 1.5
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 9,
+     "img": "p06_12"
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 9,
+     "img": "p06_13",
+     "on": "دہلی",
+     "label": {
+      "ur": "دہلی، ۷ اکتوبر ۱۵۵۶",
+      "en": "Delhi, 7 October 1556"
+     }
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "City after city",
+    "ur": "شہر پر شہر"
+   },
+   "feel": "رفتار تیز۔ شہروں کے نام جلدی جلدی، پھر دہلی پر رک جائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "اٹاوہ"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "کالپی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بھاگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آگرہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تغلق"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سات"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "تردی"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "لوٹنے"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "تین"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Raja Vikramaditya",
+   "narration_ur": "دہلی میں ہیمو نے ایک نیا لقب اختیار کیا: وکرمادتیہ۔ یہ ہندوستان کے قدیم مشہور راجاؤں کا لقب تھا۔ کیا وہ اب ایک آزاد بادشاہ تھا؟ کئی مؤرخ کہتے ہیں: ہاں، اس نے تخت کا دعویٰ کر دیا تھا۔ مگر مؤرخ ستیش چندر کہتے ہیں کہ اس نے آزادی کا اعلان نہیں کیا، وہ خود کو عادل شاہ کا وفادار ہی کہتا رہا۔ کیوں؟ کیونکہ اس کی فوج کے زیادہ تر سپاہی اور سردار افغان تھے۔ پانی پت میں اس کی فوج کا دایاں بازو شادی خان کاکڑ کے ہاتھ میں تھا۔ یعنی یہ جنگ مذہب کی نہیں، تخت کی تھی۔",
+   "narration_say": "دہلی میں ہیمو نے ایک نیا لقب اختیار کیا: وکرمادتیہ {وِک-رَ-مادِت-یہ}۔ یہ ہندوستان کے قدیم مشہور راجاؤں کا لقب تھا۔ کیا وہ اب ایک آزاد بادشاہ تھا؟ کئی مؤرخ کہتے ہیں: ہاں، اس نے تخت کا دعویٰ کر دیا تھا۔ مگر مؤرخ ستیش چندر {سَ-تیش چَن-در} کہتے ہیں کہ اس نے آزادی کا اعلان نہیں کیا، وہ خود کو عادل شاہ کا وفادار ہی کہتا رہا۔ کیوں؟ کیونکہ اس کی فوج کے زیادہ تر سپاہی اور سردار افغان تھے۔ پانی پت میں اس کی فوج کا دایاں بازو شادی خان کاکڑ {شا-دی خان کا-کَڑ} کے ہاتھ میں تھا۔ یعنی یہ جنگ مذہب کی نہیں، تخت کی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In Delhi Hemu took a new title: Vikramaditya.",
+    "It was a title of famous ancient kings of India.",
+    "Was he now an independent king?",
+    "Several historians say yes, he had claimed the throne.",
+    "But the historian Satish Chandra says he never declared independence, and went on calling himself loyal to Adil Shah.",
+    "Why?",
+    "Because most of the soldiers and officers of his army were Afghans.",
+    "At Panipat the right wing of his army was in the hands of Shadi Khan Kakar.",
+    "So this war was not about religion but about a throne."
+   ],
+   "shots": [
+    {
+     "clip": "pen_king_throne",
+     "at": 1,
+     "img": "p07_00",
+     "label": {
+      "ur": "وکرمادتیہ",
+      "en": "Vikramaditya"
+     }
+    },
+    {
+     "search": "Vikramaditya",
+     "at": 2,
+     "img": "p07_01"
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 3,
+     "img": "p07_02"
+    },
+    {
+     "clip": "pen_robe_gift",
+     "at": 4,
+     "img": "p07_03"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 5,
+     "img": "p07_04"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 5,
+     "img": "p07_05",
+     "on": "وفادار"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 6,
+     "img": "p07_06"
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 7,
+     "img": "p07_07",
+     "label": {
+      "ur": "زیادہ تر افغان سپاہی",
+      "en": "Mostly Afghan soldiers"
+     }
+    },
+    {
+     "clip": "pen_plan_1556",
+     "at": 8,
+     "img": "p07_08",
+     "from": 0.8
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 8,
+     "img": "p07_09",
+     "on": "کاکڑ"
+    },
+    {
+     "ink": "throne",
+     "at": 9,
+     "img": "p07_10",
+     "draw": 0,
+     "view": 1
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "King or minister?",
+    "ur": "بادشاہ یا وزیر؟"
+   },
+   "feel": "شان و شوکت، پھر سوالیہ لہجہ۔ آخری تین جملے ٹھہر کر، غیر جانبداری سے۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وکرمادتیہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قدیم"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "آزاد"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ستیش"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "وفادار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "افغان"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کاکڑ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تخت"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "مذہب"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Kabul or Delhi?",
+   "narration_ur": "خبر جالندھر پہنچی، جہاں اکبر کا لشکر ٹھہرا ہوا تھا۔ تقریباً سب سرداروں نے ایک ہی بات کہی: کابل واپس چلیں۔ صرف ایک آدمی نہیں مانا: اکبر کا سرپرست، بیرم خان۔ اس نے کہا: فیصلہ دہلی میں ہو گا، کابل میں نہیں۔ تیرہ سال کے اکبر نے بیرم خان کا ساتھ دیا۔ راستے میں سرہند کے مقام پر تردی بیگ بھی آ ملا، دہلی ہار کر۔ ایک دن اکبر شکار پر گیا ہوا تھا۔ بیرم خان نے تردی بیگ کو اپنے خیمے میں بلایا، اور اسے قتل کروا دیا۔ الزام تھا: دہلی سے بھاگنا، مگر دونوں پرانے حریف بھی تھے۔ فوج تک پیغام پہنچ گیا: اب کوئی پیچھے نہیں ہٹے گا۔",
+   "narration_say": "خبر جالندھر پہنچی، جہاں اکبر کا لشکر ٹھہرا ہوا تھا۔ تقریباً سب سرداروں نے ایک ہی بات کہی: کابل واپس چلیں۔ صرف ایک آدمی نہیں مانا: اکبر کا سرپرست، بیرم خان {بَے-رَم خان}۔ اس نے کہا: فیصلہ دہلی میں ہو گا، کابل میں نہیں۔ تیرہ سال کے اکبر نے بیرم خان کا ساتھ دیا۔ راستے میں سرہند {سَر-ہِند} کے مقام پر تردی بیگ بھی آ ملا، دہلی ہار کر۔ ایک دن اکبر شکار پر گیا ہوا تھا۔ بیرم خان نے تردی بیگ کو اپنے خیمے میں بلایا، اور اسے قتل کروا دیا۔ الزام تھا: دہلی سے بھاگنا، مگر دونوں پرانے حریف بھی تھے۔ فوج تک پیغام پہنچ گیا: اب کوئی پیچھے نہیں ہٹے گا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The news reached Jalandhar, where Akbar's army was camped.",
+    "Almost all the nobles said the same thing: let us go back to Kabul.",
+    "Only one man disagreed: Akbar's guardian, Bairam Khan.",
+    "He said: it will be decided in Delhi, not in Kabul.",
+    "Akbar, thirteen years old, sided with Bairam Khan.",
+    "On the way, at Sirhind, Tardi Beg joined them, having lost Delhi.",
+    "One day Akbar had gone out hunting.",
+    "Bairam Khan called Tardi Beg into his tent and had him killed.",
+    "The charge was running away from Delhi, but the two were also old rivals.",
+    "The army understood the message: now nobody will step back."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Jalandhar",
+        31.33,
+        75.58,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ]
+      ],
+      "routes": "none",
+      "title": "Where is the army of Akbar?"
+     },
+     "at": 1,
+     "img": "p08_00"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 1,
+     "img": "p08_01",
+     "on": "لشکر"
+    },
+    {
+     "clip": "pen_tent_council",
+     "at": 2,
+     "img": "p08_02"
+    },
+    {
+     "search": "Bairam Khan",
+     "at": 3,
+     "img": "p08_03"
+    },
+    {
+     "clip": "pen_tent_council",
+     "at": 4,
+     "img": "p08_04",
+     "zoom": 1.25,
+     "fx": 0.75,
+     "fy": 0.5,
+     "from": 4.6
+    },
+    {
+     "clip": "pen_garden_crown",
+     "at": 5,
+     "img": "p08_05",
+     "zoom": 1.3,
+     "fx": 0.5,
+     "fy": 0.55,
+     "from": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Jalandhar",
+        31.33,
+        75.58,
+        "India"
+       ],
+       [
+        "Sirhind",
+        30.64,
+        76.38,
+        "India"
+       ],
+       [
+        "Panipat",
+        29.39,
+        76.97,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Jalandhar to Sirhind"
+     },
+     "at": 6,
+     "img": "p08_06"
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 7,
+     "img": "p08_07"
+    },
+    {
+     "clip": "pen_tent_shadow",
+     "at": 8,
+     "img": "p08_08",
+     "label": {
+      "ur": "بیرم خان کا خیمہ",
+      "en": "Bairam Khan's tent"
+     },
+     "from": 2.6
+    },
+    {
+     "clip": "pen_tent_shadow",
+     "at": 9,
+     "img": "p08_09",
+     "zoom": 1.2,
+     "from": 7
+    },
+    {
+     "clip": "pen_army_march",
+     "at": 10,
+     "img": "p08_10"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "One man says no",
+    "ur": "ایک آدمی نے کہا: نہیں"
+   },
+   "chapter": {
+    "n": 3,
+    "ur": "کابل یا دہلی؟",
+    "en": "Kabul or Delhi?"
+   },
+   "feel": "خیمے کا دباؤ۔ سردار گھبرائے ہوئے، بیرم خان پر اعتماد۔ آخری جملہ سرد۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جالندھر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کابل"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "واپس"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "بیرم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دہلی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اکبر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "تردی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "شکار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قتل"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "پیغام"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The guns are gone",
+   "narration_ur": "ہیمو کے پاس بڑا توپ خانہ تھا، اور اس نے اسے پانی پت کی طرف پہلے ہی بھیج دیا۔ مگر اس کے ساتھ پہرہ بہت کمزور تھا۔ مغلوں کا ہراول دستہ، تقریباً دس ہزار سوار، علی قلی خان کے ساتھ آگے آگے چل رہا تھا۔ اس نے توپیں دیکھیں، اور حملہ کر دیا۔ پہرے دار بھاگ گئے، اور ہیمو کی ساری توپیں مغلوں کے ہاتھ لگ گئیں۔ بڑی جنگ ابھی شروع بھی نہیں ہوئی تھی۔ تیس سال پہلے اسی پانی پت میں بابر نے توپوں سے ہاتھیوں کا مقابلہ کیا تھا۔ اب ہیمو کے پاس توپیں نہیں تھیں، مگر ہاتھی تھے، سینکڑوں ہاتھی۔ کیا وہ کافی تھے؟",
+   "narration_say": "ہیمو کے پاس بڑا توپ خانہ تھا، اور اس نے اسے پانی پت کی طرف پہلے ہی بھیج دیا۔ مگر اس کے ساتھ پہرہ بہت کمزور تھا۔ مغلوں کا ہراول دستہ، تقریباً دس ہزار سوار، علی قلی {عَ-لی قُ-لی} خان کے ساتھ آگے آگے چل رہا تھا۔ اس نے توپیں دیکھیں، اور حملہ کر دیا۔ پہرے دار بھاگ گئے، اور ہیمو کی ساری توپیں مغلوں کے ہاتھ لگ گئیں۔ بڑی جنگ ابھی شروع بھی نہیں ہوئی تھی۔ تیس سال پہلے اسی پانی پت میں بابر نے توپوں سے ہاتھیوں کا مقابلہ کیا تھا۔ اب ہیمو کے پاس توپیں نہیں تھیں، مگر ہاتھی تھے، سینکڑوں ہاتھی۔ کیا وہ کافی تھے؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Hemu had strong artillery, and he sent it ahead towards Panipat.",
+    "But the guard with it was very weak.",
+    "The Mughal advance force, about ten thousand horsemen under Ali Quli Khan, was riding ahead.",
+    "He saw the guns, and attacked.",
+    "The guards ran away, and all of Hemu's guns fell into Mughal hands.",
+    "The great battle had not even begun.",
+    "Thirty years earlier, at this same Panipat, Babur had faced elephants with cannon.",
+    "Now Hemu had no cannon, but he had elephants, hundreds of elephants.",
+    "Would they be enough?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_cannon_fire",
+     "at": 1,
+     "img": "p09_00"
+    },
+    {
+     "clip": "pen_guns_taken",
+     "at": 2,
+     "img": "p09_01",
+     "zoom": 1.2,
+     "fx": 0.8,
+     "fy": 0.6
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 3,
+     "img": "p09_02"
+    },
+    {
+     "clip": "pen_guns_taken",
+     "at": 4,
+     "img": "p09_03",
+     "from": 1
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 5,
+     "img": "p09_04"
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 5,
+     "img": "p09_05",
+     "on": "ساری",
+     "flip": true
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 6,
+     "img": "p09_06"
+    },
+    {
+     "search": "Babur",
+     "at": 7,
+     "img": "p09_07"
+    },
+    {
+     "clip": "pen_carts_guns",
+     "at": 7,
+     "img": "p09_08",
+     "on": "توپوں",
+     "from": 4
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 8,
+     "img": "p09_09"
+    },
+    {
+     "ink": "elephants",
+     "at": 9,
+     "img": "p09_10",
+     "draw": 0,
+     "view": 1
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Lost before the battle",
+    "ur": "جنگ سے پہلے کی ہار"
+   },
+   "chapter": {
+    "n": 4,
+    "ur": "بغیر توپوں کی فوج",
+    "en": "An army without guns"
+   },
+   "feel": "حیرت۔ 'ساری توپیں' پر رکیں۔ آخری جملہ خطرے کی گھنٹی کی طرح۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "توپ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کمزور"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "علی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ساری"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بھاگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بابر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہاتھی"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کافی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Two armies",
+   "narration_ur": "پانچ نومبر کی صبح دونوں فوجیں آمنے سامنے آ گئیں۔ ہیمو کے ساتھ تقریباً تیس ہزار سوار، اور کم از کم پانچ سو جنگی ہاتھی بتائے جاتے ہیں۔ ہر ہاتھی پر تیر انداز بیٹھے تھے۔ بائیں طرف اس کا بھانجا رمیا تھا، اور دائیں طرف شادی خان کاکڑ۔ درمیان میں خود ہیمو، اپنے ہاتھی ہوائی پر، جہاں سے پوری فوج اسے دیکھ سکتی تھی۔ مغلوں کی طرف درمیان میں علی قلی خان کھڑا تھا، دس ہزار سواروں کے ساتھ۔ اکبر اور بیرم خان میدان سے آٹھ میل پیچھے رہے۔ اگر جنگ ہار جاتے، تو چودہ سال کے بادشاہ کو وہاں سے نکالا جا سکتا تھا۔",
+   "narration_say": "پانچ نومبر کی صبح دونوں فوجیں آمنے سامنے آ گئیں۔ ہیمو کے ساتھ تقریباً تیس ہزار سوار، اور کم از کم پانچ سو جنگی ہاتھی بتائے جاتے ہیں۔ ہر ہاتھی پر تیر انداز بیٹھے تھے۔ بائیں طرف اس کا بھانجا رمیا {رَم-یا} تھا، اور دائیں طرف شادی خان کاکڑ۔ درمیان میں خود ہیمو، اپنے ہاتھی ہوائی پر، جہاں سے پوری فوج اسے دیکھ سکتی تھی۔ مغلوں کی طرف درمیان میں علی قلی خان کھڑا تھا، دس ہزار سواروں کے ساتھ۔ اکبر اور بیرم خان میدان سے آٹھ میل پیچھے رہے۔ اگر جنگ ہار جاتے، تو چودہ سال کے بادشاہ کو وہاں سے نکالا جا سکتا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On the morning of 5 November the two armies stood face to face.",
+    "Hemu is said to have had about thirty thousand horsemen and at least five hundred war elephants.",
+    "On every elephant sat archers.",
+    "On the left was his nephew Ramya, and on the right Shadi Khan Kakar.",
+    "In the centre was Hemu himself, on his elephant Hawai, where the whole army could see him.",
+    "On the Mughal side Ali Quli Khan stood in the centre with ten thousand horsemen.",
+    "Akbar and Bairam Khan stayed eight miles behind the field.",
+    "If the battle was lost, the fourteen-year-old king could be taken away from there."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Panipat",
+        29.39,
+        76.97,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ],
+       [
+        "Jalandhar",
+        31.33,
+        75.58,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Panipat, 5 November 1556"
+     },
+     "at": 1,
+     "img": "p10_00"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 1,
+     "img": "p10_01",
+     "on": "دونوں"
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 2,
+     "img": "p10_02"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 2,
+     "img": "p10_03",
+     "on": "ہاتھی"
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 3,
+     "img": "p10_04"
+    },
+    {
+     "clip": "pen_plan_1556",
+     "at": 4,
+     "img": "p10_05"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 5,
+     "img": "p10_06",
+     "label": {
+      "ur": "سب کو نظر آنے والا سردار",
+      "en": "A commander everyone can see"
+     }
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 6,
+     "img": "p10_07"
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 7,
+     "img": "p10_08",
+     "label": {
+      "ur": "اکبر، آٹھ میل پیچھے",
+      "en": "Akbar, eight miles behind"
+     }
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 8,
+     "img": "p10_09"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "500 elephants in armour",
+    "ur": "پانچ سو جنگی ہاتھی"
+   },
+   "feel": "تیاری اور گنتی۔ ہر بازو صاف بتائیں۔ اکبر والا جملہ دھیما۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پانچ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پانچ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رمیا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شادی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہوائی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "علی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "آٹھ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "چودہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The elephants charge",
+   "narration_ur": "ہیمو نے ہاتھیوں کو حملے کا حکم دیا۔ مغل فوج کا دایاں اور بایاں بازو دونوں ٹوٹنے لگے۔ مگر مغلوں کے درمیانی حصے کے سامنے ایک گہرا نالہ تھا۔ نہ ہاتھی اسے پار کر سکے، نہ گھوڑے۔ ہاتھی نالے کے کنارے رک گئے۔ اور جو مغل سوار کناروں پر بکھر گئے تھے، وہ بھاگے نہیں، گھوم کر پیچھے اور پہلو سے تیر چلانے لگے۔ تیر ہاتھیوں کی ٹانگوں پر چلائے گئے، اور ان پر بیٹھے آدمیوں کے چہروں پر۔ شادی خان کاکڑ مارا گیا، مگر ہیمو رکا نہیں۔ وہ خود آگے بڑھا، ایک کے بعد ایک حملہ کرتا رہا، اور فتح اس کے قریب آ گئی۔",
+   "narration_say": "ہیمو نے ہاتھیوں کو حملے کا حکم دیا۔ مغل فوج کا دایاں اور بایاں بازو دونوں ٹوٹنے لگے۔ مگر مغلوں کے درمیانی حصے کے سامنے ایک گہرا نالہ تھا۔ نہ ہاتھی اسے پار کر سکے، نہ گھوڑے۔ ہاتھی نالے کے کنارے رک گئے۔ اور جو مغل سوار کناروں پر بکھر گئے تھے، وہ بھاگے نہیں، گھوم کر پیچھے اور پہلو سے تیر چلانے لگے۔ تیر ہاتھیوں کی ٹانگوں پر چلائے گئے، اور ان پر بیٹھے آدمیوں کے چہروں پر۔ شادی خان کاکڑ مارا گیا، مگر ہیمو رکا نہیں۔ وہ خود آگے بڑھا، ایک کے بعد ایک حملہ کرتا رہا، اور فتح اس کے قریب آ گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Hemu ordered the elephants to charge.",
+    "Both the right and the left wing of the Mughal army began to break.",
+    "But in front of the Mughal centre there was a deep ravine.",
+    "Neither the elephants nor the horses could cross it.",
+    "The elephants stopped at the edge.",
+    "And the Mughal horsemen who had been scattered on the wings did not run; they wheeled round and began to shoot from the sides and from behind.",
+    "The arrows were aimed at the legs of the elephants, and at the faces of the men who sat on them.",
+    "Shadi Khan Kakar was killed, but Hemu did not stop.",
+    "He went forward himself, attacked again and again, and victory came close to him."
+   ],
+   "shots": [
+    {
+     "ink": "elephants",
+     "at": 1,
+     "img": "p11_00",
+     "draw": 1.3
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 1,
+     "img": "p11_01",
+     "on": "حملے"
+    },
+    {
+     "clip": "pen_plan_1556",
+     "at": 2,
+     "img": "p11_02",
+     "from": 1.6
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 2,
+     "img": "p11_03",
+     "on": "ٹوٹنے"
+    },
+    {
+     "clip": "pen_plan_1556",
+     "at": 3,
+     "img": "p11_04",
+     "on": "نالہ",
+     "from": 3.5
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 4,
+     "img": "p11_05",
+     "flip": true,
+     "from": 3
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 5,
+     "img": "p11_06",
+     "zoom": 1.4,
+     "fx": 0.7,
+     "fy": 0.7,
+     "from": 6
+    },
+    {
+     "clip": "pen_plan_1556",
+     "at": 6,
+     "img": "p11_07",
+     "on": "گھوم",
+     "from": 5
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 7,
+     "img": "p11_08"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 7,
+     "img": "p11_09",
+     "on": "چہروں",
+     "from": 1.5
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 8,
+     "img": "p11_10"
+    },
+    {
+     "clip": "pen_battle",
+     "at": 9,
+     "img": "p11_11"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 9,
+     "img": "p11_12",
+     "on": "فتح",
+     "zoom": 1.2,
+     "fx": 0.45,
+     "fy": 0.4,
+     "from": 0.5
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The ravine",
+    "ur": "گہرا نالہ"
+   },
+   "chapter": {
+    "n": 5,
+    "ur": "پانچ نومبر",
+    "en": "The fifth of November"
+   },
+   "sfx": "hit",
+   "feel": "جنگ کی رفتار۔ ہاتھیوں کا حملہ زوردار، نالے پر اچانک رک جائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہاتھیوں"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "ٹوٹ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "نالہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رک"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "کناروں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ٹانگوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خود"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "فتح"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The arrow",
+   "narration_ur": "اور پھر وہ تیر آیا۔ کس نے چلایا؟ کسی کتاب میں اس کا نام نہیں ہے۔ تیر ہیمو کی آنکھ میں لگا، اور وہ ہودے کے اندر بیٹھ گیا، بے ہوش۔ سپاہیوں نے اوپر دیکھا۔ ہمارا سردار کہاں ہے؟ ہاتھی کھڑا تھا، مگر ہودہ خالی نظر آ رہا تھا۔ کسی نے حکم نہیں دیا، پھر بھی پوری فوج بھاگ کھڑی ہوئی۔ میدان میں تقریباً پانچ ہزار لاشیں رہ گئیں۔ ایک جیتی ہوئی جنگ، ایک تیر میں ختم ہو گئی۔",
+   "narration_say": "اور پھر وہ تیر آیا۔ کس نے چلایا؟ کسی کتاب میں اس کا نام نہیں ہے۔ تیر ہیمو کی آنکھ میں لگا، اور وہ ہودے {ہَو-دے} کے اندر بیٹھ گیا، بے ہوش۔ سپاہیوں نے اوپر دیکھا۔ ہمارا سردار کہاں ہے؟ ہاتھی کھڑا تھا، مگر ہودہ خالی نظر آ رہا تھا۔ کسی نے حکم نہیں دیا، پھر بھی پوری فوج بھاگ کھڑی ہوئی۔ میدان میں تقریباً پانچ ہزار لاشیں رہ گئیں۔ ایک جیتی ہوئی جنگ، ایک تیر میں ختم ہو گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "And then came that arrow.",
+    "Who shot it?",
+    "No book gives his name.",
+    "The arrow struck Hemu's eye, and he sank down inside the howdah, unconscious.",
+    "The soldiers looked up.",
+    "Where is our commander?",
+    "The elephant was standing, but the howdah looked empty.",
+    "Nobody gave an order, and still the whole army fled.",
+    "About five thousand dead were left on the field.",
+    "A battle that was almost won had ended with one arrow."
+   ],
+   "shots": [
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 1,
+     "img": "p12_00",
+     "from": 3.9
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 2,
+     "img": "p12_01",
+     "zoom": 1.2,
+     "fx": 0.2,
+     "fy": 0.8
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 3,
+     "img": "p12_02"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 4,
+     "img": "p12_03",
+     "zoom": 1.3,
+     "fx": 0.42,
+     "fy": 0.35,
+     "from": 4.6
+    },
+    {
+     "clip": "pen_empty_howdah",
+     "at": 5,
+     "img": "p12_04"
+    },
+    {
+     "clip": "pen_empty_howdah",
+     "at": 6,
+     "img": "p12_05",
+     "zoom": 1.3,
+     "fx": 0.5,
+     "fy": 0.3,
+     "from": 1.5
+    },
+    {
+     "clip": "pen_empty_howdah",
+     "at": 7,
+     "img": "p12_06",
+     "label": {
+      "ur": "خالی ہودہ",
+      "en": "THE EMPTY HOWDAH"
+     },
+     "zoom": 1.12,
+     "from": 2.6
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 8,
+     "img": "p12_07"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 8,
+     "img": "p12_08",
+     "on": "پوری"
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 9,
+     "img": "p12_09"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 10,
+     "img": "p12_10",
+     "from": 5.6
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The empty seat",
+    "ur": "خالی ہودہ"
+   },
+   "feel": "سب سے اہم سین۔ بہت چھوٹے جملے، لمبے وقفے۔ 'بیٹھ گیا' کے بعد خاموشی۔",
+   "delivery": [
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نام"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "آنکھ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بیٹھ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دیکھا"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کہاں"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بھاگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پانچ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خالی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The runaway elephant",
+   "narration_ur": "ہوائی اپنے زخمی مالک کو لے کر میدان سے دور نکل گیا۔ ایک مغل سردار، شاہ قلی خان محرم، نے اس شاندار ہاتھی کو دیکھا، اور اس کا پیچھا کیا۔ وہ صرف ایک قیمتی ہاتھی پکڑنا چاہتا تھا۔ اس نے پوچھا: اس ہودے میں کون ہے؟ اندر خود ہیمو پڑا تھا، زخموں سے چور۔ وہ اسے سیدھا اکبر کے پاس لے گیا۔",
+   "narration_say": "ہوائی اپنے زخمی مالک کو لے کر میدان سے دور نکل گیا۔ ایک مغل سردار، شاہ قلی خان محرم {شاہ قُ-لی خان مَح-رَم}، نے اس شاندار ہاتھی کو دیکھا، اور اس کا پیچھا کیا۔ وہ صرف ایک قیمتی ہاتھی پکڑنا چاہتا تھا۔ اس نے پوچھا: اس ہودے میں کون ہے؟ اندر خود ہیمو پڑا تھا، زخموں سے چور۔ وہ اسے سیدھا اکبر کے پاس لے گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Hawai carried his wounded master away from the field.",
+    "A Mughal officer, Shah Quli Khan Mahram, saw the splendid elephant and went after it.",
+    "He only wanted to catch a valuable elephant.",
+    "He asked: who is in this howdah?",
+    "Inside lay Hemu himself, broken by his wounds.",
+    "He took him straight to Akbar."
+   ],
+   "shots": [
+    {
+     "clip": "pen_catch_elephant",
+     "at": 1,
+     "img": "p13_00"
+    },
+    {
+     "clip": "pen_catch_elephant",
+     "at": 2,
+     "img": "p13_01",
+     "on": "پیچھا",
+     "zoom": 1.15,
+     "from": 3
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 3,
+     "img": "p13_02"
+    },
+    {
+     "clip": "pen_empty_howdah",
+     "at": 4,
+     "img": "p13_03",
+     "zoom": 1.35,
+     "fx": 0.5,
+     "fy": 0.28,
+     "from": 0.5
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 5,
+     "img": "p13_04",
+     "zoom": 1.35,
+     "fx": 0.42,
+     "fy": 0.35,
+     "from": 6.6
+    },
+    {
+     "clip": "pen_catch_elephant",
+     "at": 6,
+     "img": "p13_05",
+     "from": 6.3
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Whom had he caught?",
+    "ur": "پکڑا کون گیا؟"
+   },
+   "feel": "ہلکا سسپنس۔ شاہ قلی کی حیرت محسوس کرائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہوائی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دور"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "پیچھا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شاہ"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کون"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ہیمو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سیدھا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The boy and the sword",
+   "narration_ur": "ایک خیمے میں چودہ سال کا بادشاہ کھڑا تھا، اور سامنے ایک نیم مردہ قیدی۔ بیرم خان نے کہا: اپنی تلوار سے اس کا کام تمام کریں، اور غازی کہلائیں۔ آگے کیا ہوا، اس کی دو کہانیاں ہیں۔ درباری ابوالفضل لکھتا ہے کہ اکبر نے انکار کر دیا: یہ تو پہلے ہی مر چکا ہے، میں اس پر کیا وار کروں۔ اس کے مطابق یہ کام بیرم خان نے کیا۔ مگر اسی زمانے کا مؤرخ عارف قندھاری لکھتا ہے کہ تلوار اکبر نے خود چلائی۔ کئی جدید مؤرخ کہتے ہیں کہ انکار والی کہانی بعد میں، اکبر کی عزت بڑھانے کے لیے لکھی گئی۔ سچ کیا ہے، یہ اس خیمے میں موجود لوگ ہی جانتے تھے۔",
+   "narration_say": "ایک خیمے میں چودہ سال کا بادشاہ کھڑا تھا، اور سامنے ایک نیم مردہ قیدی۔ بیرم خان نے کہا: اپنی تلوار سے اس کا کام تمام کریں، اور غازی کہلائیں۔ آگے کیا ہوا، اس کی دو کہانیاں ہیں۔ درباری ابوالفضل لکھتا ہے کہ اکبر نے انکار کر دیا: یہ تو پہلے ہی مر چکا ہے، میں اس پر کیا وار کروں۔ اس کے مطابق یہ کام بیرم خان نے کیا۔ مگر اسی زمانے کا مؤرخ عارف قندھاری لکھتا ہے کہ تلوار اکبر نے خود چلائی۔ کئی جدید مؤرخ کہتے ہیں کہ انکار والی کہانی بعد میں، اکبر کی عزت بڑھانے کے لیے لکھی گئی۔ سچ کیا ہے، یہ اس خیمے میں موجود لوگ ہی جانتے تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In a tent stood a king of fourteen, and before him a half-dead prisoner.",
+    "Bairam Khan said: finish him with your own sword, and be called Ghazi.",
+    "There are two stories of what happened next.",
+    "The courtier Abu'l-Fazl writes that Akbar refused: he is already dead, how can I strike him?",
+    "According to him, Bairam Khan did it.",
+    "But Arif Qandhari, a historian of the same time, writes that Akbar himself used the sword.",
+    "Several modern historians say that the story of the refusal was written later, to raise Akbar's honour.",
+    "What is true, only the people in that tent knew."
+   ],
+   "shots": [
+    {
+     "clip": "pen_boy_sword",
+     "at": 1,
+     "img": "p14_00"
+    },
+    {
+     "clip": "pen_boy_sword",
+     "at": 2,
+     "img": "p14_01",
+     "on": "تلوار",
+     "zoom": 1.35,
+     "fx": 0.45,
+     "fy": 0.85,
+     "from": 2
+    },
+    {
+     "clip": "pen_boy_sword",
+     "at": 3,
+     "img": "p14_02",
+     "label": {
+      "ur": "دو کہانیاں",
+      "en": "Two stories"
+     },
+     "from": 5
+    },
+    {
+     "search": "Abu'l-Fazl",
+     "at": 4,
+     "img": "p14_03"
+    },
+    {
+     "clip": "pen_boy_sword",
+     "at": 4,
+     "img": "p14_04",
+     "on": "انکار",
+     "zoom": 1.3,
+     "fx": 0.42,
+     "fy": 0.6,
+     "from": 1
+    },
+    {
+     "search": "Bairam Khan",
+     "at": 5,
+     "img": "p14_05"
+    },
+    {
+     "ink": "historian",
+     "at": 6,
+     "img": "p14_06",
+     "draw": 0,
+     "view": 1
+    },
+    {
+     "clip": "pen_boy_sword",
+     "at": 6,
+     "img": "p14_07",
+     "on": "تلوار",
+     "zoom": 1.4,
+     "fx": 0.55,
+     "fy": 0.9,
+     "from": 3
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 7,
+     "img": "p14_08"
+    },
+    {
+     "clip": "pen_tent_shadow",
+     "at": 8,
+     "img": "p14_09",
+     "from": 7
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Two versions of one death",
+    "ur": "ایک موت، دو کہانیاں"
+   },
+   "chapter": {
+    "n": 6,
+    "ur": "لڑکا اور تلوار",
+    "en": "The boy and the sword"
+   },
+   "feel": "عدالت کی طرح: دونوں گواہیاں الگ لہجے میں۔ فیصلہ سامعین پر چھوڑیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خیمے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "غازی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "تلوار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ابوالفضل"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "انکار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قندھاری"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اکبر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بعد"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "سچ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "After the battle",
+   "narration_ur": "ہیمو کا سر کابل بھیجا گیا، اور جسم دہلی کے پرانے قلعے کے دروازے پر لٹکایا گیا۔ مارے جانے والوں کے سروں سے ایک مینار بھی بنایا گیا، جس کا ذکر مغل کتابوں میں موجود ہے۔ ہیمو کے بوڑھے باپ کو پکڑا گیا، اور مذہب بدلنے سے انکار پر قتل کر دیا گیا۔ ہیمو کی بیوی بچ نکلی۔ مغلوں کو ایک سو بیس جنگی ہاتھی ملے، اور انہوں نے ہاتھیوں کو اپنی فوج کا حصہ بنا لیا۔ اگلے ہی دن مغل فوج دہلی میں داخل ہو گئی۔ اکبر نے اس کے بعد تقریباً انچاس سال حکومت کی۔",
+   "narration_say": "ہیمو کا سر کابل بھیجا گیا، اور جسم دہلی کے پرانے قلعے کے دروازے پر لٹکایا گیا۔ مارے جانے والوں کے سروں سے ایک مینار بھی بنایا گیا، جس کا ذکر مغل کتابوں میں موجود ہے۔ ہیمو کے بوڑھے باپ کو پکڑا گیا، اور مذہب بدلنے سے انکار پر قتل کر دیا گیا۔ ہیمو کی بیوی بچ نکلی۔ مغلوں کو ایک سو بیس جنگی ہاتھی ملے، اور انہوں نے ہاتھیوں کو اپنی فوج کا حصہ بنا لیا۔ اگلے ہی دن مغل فوج دہلی میں داخل ہو گئی۔ اکبر نے اس کے بعد تقریباً انچاس سال حکومت کی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Hemu's head was sent to Kabul, and his body was hung on a gate of the old fort in Delhi.",
+    "A tower was also built with the heads of the dead; it is mentioned in the Mughal books themselves.",
+    "Hemu's old father was caught, and killed when he refused to change his religion.",
+    "Hemu's wife escaped.",
+    "The Mughals gained a hundred and twenty war elephants, and made elephants part of their own army.",
+    "The very next day the Mughal army entered Delhi.",
+    "After that Akbar ruled for almost forty-nine years."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Panipat",
+        29.39,
+        76.97,
+        "India"
+       ],
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "title": "The head to Kabul, the body to Delhi"
+     },
+     "at": 1,
+     "img": "p15_00"
+    },
+    {
+     "search": "Purana Qila",
+     "at": 1,
+     "img": "p15_01",
+     "on": "دروازے"
+    },
+    {
+     "clip": "pen_kingdom_falls",
+     "at": 2,
+     "img": "p15_02"
+    },
+    {
+     "search": "Akbarnama",
+     "at": 2,
+     "img": "p15_03",
+     "on": "کتابوں"
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 3,
+     "img": "p15_04"
+    },
+    {
+     "clip": "pen_dungeon",
+     "at": 3,
+     "img": "p15_05",
+     "on": "انکار"
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 4,
+     "img": "p15_06"
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 5,
+     "img": "p15_07"
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 6,
+     "img": "p15_08"
+    },
+    {
+     "clip": "pen_army_march",
+     "at": 6,
+     "img": "p15_09",
+     "on": "داخل"
+    },
+    {
+     "search": "Akbar",
+     "at": 7,
+     "img": "p15_10"
+    },
+    {
+     "search": "Agra Fort",
+     "at": 7,
+     "img": "p15_11",
+     "on": "انچاس"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "What the victory cost",
+    "ur": "فتح کی قیمت"
+   },
+   "feel": "سخت باتیں، مگر جذبات کے بغیر۔ باپ والا جملہ نرمی سے۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کابل"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دہلی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مینار"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "بوڑھے"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "انکار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ایک"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "اگلے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "انچاس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Why did Hemu lose?",
+   "narration_ur": "ہیمو کیوں ہارا؟ پہلی وجہ: اس نے جنگ سے پہلے ہی اپنی توپیں کھو دیں۔ دوسری: وہ خود سب سے آگے تھا، اور دشمن کے ہر تیر انداز کو نظر آ رہا تھا۔ تیسری، اور سب سے بڑی: اس کی پوری فوج صرف ایک آدمی کے سہارے کھڑی تھی۔ وہ گرا، تو سب کچھ گر گیا۔ اور بیرم خان، جس نے یہ جنگ جتوائی؟ چار سال بعد اکبر نے اسے عہدے سے ہٹا دیا، اور حج کے راستے میں ایک افغان نے اسے قتل کر دیا۔ پانی پت میں آج بھی ہیمو کی یادگار موجود ہے۔ سوچیے، وہ تیر ایک ہاتھ دور سے گزر جاتا، تو کیا اکبر کا نام آج ہمیں معلوم ہوتا؟",
+   "narration_say": "ہیمو کیوں ہارا؟ پہلی وجہ: اس نے جنگ سے پہلے ہی اپنی توپیں کھو دیں۔ دوسری: وہ خود سب سے آگے تھا، اور دشمن کے ہر تیر انداز کو نظر آ رہا تھا۔ تیسری، اور سب سے بڑی: اس کی پوری فوج صرف ایک آدمی کے سہارے کھڑی تھی۔ وہ گرا، تو سب کچھ گر گیا۔ اور بیرم خان، جس نے یہ جنگ جتوائی؟ چار سال بعد اکبر نے اسے عہدے سے ہٹا دیا، اور حج کے راستے میں ایک افغان نے اسے قتل کر دیا۔ پانی پت میں آج بھی ہیمو کی یادگار موجود ہے۔ سوچیے، وہ تیر ایک ہاتھ دور سے گزر جاتا، تو کیا اکبر کا نام آج ہمیں معلوم ہوتا؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Why did Hemu lose?",
+    "First: he lost his guns before the battle.",
+    "Second: he himself was in front, and every enemy archer could see him.",
+    "Third, and greatest: his whole army stood on one single man.",
+    "When he fell, everything fell.",
+    "And Bairam Khan, who had made this victory possible?",
+    "Four years later Akbar removed him from office, and on the way to the Hajj an Afghan killed him.",
+    "In Panipat there is still a memorial to Hemu today.",
+    "Think: if that arrow had passed an arm's length away, would we know the name of Akbar today?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_empty_howdah",
+     "at": 1,
+     "img": "p16_00"
+    },
+    {
+     "clip": "pen_guns_taken",
+     "at": 2,
+     "img": "p16_01",
+     "from": 1
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 3,
+     "img": "p16_02",
+     "on": "تیر"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 4,
+     "img": "p16_03"
+    },
+    {
+     "clip": "pen_empty_howdah",
+     "at": 5,
+     "img": "p16_04",
+     "on": "گر",
+     "from": 4
+    },
+    {
+     "search": "Bairam Khan",
+     "at": 6,
+     "img": "p16_05"
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 7,
+     "img": "p16_06"
+    },
+    {
+     "clip": "pen_night_raid",
+     "at": 7,
+     "img": "p16_07",
+     "on": "قتل"
+    },
+    {
+     "search": "Panipat",
+     "at": 8,
+     "img": "p16_08"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 8,
+     "img": "p16_09",
+     "on": "یادگار"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 9,
+     "img": "p16_10",
+     "zoom": 1.1,
+     "from": 3.9
+    },
+    {
+     "search": "Fatehpur Sikri",
+     "at": 9,
+     "img": "p16_11",
+     "on": "اکبر"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Three reasons",
+    "ur": "تین وجہیں"
+   },
+   "chapter": {
+    "n": 7,
+    "ur": "ایک آدمی کی فوج",
+    "en": "An army of one man"
+   },
+   "feel": "نتیجہ صاف صاف، گن کر۔ بیرم خان کا انجام دھیمی آواز میں۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کیوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "توپیں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سب"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ایک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بیرم"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "قتل"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "یادگار"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "سوچیے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Next videos",
+   "narration_ur": "تو یہ تھی پانی پت کی دوسری جنگ: بازار کا ایک تاجر، ایک کم عمر بادشاہ، اور ایک تیر۔ آپ کے خیال میں ہیمو کی سب سے بڑی غلطی کیا تھی؟ کمنٹ میں لکھیں، احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ دو سو سال بعد اسی میدان میں تیسری جنگ ہوئی، اور اس کی خبر ایک پہیلی میں لکھی گئی۔ دو موتی گھل گئے، ستائیس سونے کی مہریں کھو گئیں۔ اس پہیلی کا مطلب اگلی ویڈیو میں۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_say": "تو یہ تھی پانی پت کی دوسری جنگ: بازار کا ایک تاجر، ایک کم عمر بادشاہ، اور ایک تیر۔ آپ کے خیال میں ہیمو کی سب سے بڑی غلطی کیا تھی؟ کمنٹ میں لکھیں، احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ دو سو سال بعد اسی میدان میں تیسری جنگ ہوئی، اور اس کی خبر ایک پہیلی میں لکھی گئی۔ دو موتی گھل گئے، ستائیس سونے کی مہریں کھو گئیں۔ اس پہیلی کا مطلب اگلی ویڈیو میں۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So that was the Second Battle of Panipat: a trader from the market, a young king, and one arrow.",
+    "What do you think was Hemu's greatest mistake?",
+    "Write in the comments, respectfully, without insulting any people or religion.",
+    "Two hundred years later a third battle was fought on this same field, and the news of it was written as a riddle.",
+    "Two pearls have been dissolved, twenty-seven gold coins have been lost.",
+    "The meaning of that riddle, in the next video.",
+    "If you liked the video, subscribe to the channel, press the bell, and send it to your friends.",
+    "We will meet again on Tareekh Ki Kahani, goodbye."
+   ],
+   "shots": [
+    {
+     "clip": "pen_bazaar",
+     "at": 1,
+     "img": "p17_00"
+    },
+    {
+     "clip": "pen_boy_king",
+     "at": 1,
+     "img": "p17_01",
+     "on": "کم"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 1,
+     "img": "p17_02",
+     "on": "تیر",
+     "from": 4.2
+    },
+    {
+     "clip": "pen_guns_taken",
+     "at": 2,
+     "img": "p17_03"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 3,
+     "img": "p17_04"
+    },
+    {
+     "clip": "pen_pearl_letter",
+     "at": 4,
+     "img": "p17_05",
+     "on": "پہیلی",
+     "label": {
+      "ur": "اگلی ویڈیو: پانی پت کی تیسری جنگ",
+      "en": "Next: the Third Battle of Panipat"
+     }
+    },
+    {
+     "clip": "pen_pearl_letter",
+     "at": 5,
+     "img": "p17_06",
+     "zoom": 1.35,
+     "fx": 0.78,
+     "fy": 0.7,
+     "from": 3
+    },
+    {
+     "clip": "pen_letter",
+     "at": 6,
+     "img": "p17_07"
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 7,
+     "img": "p17_08",
+     "label": {
+      "ur": "سبسکرائب کریں • گھنٹی دبائیں",
+      "en": "SUBSCRIBE  •  BELL"
+     }
+    },
+    {
+     "clip": "pen_elephants",
+     "at": 8,
+     "img": "p17_09"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Next videos",
+    "ur": "اگلی ویڈیوز"
+   },
+   "feel": "گرمجوشی، پھر اگلی ویڈیو کا راز بھرا اشارہ۔ سبسکرائب پر مسکراہٹ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تاجر"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "ہیمو"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "موتی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ستائیس"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "سبسکرائب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خدا"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "One Arrow Changed the History of India #Shorts",
+   "ur": "ایک تیر، جس نے تاریخ بدل دی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 1,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Panipat, 1556",
+     "clip": "pen_hemu_arrow",
+     "fx": 0.43
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "22 victories",
+     "clip": "pen_battle",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 5,
+      "to": 9
+     },
+     "text_on_screen": "One arrow",
+     "clip": "pen_empty_howdah",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 9,
+      "to": 10
+     },
+     "text_on_screen": "A boy of fourteen",
+     "clip": "pen_garden_crown",
+     "fx": 0.5
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "The Emperor Whose Death Was Hidden for 17 Days #Shorts",
+   "ur": "بادشاہ کی موت سترہ دن چھپائی گئی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 3,
+      "from": 1,
+      "to": 4
+     },
+     "text_on_screen": "The library stairs",
+     "clip": "pen_library_stairs",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "Hidden for 17 days",
+     "clip": "pen_king_throne",
+     "fx": 0.42
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 7,
+      "to": 10
+     },
+     "text_on_screen": "A king aged thirteen",
+     "clip": "pen_garden_crown",
+     "fx": 0.5
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "From Market Trader to the Throne of Delhi #Shorts",
+   "ur": "بازار کا تاجر، دہلی کا حکمران",
+   "scenes": [
+    {
+     "long": {
+      "scene": 5,
+      "from": 2,
+      "to": 4
+     },
+     "text_on_screen": "A trader in saltpetre",
+     "clip": "pen_bazaar",
+     "fx": 0.53
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "Spies, then prime minister",
+     "clip": "pen_messenger",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "22 battles",
+     "clip": "pen_battle",
+     "fx": 0.5
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "King for Only Three Days #Shorts",
+   "ur": "صرف تین دن کا بادشاہ",
+   "scenes": [
+    {
+     "long": {
+      "scene": 4,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "Twelve years old",
+     "clip": "pen_boy_king",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 4,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "His own uncle",
+     "clip": "pen_tent_shadow",
+     "fx": 0.48
+    },
+    {
+     "long": {
+      "scene": 4,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "He came from the market",
+     "clip": "pen_bazaar",
+     "fx": 0.53
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "How Hemu Won Delhi in One Day #Shorts",
+   "ur": "ہیمو نے ایک دن میں دہلی کیسے جیتی؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 6,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "7 October 1556",
+     "clip": "pen_armies_face",
+     "fx": 0.28
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "He was waiting",
+     "clip": "pen_hemu_arrow",
+     "fx": 0.43
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "300 hidden elephants",
+     "ink": "elephants",
+     "fx": 0.66
+    }
+   ],
+   "cover": 2
+  },
+  {
+   "title": "Kabul or Delhi? One Man Said No #Shorts",
+   "ur": "سب نے کہا کابل، ایک نے کہا دہلی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 8,
+      "from": 1,
+      "to": 3
+     },
+     "text_on_screen": "Back to Kabul!",
+     "clip": "pen_tent_council",
+     "fx": 0.28
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "It will be decided in Delhi",
+     "clip": "pen_tent_council",
+     "fx": 0.7
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "A tent at night",
+     "clip": "pen_tent_shadow",
+     "fx": 0.48
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "He Lost All His Cannons Before the Battle #Shorts",
+   "ur": "جنگ سے پہلے ہی ساری توپیں گئیں",
+   "scenes": [
+    {
+     "long": {
+      "scene": 9,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "A weak guard",
+     "clip": "pen_cannon_fire",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "All the guns are gone",
+     "clip": "pen_guns_taken",
+     "fx": 0.55
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "Would elephants be enough?",
+     "clip": "pen_elephants",
+     "fx": 0.3
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Empty Howdah That Made an Army Run #Shorts",
+   "ur": "خالی ہودہ دیکھ کر فوج بھاگ گئی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 12,
+      "from": 0,
+      "to": 4
+     },
+     "text_on_screen": "Who shot it?",
+     "clip": "pen_arrow_storm",
+     "fx": 0.3
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "Where is our commander?",
+     "clip": "pen_empty_howdah",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 7,
+      "to": 10
+     },
+     "text_on_screen": "The whole army fled",
+     "clip": "pen_deserters",
+     "fx": 0.42
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "Did Akbar Kill Hemu? Two Stories #Shorts",
+   "ur": "کیا ہیمو کو اکبر نے مارا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 14,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "The boy and the sword",
+     "clip": "pen_boy_sword",
+     "fx": 0.4
+    },
+    {
+     "long": {
+      "scene": 14,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "He refused / he struck",
+     "clip": "pen_boy_sword",
+     "fx": 0.55
+    },
+    {
+     "long": {
+      "scene": 14,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "What is true?",
+     "ink": "historian",
+     "fx": 0.45
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Three Reasons Why Hemu Lost #Shorts",
+   "ur": "ہیمو کے ہارنے کی تین وجہیں",
+   "scenes": [
+    {
+     "long": {
+      "scene": 16,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "1. The guns",
+     "clip": "pen_guns_taken",
+     "fx": 0.55
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 2,
+      "to": 3
+     },
+     "text_on_screen": "2. Every archer saw him",
+     "clip": "pen_arrow_storm",
+     "fx": 0.3
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "3. An army of one man",
+     "clip": "pen_empty_howdah",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 8,
+      "to": 9
+     },
+     "text_on_screen": "What if it had missed?",
+     "clip": "pen_hemu_arrow",
+     "fx": 0.43
+    }
+   ],
+   "cover": 1
+  }
+ ]
+}

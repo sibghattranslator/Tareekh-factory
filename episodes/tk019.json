@@ -1,0 +1,3915 @@
+{
+ "id": "tk019",
+ "format": 2,
+ "style": "pen",
+ "music": "arabia",
+ "title": "Hazrat Umar: The Untold Story – हज़रत उमर का दौर – حضرت عمرؓ کا دور",
+ "thumb_text": "Hazrat Umar",
+ "thumb_ur": "حضرت عمرؓ کا دور",
+ "thumb_sub": "Ruler of an empire, in a patched shirt",
+ "scenes": [
+  {
+   "text_on_screen": "Medina, November 644",
+   "narration_ur": "نومبر چھ سو چوالیس، مدینہ، فجر سے ذرا پہلے۔ مسجد میں اندھیرا ہے، اور لوگ نماز کے لیے صفیں سیدھی کر رہے ہیں۔ انہی لوگوں میں ایک آدمی چھپا کھڑا ہے، اور اس کے کپڑوں میں ایک خنجر ہے۔ اس خنجر کی ایک نہیں، دو دھاریں ہیں۔ نماز شروع ہوتی ہے، اور اگلے ہی لمحے خنجر چلتا ہے۔ قاتل بھاگتے ہوئے تیرہ آدمیوں پر وار کرتا ہے، اور ان میں سے سات کی جان چلی جاتی ہے۔ مگر اس کا اصل نشانہ صرف ایک آدمی تھا۔ وہ آدمی، جس کی حکومت مصر سے ایران تک پھیلی ہوئی تھی۔ پھر بھی اس صبح اس کے گرد محافظوں کا کوئی گھیرا نہیں تھا۔ یہ تھے مسلمانوں کے دوسرے خلیفہ، حضرت عمر رضی اللہ عنہ۔ ان پر حملہ کس نے کیا، اور کیوں؟ اور ان کا وہ کون سا فیصلہ ہے، جو ہم آج بھی ہر سال استعمال کرتے ہیں؟",
+   "narration_say": "نومبر چھ سو چوالیس، مدینہ، فجر سے ذرا پہلے۔ مسجد میں اندھیرا ہے، اور لوگ نماز کے لیے صفیں سیدھی کر رہے ہیں۔ انہی لوگوں میں ایک آدمی چھپا کھڑا ہے، اور اس کے کپڑوں میں ایک خنجر ہے۔ اس خنجر کی ایک نہیں، دو دھاریں ہیں۔ نماز شروع ہوتی ہے، اور اگلے ہی لمحے خنجر چلتا ہے۔ قاتل بھاگتے ہوئے تیرہ آدمیوں پر وار کرتا ہے، اور ان میں سے سات کی جان چلی جاتی ہے۔ مگر اس کا اصل نشانہ صرف ایک آدمی تھا۔ وہ آدمی، جس کی حکومت مصر سے ایران تک پھیلی ہوئی تھی۔ پھر بھی اس صبح اس کے گرد محافظوں کا کوئی گھیرا نہیں تھا۔ یہ تھے مسلمانوں کے دوسرے خلیفہ، حضرت عمر رضی اللہ عنہ۔ ان پر حملہ کس نے کیا، اور کیوں؟ اور ان کا وہ کون سا فیصلہ ہے، جو ہم آج بھی ہر سال استعمال کرتے ہیں؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "November 644, Medina, just before dawn.",
+    "The mosque is dark, and people are straightening their rows for prayer.",
+    "Among them a man stands hidden, and in his clothes there is a dagger.",
+    "This dagger has not one blade but two.",
+    "The prayer begins, and the very next moment the dagger strikes.",
+    "As he flees, the killer stabs thirteen men, and seven of them lose their lives.",
+    "But his real target was only one man.",
+    "A man whose rule stretched from Egypt to Iran.",
+    "And yet that morning there was no ring of guards around him.",
+    "This was the second caliph of the Muslims, Hazrat Umar, may God be pleased with him.",
+    "Who attacked him, and why?",
+    "And which decision of his do we still use every single year?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_medina",
+     "at": 1,
+     "img": "p01_00",
+     "label": {
+      "ur": "مدینہ، نومبر ۶۴۴",
+      "en": "Medina, November 644"
+     }
+    },
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 2,
+     "img": "p01_01",
+     "zoom": 1.02
+    },
+    {
+     "clip": "pen_dagger",
+     "at": 3,
+     "img": "p01_02",
+     "on": "خنجر"
+    },
+    {
+     "clip": "pen_dagger",
+     "at": 4,
+     "img": "p01_03",
+     "label": {
+      "ur": "دو دھاری خنجر",
+      "en": "A dagger with two blades"
+     },
+     "zoom": 1.35,
+     "fx": 0.5,
+     "fy": 0.5,
+     "from": 4
+    },
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 5,
+     "img": "p01_04",
+     "on": "خنجر",
+     "from": 5.4
+    },
+    {
+     "clip": "pen_dagger",
+     "at": 6,
+     "img": "p01_05",
+     "flip": true,
+     "from": 2
+    },
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 7,
+     "img": "p01_06",
+     "zoom": 1.2,
+     "from": 7
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Alexandria",
+        31.2,
+        29.92,
+        "Egypt"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ],
+       [
+        "Ctesiphon",
+        33.09,
+        44.58,
+        "Iraq"
+       ]
+      ],
+      "routes": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "From Egypt to Iran"
+     },
+     "at": 8,
+     "img": "p01_07"
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 9,
+     "img": "p01_08"
+    },
+    {
+     "search": "Umar",
+     "at": 10,
+     "img": "p01_09"
+    },
+    {
+     "clip": "pen_workshop",
+     "at": 11,
+     "img": "p01_10",
+     "label": {
+      "ur": "کس نے؟ اور کیوں؟",
+      "en": "Who? And why?"
+     }
+    },
+    {
+     "clip": "pen_which_month",
+     "at": 12,
+     "img": "p01_11",
+     "from": 6
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "A dagger in the dark",
+    "ur": "اندھیرے میں ایک خنجر"
+   },
+   "feel": "بہت دھیمی آواز سے شروع کریں، جیسے فجر کی خاموشی ہو۔ 'دو دھاریں' پر رکیں۔ نام احترام سے لیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فجر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "اندھیرا"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "چھپا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "چلتا"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بھاگتے"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "نشانہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مصر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "محافظوں"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "عمر"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کیوں"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Written on a rock",
+   "narration_ur": "اس ویڈیو میں حضرت عمر یا کسی اور صحابی کی کوئی تصویر یا خاکہ نہیں دکھایا جائے گا۔ آپ صرف جگہیں، چیزیں اور نقشے دیکھیں گے۔ ہماری بڑی کتابیں صحیح بخاری، طبری اور بلاذری ہیں۔ یہ کتابیں اس زمانے کے تقریباً دو سو سال بعد لکھی گئیں، اس لیے ہم ساتھ ساتھ بتائیں گے کہ کون سی بات کہاں لکھی ہے۔ مگر ایک گواہی کتاب میں نہیں، پتھر پر ہے۔ سعودی عرب کی ایک چٹان پر زہیر نام کے ایک عام آدمی نے اپنا نام لکھا، اور ساتھ یہ لکھا کہ یہ عمر کی وفات کا وقت ہے، سن چوبیس۔ کتابوں سے بہت پہلے یہ خبر پتھر پر لکھی جا چکی تھی۔ تو یہ کون تھے، جن کی وفات کی خبر لوگ چٹانوں پر لکھ رہے تھے؟",
+   "narration_say": "اس ویڈیو میں حضرت عمر یا کسی اور صحابی کی کوئی تصویر یا خاکہ نہیں دکھایا جائے گا۔ آپ صرف جگہیں، چیزیں اور نقشے دیکھیں گے۔ ہماری بڑی کتابیں صحیح بخاری، طبری اور بلاذری {بَ-لا-ذُ-ری} ہیں۔ یہ کتابیں اس زمانے کے تقریباً دو سو سال بعد لکھی گئیں، اس لیے ہم ساتھ ساتھ بتائیں گے کہ کون سی بات کہاں لکھی ہے۔ مگر ایک گواہی کتاب میں نہیں، پتھر پر ہے۔ سعودی عرب کی ایک چٹان پر زہیر {زُ-ہَیر} نام کے ایک عام آدمی نے اپنا نام لکھا، اور ساتھ یہ لکھا کہ یہ عمر کی وفات کا وقت ہے، سن چوبیس۔ کتابوں سے بہت پہلے یہ خبر پتھر پر لکھی جا چکی تھی۔ تو یہ کون تھے، جن کی وفات کی خبر لوگ چٹانوں پر لکھ رہے تھے؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In this video no picture or drawing of Hazrat Umar or any other Companion will be shown.",
+    "You will see only places, things and maps.",
+    "Our main books are Sahih al-Bukhari, al-Tabari and al-Baladhuri.",
+    "They were written about two hundred years after that time, so we will tell you as we go which thing is written where.",
+    "But one witness is not in a book; it is on a stone.",
+    "On a rock in Saudi Arabia an ordinary man named Zuhayr wrote his name, and with it that this was the time of Umar's death, the year twenty-four.",
+    "Long before the books, the news had already been written on stone.",
+    "So who was this man, whose death people were writing on rocks?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_medina",
+     "at": 1,
+     "img": "p02_00",
+     "flip": true,
+     "from": 2
+    },
+    {
+     "clip": "pen_rock_writing",
+     "at": 2,
+     "img": "p02_01",
+     "zoom": 1.0
+    },
+    {
+     "search": "Sahih al-Bukhari",
+     "at": 3,
+     "img": "p02_02"
+    },
+    {
+     "ink": "historian",
+     "at": 3,
+     "img": "p02_03",
+     "on": "طبری",
+     "draw": 1.6
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 4,
+     "img": "p02_04"
+    },
+    {
+     "clip": "pen_rock_writing",
+     "at": 5,
+     "img": "p02_05",
+     "on": "پتھر",
+     "from": 1
+    },
+    {
+     "clip": "pen_rock_writing",
+     "at": 6,
+     "img": "p02_06",
+     "label": {
+      "ur": "زہیر کی تحریر، سن ۲۴ ہجری",
+      "en": "Zuhayr's inscription, year 24"
+     },
+     "zoom": 1.25,
+     "from": 3
+    },
+    {
+     "search": "AlUla",
+     "at": 6,
+     "img": "p02_07",
+     "on": "وفات"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 7,
+     "img": "p02_08"
+    },
+    {
+     "clip": "pen_tracks",
+     "at": 8,
+     "img": "p02_09",
+     "from": 5
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "How do we know?",
+    "ur": "ہمیں کیسے معلوم ہے؟"
+   },
+   "feel": "صاف اور پر اعتماد۔ 'پتھر پر ہے' پر لمبا وقفہ، پھر زہیر کی بات آہستہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تصویر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چیزیں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بخاری"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کہاں"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "پتھر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "زہیر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "چوبیس"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کون"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Mecca: the sword",
+   "narration_ur": "ساتویں صدی کے شروع کا مکہ۔ قریش کے ایک لمبے اور مضبوط نوجوان کشتی کے مقابلوں کے لیے مشہور تھے۔ وہ پڑھنا لکھنا بھی جانتے تھے، جو اس وقت مکے میں بہت کم لوگوں کو آتا تھا۔ اور وہ نئے دین، اسلام کے سخت مخالف تھے۔ ابن اسحاق لکھتے ہیں کہ ایک دن وہ تلوار لے کر نکلے، تو راستے میں کسی نے کہا: پہلے اپنے گھر کی خبر لو، تمہاری بہن مسلمان ہو چکی ہے۔ وہ غصے میں بہن کے گھر پہنچے، اور ان کا ہاتھ اٹھ گیا۔ بہن زخمی ہوئیں، مگر اپنے دین سے پیچھے نہیں ہٹیں۔ انہیں شرم آئی، اور کہا: جو تم پڑھ رہے تھے، مجھے دکھاؤ۔ وہ سورہ طٰہٰ کی آیتیں تھیں۔ جو مخالفت میں گھر سے نکلے تھے، وہ مسلمان ہو کر لوٹے۔ ایک دوسری روایت بھی ملتی ہے، مگر نتیجہ ایک ہی ہے: مکے کے کمزور مسلمانوں کو ایک مضبوط سہارا مل گیا۔",
+   "narration_say": "ساتویں صدی کے شروع کا مکہ۔ قریش کے ایک لمبے اور مضبوط نوجوان کشتی کے مقابلوں کے لیے مشہور تھے۔ وہ پڑھنا لکھنا بھی جانتے تھے، جو اس وقت مکے میں بہت کم لوگوں کو آتا تھا۔ اور وہ نئے دین، اسلام کے سخت مخالف تھے۔ ابن اسحاق لکھتے ہیں کہ ایک دن وہ تلوار لے کر نکلے، تو راستے میں کسی نے کہا: پہلے اپنے گھر کی خبر لو، تمہاری بہن مسلمان ہو چکی ہے۔ وہ غصے میں بہن کے گھر پہنچے، اور ان کا ہاتھ اٹھ گیا۔ بہن زخمی ہوئیں، مگر اپنے دین سے پیچھے نہیں ہٹیں۔ انہیں شرم آئی، اور کہا: جو تم پڑھ رہے تھے، مجھے دکھاؤ۔ وہ سورہ طٰہٰ کی آیتیں تھیں۔ جو مخالفت میں گھر سے نکلے تھے، وہ مسلمان ہو کر لوٹے۔ ایک دوسری روایت بھی ملتی ہے، مگر نتیجہ ایک ہی ہے: مکے کے کمزور مسلمانوں کو ایک مضبوط سہارا مل گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Mecca, in the early seventh century.",
+    "A tall, strong young man of the Quraysh was famous for his wrestling.",
+    "He could also read and write, which very few people in Mecca could do at the time.",
+    "And he was a fierce opponent of the new religion, Islam.",
+    "Ibn Ishaq writes that one day he went out with a sword, and someone on the way said: first look to your own house, your sister has become a Muslim.",
+    "In anger he went to his sister's house, and he struck her.",
+    "She was hurt, but she did not step back from her faith.",
+    "He felt ashamed, and said: show me what you were reading.",
+    "They were verses of Surah Ta-Ha.",
+    "He had left his house as an enemy, and he came back a Muslim.",
+    "There is another version of the story too, but the result is the same: the weak Muslims of Mecca had gained a strong support."
+   ],
+   "shots": [
+    {
+     "search": "Mecca",
+     "at": 1,
+     "img": "p03_00"
+    },
+    {
+     "clip": "pen_medina",
+     "at": 2,
+     "img": "p03_01",
+     "zoom": 1.2,
+     "from": 4
+    },
+    {
+     "clip": "pen_letter",
+     "at": 3,
+     "img": "p03_02"
+    },
+    {
+     "clip": "pen_dagger",
+     "at": 4,
+     "img": "p03_03",
+     "zoom": 1.15,
+     "from": 6
+    },
+    {
+     "clip": "pen_tracks",
+     "at": 5,
+     "img": "p03_04",
+     "zoom": 1.2
+    },
+    {
+     "clip": "pen_medina",
+     "at": 5,
+     "img": "p03_05",
+     "on": "بہن",
+     "zoom": 1.4,
+     "fx": 0.62,
+     "fy": 0.72,
+     "flip": true,
+     "from": 5
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 6,
+     "img": "p03_06",
+     "zoom": 1.2,
+     "flip": true
+    },
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 7,
+     "img": "p03_07",
+     "zoom": 1.3,
+     "from": 1
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 8,
+     "img": "p03_08"
+    },
+    {
+     "search": "Quran",
+     "at": 9,
+     "img": "p03_09"
+    },
+    {
+     "search": "Kaaba",
+     "at": 10,
+     "img": "p03_10"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Mecca",
+        21.42,
+        39.83,
+        "Saudi Arabia"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": "none",
+      "title": "Mecca"
+     },
+     "at": 11,
+     "img": "p03_11"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "He went out with a sword",
+    "ur": "وہ تلوار لے کر نکلے"
+   },
+   "chapter": {
+    "n": 1,
+    "ur": "تلوار سے قرآن تک",
+    "en": "From the sword to the Quran"
+   },
+   "feel": "کہانی کی طرح۔ غصہ، پھر شرم، پھر نرمی: آواز کو اسی طرح بدلیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مکہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کشتی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پڑھنا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مخالف"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اسحاق"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بہن"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "غصے"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "زخمی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "شرم"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "طٰہٰ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "لوٹے"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "سہارا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Two empires at once",
+   "narration_ur": "اگست چھ سو چونتیس۔ پہلے خلیفہ حضرت ابوبکر رضی اللہ عنہ نے اپنے آخری دنوں میں حضرت عمر کا نام لیا، اور وہ دوسرے خلیفہ بنے۔ لوگ انہیں امیر المومنین کہنے لگے، یعنی ایمان والوں کے سردار۔ مگر یہ کوئی آرام کی جگہ نہیں تھی۔ ایک طرف روم کی بازنطینی سلطنت تھی، اور دوسری طرف ایران کی ساسانی سلطنت۔ یہ اس علاقے کی دو سب سے بڑی طاقتیں تھیں، اور مدینے کی فوجیں دونوں سے ایک ساتھ لڑ رہی تھیں۔ شام میں یرموک کی جنگ ہوئی، اور عراق میں قادسیہ کی۔ روم کے ہاتھ سے شام نکل گیا، اور ایران کے ہاتھ سے اس کا دارالحکومت مدائن۔ خالد بن ولید کی جنگوں کی کہانی ہم ایک الگ ویڈیو میں سنا چکے ہیں۔ آج ہم میدانِ جنگ میں نہیں، مدینے کی گلیوں میں رہیں گے۔",
+   "narration_say": "اگست چھ سو چونتیس۔ پہلے خلیفہ حضرت ابوبکر رضی اللہ عنہ نے اپنے آخری دنوں میں حضرت عمر کا نام لیا، اور وہ دوسرے خلیفہ بنے۔ لوگ انہیں امیر المومنین کہنے لگے، یعنی ایمان والوں کے سردار۔ مگر یہ کوئی آرام کی جگہ نہیں تھی۔ ایک طرف روم کی بازنطینی {با-زَن-طی-نی} سلطنت تھی، اور دوسری طرف ایران کی ساسانی {سا-سا-نی} سلطنت۔ یہ اس علاقے کی دو سب سے بڑی طاقتیں تھیں، اور مدینے کی فوجیں دونوں سے ایک ساتھ لڑ رہی تھیں۔ شام میں یرموک {یَر-موک} کی جنگ ہوئی، اور عراق میں قادسیہ {قا-دِ-سِیَہ} کی۔ روم کے ہاتھ سے شام نکل گیا، اور ایران کے ہاتھ سے اس کا دارالحکومت مدائن {مَ-دا-ئِن}۔ خالد بن ولید کی جنگوں کی کہانی ہم ایک الگ ویڈیو میں سنا چکے ہیں۔ آج ہم میدانِ جنگ میں نہیں، مدینے کی گلیوں میں رہیں گے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "August 634.",
+    "The first caliph, Hazrat Abu Bakr, may God be pleased with him, named Hazrat Umar in his last days, and he became the second caliph.",
+    "People began to call him Amir al-Mu'minin, commander of the believers.",
+    "But this was not a comfortable seat.",
+    "On one side stood the Byzantine empire of Rome, on the other the Sasanian empire of Persia.",
+    "They were the two greatest powers of the region, and the armies of Medina were fighting both at the same time.",
+    "In Syria came the battle of Yarmouk, and in Iraq the battle of Qadisiyya.",
+    "Rome lost Syria, and Persia lost its capital, Ctesiphon.",
+    "We have already told the story of Khalid bin Walid's battles in a separate video.",
+    "Today we will stay not on the battlefield but in the streets of Medina."
+   ],
+   "shots": [
+    {
+     "clip": "pen_medina",
+     "at": 1,
+     "img": "p04_00",
+     "label": {
+      "ur": "اگست ۶۳۴",
+      "en": "August 634"
+     },
+     "from": 1
+    },
+    {
+     "search": "Al-Masjid an-Nabawi",
+     "at": 2,
+     "img": "p04_01"
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 3,
+     "img": "p04_02"
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 4,
+     "img": "p04_03",
+     "zoom": 1.15
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 5,
+     "img": "p04_04",
+     "label": {
+      "ur": "روم  •  ایران",
+      "en": "ROME  •  PERSIA"
+     },
+     "from": 1
+    },
+    {
+     "search": "Heraclius",
+     "at": 5,
+     "img": "p04_05",
+     "on": "بازنطینی"
+    },
+    {
+     "search": "Yazdegerd III",
+     "at": 5,
+     "img": "p04_06",
+     "on": "ساسانی"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Constantinople",
+        41.01,
+        28.98,
+        "Turkey"
+       ],
+       [
+        "Ctesiphon",
+        33.09,
+        44.58,
+        "Iraq"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": [
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ]
+      ],
+      "title": "Two empires, one city"
+     },
+     "at": 6,
+     "img": "p04_07"
+    },
+    {
+     "search": "Yarmouk River",
+     "at": 7,
+     "img": "p04_08"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Yarmouk",
+        32.7,
+        35.95,
+        "Syria"
+       ],
+       [
+        "Kufa",
+        32.03,
+        44.4,
+        "Iraq"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": "none",
+      "title": "Yarmouk and Qadisiyya"
+     },
+     "at": 7,
+     "img": "p04_09",
+     "on": "عراق"
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 8,
+     "img": "p04_10",
+     "from": 4
+    },
+    {
+     "search": "Taq Kasra",
+     "at": 8,
+     "img": "p04_11",
+     "on": "مدائن"
+    },
+    {
+     "search": "Khalid ibn al-Walid Mosque",
+     "at": 9,
+     "img": "p04_12"
+    },
+    {
+     "clip": "pen_medina",
+     "at": 10,
+     "img": "p04_13",
+     "flip": true,
+     "from": 5
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Rome and Persia",
+    "ur": "روم اور ایران"
+   },
+   "feel": "آواز بڑی اور بھاری۔ دو سلطنتوں کے نام الگ الگ، زور سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چونتیس"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ابوبکر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "امیر"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "آرام"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بازنطینی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ساسانی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "طاقتیں"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "یرموک"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قادسیہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مدائن"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "مدینے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The man beside the camel",
+   "narration_ur": "قادسیہ کی جنگ کے دن تھے، اور مدینے میں کوئی خبر نہیں پہنچ رہی تھی۔ طبری میں لکھا ہے کہ حضرت عمر صبح سویرے شہر سے باہر نکل جاتے، اور عراق کی طرف سے آنے والوں سے پوچھتے رہتے۔ ایک دن ایک سوار اونٹنی دوڑاتا ہوا آیا۔ پوچھا: کہاں سے آ رہے ہو؟ جواب ملا: قادسیہ سے، اللہ نے دشمن کو ہرا دیا۔ سوار رکا نہیں، اور حضرت عمر اس کی اونٹنی کے ساتھ ساتھ دوڑتے رہے، اور جنگ کا حال پوچھتے رہے۔ سوار کو پتا ہی نہیں تھا کہ ساتھ دوڑنے والا کون ہے۔ شہر میں داخل ہوئے تو لوگوں نے سلام کیا: السلام علیکم، اے امیر المومنین۔ سوار گھبرا گیا: اللہ آپ پر رحم کرے، آپ نے بتایا کیوں نہیں؟ جواب صرف اتنا تھا: کوئی بات نہیں، بھائی۔",
+   "narration_say": "قادسیہ کی جنگ کے دن تھے، اور مدینے میں کوئی خبر نہیں پہنچ رہی تھی۔ طبری میں لکھا ہے کہ حضرت عمر صبح سویرے شہر سے باہر نکل جاتے، اور عراق کی طرف سے آنے والوں سے پوچھتے رہتے۔ ایک دن ایک سوار اونٹنی دوڑاتا ہوا آیا۔ پوچھا: کہاں سے آ رہے ہو؟ جواب ملا: قادسیہ سے، اللہ نے دشمن کو ہرا دیا۔ سوار رکا نہیں، اور حضرت عمر اس کی اونٹنی کے ساتھ ساتھ دوڑتے رہے، اور جنگ کا حال پوچھتے رہے۔ سوار کو پتا ہی نہیں تھا کہ ساتھ دوڑنے والا کون ہے۔ شہر میں داخل ہوئے تو لوگوں نے سلام کیا: السلام علیکم، اے امیر المومنین۔ سوار گھبرا گیا: اللہ آپ پر رحم کرے، آپ نے بتایا کیوں نہیں؟ جواب صرف اتنا تھا: کوئی بات نہیں، بھائی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "It was the time of the battle of Qadisiyya, and no news was reaching Medina.",
+    "Al-Tabari writes that Hazrat Umar used to go out of the city early in the morning and ask everyone who came from the direction of Iraq.",
+    "One day a rider came, driving his camel fast.",
+    "He asked: where do you come from?",
+    "The answer was: from Qadisiyya, God has defeated the enemy.",
+    "The rider did not stop, and Hazrat Umar ran along beside his camel, asking about the battle.",
+    "The rider had no idea who was running beside him.",
+    "When they entered the city, people greeted him: peace be upon you, O commander of the believers.",
+    "The rider was shocked: God have mercy on you, why did you not tell me?",
+    "The answer was only this: it does not matter, brother."
+   ],
+   "shots": [
+    {
+     "clip": "pen_tracks",
+     "at": 1,
+     "img": "p05_00",
+     "zoom": 1.25,
+     "fy": 0.4,
+     "from": 7
+    },
+    {
+     "clip": "pen_medina",
+     "at": 2,
+     "img": "p05_01",
+     "zoom": 1.1,
+     "from": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kufa",
+        32.03,
+        44.4,
+        "Iraq"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "The road from Iraq"
+     },
+     "at": 2,
+     "img": "p05_02",
+     "on": "عراق"
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 3,
+     "img": "p05_03"
+    },
+    {
+     "clip": "pen_tracks",
+     "at": 4,
+     "img": "p05_04"
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 5,
+     "img": "p05_05",
+     "flip": true,
+     "from": 4
+    },
+    {
+     "clip": "pen_tracks",
+     "at": 6,
+     "img": "p05_06",
+     "on": "ساتھ",
+     "label": {
+      "ur": "ساتھ ساتھ دوڑتے رہے",
+      "en": "He ran beside the camel"
+     },
+     "from": 2
+    },
+    {
+     "clip": "pen_tracks",
+     "at": 7,
+     "img": "p05_07",
+     "label": {
+      "ur": "یہ قدم کس کے ہیں؟",
+      "en": "Whose footsteps are these?"
+     },
+     "zoom": 1.35,
+     "fx": 0.42,
+     "fy": 0.85,
+     "from": 5
+    },
+    {
+     "clip": "pen_medina",
+     "at": 8,
+     "img": "p05_08",
+     "zoom": 1.3,
+     "fx": 0.5,
+     "fy": 0.7
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 9,
+     "img": "p05_09",
+     "zoom": 1.25,
+     "from": 6
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 10,
+     "img": "p05_10",
+     "zoom": 1.15
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Why did you not tell me?",
+    "ur": "آپ نے بتایا کیوں نہیں؟"
+   },
+   "feel": "سسپنس اور ہلکی مسکراہٹ۔ آخری جملہ بہت سادہ اور نرم، پھر لمبا وقفہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قادسیہ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "طبری"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دوڑاتا"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کہاں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہرا"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دوڑتے"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "کون"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "السلام"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "گھبرا"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "بھائی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Jerusalem's condition",
+   "narration_ur": "یروشلم، جسے مسلمان بیت المقدس کہتے ہیں، مہینوں سے گھیرے میں تھا۔ شہر کے سب سے بڑے پادری کا نام تھا صفرونیوس۔ انہوں نے ایک عجیب شرط رکھی: ہم شہر دیں گے، مگر صرف خلیفہ کے ہاتھ میں۔ چنانچہ حضرت عمر خود مدینے سے روانہ ہوئے۔ کچھ مؤرخ یہ سال چھ سو سینتیس لکھتے ہیں، اور کچھ چھ سو اڑتیس۔ ایک مشہور روایت ہے کہ ساتھ ایک غلام تھا، اور سواری کے لیے ایک ہی اونٹ۔ دونوں باری باری سوار ہوتے، اور جب شہر سامنے آیا تو باری غلام کی تھی۔ اس روایت کی سند پر بحث ہے، مگر سادہ کپڑوں کی گواہی ایک عیسائی مؤرخ بھی دیتا ہے۔ تھیوفینیز لکھتا ہے کہ ان کے بدن پر اونٹ کے بالوں کا میلا کپڑا تھا، اور پادری نے انہیں صاف لباس پیش کیا۔ تھیوفینیز مسلمانوں کا دوست نہیں تھا، اس لیے اس کی یہ گواہی اور بھی وزن رکھتی ہے۔",
+   "narration_say": "یروشلم، جسے مسلمان بیت المقدس کہتے ہیں، مہینوں سے گھیرے میں تھا۔ شہر کے سب سے بڑے پادری کا نام تھا صفرونیوس {صَف-رو-نی-یوس}۔ انہوں نے ایک عجیب شرط رکھی: ہم شہر دیں گے، مگر صرف خلیفہ کے ہاتھ میں۔ چنانچہ حضرت عمر خود مدینے سے روانہ ہوئے۔ کچھ مؤرخ یہ سال چھ سو سینتیس لکھتے ہیں، اور کچھ چھ سو اڑتیس۔ ایک مشہور روایت ہے کہ ساتھ ایک غلام تھا، اور سواری کے لیے ایک ہی اونٹ۔ دونوں باری باری سوار ہوتے، اور جب شہر سامنے آیا تو باری غلام کی تھی۔ اس روایت کی سند پر بحث ہے، مگر سادہ کپڑوں کی گواہی ایک عیسائی مؤرخ بھی دیتا ہے۔ تھیوفینیز {تھی-یو-فے-نیز} لکھتا ہے کہ ان کے بدن پر اونٹ کے بالوں کا میلا کپڑا تھا، اور پادری نے انہیں صاف لباس پیش کیا۔ تھیوفینیز مسلمانوں کا دوست نہیں تھا، اس لیے اس کی یہ گواہی اور بھی وزن رکھتی ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Jerusalem, which Muslims call Bayt al-Maqdis, had been under siege for months.",
+    "The highest priest of the city was named Sophronius.",
+    "He made a strange condition: we will hand over the city, but only to the caliph himself.",
+    "So Hazrat Umar himself set out from Medina.",
+    "Some historians give the year as 637, and others as 638.",
+    "A famous story says that a servant was with him, and that they had only one camel to ride.",
+    "They rode in turns, and when the city came in sight it was the servant's turn.",
+    "The chain of this story is debated, but a Christian historian also bears witness to the simple clothes.",
+    "Theophanes writes that he wore a dirty garment of camel hair, and that the patriarch offered him clean clothes.",
+    "Theophanes was no friend of the Muslims, so this testimony of his carries even more weight."
+   ],
+   "shots": [
+    {
+     "search": "Jerusalem",
+     "at": 1,
+     "img": "p06_00"
+    },
+    {
+     "clip": "pen_city_keys",
+     "at": 1,
+     "img": "p06_01",
+     "on": "گھیرے"
+    },
+    {
+     "search": "Sophronius of Jerusalem",
+     "at": 2,
+     "img": "p06_02"
+    },
+    {
+     "clip": "pen_city_keys",
+     "at": 3,
+     "img": "p06_03",
+     "label": {
+      "ur": "شہر کی چابیاں",
+      "en": "The keys of the city"
+     },
+     "zoom": 1.2,
+     "fx": 0.4,
+     "fy": 0.8,
+     "from": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ],
+       [
+        "Jerusalem",
+        31.78,
+        35.23
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Medina to Jerusalem"
+     },
+     "at": 4,
+     "img": "p06_04"
+    },
+    {
+     "search": "Old City of Jerusalem",
+     "at": 5,
+     "img": "p06_05"
+    },
+    {
+     "clip": "pen_camel_empty",
+     "at": 6,
+     "img": "p06_06"
+    },
+    {
+     "clip": "pen_camel_empty",
+     "at": 7,
+     "img": "p06_07",
+     "zoom": 1.2,
+     "from": 5
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 8,
+     "img": "p06_08"
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 8,
+     "img": "p06_09",
+     "on": "سادہ"
+    },
+    {
+     "search": "Theophanes the Confessor",
+     "at": 9,
+     "img": "p06_10"
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 9,
+     "img": "p06_11",
+     "on": "کپڑا",
+     "zoom": 1.4,
+     "fx": 0.2,
+     "fy": 0.45,
+     "from": 4
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 10,
+     "img": "p06_12"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Only to the caliph himself",
+    "ur": "صرف خلیفہ کے ہاتھ میں"
+   },
+   "chapter": {
+    "n": 2,
+    "ur": "شہر کی چابیاں",
+    "en": "The keys of the city"
+   },
+   "feel": "سفر کا احساس۔ شرط والا جملہ رک کر۔ تھیوفینیز کی بات کو دلیل کی طرح کہیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "یروشلم"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "صفرونیوس"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "خلیفہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خود"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سینتیس"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "غلام"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "باری"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "عیسائی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تھیوفینیز"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دوست"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The prayer he refused",
+   "narration_ur": "پادری انہیں عیسائیوں کے سب سے مقدس گرجا گھر میں لے گئے، کلیسائے قیامت۔ نماز کا وقت ہوا، تو پادری نے کہا: یہیں پڑھ لیجیے۔ حضرت عمر نے انکار کر دیا۔ وہ باہر نکلے، اور دروازے کے پاس سیڑھیوں پر نماز پڑھی۔ وجہ یہ بتائی کہ اگر میں اندر پڑھتا، تو بعد میں مسلمان کہتے: یہاں عمر نے نماز پڑھی تھی، اور یہ گرجا تم سے لے لیتے۔ یہ بات ایک عیسائی پادری یوتیخیوس نے تقریباً تین سو سال بعد لکھی۔ آج اسی گرجا گھر کے سامنے ایک مسجد ہے، جس کا نام ہے مسجدِ عمر۔ شہر والوں کو امان نامہ ملا: جان، مال اور گرجا گھر محفوظ، اور بدلے میں جزیہ۔ اس تحریر کے کئی نسخے ملتے ہیں، اور مؤرخ ان کے لفظوں پر آج بھی بحث کرتے ہیں۔ مگر وہ گرجا گھر آج بھی وہیں کھڑا ہے۔",
+   "narration_say": "پادری انہیں عیسائیوں کے سب سے مقدس گرجا گھر میں لے گئے، کلیسائے قیامت {کَ-لی-سا-ئے قِ-یا-مت}۔ نماز کا وقت ہوا، تو پادری نے کہا: یہیں پڑھ لیجیے۔ حضرت عمر نے انکار کر دیا۔ وہ باہر نکلے، اور دروازے کے پاس سیڑھیوں پر نماز پڑھی۔ وجہ یہ بتائی کہ اگر میں اندر پڑھتا، تو بعد میں مسلمان کہتے: یہاں عمر نے نماز پڑھی تھی، اور یہ گرجا تم سے لے لیتے۔ یہ بات ایک عیسائی پادری یوتیخیوس {یو-تی-خی-یوس} نے تقریباً تین سو سال بعد لکھی۔ آج اسی گرجا گھر کے سامنے ایک مسجد ہے، جس کا نام ہے مسجدِ عمر۔ شہر والوں کو امان نامہ ملا: جان، مال اور گرجا گھر محفوظ، اور بدلے میں جزیہ۔ اس تحریر کے کئی نسخے ملتے ہیں، اور مؤرخ ان کے لفظوں پر آج بھی بحث کرتے ہیں۔ مگر وہ گرجا گھر آج بھی وہیں کھڑا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The patriarch took him to the holiest church of the Christians, the Church of the Holy Sepulchre.",
+    "The time for prayer came, and the patriarch said: pray right here.",
+    "Hazrat Umar refused.",
+    "He went outside and prayed on the steps near the door.",
+    "He explained that if he had prayed inside, Muslims would later have said, Umar prayed here, and would have taken this church from you.",
+    "This was written down by a Christian patriarch, Eutychius, about three hundred years later.",
+    "Today a mosque stands opposite that church, and its name is the Mosque of Umar.",
+    "The people of the city were given a promise of safety: their lives, property and churches protected, in return for a tax, the jizya.",
+    "Several versions of that text exist, and historians still debate their exact words.",
+    "But that church still stands there today."
+   ],
+   "shots": [
+    {
+     "search": "Church of the Holy Sepulchre",
+     "at": 1,
+     "img": "p07_00"
+    },
+    {
+     "clip": "pen_city_keys",
+     "at": 2,
+     "img": "p07_01",
+     "from": 5
+    },
+    {
+     "clip": "pen_camel_empty",
+     "at": 3,
+     "img": "p07_02",
+     "zoom": 1.35,
+     "fx": 0.75,
+     "fy": 0.4,
+     "from": 7
+    },
+    {
+     "search": "Christian Quarter",
+     "at": 4,
+     "img": "p07_03"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 5,
+     "img": "p07_04"
+    },
+    {
+     "clip": "pen_camel_empty",
+     "at": 5,
+     "img": "p07_05",
+     "on": "مسلمان",
+     "zoom": 1.2,
+     "fx": 0.7,
+     "fy": 0.4,
+     "from": 2
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 6,
+     "img": "p07_06"
+    },
+    {
+     "search": "Mosque of Omar (Jerusalem)",
+     "at": 7,
+     "img": "p07_07"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 8,
+     "img": "p07_08"
+    },
+    {
+     "clip": "pen_city_keys",
+     "at": 8,
+     "img": "p07_09",
+     "on": "گرجا",
+     "flip": true
+    },
+    {
+     "clip": "pen_registers",
+     "at": 9,
+     "img": "p07_10"
+    },
+    {
+     "search": "Jerusalem",
+     "at": 10,
+     "img": "p07_11"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "If I pray here…",
+    "ur": "اگر میں یہاں نماز پڑھتا"
+   },
+   "feel": "نرم اور سنجیدہ۔ انکار والے جملے کے بعد پورا وقفہ۔ آخری جملہ پر سکون۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کلیسائے"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "نماز"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "انکار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سیڑھیوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مسلمان"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "یوتیخیوس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مسجدِ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "امان"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بحث"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "کھڑا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Which Sha'ban?",
+   "narration_ur": "پھر ایک ایسا مسئلہ آیا، جو تلوار سے حل نہیں ہو سکتا تھا۔ حضرت عمر کے سامنے ایک تحریر لائی گئی، جس پر لکھا تھا کہ رقم شعبان میں ادا ہو گی۔ انہوں نے پوچھا: کون سا شعبان؟ پچھلا، یہ والا، یا اگلا؟ کسی کے پاس جواب نہیں تھا، کیونکہ سالوں کی کوئی ایک گنتی تھی ہی نہیں۔ مشورہ ہوا: کسی نے کہا روم کی تاریخ لے لیں، اور کسی نے کہا ایران کی۔ مگر ایران کی گنتی ہر نئے بادشاہ کے ساتھ پھر ایک سے شروع ہو جاتی تھی۔ آخر طے ہوا کہ سال ہجرت سے گنے جائیں گے، یعنی مکے سے مدینے کے سفر سے۔ یہ سن سترہ ہجری تھا، یعنی چھ سو اڑتیس کے آس پاس۔ آج بھی پوری دنیا کے مسلمان اپنے سال اسی سفر سے گنتے ہیں۔ یہ ہے وہ فیصلہ، جو ہم آج تک استعمال کر رہے ہیں۔",
+   "narration_say": "پھر ایک ایسا مسئلہ آیا، جو تلوار سے حل نہیں ہو سکتا تھا۔ حضرت عمر کے سامنے ایک تحریر لائی گئی، جس پر لکھا تھا کہ رقم شعبان میں ادا ہو گی۔ انہوں نے پوچھا: کون سا شعبان؟ پچھلا، یہ والا، یا اگلا؟ کسی کے پاس جواب نہیں تھا، کیونکہ سالوں کی کوئی ایک گنتی تھی ہی نہیں۔ مشورہ ہوا: کسی نے کہا روم کی تاریخ لے لیں، اور کسی نے کہا ایران کی۔ مگر ایران کی گنتی ہر نئے بادشاہ کے ساتھ پھر ایک سے شروع ہو جاتی تھی۔ آخر طے ہوا کہ سال ہجرت سے گنے جائیں گے، یعنی مکے سے مدینے کے سفر سے۔ یہ سن سترہ ہجری تھا، یعنی چھ سو اڑتیس کے آس پاس۔ آج بھی پوری دنیا کے مسلمان اپنے سال اسی سفر سے گنتے ہیں۔ یہ ہے وہ فیصلہ، جو ہم آج تک استعمال کر رہے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Then came a problem that no sword could solve.",
+    "A document was brought before Hazrat Umar, saying that a sum was to be paid in the month of Sha'ban.",
+    "He asked: which Sha'ban?",
+    "The last one, this one, or the next one?",
+    "Nobody had an answer, because there was no single count of the years.",
+    "They held a council: someone said take the Roman dates, and someone said the Persian ones.",
+    "But the Persian count started again from one with every new king.",
+    "In the end it was agreed that years would be counted from the Hijra, the journey from Mecca to Medina.",
+    "It was the year 17 of the Hijra, around 638.",
+    "Even today Muslims all over the world count their years from that journey.",
+    "That is the decision we are using to this day."
+   ],
+   "shots": [
+    {
+     "clip": "pen_registers",
+     "at": 1,
+     "img": "p08_00"
+    },
+    {
+     "clip": "pen_which_month",
+     "at": 2,
+     "img": "p08_01"
+    },
+    {
+     "clip": "pen_which_month",
+     "at": 3,
+     "img": "p08_02",
+     "on": "شعبان",
+     "zoom": 1.25,
+     "fx": 0.3,
+     "fy": 0.55,
+     "from": 1.6
+    },
+    {
+     "clip": "pen_which_month",
+     "at": 4,
+     "img": "p08_03",
+     "from": 3
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 5,
+     "img": "p08_04"
+    },
+    {
+     "search": "Heraclius",
+     "at": 6,
+     "img": "p08_05"
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 6,
+     "img": "p08_06",
+     "on": "ایران",
+     "zoom": 1.3,
+     "fx": 0.72,
+     "fy": 0.3
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 7,
+     "img": "p08_07",
+     "from": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Mecca",
+        21.42,
+        39.83,
+        "Saudi Arabia"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "The Hijra: Mecca to Medina"
+     },
+     "at": 8,
+     "img": "p08_08"
+    },
+    {
+     "clip": "pen_medina",
+     "at": 9,
+     "img": "p08_09",
+     "label": {
+      "ur": "سن ۱۷ ہجری",
+      "en": "Year 17 of the Hijra"
+     }
+    },
+    {
+     "search": "Islamic calendar",
+     "at": 10,
+     "img": "p08_10"
+    },
+    {
+     "clip": "pen_registers",
+     "at": 11,
+     "img": "p08_11",
+     "from": 5
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "A decision we still use",
+    "ur": "وہ فیصلہ جو آج بھی چلتا ہے"
+   },
+   "chapter": {
+    "n": 3,
+    "ur": "کاغذ پر ایک سلطنت",
+    "en": "An empire on paper"
+   },
+   "feel": "ہلکا پھلکا سسپنس، جیسے پہیلی ہو۔ 'کون سا شعبان؟' پر رکیں۔ آخری جملہ فخر سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تلوار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "شعبان"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "کون"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "پچھلا"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "جواب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "روم"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ایران"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہجرت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سترہ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "دنیا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "فیصلہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Registers and new cities",
+   "narration_ur": "نئی فتوحات سے اتنی دولت آئی کہ اسے بانٹنا مشکل ہو گیا۔ حضرت عمر نے دیوان بنوایا، یعنی ایک بڑا رجسٹر، جس میں لوگوں کے نام اور وظیفے لکھے گئے۔ نئے شہر بسائے گئے: عراق میں بصرہ اور کوفہ، اور مصر میں فسطاط، جو آج قاہرہ کا حصہ ہے۔ مصر میں ایک پرانی نہر پھر سے کھودی گئی، جو دریائے نیل کو بحیرۂ احمر سے ملاتی تھی، تاکہ اناج کشتیوں سے عرب پہنچے۔ گورنروں کو حج پر بلایا جاتا، اور وہاں عام لوگ ان کی شکایت کر سکتے تھے۔ ایک افسر نے عہدے کے ساتھ تجارت سے نفع کمایا، تو حکم ملا: یہ نفع خزانے میں جمع کراؤ۔ اور خود خلیفہ کے گھر میں کیا تھا؟ انگریز مؤرخ گبن لکھتا ہے: جو کی روٹی یا کھجور، اور پینے کو پانی۔ اور کرتہ ایسا، جو بارہ جگہ سے پھٹا ہوا تھا۔",
+   "narration_say": "نئی فتوحات سے اتنی دولت آئی کہ اسے بانٹنا مشکل ہو گیا۔ حضرت عمر نے دیوان بنوایا، یعنی ایک بڑا رجسٹر، جس میں لوگوں کے نام اور وظیفے لکھے گئے۔ نئے شہر بسائے گئے: عراق میں بصرہ اور کوفہ، اور مصر میں فسطاط {فُس-طاط}، جو آج قاہرہ کا حصہ ہے۔ مصر میں ایک پرانی نہر پھر سے کھودی گئی، جو دریائے نیل کو بحیرۂ احمر سے ملاتی تھی، تاکہ اناج کشتیوں سے عرب پہنچے۔ گورنروں کو حج پر بلایا جاتا، اور وہاں عام لوگ ان کی شکایت کر سکتے تھے۔ ایک افسر نے عہدے کے ساتھ تجارت سے نفع کمایا، تو حکم ملا: یہ نفع خزانے میں جمع کراؤ۔ اور خود خلیفہ کے گھر میں کیا تھا؟ انگریز مؤرخ گبن {گِ-بَن} لکھتا ہے: جو کی روٹی یا کھجور، اور پینے کو پانی۔ اور کرتہ ایسا، جو بارہ جگہ سے پھٹا ہوا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The new conquests brought so much wealth that it was hard to distribute it.",
+    "Hazrat Umar had a diwan made, a great register in which people's names and stipends were written.",
+    "New cities were founded: Basra and Kufa in Iraq, and in Egypt Fustat, which is part of Cairo today.",
+    "In Egypt an old canal was dug again, linking the Nile with the Red Sea, so that grain could reach Arabia by boat.",
+    "Governors were called to the Hajj, and there ordinary people could complain about them.",
+    "One official made a profit from trade while in office, and the order came: pay this profit into the treasury.",
+    "And what was there in the caliph's own house?",
+    "The English historian Gibbon writes: barley bread or dates, and water to drink.",
+    "And a gown that was torn in twelve places."
+   ],
+   "shots": [
+    {
+     "ink": "treasure",
+     "at": 1,
+     "img": "p09_00",
+     "draw": 1.5
+    },
+    {
+     "clip": "pen_registers",
+     "at": 2,
+     "img": "p09_01"
+    },
+    {
+     "clip": "pen_registers",
+     "at": 2,
+     "img": "p09_02",
+     "on": "نام",
+     "zoom": 1.35,
+     "fx": 0.35,
+     "fy": 0.8,
+     "from": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Basra",
+        30.51,
+        47.78,
+        "Iraq"
+       ],
+       [
+        "Kufa",
+        32.03,
+        44.4,
+        "Iraq"
+       ],
+       [
+        "Fustat (Cairo)",
+        30.01,
+        31.23,
+        "Egypt"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "title": "New cities"
+     },
+     "at": 3,
+     "img": "p09_03"
+    },
+    {
+     "search": "Fustat",
+     "at": 3,
+     "img": "p09_04",
+     "on": "فسطاط"
+    },
+    {
+     "clip": "pen_canal_boats",
+     "at": 4,
+     "img": "p09_05"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Fustat (Cairo)",
+        30.01,
+        31.23,
+        "Egypt"
+       ],
+       [
+        "Suez",
+        29.97,
+        32.55,
+        "Egypt"
+       ],
+       [
+        "Al-Jar",
+        23.62,
+        38.55,
+        "Saudi Arabia"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "title": "Canal from the Nile to the Red Sea"
+     },
+     "at": 4,
+     "img": "p09_06",
+     "on": "بحیرۂ"
+    },
+    {
+     "search": "Hajj",
+     "at": 5,
+     "img": "p09_07"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 5,
+     "img": "p09_08",
+     "on": "شکایت"
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 6,
+     "img": "p09_09"
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 7,
+     "img": "p09_10",
+     "label": {
+      "ur": "خلیفہ کا گھر",
+      "en": "The caliph's house"
+     }
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 8,
+     "img": "p09_11",
+     "zoom": 1.4,
+     "fx": 0.62,
+     "fy": 0.85,
+     "from": 3
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 9,
+     "img": "p09_12",
+     "zoom": 1.45,
+     "fx": 0.22,
+     "fy": 0.45,
+     "from": 5
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Complain about the governor",
+    "ur": "گورنر کی شکایت"
+   },
+   "feel": "تیز اور پر جوش، ہر چیز گنوائیں۔ آخری دو جملے آہستہ اور دھیمے۔",
+   "delivery": [
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دولت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دیوان"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بصرہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فسطاط"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نہر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "شکایت"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "خزانے"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "گھر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "جو"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "بارہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The pot on the fire",
+   "narration_ur": "مدینے کے باہر ایک ٹھنڈی رات۔ حضرت عمر اپنے خادم اسلم کے ساتھ گشت پر تھے، کہ دور ایک آگ جلتی نظر آئی۔ پاس گئے تو ایک عورت بیٹھی تھی، آگ پر ہنڈیا چڑھی تھی، اور بچے رو رہے تھے۔ پوچھا: یہ بچے کیوں رو رہے ہیں؟ کہا: بھوک سے۔ پوچھا: تو ہنڈیا میں کیا ہے؟ کہا: صرف پانی، تاکہ یہ سمجھیں کہ کھانا پک رہا ہے، اور انتظار کرتے کرتے سو جائیں۔ پھر اس نے کہا: ہمارا اور عمر کا فیصلہ اللہ کرے گا۔ اسے معلوم نہیں تھا کہ سامنے کون کھڑا ہے۔",
+   "narration_say": "مدینے کے باہر ایک ٹھنڈی رات۔ حضرت عمر اپنے خادم اسلم کے ساتھ گشت پر تھے، کہ دور ایک آگ جلتی نظر آئی۔ پاس گئے تو ایک عورت بیٹھی تھی، آگ پر ہنڈیا چڑھی تھی، اور بچے رو رہے تھے۔ پوچھا: یہ بچے کیوں رو رہے ہیں؟ کہا: بھوک سے۔ پوچھا: تو ہنڈیا میں کیا ہے؟ کہا: صرف پانی، تاکہ یہ سمجھیں کہ کھانا پک رہا ہے، اور انتظار کرتے کرتے سو جائیں۔ پھر اس نے کہا: ہمارا اور عمر کا فیصلہ اللہ کرے گا۔ اسے معلوم نہیں تھا کہ سامنے کون کھڑا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "A cold night outside Medina.",
+    "Hazrat Umar was on patrol with his servant Aslam when they saw a fire burning far away.",
+    "They came near: a woman was sitting there, a pot stood on the fire, and children were crying.",
+    "He asked: why are these children crying?",
+    "She said: from hunger.",
+    "He asked: then what is in the pot?",
+    "She said: only water, so that they think food is cooking, and fall asleep while they wait.",
+    "Then she said: God will judge between us and Umar.",
+    "She did not know who was standing before her."
+   ],
+   "shots": [
+    {
+     "clip": "pen_medina",
+     "at": 1,
+     "img": "p10_00",
+     "zoom": 1.05,
+     "from": 6
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 2,
+     "img": "p10_01",
+     "on": "آگ",
+     "zoom": 1.0
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 3,
+     "img": "p10_02",
+     "zoom": 1.25,
+     "fx": 0.55,
+     "fy": 0.8,
+     "from": 2
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 4,
+     "img": "p10_03",
+     "label": {
+      "ur": "تین خالی پیالے",
+      "en": "Three empty bowls"
+     },
+     "zoom": 1.4,
+     "fx": 0.85,
+     "fy": 0.95,
+     "from": 4
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 6,
+     "img": "p10_04",
+     "zoom": 1.5,
+     "fx": 0.55,
+     "fy": 0.72,
+     "from": 1
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 7,
+     "img": "p10_05",
+     "label": {
+      "ur": "صرف پانی",
+      "en": "Only water"
+     },
+     "from": 5
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 8,
+     "img": "p10_06",
+     "zoom": 1.2,
+     "fx": 0.15,
+     "fy": 0.6,
+     "flip": true,
+     "from": 3
+    },
+    {
+     "clip": "pen_tracks",
+     "at": 9,
+     "img": "p10_07",
+     "zoom": 1.4,
+     "fx": 0.4,
+     "fy": 0.9,
+     "from": 6
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "What is in the pot?",
+    "ur": "ہنڈیا میں کیا ہے؟"
+   },
+   "chapter": {
+    "n": 4,
+    "ur": "رات کا گشت",
+    "en": "The night patrol"
+   },
+   "feel": "رات کی خاموشی۔ سوال جواب بہت سادہ لہجے میں۔ عورت کا آخری جملہ دھیما، پھر لمبا وقفہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رات"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "آگ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "رو"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کیوں"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بھوک"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "ہنڈیا"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "سو"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اللہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "سامنے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who will carry my load?",
+   "narration_ur": "حضرت عمر تیزی سے گودام پہنچے، آٹے کی بوری اور چربی نکالی، اور اسلم سے کہا: یہ میری پیٹھ پر رکھ دو۔ اسلم نے کہا: میں اٹھا لیتا ہوں۔ جواب ملا: کیا قیامت کے دن بھی میرا بوجھ تم اٹھاؤ گے؟ وہ بوری خود لے کر گئے، آگ جلائی، کھانا پکایا، اور بچوں کے ہنسنے تک وہیں رکے رہے۔ یہ واقعہ طبری میں ہے، اور سنانے والے خود اسلم ہیں۔ مشہور قصوں میں ہنڈیا میں پتھر بتائے جاتے ہیں، مگر طبری میں صرف پانی لکھا ہے۔ ایک اور واقعہ صحیح بخاری میں ہے۔ بازار میں ایک جوان عورت نے کہا: میرے شوہر فوت ہو گئے، اور بچے چھوٹے ہیں۔ حضرت عمر نے ایک مضبوط اونٹ پر اناج کی دو بوریاں لادیں، خرچ اور کپڑے رکھے، اور رسی اس کے ہاتھ میں دے دی۔ مگر پھر ایک سال ایسا آیا، جب گودام بھی خالی ہو گئے۔",
+   "narration_say": "حضرت عمر تیزی سے گودام پہنچے، آٹے کی بوری اور چربی نکالی، اور اسلم سے کہا: یہ میری پیٹھ پر رکھ دو۔ اسلم نے کہا: میں اٹھا لیتا ہوں۔ جواب ملا: کیا قیامت کے دن بھی میرا بوجھ تم اٹھاؤ گے؟ وہ بوری خود لے کر گئے، آگ جلائی، کھانا پکایا، اور بچوں کے ہنسنے تک وہیں رکے رہے۔ یہ واقعہ طبری میں ہے، اور سنانے والے خود اسلم ہیں۔ مشہور قصوں میں ہنڈیا میں پتھر بتائے جاتے ہیں، مگر طبری میں صرف پانی لکھا ہے۔ ایک اور واقعہ صحیح بخاری میں ہے۔ بازار میں ایک جوان عورت نے کہا: میرے شوہر فوت ہو گئے، اور بچے چھوٹے ہیں۔ حضرت عمر نے ایک مضبوط اونٹ پر اناج کی دو بوریاں لادیں، خرچ اور کپڑے رکھے، اور رسی اس کے ہاتھ میں دے دی۔ مگر پھر ایک سال ایسا آیا، جب گودام بھی خالی ہو گئے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Hazrat Umar hurried to the store, took out a sack of flour and some fat, and said to Aslam: put this on my back.",
+    "Aslam said: I will carry it.",
+    "The answer was: will you carry my load on the Day of Judgement too?",
+    "He carried the sack himself, lit the fire, cooked the food, and stayed there until the children laughed.",
+    "This story is in al-Tabari, and the one who tells it is Aslam himself.",
+    "In popular tellings there are stones in the pot, but al-Tabari mentions only water.",
+    "Another story is in Sahih al-Bukhari.",
+    "In the market a young woman said: my husband has died, and the children are small.",
+    "Hazrat Umar loaded two sacks of grain on a strong camel, added money and clothes, and put the rope in her hand.",
+    "But then came a year when even the stores were empty."
+   ],
+   "shots": [
+    {
+     "clip": "pen_flour_sack",
+     "at": 1,
+     "img": "p11_00"
+    },
+    {
+     "clip": "pen_flour_sack",
+     "at": 2,
+     "img": "p11_01",
+     "zoom": 1.25,
+     "fx": 0.25,
+     "fy": 0.75,
+     "from": 2
+    },
+    {
+     "clip": "pen_flour_sack",
+     "at": 3,
+     "img": "p11_02",
+     "zoom": 1.15,
+     "fx": 0.7,
+     "from": 5
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 4,
+     "img": "p11_03",
+     "on": "آگ",
+     "flip": true,
+     "from": 2
+    },
+    {
+     "search": "Al-Tabari",
+     "at": 5,
+     "img": "p11_04"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 5,
+     "img": "p11_05",
+     "on": "اسلم"
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 6,
+     "img": "p11_06",
+     "zoom": 1.35,
+     "fx": 0.55,
+     "fy": 0.75,
+     "from": 5
+    },
+    {
+     "search": "Sahih al-Bukhari",
+     "at": 7,
+     "img": "p11_07"
+    },
+    {
+     "clip": "pen_medina",
+     "at": 8,
+     "img": "p11_08",
+     "zoom": 1.25,
+     "fx": 0.4,
+     "fy": 0.75,
+     "flip": true
+    },
+    {
+     "clip": "pen_camel_empty",
+     "at": 9,
+     "img": "p11_09"
+    },
+    {
+     "clip": "pen_grain_road",
+     "at": 9,
+     "img": "p11_10",
+     "on": "رسی"
+    },
+    {
+     "clip": "pen_flour_sack",
+     "at": 10,
+     "img": "p11_11",
+     "flip": true,
+     "from": 7
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Will you carry it that day?",
+    "ur": "میرا بوجھ کون اٹھائے گا؟"
+   },
+   "feel": "پہلے تیزی، پھر قیامت والا جملہ بہت آہستہ۔ بخاری والا واقعہ گرمجوشی سے۔",
+   "delivery": [
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "گودام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پیٹھ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "میں"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "قیامت"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "ہنسنے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "طبری"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پتھر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بخاری"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "شوہر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "بوریاں"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "خالی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The Year of Ashes",
+   "narration_ur": "سن اٹھارہ ہجری، یعنی چھ سو انتالیس کے آس پاس۔ عرب میں تقریباً نو مہینے بارش نہیں ہوئی۔ زمین سوکھ کر راکھ جیسی ہو گئی، اور ہوا چلتی تو راکھ اڑتی تھی۔ اسی لیے اسے عام الرمادہ کہا گیا، یعنی راکھ کا سال۔ بھوکے قبیلے ہزاروں کی تعداد میں مدینے آ گئے۔ حضرت عمر نے قسم کھائی کہ جب تک لوگوں کا پیٹ نہیں بھرتا، وہ گھی اور گوشت نہیں کھائیں گے۔ وہ روٹی تیل کے ساتھ کھاتے رہے، یہاں تک کہ ان کے چہرے کا رنگ بدل گیا۔ شام، عراق اور مصر کو خط گئے، اور اناج کے قافلے چل پڑے۔ ضرورت مندوں کی فہرستیں بنیں، اور اناج فہرست دیکھ کر بانٹا گیا۔ اور پھر، آخرکار، بارش ہوئی۔ مگر اسی زمانے میں شام سے ایک اور بری خبر آ رہی تھی۔",
+   "narration_say": "سن اٹھارہ ہجری، یعنی چھ سو انتالیس کے آس پاس۔ عرب میں تقریباً نو مہینے بارش نہیں ہوئی۔ زمین سوکھ کر راکھ جیسی ہو گئی، اور ہوا چلتی تو راکھ اڑتی تھی۔ اسی لیے اسے عام الرمادہ {عا-مُر رَ-ما-دہ} کہا گیا، یعنی راکھ کا سال۔ بھوکے قبیلے ہزاروں کی تعداد میں مدینے آ گئے۔ حضرت عمر نے قسم کھائی کہ جب تک لوگوں کا پیٹ نہیں بھرتا، وہ گھی اور گوشت نہیں کھائیں گے۔ وہ روٹی تیل کے ساتھ کھاتے رہے، یہاں تک کہ ان کے چہرے کا رنگ بدل گیا۔ شام، عراق اور مصر کو خط گئے، اور اناج کے قافلے چل پڑے۔ ضرورت مندوں کی فہرستیں بنیں، اور اناج فہرست دیکھ کر بانٹا گیا۔ اور پھر، آخرکار، بارش ہوئی۔ مگر اسی زمانے میں شام سے ایک اور بری خبر آ رہی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The year 18 of the Hijra, around 639.",
+    "For about nine months there was no rain in Arabia.",
+    "The ground dried up until it was like ash, and when the wind blew, ash flew.",
+    "That is why it was called Am al-Ramada, the Year of Ashes.",
+    "Hungry tribes came to Medina in their thousands.",
+    "Hazrat Umar swore that until the people had enough to eat, he would touch neither butter nor meat.",
+    "He kept eating bread with oil, until the colour of his face changed.",
+    "Letters went to Syria, Iraq and Egypt, and caravans of grain set out.",
+    "Lists of the needy were drawn up, and grain was given out by the list.",
+    "And then, at last, rain fell.",
+    "But at that same time more bad news was coming from Syria."
+   ],
+   "shots": [
+    {
+     "clip": "pen_ash_year",
+     "at": 1,
+     "img": "p12_00",
+     "label": {
+      "ur": "سن ۱۸ ہجری",
+      "en": "Year 18 of the Hijra"
+     }
+    },
+    {
+     "clip": "pen_ash_year",
+     "at": 2,
+     "img": "p12_01",
+     "zoom": 1.2,
+     "fx": 0.7,
+     "fy": 0.3,
+     "from": 3
+    },
+    {
+     "clip": "pen_ash_year",
+     "at": 3,
+     "img": "p12_02",
+     "zoom": 1.4,
+     "fx": 0.5,
+     "fy": 0.95,
+     "from": 5
+    },
+    {
+     "clip": "pen_ash_year",
+     "at": 4,
+     "img": "p12_03",
+     "label": {
+      "ur": "عام الرمادہ: راکھ کا سال",
+      "en": "The Year of Ashes"
+     },
+     "flip": true,
+     "from": 1
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 5,
+     "img": "p12_04"
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 6,
+     "img": "p12_05",
+     "zoom": 1.35,
+     "fx": 0.62,
+     "fy": 0.85
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 7,
+     "img": "p12_06",
+     "zoom": 1.1,
+     "flip": true,
+     "from": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Damascus",
+        33.51,
+        36.29,
+        "Syria"
+       ],
+       [
+        "Kufa",
+        32.03,
+        44.4,
+        "Iraq"
+       ],
+       [
+        "Fustat (Cairo)",
+        30.01,
+        31.23,
+        "Egypt"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "title": "Grain for Medina"
+     },
+     "at": 8,
+     "img": "p12_07"
+    },
+    {
+     "clip": "pen_grain_road",
+     "at": 8,
+     "img": "p12_08",
+     "on": "قافلے"
+    },
+    {
+     "clip": "pen_registers",
+     "at": 9,
+     "img": "p12_09"
+    },
+    {
+     "clip": "pen_grain_road",
+     "at": 9,
+     "img": "p12_10",
+     "on": "بانٹا",
+     "zoom": 1.2,
+     "from": 5
+    },
+    {
+     "clip": "pen_medina",
+     "at": 10,
+     "img": "p12_11",
+     "label": {
+      "ur": "بارش",
+      "en": "Rain"
+     }
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 11,
+     "img": "p12_12"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "No butter until all have eaten",
+    "ur": "جب تک سب نہ کھا لیں"
+   },
+   "chapter": {
+    "n": 5,
+    "ur": "راکھ کا سال",
+    "en": "The Year of Ashes"
+   },
+   "feel": "خشک، تھکی ہوئی آواز۔ قسم والا جملہ مضبوط۔ 'پھر بارش ہوئی' پر سکون کا سانس۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اٹھارہ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بارش"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "راکھ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "الرمادہ"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "ہزاروں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "قسم"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "رنگ"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "قافلے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فہرستیں"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ہوئی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "خبر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The plague",
+   "narration_ur": "شام میں عمواس کے علاقے سے طاعون پھیل گیا تھا۔ حضرت عمر شام جا رہے تھے، کہ راستے میں سرغ کے مقام پر یہ خبر ملی۔ مشورہ ہوا، اور انہوں نے قافلہ واپس موڑنے کا حکم دیا۔ شام کے سپہ سالار حضرت ابو عبیدہ نے پوچھا: کیا آپ اللہ کی تقدیر سے بھاگ رہے ہیں؟ صحیح بخاری میں جواب لکھا ہے: ہاں، اللہ کی ایک تقدیر سے اللہ ہی کی دوسری تقدیر کی طرف۔ پھر ایک صحابی نے حدیث سنائی: جس زمین میں وبا ہو، وہاں مت جاؤ، اور جہاں تم ہو وہاں وبا آ جائے، تو وہاں سے مت بھاگو۔ آج ہم اسی اصول کو قرنطینہ کہتے ہیں۔ روایت ہے کہ اس وبا میں پچیس ہزار مسلمان وفات پا گئے، اور ان میں خود حضرت ابو عبیدہ بھی تھے۔",
+   "narration_say": "شام میں عمواس {عَم-واس} کے علاقے سے طاعون پھیل گیا تھا۔ حضرت عمر شام جا رہے تھے، کہ راستے میں سرغ {سَرغ} کے مقام پر یہ خبر ملی۔ مشورہ ہوا، اور انہوں نے قافلہ واپس موڑنے کا حکم دیا۔ شام کے سپہ سالار حضرت ابو عبیدہ نے پوچھا: کیا آپ اللہ کی تقدیر سے بھاگ رہے ہیں؟ صحیح بخاری میں جواب لکھا ہے: ہاں، اللہ کی ایک تقدیر سے اللہ ہی کی دوسری تقدیر کی طرف۔ پھر ایک صحابی نے حدیث سنائی: جس زمین میں وبا ہو، وہاں مت جاؤ، اور جہاں تم ہو وہاں وبا آ جائے، تو وہاں سے مت بھاگو۔ آج ہم اسی اصول کو قرنطینہ کہتے ہیں۔ روایت ہے کہ اس وبا میں پچیس ہزار مسلمان وفات پا گئے، اور ان میں خود حضرت ابو عبیدہ بھی تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In Syria the plague had spread from the region of Amwas.",
+    "Hazrat Umar was travelling to Syria when the news reached him on the way, at a place called Sargh.",
+    "They held a council, and he ordered the caravan to turn back.",
+    "Hazrat Abu Ubayda, the commander in Syria, asked: are you running away from the decree of God?",
+    "The answer is written in Sahih al-Bukhari: yes, from one decree of God to another decree of God.",
+    "Then a Companion recited a hadith: if there is plague in a land, do not go there; and if it comes where you are, do not flee from it.",
+    "Today we call that principle quarantine.",
+    "It is reported that twenty-five thousand Muslims died in that plague, and among them was Hazrat Abu Ubayda himself."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Emmaus (Amwas)",
+        31.84,
+        34.99
+       ],
+       [
+        "Damascus",
+        33.51,
+        36.29,
+        "Syria"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": "none",
+      "title": "The plague in Syria"
+     },
+     "at": 1,
+     "img": "p13_00"
+    },
+    {
+     "clip": "pen_ash_year",
+     "at": 1,
+     "img": "p13_01",
+     "on": "طاعون",
+     "zoom": 1.1,
+     "from": 6
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ],
+       [
+        "Sargh",
+        29.1,
+        36.08,
+        "Saudi Arabia"
+       ],
+       [
+        "Damascus",
+        33.51,
+        36.29,
+        "Syria"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Medina to Sargh"
+     },
+     "at": 2,
+     "img": "p13_02"
+    },
+    {
+     "clip": "pen_grain_road",
+     "at": 3,
+     "img": "p13_03",
+     "from": 1
+    },
+    {
+     "clip": "pen_camel_empty",
+     "at": 4,
+     "img": "p13_04",
+     "flip": true
+    },
+    {
+     "search": "Sahih al-Bukhari",
+     "at": 5,
+     "img": "p13_05"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 5,
+     "img": "p13_06",
+     "on": "تقدیر"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 6,
+     "img": "p13_07"
+    },
+    {
+     "clip": "pen_city_keys",
+     "at": 6,
+     "img": "p13_08",
+     "on": "مت",
+     "zoom": 1.15,
+     "fx": 0.5,
+     "fy": 0.3
+    },
+    {
+     "clip": "pen_medina",
+     "at": 7,
+     "img": "p13_09",
+     "label": {
+      "ur": "قرنطینہ",
+      "en": "QUARANTINE"
+     },
+     "from": 2
+    },
+    {
+     "clip": "pen_grain_road",
+     "at": 8,
+     "img": "p13_10",
+     "flip": true,
+     "from": 3
+    },
+    {
+     "search": "Jordan Valley",
+     "at": 8,
+     "img": "p13_11",
+     "on": "عبیدہ"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "From one decree to another",
+    "ur": "ایک تقدیر سے دوسری کی طرف"
+   },
+   "feel": "سنجیدہ۔ سوال اور جواب میں وقفہ۔ حدیث احترام سے، صاف صاف۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "طاعون"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سرغ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "واپس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "عبیدہ"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "بھاگ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ہاں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "حدیث"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وبا"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "قرنطینہ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "پچیس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who burned the library?",
+   "narration_ur": "حضرت عمر پر ایک بڑا الزام بھی لگایا جاتا ہے۔ کہ انہوں نے اسکندریہ کی عظیم لائبریری جلانے کا حکم دیا، اور ان کتابوں سے چھ مہینے تک حماموں کا پانی گرم ہوتا رہا۔ مگر اس کہانی میں ایک بڑا مسئلہ ہے۔ مصر چھ سو بیالیس کے آس پاس فتح ہوا، اور یہ قصہ تقریباً چھ سو سال بعد کی کتابوں میں پہلی بار ملتا ہے۔ اس سے پہلے کا کوئی مؤرخ اس کا ذکر نہیں کرتا۔ مشہور مؤرخ برنارڈ لیوس سمیت زیادہ تر محقق اسے من گھڑت مانتے ہیں۔ وہ لائبریری تو صدیوں پہلے، روم کے زمانے میں ہی برباد ہو چکی تھی۔ مگر ایمانداری سے دوسرا رخ بھی دیکھیں: یہ بڑی جنگوں کا دور تھا۔ شہر فتح ہوئے، غیر مسلموں پر جزیہ لگا، اور جنگ کے قیدی غلام بن کر عرب پہنچے۔ ایسے ہی ایک قیدی کا نام تھا ابو لؤلؤہ فیروز۔",
+   "narration_say": "حضرت عمر پر ایک بڑا الزام بھی لگایا جاتا ہے۔ کہ انہوں نے اسکندریہ کی عظیم لائبریری جلانے کا حکم دیا، اور ان کتابوں سے چھ مہینے تک حماموں کا پانی گرم ہوتا رہا۔ مگر اس کہانی میں ایک بڑا مسئلہ ہے۔ مصر چھ سو بیالیس کے آس پاس فتح ہوا، اور یہ قصہ تقریباً چھ سو سال بعد کی کتابوں میں پہلی بار ملتا ہے۔ اس سے پہلے کا کوئی مؤرخ اس کا ذکر نہیں کرتا۔ مشہور مؤرخ برنارڈ لیوس {بَر-نارڈ لُو-اِس} سمیت زیادہ تر محقق اسے من گھڑت مانتے ہیں۔ وہ لائبریری تو صدیوں پہلے، روم کے زمانے میں ہی برباد ہو چکی تھی۔ مگر ایمانداری سے دوسرا رخ بھی دیکھیں: یہ بڑی جنگوں کا دور تھا۔ شہر فتح ہوئے، غیر مسلموں پر جزیہ لگا، اور جنگ کے قیدی غلام بن کر عرب پہنچے۔ ایسے ہی ایک قیدی کا نام تھا ابو لؤلؤہ فیروز {اَ-بو لُؤ-لُؤ-ہ فی-روز}۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "A great accusation is also made against Hazrat Umar.",
+    "That he ordered the great library of Alexandria to be burned, and that for six months its books heated the water of the baths.",
+    "But there is a big problem with this story.",
+    "Egypt was conquered around 642, and this tale first appears in books written about six hundred years later.",
+    "No earlier historian mentions it.",
+    "Most scholars, including the well-known historian Bernard Lewis, consider it invented.",
+    "That library had already been ruined centuries earlier, in Roman times.",
+    "But let us honestly look at the other side too: this was an age of great wars.",
+    "Cities were conquered, non-Muslims had to pay the jizya, and prisoners of war arrived in Arabia as slaves.",
+    "One such captive was named Abu Lu'lu'a Firuz."
+   ],
+   "shots": [
+    {
+     "clip": "pen_library_myth",
+     "at": 1,
+     "img": "p14_00",
+     "zoom": 1.1
+    },
+    {
+     "clip": "pen_library_myth",
+     "at": 2,
+     "img": "p14_01",
+     "from": 1
+    },
+    {
+     "search": "Library of Alexandria",
+     "at": 2,
+     "img": "p14_02",
+     "on": "چھ"
+    },
+    {
+     "clip": "pen_library_myth",
+     "at": 3,
+     "img": "p14_03",
+     "zoom": 1.3,
+     "fx": 0.7,
+     "fy": 0.4,
+     "from": 3
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Alexandria",
+        31.2,
+        29.92,
+        "Egypt"
+       ],
+       [
+        "Fustat (Cairo)",
+        30.01,
+        31.23,
+        "Egypt"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ]
+      ],
+      "routes": [
+       [
+        2,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "title": "Egypt, around 642"
+     },
+     "at": 4,
+     "img": "p14_04"
+    },
+    {
+     "clip": "pen_library_myth",
+     "at": 4,
+     "img": "p14_05",
+     "on": "قصہ",
+     "from": 5
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 5,
+     "img": "p14_06"
+    },
+    {
+     "search": "Bernard Lewis",
+     "at": 6,
+     "img": "p14_07"
+    },
+    {
+     "clip": "pen_library_myth",
+     "at": 7,
+     "img": "p14_08",
+     "zoom": 1.25,
+     "fx": 0.25,
+     "fy": 0.5
+    },
+    {
+     "clip": "pen_city_keys",
+     "at": 8,
+     "img": "p14_09"
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 8,
+     "img": "p14_10",
+     "on": "جنگوں",
+     "from": 4
+    },
+    {
+     "clip": "pen_registers",
+     "at": 9,
+     "img": "p14_11"
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 9,
+     "img": "p14_12",
+     "on": "قیدی"
+    },
+    {
+     "clip": "pen_workshop",
+     "at": 10,
+     "img": "p14_13",
+     "label": {
+      "ur": "ابو لؤلؤہ فیروز",
+      "en": "Abu Lu'lu'a Firuz"
+     }
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "A story 600 years late",
+    "ur": "چھ سو سال بعد کی کہانی"
+   },
+   "chapter": {
+    "n": 6,
+    "ur": "الزام اور حقیقت",
+    "en": "The accusation and the facts"
+   },
+   "feel": "تفتیش کرنے والے کی طرح۔ 'چھ سو سال بعد' پر زور۔ دوسرا رخ ایمانداری سے، بغیر جذبات کے۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "الزام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اسکندریہ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "مسئلہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مؤرخ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لیوس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صدیوں"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "دوسرا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جزیہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "قیدی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فیروز"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The craftsman's threat",
+   "narration_ur": "فیروز ایران کا ایک ماہر کاریگر تھا۔ وہ جو کماتا، اس کا ایک حصہ اس کا مالک مغیرہ لے لیتا تھا۔ ایک دن وہ شکایت لے کر خلیفہ کے پاس آیا: یہ رقم بہت زیادہ ہے۔ حضرت عمر نے پوچھا: تمہیں کون کون سے کام آتے ہیں؟ اس نے اپنے ہنر گنوائے، تو کہا: پھر تو یہ رقم زیادہ نہیں۔ طبری میں ہے کہ حضرت عمر نے اس سے ہوا سے چلنے والی چکی کی بات کی۔ اس نے جواب دیا: میں آپ کے لیے ایسی چکی بناؤں گا، جسے دنیا یاد رکھے گی۔ حضرت عمر سمجھ گئے، اور ساتھیوں سے کہا: اس نے مجھے دھمکی دی ہے۔ پھر بھی انہوں نے اسے گرفتار نہیں کیا۔ کچھ دن بعد، فجر کی نماز میں، وہی خنجر چلا۔ قاتل کو گھیر لیا گیا، تو اس نے خود اپنی جان لے لی۔ وجہ کیا تھی: وہ رقم، یا اپنے ملک کی شکست کا بدلہ؟ مؤرخ آج تک کسی ایک جواب پر متفق نہیں۔",
+   "narration_say": "فیروز ایران کا ایک ماہر کاریگر تھا۔ وہ جو کماتا، اس کا ایک حصہ اس کا مالک مغیرہ {مُ-غی-رہ} لے لیتا تھا۔ ایک دن وہ شکایت لے کر خلیفہ کے پاس آیا: یہ رقم بہت زیادہ ہے۔ حضرت عمر نے پوچھا: تمہیں کون کون سے کام آتے ہیں؟ اس نے اپنے ہنر گنوائے، تو کہا: پھر تو یہ رقم زیادہ نہیں۔ طبری میں ہے کہ حضرت عمر نے اس سے ہوا سے چلنے والی چکی کی بات کی۔ اس نے جواب دیا: میں آپ کے لیے ایسی چکی بناؤں گا، جسے دنیا یاد رکھے گی۔ حضرت عمر سمجھ گئے، اور ساتھیوں سے کہا: اس نے مجھے دھمکی دی ہے۔ پھر بھی انہوں نے اسے گرفتار نہیں کیا۔ کچھ دن بعد، فجر کی نماز میں، وہی خنجر چلا۔ قاتل کو گھیر لیا گیا، تو اس نے خود اپنی جان لے لی۔ وجہ کیا تھی: وہ رقم، یا اپنے ملک کی شکست کا بدلہ؟ مؤرخ آج تک کسی ایک جواب پر متفق نہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Firuz was a skilled craftsman from Persia.",
+    "Of what he earned, his master Mughira took a share.",
+    "One day he came to the caliph with a complaint: this amount is far too much.",
+    "Hazrat Umar asked: which trades do you know?",
+    "He listed his skills, and the caliph said: then it is not too much.",
+    "Al-Tabari says that Hazrat Umar spoke to him about a mill driven by the wind.",
+    "He replied: I will make you a mill that the world will remember.",
+    "Hazrat Umar understood, and said to those with him: he has threatened me.",
+    "Even so, he did not have him arrested.",
+    "A few days later, at the dawn prayer, that dagger struck.",
+    "When the killer was surrounded, he took his own life.",
+    "What was the reason: that money, or revenge for the defeat of his country?",
+    "Historians have still not agreed on one answer."
+   ],
+   "shots": [
+    {
+     "clip": "pen_workshop",
+     "at": 1,
+     "img": "p15_00"
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 2,
+     "img": "p15_01"
+    },
+    {
+     "clip": "pen_registers",
+     "at": 3,
+     "img": "p15_02"
+    },
+    {
+     "clip": "pen_workshop",
+     "at": 4,
+     "img": "p15_03",
+     "zoom": 1.35,
+     "fx": 0.25,
+     "fy": 0.25,
+     "from": 2
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 5,
+     "img": "p15_04",
+     "flip": true,
+     "from": 4
+    },
+    {
+     "clip": "pen_workshop",
+     "at": 6,
+     "img": "p15_05",
+     "on": "چکی",
+     "zoom": 1.4,
+     "fx": 0.8,
+     "fy": 0.25,
+     "from": 4
+    },
+    {
+     "clip": "pen_workshop",
+     "at": 7,
+     "img": "p15_06",
+     "label": {
+      "ur": "ایک چکی، جو دنیا یاد رکھے گی",
+      "en": "A mill the world will remember"
+     },
+     "zoom": 1.45,
+     "fx": 0.5,
+     "fy": 0.75,
+     "from": 5
+    },
+    {
+     "clip": "pen_dagger",
+     "at": 8,
+     "img": "p15_07"
+    },
+    {
+     "clip": "pen_medina",
+     "at": 9,
+     "img": "p15_08",
+     "from": 4
+    },
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 10,
+     "img": "p15_09",
+     "from": 5
+    },
+    {
+     "clip": "pen_dagger",
+     "at": 10,
+     "img": "p15_10",
+     "on": "خنجر",
+     "zoom": 1.3,
+     "from": 5
+    },
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 11,
+     "img": "p15_11",
+     "zoom": 1.2,
+     "from": 7
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 12,
+     "img": "p15_12",
+     "on": "شکست",
+     "from": 5
+    },
+    {
+     "ink": "historian",
+     "at": 13,
+     "img": "p15_13",
+     "draw": 0,
+     "view": 1
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "A mill the world will remember",
+    "ur": "ایک چکی، جو دنیا یاد رکھے گی"
+   },
+   "chapter": {
+    "n": 7,
+    "ur": "دو دھاری خنجر",
+    "en": "The two-bladed dagger"
+   },
+   "feel": "سسپنس بڑھتا جائے۔ دھمکی والا جملہ دھیمی، سرد آواز میں۔ 'وہی خنجر چلا' پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کاریگر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "حصہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "شکایت"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کام"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "زیادہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چکی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "یاد"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دھمکی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گرفتار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خنجر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "خود"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "بدلہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The last account",
+   "narration_ur": "زخمی حضرت عمر نے سب سے پہلے پوچھا: مجھ پر حملہ کس نے کیا؟ بتایا گیا کہ مغیرہ کے غلام نے، تو پوچھا: وہ کاریگر؟ پھر انہوں نے اپنے بیٹے عبداللہ سے کہا: دیکھو، مجھ پر قرض کتنا ہے۔ حساب ہوا، تو تقریباً چھیاسی ہزار نکلا۔ مصر سے ایران تک حکومت کرنے والا آدمی مقروض تھا۔ حکم دیا: یہ پہلے میرے خاندان کے مال سے ادا کرنا، اور کم پڑے تو میرے قبیلے سے مانگنا۔ پھر بیٹے کو حضرت عائشہ رضی اللہ عنہا کے پاس بھیجا، کہ عمر اپنے دو ساتھیوں کے پاس دفن ہونے کی اجازت مانگتا ہے۔ اور تاکید کی: امیر المومنین مت کہنا، صرف عمر کہنا۔ انہوں نے وہ جگہ اپنے لیے رکھی تھی، پھر بھی اجازت دے دی۔ نئے خلیفہ کے لیے چھ آدمیوں کی کمیٹی بنی، اور اپنے بیٹے کے بارے میں کہا: وہ مشورے میں بیٹھے گا، مگر حکومت میں اس کا کوئی حصہ نہیں۔",
+   "narration_say": "زخمی حضرت عمر نے سب سے پہلے پوچھا: مجھ پر حملہ کس نے کیا؟ بتایا گیا کہ مغیرہ کے غلام نے، تو پوچھا: وہ کاریگر؟ پھر انہوں نے اپنے بیٹے عبداللہ سے کہا: دیکھو، مجھ پر قرض کتنا ہے۔ حساب ہوا، تو تقریباً چھیاسی ہزار نکلا۔ مصر سے ایران تک حکومت کرنے والا آدمی مقروض تھا۔ حکم دیا: یہ پہلے میرے خاندان کے مال سے ادا کرنا، اور کم پڑے تو میرے قبیلے سے مانگنا۔ پھر بیٹے کو حضرت عائشہ رضی اللہ عنہا کے پاس بھیجا، کہ عمر اپنے دو ساتھیوں کے پاس دفن ہونے کی اجازت مانگتا ہے۔ اور تاکید کی: امیر المومنین مت کہنا، صرف عمر کہنا۔ انہوں نے وہ جگہ اپنے لیے رکھی تھی، پھر بھی اجازت دے دی۔ نئے خلیفہ کے لیے چھ آدمیوں کی کمیٹی بنی، اور اپنے بیٹے کے بارے میں کہا: وہ مشورے میں بیٹھے گا، مگر حکومت میں اس کا کوئی حصہ نہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Wounded, Hazrat Umar first asked: who attacked me?",
+    "They told him it was Mughira's slave, and he asked: the craftsman?",
+    "Then he said to his son Abdullah: see how much I owe.",
+    "They counted, and it came to about eighty-six thousand.",
+    "The man who ruled from Egypt to Iran was in debt.",
+    "He ordered: pay it first from my family's property, and if that is not enough, ask my tribe.",
+    "Then he sent his son to Hazrat Aisha, may God be pleased with her, to say that Umar asks permission to be buried beside his two companions.",
+    "And he insisted: do not say commander of the believers, say only Umar.",
+    "She had kept that place for herself, and still she gave permission.",
+    "A committee of six men was formed to choose the new caliph, and about his own son he said: he will sit in the council, but he has no share in the rule."
+   ],
+   "shots": [
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 1,
+     "img": "p16_00",
+     "from": 7
+    },
+    {
+     "clip": "pen_workshop",
+     "at": 2,
+     "img": "p16_01",
+     "from": 3
+    },
+    {
+     "clip": "pen_registers",
+     "at": 3,
+     "img": "p16_02",
+     "from": 6
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 4,
+     "img": "p16_03",
+     "label": {
+      "ur": "۸۶ ہزار کا قرض",
+      "en": "A debt of 86,000"
+     }
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 5,
+     "img": "p16_04",
+     "zoom": 1.35,
+     "fx": 0.28,
+     "fy": 0.6,
+     "from": 4
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 5,
+     "img": "p16_05",
+     "on": "مقروض",
+     "zoom": 1.2,
+     "fx": 0.2,
+     "fy": 0.4
+    },
+    {
+     "clip": "pen_letter",
+     "at": 6,
+     "img": "p16_06"
+    },
+    {
+     "search": "Green Dome",
+     "at": 7,
+     "img": "p16_07"
+    },
+    {
+     "clip": "pen_medina",
+     "at": 7,
+     "img": "p16_08",
+     "on": "عمر",
+     "flip": true,
+     "from": 3
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 8,
+     "img": "p16_09",
+     "label": {
+      "ur": "صرف عمر کہنا",
+      "en": "Say only: Umar"
+     },
+     "zoom": 1.45,
+     "fx": 0.22,
+     "fy": 0.45,
+     "from": 2
+    },
+    {
+     "search": "Al-Masjid an-Nabawi",
+     "at": 9,
+     "img": "p16_10"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 10,
+     "img": "p16_11",
+     "zoom": 1.2,
+     "from": 4
+    },
+    {
+     "clip": "pen_registers",
+     "at": 10,
+     "img": "p16_12",
+     "on": "بیٹے",
+     "flip": true,
+     "from": 2
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Say only: Umar",
+    "ur": "صرف عمر کہنا"
+   },
+   "feel": "بہت نرم اور وقار کے ساتھ۔ قرض والے جملے پر وقفہ۔ 'صرف عمر کہنا' تقریباً سرگوشی میں۔",
+   "delivery": [
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "زخمی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کاریگر"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "قرض"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھیاسی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "مقروض"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خاندان"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "عائشہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "امیر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "اجازت"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چھ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بیٹے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "What people remembered",
+   "narration_ur": "کچھ روایتوں میں ہے کہ وہ اسی دن وفات پا گئے، اور کچھ میں تین دن بعد۔ وہ مدینے میں، مسجدِ نبوی کے سبز گنبد کے نیچے دفن ہیں۔ صرف دس سال میں مدینے کی حکومت مصر سے ایران تک پہنچ چکی تھی۔ مگر لوگوں نے زیادہ کیا یاد رکھا؟ صرف فتوحات نہیں، بلکہ رات کی وہ ہنڈیا، پیوند لگا کرتہ، اور آٹے کی وہ بوری۔ اور اب واپس اس چٹان پر، جہاں زہیر نے ان کی وفات کا سال لکھا تھا۔ اس نے لکھا: سن چوبیس۔ اور سالوں کی یہ گنتی شروع کرنے والے خود عمر تھے۔",
+   "narration_say": "کچھ روایتوں میں ہے کہ وہ اسی دن وفات پا گئے، اور کچھ میں تین دن بعد۔ وہ مدینے میں، مسجدِ نبوی کے سبز گنبد کے نیچے دفن ہیں۔ صرف دس سال میں مدینے کی حکومت مصر سے ایران تک پہنچ چکی تھی۔ مگر لوگوں نے زیادہ کیا یاد رکھا؟ صرف فتوحات نہیں، بلکہ رات کی وہ ہنڈیا، پیوند لگا کرتہ، اور آٹے کی وہ بوری۔ اور اب واپس اس چٹان پر، جہاں زہیر نے ان کی وفات کا سال لکھا تھا۔ اس نے لکھا: سن چوبیس۔ اور سالوں کی یہ گنتی شروع کرنے والے خود عمر تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Some reports say that he died the same day, and others three days later.",
+    "He is buried in Medina, beneath the green dome of the Prophet's Mosque.",
+    "In only ten years the rule of Medina had reached from Egypt to Iran.",
+    "But what did people remember most?",
+    "Not only the conquests, but that pot in the night, the patched shirt, and that sack of flour.",
+    "And now back to that rock, where Zuhayr wrote the year of his death.",
+    "He wrote: the year twenty-four.",
+    "And the man who had started that count of years was Umar himself."
+   ],
+   "shots": [
+    {
+     "clip": "pen_mosque_dawn",
+     "at": 1,
+     "img": "p17_00",
+     "zoom": 1.15,
+     "from": 7
+    },
+    {
+     "search": "Green Dome",
+     "at": 2,
+     "img": "p17_01"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Alexandria",
+        31.2,
+        29.92,
+        "Egypt"
+       ],
+       [
+        "Medina",
+        24.47,
+        39.61,
+        "Saudi Arabia"
+       ],
+       [
+        "Ctesiphon",
+        33.09,
+        44.58,
+        "Iraq"
+       ],
+       [
+        "Isfahan",
+        32.65,
+        51.67,
+        "Iran"
+       ]
+      ],
+      "routes": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "title": "Ten years: from Egypt to Iran"
+     },
+     "at": 3,
+     "img": "p17_02"
+    },
+    {
+     "clip": "pen_tracks",
+     "at": 4,
+     "img": "p17_03"
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 5,
+     "img": "p17_04",
+     "on": "ہنڈیا"
+    },
+    {
+     "clip": "pen_empty_house",
+     "at": 5,
+     "img": "p17_05",
+     "on": "پیوند",
+     "zoom": 1.3,
+     "fx": 0.22,
+     "fy": 0.45
+    },
+    {
+     "clip": "pen_flour_sack",
+     "at": 5,
+     "img": "p17_06",
+     "on": "آٹے",
+     "from": 4
+    },
+    {
+     "clip": "pen_rock_writing",
+     "at": 6,
+     "img": "p17_07"
+    },
+    {
+     "clip": "pen_rock_writing",
+     "at": 7,
+     "img": "p17_08",
+     "label": {
+      "ur": "سن چوبیس",
+      "en": "The year twenty-four"
+     },
+     "zoom": 1.3,
+     "from": 5
+    },
+    {
+     "clip": "pen_which_month",
+     "at": 8,
+     "img": "p17_09",
+     "from": 5
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "The year twenty-four",
+    "ur": "سن چوبیس"
+   },
+   "feel": "ٹھہراؤ کے ساتھ نتیجہ۔ زہیر کی چٹان پر واپس آئیں تو آواز دھیمی۔ آخری جملہ چونکا دینے والا، پھر خاموشی۔",
+   "delivery": [
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "وفات"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "گنبد"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دس"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "یاد"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "فتوحات"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "ہنڈیا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "زہیر"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "چوبیس"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "عمر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Next videos",
+   "narration_ur": "تو یہ تھا حضرت عمر رضی اللہ عنہ کا دور: ایک بڑی سلطنت، اور ایک پیوند لگا کرتہ۔ آپ کو سب سے زیادہ کس بات نے متاثر کیا: رات کا گشت، قحط کی قسم، یا قرض کا حساب؟ کمنٹ میں لکھیں، مگر احترام کے ساتھ، اور فرقوں کی بحث سے دور رہیں۔ اگلی ویڈیو میں ہم پھر پانی پت چلیں گے، جہاں ایک آدمی ہاتھی پر بیٹھا جنگ جیت رہا تھا۔ اور پھر ایک تیر آیا۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_say": "تو یہ تھا حضرت عمر رضی اللہ عنہ کا دور: ایک بڑی سلطنت، اور ایک پیوند لگا کرتہ۔ آپ کو سب سے زیادہ کس بات نے متاثر کیا: رات کا گشت، قحط کی قسم، یا قرض کا حساب؟ کمنٹ میں لکھیں، مگر احترام کے ساتھ، اور فرقوں کی بحث سے دور رہیں۔ اگلی ویڈیو میں ہم پھر پانی پت چلیں گے، جہاں ایک آدمی ہاتھی پر بیٹھا جنگ جیت رہا تھا۔ اور پھر ایک تیر آیا۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So this was the time of Hazrat Umar, may God be pleased with him: a great empire, and a patched shirt.",
+    "What moved you most: the night patrol, the oath in the famine, or the account of his debt?",
+    "Write in the comments, but with respect, and stay away from sectarian arguments.",
+    "In the next video we return to Panipat, where a man on an elephant was winning a battle.",
+    "And then came one arrow.",
+    "If you liked the video, subscribe to the channel, press the bell, and send it to your friends.",
+    "We will meet again on Tareekh Ki Kahani, goodbye."
+   ],
+   "shots": [
+    {
+     "clip": "pen_empty_house",
+     "at": 1,
+     "img": "p18_00"
+    },
+    {
+     "clip": "pen_night_pot",
+     "at": 2,
+     "img": "p18_01"
+    },
+    {
+     "clip": "pen_ash_year",
+     "at": 2,
+     "img": "p18_02",
+     "on": "قحط"
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 2,
+     "img": "p18_03",
+     "on": "قرض"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 3,
+     "img": "p18_04"
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 4,
+     "img": "p18_05",
+     "label": {
+      "ur": "اگلی ویڈیو: پانی پت کی دوسری جنگ",
+      "en": "Next: the Second Battle of Panipat"
+     }
+    },
+    {
+     "clip": "pen_hemu_arrow",
+     "at": 5,
+     "img": "p18_06",
+     "from": 4.1
+    },
+    {
+     "clip": "pen_medina",
+     "at": 6,
+     "img": "p18_07",
+     "label": {
+      "ur": "سبسکرائب کریں • گھنٹی دبائیں",
+      "en": "SUBSCRIBE  •  BELL"
+     }
+    },
+    {
+     "clip": "pen_grain_road",
+     "at": 7,
+     "img": "p18_08"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Next videos",
+    "ur": "اگلی ویڈیوز"
+   },
+   "feel": "گرمجوشی سے۔ سوال دل سے پوچھیں۔ احترام والی بات نرمی سے۔ سبسکرائب پر مسکراہٹ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دور"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "متاثر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہاتھی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیر"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "سبسکرائب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خدا"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "A Dagger With Two Blades in the Dark #Shorts",
+   "ur": "اندھیرے میں دو دھاری خنجر",
+   "scenes": [
+    {
+     "long": {
+      "scene": 1,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Medina, November 644",
+     "clip": "pen_medina",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "Two blades",
+     "clip": "pen_dagger",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 6,
+      "to": 9
+     },
+     "text_on_screen": "One real target",
+     "clip": "pen_mosque_dawn",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 9,
+      "to": 11
+     },
+     "text_on_screen": "Who? And why?",
+     "clip": "pen_workshop",
+     "fx": 0.5
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The News of His Death Was Written on a Rock #Shorts",
+   "ur": "وہ خبر جو چٹان پر لکھی گئی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 2,
+      "from": 4,
+      "to": 5
+     },
+     "text_on_screen": "Not in a book",
+     "clip": "pen_rock_writing",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 2,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "The year twenty-four",
+     "clip": "pen_rock_writing",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 17,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "Who started that count?",
+     "clip": "pen_which_month",
+     "fx": 0.36
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "He Left Home With a Sword and Came Back Changed #Shorts",
+   "ur": "وہ تلوار لے کر نکلے تھے",
+   "scenes": [
+    {
+     "long": {
+      "scene": 3,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "He went out with a sword",
+     "clip": "pen_medina",
+     "fx": 0.12
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 6,
+      "to": 9
+     },
+     "text_on_screen": "Show me what you were reading",
+     "clip": "pen_old_book",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 9,
+      "to": 10
+     },
+     "text_on_screen": "He came back a Muslim",
+     "clip": "pen_mosque_dawn",
+     "fx": 0.5
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "The Rider Did Not Know Who Was Running Beside Him #Shorts",
+   "ur": "ساتھ دوڑنے والا کون تھا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 5,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "Where do you come from?",
+     "clip": "pen_messenger",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "He ran beside the camel",
+     "clip": "pen_tracks",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 7,
+      "to": 10
+     },
+     "text_on_screen": "Why did you not tell me?",
+     "clip": "pen_medina",
+     "fx": 0.55
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "Why Umar Refused to Pray in the Church #Shorts",
+   "ur": "گرجا گھر میں نماز سے انکار کیوں؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 7,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Pray right here",
+     "clip": "pen_city_keys",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 7,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "The reason",
+     "clip": "pen_camel_empty",
+     "fx": 0.62
+    },
+    {
+     "long": {
+      "scene": 7,
+      "from": 6,
+      "to": 7
+     },
+     "text_on_screen": "The Mosque of Umar",
+     "clip": "pen_city_keys",
+     "fx": 0.45
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Which Sha'ban? The Question That Made a Calendar #Shorts",
+   "ur": "کون سا شعبان؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 8,
+      "from": 1,
+      "to": 4
+     },
+     "text_on_screen": "Which Sha'ban?",
+     "clip": "pen_which_month",
+     "fx": 0.36
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "Nobody had an answer",
+     "clip": "pen_two_crowns",
+     "fx": 0.7
+    },
+    {
+     "long": {
+      "scene": 8,
+      "from": 7,
+      "to": 10
+     },
+     "text_on_screen": "The Hijri calendar",
+     "clip": "pen_registers",
+     "fx": 0.45
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "What Was in the Pot That Night? #Shorts",
+   "ur": "اس رات ہنڈیا میں کیا تھا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 10,
+      "from": 1,
+      "to": 5
+     },
+     "text_on_screen": "Why are they crying?",
+     "clip": "pen_night_pot",
+     "fx": 0.55
+    },
+    {
+     "long": {
+      "scene": 10,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "Only water",
+     "clip": "pen_night_pot",
+     "fx": 0.55
+    },
+    {
+     "long": {
+      "scene": 10,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "She did not know…",
+     "clip": "pen_tracks",
+     "fx": 0.45
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Will You Carry My Load on Judgement Day? #Shorts",
+   "ur": "کیا قیامت کے دن میرا بوجھ تم اٹھاؤ گے؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 11,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Put it on my back",
+     "clip": "pen_flour_sack",
+     "fx": 0.7
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 3,
+      "to": 4
+     },
+     "text_on_screen": "Until the children laughed",
+     "clip": "pen_night_pot",
+     "fx": 0.6
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 5,
+      "to": 6
+     },
+     "text_on_screen": "Stones or water?",
+     "clip": "pen_night_pot",
+     "fx": 0.55
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Did Umar Burn the Library of Alexandria? #Shorts",
+   "ur": "کیا اسکندریہ کی لائبریری انہوں نے جلائی؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 14,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "The accusation",
+     "clip": "pen_library_myth",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 14,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "Written 600 years later",
+     "clip": "pen_library_myth",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 14,
+      "from": 5,
+      "to": 7
+     },
+     "text_on_screen": "What scholars say",
+     "clip": "pen_old_book",
+     "fx": 0.5
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Ruler of an Empire Died in Debt #Shorts",
+   "ur": "سلطنت کا حکمران، اور مقروض",
+   "scenes": [
+    {
+     "long": {
+      "scene": 16,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "86,000 in debt",
+     "clip": "pen_debt_scale",
+     "fx": 0.32
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 5,
+      "to": 6
+     },
+     "text_on_screen": "Pay it from my family",
+     "clip": "pen_registers",
+     "fx": 0.4
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "Say only: Umar",
+     "clip": "pen_empty_house",
+     "fx": 0.28
+    }
+   ],
+   "cover": 0
+  }
+ ]
+}

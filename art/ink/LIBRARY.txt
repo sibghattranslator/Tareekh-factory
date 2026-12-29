@@ -60,4 +60,33 @@ pen_poison_plate     a hand pours poison on a plate of food
 pen_sick_dog         a sick dog on the floor of a palace, guards watch
 pen_snow_pass        riders and men cross snowy mountains
 
+NEW SCENES OF tk019 - ONLY PLACES AND THINGS (safe for every Islamic video, no person in them; file art\hand19.py)
+pen_medina           old mud town between palms            pen_mosque_dawn    first mosque of palm trunks, the lamp goes out at second 6
+pen_dagger           dagger with two blades on a cloth     pen_rock_writing   letters are scratched into a rock
+pen_empty_house      patched shirt, mat, dates, jar        pen_two_crowns     crowns of Rome and Persia fall from pillars (second 4-7)
+pen_tracks           camel tracks and a man's footprints   pen_camel_empty    camel with an empty saddle before Jerusalem
+pen_city_keys        big iron keys, open city gate         pen_which_month    debt paper "Sha'ban" with moons (Urdu words inside: never flip)
+pen_registers        state register, a pen writes, coins   pen_canal_boats    grain boats on the Nile canal
+pen_night_pot        pot on a fire at night, empty bowls   pen_flour_sack     store at night, a trail of flour
+pen_ash_year         drought, cracked ground, dust         pen_library_myth   library burns - then crossed out as a myth (words inside: never flip)
+pen_workshop         craftsman's bench, windmill drawing   pen_debt_scale     scales with coins (debt, justice)
+pen_grain_road       line of camels with sacks
+
+NEW SCENES OF tk020 (art\hand20.py)
+pen_bazaar           trader weighs goods in a market       pen_library_stairs books and a turban fall down stone stairs
+pen_garden_crown     boy king on a brick platform          pen_tent_council   "Kabul?" - "Delhi!" (words inside: never flip)
+pen_tent_shadow      two shadows in a tent, lamp goes out  pen_guns_taken     horsemen capture cannon
+pen_hemu_arrow       commander on an elephant, the arrow hits at second 5
+pen_empty_howdah     elephant without its rider            pen_catch_elephant rider catches a runaway elephant
+pen_boy_sword        boy king, prisoner, sword             pen_plan_1556      PLAN of Panipat 1556 (never flip)
+
+NEW SCENES OF tk021 (art\hand21.py)
+pen_pearl_letter     letter, two pearls dissolve, coins    pen_cup_full       a cup runs over
+pen_indus_fort       riders at a river fort (Attock)       pen_silver_ceiling silver plates taken off a palace ceiling
+pen_river_ford       cavalry crosses a flooded river       pen_red_tent       king with a water pipe before a small red tent
+pen_hungry_camp      starving camp, thin ox, empty pot     pen_camel_guns     swivel guns on camels fire
+pen_wazir_call       commander on foot stops runaways      pen_refugees       tired people get bread at a fort gate
+pen_hill_grief       lonely man below a hill temple        pen_trade_ship     European merchant ship (East India Company)
+pen_plan_1761        PLAN of Panipat 1761 (never flip)
+
 Other moving scenes (the name says what they show): pen_armies_face, pen_army_march, pen_battle, pen_big_army, pen_captives, pen_caravan, pen_carved_doors, pen_cavalry, pen_city_burning, pen_court_trial, pen_desert_army, pen_deserters, pen_elephants, pen_empty_throne, pen_few_men, pen_fleet, pen_fortress_attack, pen_funeral, pen_golden_city, pen_king_throne, pen_kingdom_falls, pen_landing, pen_letter, pen_lonely, pen_messenger, pen_mystery, pen_night_camp, pen_old_book, pen_retreat, pen_riderless, pen_robe_gift, pen_scouts, pen_scribe, pen_speech, pen_temple_sea, pen_temple_siege, pen_tomb_doors, pen_tower_lord, pen_treasure, pen_two_commanders, pen_village

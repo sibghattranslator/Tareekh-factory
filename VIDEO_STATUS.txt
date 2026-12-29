@@ -9,6 +9,9 @@ tk001 | 1. Who are the Pashtuns (Pathans)? | saved 2026-11-10 | rendered 2026-11
 
 SCRIPT SAVED (waiting for RENDER.bat)
 ------------------------------------------------------------
+tk021 | 44. Third Battle of Panipat (1761) - Abdali and the Marathas | SCRIPT SAVED 2026-12-30
+tk020 | 35a. Second Battle of Panipat (1556) - Hemu and Akbar | SCRIPT SAVED 2026-12-30
+tk019 | Islamic. The time of Hazrat Umar | SCRIPT SAVED 2026-12-30
 tk018 | 30. Babur and the First Battle of Panipat (1526) | SCRIPT SAVED 2026-12-29
 tk017 | 19. Mahmud of Ghazni - 17 raids into India: facts vs myths | SCRIPT SAVED 2026-12-29
 tk016 | New order 6. Tariq bin Ziyad | SCRIPT SAVED 2026-12-09
@@ -25,7 +28,7 @@ tk006 | 6. Ancient Afghanistan - Aryana, Bactria and the Avesta | saved 2026-11-
 tk005 | 5. Tajiks, Hazaras, Uzbeks, Turkmen - peoples of Afghanistan | saved 2026-11-14
 tk004 | 4. Who are the Baloch? Origin and history | saved 2026-11-13
 
-REMAINING (106 topics)
+REMAINING (104 topics)
 ------------------------------------------------------------
 
 ERA 1 - ANCIENT LAND & PEOPLES
@@ -60,7 +63,6 @@ ERA 4 - MUGHALS, AFGHANS & PERSIANS
  33. Sher Shah Suri - the Afghan who defeated Humayun
  34. Humayun's exile in Persia and return
  35. Akbar and the Afghans - Yusufzai revolt, Bayazid Pir Roshan
- 35a. Second Battle of Panipat (1556) - Akbar, Bairam Khan and Hemu
  36. Khushal Khan Khattak - warrior poet against Aurangzeb
  37. Rahman Baba and Pashto literature
  38. Safavid Persia and Kandahar - the Mughal-Safavid wars
@@ -71,7 +73,6 @@ ERA 4 - MUGHALS, AFGHANS & PERSIANS
 
 ERA 5 - BIRTH OF AFGHANISTAN
  43. Ahmad Shah Durrani - the Loya Jirga of 1747 and the Durrani Empire
- 44. Third Battle of Panipat (1761) - Durranis vs Marathas
  45. Timur Shah Durrani - capital moves to Kabul
  46. Zaman Shah and the civil wars of the Durranis
  47. Ranjit Singh and the Sikh Empire - Peshawar lost (1834)

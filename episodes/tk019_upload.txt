@@ -1,0 +1,88 @@
+TK019 - UPLOAD DETAILS  (topic: The time of Hazrat Umar, 634-644, Islamic history)
+===========================================================
+
+TITLE (best, already used as the file name)
+Hazrat Umar: The Untold Story – हज़रत उमर का दौर – حضرت عمرؓ کا دور
+
+OTHER TITLE OPTIONS
+2. Umar ibn al-Khattab: Ruler of an Empire – उमर इब्न ख़त्ताब – عمر بن خطابؓ
+3. The Caliph Who Carried Flour at Night – रात का गश्त – رات کا گشت
+4. A Dagger in the Dark – अंधेरे में ख़ंजर – اندھیرے میں خنجر
+5. Who Made the Hijri Calendar? – हिजरी कैलेंडर – ہجری کیلنڈر کس نے بنایا؟
+
+THUMBNAIL
+Made before rendering: big Urdu words حضرت عمرؓ کا دور over the pen drawing of the patched shirt in the empty house. No face, no figure.
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk019_chapters.txt made by RENDER)
+-----------------------------------------------------------
+Medina, November 644: at the dawn prayer a dagger with two blades strikes the ruler of an empire that reached from Egypt to Iran. He had no throne, a patched shirt and a debt of 86,000. Who was Hazrat Umar, who attacked him and why, and which decision of his is still used every year? Told with sources. No Companion is shown in any picture: only places, things and maps.
+मदीना, नवंबर ६४४: फ़ज्र की नमाज़ में दो धार वाला ख़ंजर चलता है। मिस्र से ईरान तक हुकूमत करने वाले हज़रत उमर (रज़ि.) का कोई तख़्त नहीं था, कुर्ते में पैवंद थे, और छियासी हज़ार का क़र्ज़ था। हमला किसने किया, और क्यों? और उनका कौन सा फ़ैसला आज भी चलता है?
+مدینہ، نومبر ۶۴۴: فجر کی نماز میں دو دھاری خنجر چلتا ہے۔ مصر سے ایران تک حکومت کرنے والے حضرت عمر رضی اللہ عنہ کا نہ کوئی تخت تھا، نہ محل، اور ان پر چھیاسی ہزار کا قرض تھا۔ حملہ کس نے کیا، اور کیوں؟ اور ان کا کون سا فیصلہ ہم آج بھی استعمال کرتے ہیں؟ اس ویڈیو میں کسی صحابی کی کوئی تصویر نہیں، صرف جگہیں، چیزیں اور نقشے ہیں۔
+
+CHAPTERS
+(paste from tk019_chapters.txt)
+
+SOURCES (main)
+- Sahih al-Bukhari 3700 (the attack, the debt, the burial, the council of six): https://sunnah.com/bukhari:3700
+- Sahih al-Bukhari 4160 (the widow in the market): https://sunnah.com/bukhari:4160
+- Sahih al-Bukhari 5729 (the plague and Sargh)
+- The History of al-Tabari, vols. 12-14, SUNY Press (Qadisiyya and the rider; the pot at night; the threat of the mill)
+- Wikipedia: Umar; Umar's Assurance; Siege of Jerusalem; Sophronius of Jerusalem
+- The Year of Ramada and Umar, Cumhuriyet Theology Journal: https://dergipark.org.tr/en/download/article-file/1165884
+- Start of the Hijri calendar: https://dorar.net/en/history/196
+- The Open University, "The Library of Alexandria" (why the story about Umar is rejected): https://www.open.edu/openlearn/history-the-arts/library-alexandria/content-section-3
+- E. Gibbon, Decline and Fall of the Roman Empire (his food and gown)
+- UNESCO Memory of the World: earliest Islamic (Kufic) inscription (Zuhayr, year 24)
+
+#HazratUmar #IslamicHistory #Medina #TareekhKiKahani #History
+
+TAGS (15)
+hazrat umar, umar ibn al khattab, hazrat umar ka daur, hazrat umar history urdu, second caliph, khulafa e rashideen, hijri calendar history, jerusalem 637, year of ashes famine, plague of amwas, library of alexandria umar, abu lulu firuz, islamic history urdu, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ کو سب سے زیادہ کس بات نے متاثر کیا: رات کا گشت، قحط کی قسم، یا قرض کا حساب؟ احترام کے ساتھ لکھیں، اور فرقوں کی بحث سے دور رہیں۔
+Main sources: Sahih al-Bukhari, al-Tabari, Theophanes, Eutychius. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk019_subtitles_Urdu.srt
+- English: tk019_subtitles_English.srt
+
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk019_short1_cover.jpg ... tk019_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. A Dagger With Two Blades in the Dark #Shorts  |  اندھیرے میں دو دھاری خنجر  |  day 1 13:00
+2. The News of His Death Was Written on a Rock #Shorts  |  وہ خبر جو چٹان پر لکھی گئی  |  day 1 15:00
+3. He Left Home With a Sword and Came Back Changed #Shorts  |  وہ تلوار لے کر نکلے تھے  |  day 1 17:00
+4. The Rider Did Not Know Who Was Running Beside Him #Shorts  |  ساتھ دوڑنے والا کون تھا؟  |  day 2 11:00
+5. Why Umar Refused to Pray in the Church #Shorts  |  گرجا گھر میں نماز سے انکار کیوں؟  |  day 2 21:00
+6. Which Sha'ban? The Question That Made a Calendar #Shorts  |  کون سا شعبان؟  |  day 3 11:00
+7. What Was in the Pot That Night? #Shorts  |  اس رات ہنڈیا میں کیا تھا؟  |  day 3 21:00
+8. Will You Carry My Load on Judgement Day? #Shorts  |  کیا قیامت کے دن میرا بوجھ تم اٹھاؤ گے؟  |  day 4 11:00
+9. Did Umar Burn the Library of Alexandria? #Shorts  |  کیا اسکندریہ کی لائبریری انہوں نے جلائی؟  |  day 4 21:00
+10. The Ruler of an Empire Died in Debt #Shorts  |  سلطنت کا حکمران، اور مقروض  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Attack at the dawn prayer, two-edged knife, thirteen stabbed, seven died, the killer killed himself | Sahih al-Bukhari 3700 | high
+Date November 644; some say he died the same day, others three days later | Wikipedia (Umar), several reports | high as a range
+Debt about 86,000; pay from the family, then Banu Adi, then Quraysh; "say Umar, not commander of the believers"; Aisha's permission; council of six; his son no share in rule | Sahih al-Bukhari 3700 | high
+Zuhayr inscription, year 24 | UNESCO Memory of the World; published by A. Ghabban | high (well known; page not opened again on 30 Dec 2026)
+Wrestler, could read; sister's house and Surah Ta-Ha | Ibn Ishaq (in Wikipedia); a second version exists | medium, script says so
+Caliph August 634, named by Abu Bakr | Wikipedia | high
+He ran beside the rider from Qadisiyya | al-Tabari vol. 12 (Sayf) | medium, script names the book
+Sophronius would surrender only to the caliph; 637 or 638 | Wikipedia (Umar's Assurance; Siege of Jerusalem) | medium-high; year disputed, said so
+One camel, turns with the servant | popular report | low-medium, script says the chain is debated
+Dirty camel-hair garment, clean clothes offered | Theophanes | high as his statement
+Refused to pray in the church | Eutychius, 10th century | medium, script gives the source and the 300 years
+Text of the Assurance exists in several versions, debated | Wikipedia (Umar's Assurance) | high
+"Which Sha'ban?"; Roman and Persian eras rejected; Hijra chosen, year 17 (some say 16) | dorar.net; al-Biruni | high
+Diwan, Basra, Kufa, Fustat, canal, complaints at the Hajj, profit returned (Harith ibn Wahb) | Wikipedia (Umar) | medium-high
+Barley bread or dates, water; gown torn in twelve places | Gibbon, quoted in Wikipedia (Umar) | high as Gibbon's words
+Pot with only water, flour on his back, Aslam tells it | al-Tabari vol. 14 | medium (book named; page not opened again on 30 Dec 2026)
+Young widow, strong camel, two sacks of grain | Sahih al-Bukhari 4160 | high
+Year of Ashes, 18 AH, about nine months without rain; no butter or meat; colour changed; lists of the needy | Cumhuriyet Theology Journal; Ibn Sa'd/Tabari quotations; Muir | high
+Turned back at Sargh; "from one decree of God to another"; hadith about plague | Sahih al-Bukhari 5729 | high
+25,000 died of the plague, Abu Ubayda among them | Wikipedia (Umar), from Shibli Numani | medium, script says "it is reported"
+Library of Alexandria story first appears about 600 years later; rejected by most scholars | Open University; B. Lewis | high
+Complaint about the money, the mill, "he has threatened me" | al-Tabari vol. 14 | medium, script names the book
+Motive unclear | Wikipedia (Umar) | high

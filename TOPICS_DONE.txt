@@ -39,6 +39,12 @@ tk017 | roadmap 19 | Mahmud of Ghazni: facts vs myths – महमूद ग़
 
 tk018 | roadmap 30 | First Battle of Panipat 1526 – पानीपत की पहली जंग – پانی پت کی پہلی جنگ | 2026-12-29
 
+tk019 | Islamic | The time of Hazrat Umar (634-644) – हज़रत उमर का दौर – حضرت عمرؓ کا دور | 2026-12-30
+
+tk020 | roadmap 35a | Second Battle of Panipat 1556 – पानीपत की दूसरी जंग – پانی پت کی دوسری جنگ | 2026-12-30
+
+tk021 | roadmap 44 | Third Battle of Panipat 1761 – पानीपत की तीसरी जंग – پانی پت کی تیسری جنگ | 2026-12-30
+
 PRIORITY LIST (user, 2026-12-09): Mahmud of Ghazni and ALL the Panipat battles must be in the queue. Order (2 region, then 1 Islamic):
   tk017 Mahmud of Ghazni - facts vs myths (roadmap 19)
   tk018 First Battle of Panipat (1526) - Babur vs Ibrahim Lodi (roadmap 30)
@@ -47,4 +53,4 @@ PRIORITY LIST (user, 2026-12-09): Mahmud of Ghazni and ALL the Panipat battles m
   tk021 Third Battle of Panipat (1761) - Durranis vs Marathas (roadmap 44)
   then East India Company, Third Anglo-Afghan War, etc.
 
-NEXT: tk019 = Hazrat Umar (Islamic)
+NEXT: tk022 = East India Company (promised at the end of tk021), then an Islamic video, then the Third Anglo-Afghan War

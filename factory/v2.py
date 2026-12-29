@@ -498,7 +498,7 @@ def label_png(dst, ur, en):
     img.save(dst)
 
 
-WITH_NAMES = {"pen_battle_plan"}                          # films with written names: never mirrored, never cut; in a long sentence the last picture stays
+WITH_NAMES = {"pen_battle_plan", "pen_which_month", "pen_library_myth", "pen_tent_council", "pen_boy_sword", "pen_plan_1556", "pen_plan_1761"}                          # films with written names: never mirrored, never cut; in a long sentence the last picture stays
 
 
 def clip_shot(s, frames, out, tmp):

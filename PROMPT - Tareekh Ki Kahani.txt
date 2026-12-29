@@ -392,6 +392,8 @@ are finished. From tk017 on everything looks like a pen drawing in an old histor
    (shows, use, focus, near, move, fx, views) and in LIBRARY.txt.
 3. NEVER use the free or paid picture credits of his accounts (Canva, Higgsfield ...) unless he says so in that chat. The remaining
    scenes are drawn by Claude himself: one function in art\hand.py ("python hand.py sheet x.jpg NAME" = look, "make NAME" = film).
+   New scenes of a video go into their own file (art\hand19.py, hand20.py, hand21.py ...) and that file is added to the import line at
+   the end of hand.py. A film with words written in it is added to WITH_NAMES in factory\v2.py (then it is never mirrored).
    Older scenes of art\scenes.py become pen drawings with "python pen.py NAME". Result: clips\pen_NAME.mp4, shot {"clip": "pen_NAME"}.
    15 drawings a second, light files (1-6 MB). Arrows, names and thin lines are written after the ink filter (post=...).
 4. EXPLAIN WITH A DRAWN PLAN: for every battle draw a plan from above with the names in Urdu and English and moving arrows
@@ -401,4 +403,6 @@ are finished. From tk017 on everything looks like a pen drawing in an old histor
    Not the same picture twice in one scene in the same view. If nothing fits, draw a new scene.
 6. THUMBNAIL AND SHORT COVERS from the pen drawings: in art\posters.py T: "tkNNN": dict(t=("ink:NAME", 0, zoom, fx, fy, "INK", mirror), s=[]).
 7. Shorts parts take "ink": "NAME" or "clip": "pen_NAME" with "fx" (which part of the picture fills the phone screen).
+   Islamic videos: only places, things and maps (hand19.py is the model); never pen_mystery, pen_cavalry or any figure that a viewer
+   could take for a Companion.
 8. SAFETY AS BEFORE: no Prophets, no Sahaba (also no silhouettes of them), no flags of any country or group in the drawings, no blood.

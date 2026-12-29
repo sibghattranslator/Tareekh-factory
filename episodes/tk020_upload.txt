@@ -1,0 +1,80 @@
+TK020 - UPLOAD DETAILS  (topic: Second Battle of Panipat, 5 November 1556 - Hemu vs Akbar, roadmap 35a)
+===========================================================
+
+TITLE (best, already used as the file name)
+Second Battle of Panipat 1556 – पानीपत की दूसरी जंग – پانی پت کی دوسری جنگ
+
+OTHER TITLE OPTIONS
+2. Hemu: The Trader Who Took Delhi – हेमू: दिल्ली का राजा – ہیمو: تاجر سے حکمران تک
+3. One Arrow That Saved Akbar – एक तीर, पूरी सल्तनत – ایک تیر، پوری سلطنت
+4. Did Akbar Kill Hemu? – क्या अकबर ने हेमू को मारा? – کیا ہیمو کو اکبر نے مارا؟
+5. The Empty Howdah – ख़ाली हौदा – خالی ہودہ
+
+THUMBNAIL
+Made before rendering: big Urdu words ایک تیر، پوری سلطنت + "ONE ARROW" over the pen drawing of Hemu on his elephant with the arrow in the air.
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk020_chapters.txt made by RENDER)
+-----------------------------------------------------------
+Panipat, 5 November 1556: Hemu, once a trader in the market, is winning the battle from the back of his elephant. Then one arrow strikes his eye, the seat looks empty, and a whole army runs. How did he rise to take Delhi? Why did he lose his guns before the battle? And who really killed him: Akbar or Bairam Khan? Both versions, with sources.
+पानीपत, ५ नवंबर १५५६: बाज़ार का एक ताजिर हेमू हाथी पर बैठा जंग जीत रहा था। फिर एक तीर उसकी आँख में लगा, और पूरी फ़ौज भाग गई। वह दिल्ली तक कैसे पहुँचा? जंग से पहले उसकी तोपें कैसे गईं? और उसे किसने मारा: अकबर ने या बैरम ख़ान ने?
+پانی پت، ۵ نومبر ۱۵۵۶: بازار کا ایک تاجر ہیمو ہاتھی پر بیٹھا جنگ جیت رہا تھا۔ پھر ایک تیر اس کی آنکھ میں لگا، ہودہ خالی نظر آیا، اور پوری فوج بھاگ گئی۔ وہ دہلی تک کیسے پہنچا؟ جنگ سے پہلے اس کی توپیں کیسے گئیں؟ اور اسے کس نے مارا: اکبر نے یا بیرم خان نے؟ دونوں روایتیں، حوالوں کے ساتھ۔
+
+CHAPTERS
+(paste from tk020_chapters.txt)
+
+SOURCES (main)
+- Abu'l-Fazl, Akbarnama, vol. 2 (English translation by H. Beveridge)
+- G. B. Malleson, Akbar, chapters 7 and 8: https://www.ibiblio.org/britishraj/MallesonAkbar/chapter08.html
+- Jadunath Sarkar, Military History of India, and Satish Chandra, Medieval India, vol. 2, as cited in Wikipedia "Second Battle of Panipat" and "Hemu"
+- Wikipedia: Battle of Tughlaqabad; Bairam Khan; Tardi Beg; Sher Mandal; Humayun
+- District Panipat, Government of Haryana, "Second Battle of Panipat": https://panipat.gov.in/second-battle/
+
+#Panipat #Hemu #Akbar #TareekhKiKahani #History
+
+TAGS (15)
+second battle of panipat, panipat ki doosri jang, hemu, hemu vikramaditya, akbar, akbar vs hemu, bairam khan, panipat 1556, mughal empire history, humayun death, sur empire, tardi beg, akbarnama, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ کے خیال میں ہیمو کی سب سے بڑی غلطی کیا تھی: توپیں کھو دینا، یا خود سب سے آگے رہنا؟ احترام کے ساتھ لکھیں، کسی قوم یا مذہب کی توہین کے بغیر۔
+Main sources: Akbarnama, Malleson, Jadunath Sarkar, Satish Chandra. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk020_subtitles_Urdu.srt
+- English: tk020_subtitles_English.srt
+
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk020_short1_cover.jpg ... tk020_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. One Arrow Changed the History of India #Shorts  |  ایک تیر، جس نے تاریخ بدل دی  |  day 1 13:00
+2. The Emperor Whose Death Was Hidden for 17 Days #Shorts  |  بادشاہ کی موت سترہ دن چھپائی گئی  |  day 1 15:00
+3. From Market Trader to the Throne of Delhi #Shorts  |  بازار کا تاجر، دہلی کا حکمران  |  day 1 17:00
+4. King for Only Three Days #Shorts  |  صرف تین دن کا بادشاہ  |  day 2 11:00
+5. How Hemu Won Delhi in One Day #Shorts  |  ہیمو نے ایک دن میں دہلی کیسے جیتی؟  |  day 2 21:00
+6. Kabul or Delhi? One Man Said No #Shorts  |  سب نے کہا کابل، ایک نے کہا دہلی  |  day 3 11:00
+7. He Lost All His Cannons Before the Battle #Shorts  |  جنگ سے پہلے ہی ساری توپیں گئیں  |  day 3 21:00
+8. The Empty Howdah That Made an Army Run #Shorts  |  خالی ہودہ دیکھ کر فوج بھاگ گئی  |  day 4 11:00
+9. Did Akbar Kill Hemu? Two Stories #Shorts  |  کیا ہیمو کو اکبر نے مارا؟  |  day 4 21:00
+10. Three Reasons Why Hemu Lost #Shorts  |  ہیمو کے ہارنے کی تین وجہیں  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+5 November 1556; Hemu on the elephant Hawai; arrow in the eye; army fled | Wikipedia (Sarkar, Tripathi, Chandra); Malleson | high
+22 battles won | Wikipedia, no old source given | medium, script says "it is said"
+Humayun's fall at the library, January 1556 (20 or 24 Jan), call to prayer, foot in the robe | Wikipedia (Sher Mandal), from Abu'l-Fazl and Badauni | high; exact day not given in the script
+Death hidden for 17 days | Malleson | high
+A man shown in royal clothes | later reports (Mulla Bekasi story) | medium, script says "the story goes"
+Akbar crowned at Kalanaur 14 February 1556, aged 13; born 15 October 1542, so 14 on the day of the battle | panipat.gov.in; Wikipedia; Malleson | high
+Firoz, 12, killed within three days by his uncle Adil Shah | Wikipedia (Hemu) | high
+Hemu: Rewari, saltpetre, superintendent of the market, posts and intelligence, chief minister; birth and family disputed | Wikipedia (Hemu) | high, dispute said in the script
+Agra governor fled; Tughlaqabad 7 October 1556; 400 elephants taken, 3,000 Afghans killed, 300 elephants in reserve | Wikipedia (Hemu), from Sarkar | high
+Vikramaditya; king or minister? | Satish Chandra against Wink and Roy | script gives both views
+Army mostly Afghan; Shadi Khan Kakar on the right, Ramya on the left | Wikipedia (Hemu; Second Battle of Panipat) | high
+Council wanted Kabul, Bairam Khan wanted Delhi | Malleson | high
+Tardi Beg killed while Akbar was hunting | Wikipedia (Bairam Khan) | high
+Guns captured by Ali Quli Khan with 10,000 horsemen | Malleson; Sarkar | high
+30,000 horsemen, 500 elephants | Wikipedia infobox; Malleson | medium, script says "is said to have had"
+Ravine in front of the Mughal centre; archers aimed at faces | Wikipedia / Sarkar; Malleson (archers) | medium-high
+Akbar and Bairam eight miles behind | Sarkar (Malleson puts Bairam in the centre) | medium-high
+Who killed Hemu | Abu'l-Fazl (Akbar refused) against Arif Qandhari (Akbar struck) | script gives both
+Head to Kabul, body to Delhi, tower of heads, father killed, wife escaped, 120 elephants | Wikipedia (Hemu; Second Battle of Panipat) | high
+Bairam Khan dismissed 1560, killed on the way to the Hajj by an Afghan | Wikipedia (Bairam Khan) | high

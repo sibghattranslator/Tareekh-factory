@@ -1,0 +1,83 @@
+TK021 - UPLOAD DETAILS  (topic: Third Battle of Panipat, 14 January 1761 - Ahmad Shah Abdali and the Marathas, roadmap 44)
+===========================================================
+
+TITLE (best, already used as the file name)
+Third Battle of Panipat 1761 – पानीपत की तीसरी जंग – پانی پت کی تیسری جنگ
+
+OTHER TITLE OPTIONS
+2. Two Pearls Dissolved: Panipat 1761 – दो मोती घुल गए – دو موتی گھل گئے
+3. Ahmad Shah Abdali vs the Marathas – अब्दाली और मराठे – ابدالی اور مرہٹے
+4. Who Really Won at Panipat? – असल में कौन जीता? – اصل میں کون جیتا؟
+5. The Cup Is Full – प्याला भर चुका है – پیالہ بھر چکا ہے
+
+THUMBNAIL
+Made before rendering: big Urdu words دو موتی گھل گئے + "PANIPAT 1761" over the pen drawing of two pearls dissolving in a glass and gold coins.
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk021_chapters.txt made by RENDER)
+-----------------------------------------------------------
+January 1761: a messenger carries a letter in a riddle. "Two pearls have been dissolved, twenty-seven gold coins lost." On 14 January, at Panipat, Ahmad Shah Abdali and the Marathas had fought one of the greatest battles of the eighteenth century. Who were the two pearls? Why did hunger decide so much? And who really won? Told with respect for both sides.
+जनवरी १७६१: एक ख़त में पहेली लिखी है: दो मोती घुल गए, सत्ताईस सोने की मोहरें खो गईं। १४ जनवरी को पानीपत में अहमद शाह अब्दाली और मराठों की जंग हुई थी। दो मोती कौन थे? भूख ने क्या फ़ैसला किया? और असल में जीता कौन?
+جنوری ۱۷۶۱: ایک خط میں پہیلی لکھی ہے: دو موتی گھل گئے، سونے کی ستائیس مہریں کھو گئیں۔ ۱۴ جنوری کو پانی پت میں احمد شاہ ابدالی اور مرہٹوں کی جنگ ہوئی تھی۔ دو موتی کون تھے؟ بھوک نے کیا فیصلہ کیا؟ اور اصل میں جیتا کون؟ دونوں طرف کے احترام کے ساتھ، حوالوں کے ساتھ۔
+
+CHAPTERS
+(paste from tk021_chapters.txt)
+
+SOURCES (main)
+- Kashi Raj Pandit, An Account of the Last Battle of Panipat, translated by J. Browne, edited by H. G. Rawlinson (1926): https://archive.org/details/dli.csl.6002
+- Introduction by H. G. Rawlinson: https://esamskriti.com/e/History/Indian-History/PANIPAT-1.aspx
+- Jadunath Sarkar, Fall of the Mughal Empire, vol. 2; T. S. Shejwalkar, Panipat 1761; G. S. Sardesai, New History of the Marathas, vol. 2
+- Wikipedia: Third Battle of Panipat; Sadashivrao Bhau; Balaji Baji Rao
+- District Panipat, Government of Haryana, "Third Battle of Panipat": https://panipat.gov.in/?p=21688
+- History of India, vol. 8 (the letter of the two pearls)
+
+#Panipat #AhmadShahAbdali #Marathas #TareekhKiKahani #History
+
+TAGS (15)
+third battle of panipat, panipat ki teesri jang, ahmad shah abdali, ahmad shah durrani, marathas, sadashivrao bhau, vishwasrao, panipat 1761, ibrahim khan gardi, najib ud daula, shuja ud daula, kashi raj pandit, durrani empire history, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ کے خیال میں جنگ کا فیصلہ کس چیز نے کیا: بھوک، تازہ دم سوار، یا خالی ہاتھی؟ احترام کے ساتھ لکھیں، کسی قوم یا مذہب کی توہین کے بغیر۔
+Main sources: Kashi Raj Pandit, Jadunath Sarkar, Shejwalkar, Sardesai. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk021_subtitles_Urdu.srt
+- English: tk021_subtitles_English.srt
+
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk021_short1_cover.jpg ... tk021_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. Two Pearls Dissolved: A Riddle of War #Shorts  |  دو موتی گھل گئے: ایک پہیلی  |  day 1 13:00
+2. They Melted the Silver Ceiling of the Palace #Shorts  |  محل کی چھت پگھلا کر تنخواہ دی گئی  |  day 1 15:00
+3. The River Crossing Nobody Expected #Shorts  |  سیلاب والا دریا پار کر لیا  |  day 1 17:00
+4. The Cup Is Full: The Last Letter #Shorts  |  پیالہ بھر چکا ہے: آخری خط  |  day 2 11:00
+5. Hunger Fought at Panipat Too #Shorts  |  بھوک نے بھی جنگ لڑی  |  day 2 21:00
+6. Our Country Is Far Away, Where Are You Running? #Shorts  |  وطن بہت دور ہے، کہاں بھاگ رہے ہو؟  |  day 3 11:00
+7. Cannons on the Backs of Camels #Shorts  |  اونٹوں پر لگی ہوئی توپیں  |  day 3 21:00
+8. The Empty Elephant That Broke an Army #Shorts  |  پھر ایک خالی ہاتھی، اور فوج ٹوٹ گئی  |  day 4 11:00
+9. Who Really Won the Battle of Panipat? #Shorts  |  پانی پت کی جنگ اصل میں کس نے جیتی؟  |  day 4 21:00
+10. Why Were Three Great Battles Fought at Panipat? #Shorts  |  ہر بار پانی پت ہی کیوں؟  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+The letter of the two pearls, twenty-seven gold mohurs, silver and copper | History of India vol. 8 | high
+Peshwa Balaji Baji Rao died 23 June 1761 at Parvati, aged 40 | Wikipedia (Balaji Baji Rao) | high
+Kashi Raj: secretary of Shuja, present, wrote from memory long after | Rawlinson's introduction | high
+1747 Kandahar; Timur Shah governor 1757; Marathas in Lahore and Attock 1758 | Wikipedia | high
+Dattaji Shinde killed at Barari Ghat, January 1760 | Wikipedia | high
+Left Patdur 14 March 1760; 45-60,000 soldiers and about 200,000 others; 9,000 Gardis; Suraj Mal left | Wikipedia (Roy) | high
+Bhau about 30, Vishwasrao 18 | Wikipedia | high
+Delhi taken August 1760; silver ceiling of the Diwan-i-Khas melted | Jadunath Sarkar | high (well known; not opened again on 30 Dec 2026; one web page gives another date)
+Kunjpura October 1760; crossing at Baghpat 23-25 October | Wikipedia | high
+Red tent, daily rides, "sleep in peace" | Kashi Raj | medium-high (well known; page not opened again on 30 Dec 2026)
+"The cup is full to the brim" letter | Kashi Raj | high (same note)
+Sugared water before dawn; first guns about 8; Gardis three hours; about 2 pm hand to hand | Wikipedia | high
+Bayonets of the Gardis | Sarkar | medium-high
+"Our country is far off, my friends; whither do you fly?" | Kashi Raj, quoted by Rawlinson | high
+10,000 fresh heavy cavalry; about 2,000 camel guns | Rawlinson; Wikipedia | high
+Vishwasrao shot; Bhau mounted a horse and died fighting | Wikipedia; Rawlinson | high
+Soldiers saw the Bhau's elephant empty | Sarkar and later accounts | medium-high
+About 40,000 prisoners killed the next day | Kashi Raj | high as his statement
+60-70,000 up to 100,000 dead | Wikipedia; Shejwalkar | range given in the script
+Suraj Mal helped the survivors | Sarkar; Qanungo | medium-high (not opened again on 30 Dec 2026)
+About 2,000 captives freed by the Sikhs under Jassa Singh | Wikipedia (Ganda Singh) | medium-high
+Abdali left in March 1761; Marathas back in Delhi about ten years later | Wikipedia | high

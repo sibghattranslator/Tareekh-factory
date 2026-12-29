@@ -226,6 +226,7 @@ T = {
     "tk014": dict(t=("line_map", 0, 1.05, .5, .5, None), s=[("line_map", 0, 1, .60), ("two_sides", 0, 1, .5), ("letter", 5, 1, .5)]),
     "tk015": dict(t=("surgery", 0, 1.05, .5, .5, None), s=[("dentist", 0, 1, .46), ("court_trial", 4, 1, .75), ("ether", 0, 1, .5)]),
     "tk016": dict(t=("ships_burning", 4, 1.1, .35, .4, "tariq", 1000, 700, 330, 1), s=[]), "tk017": dict(t=("ink:throne", 0, 1.42, .48, .16, "INK", True), s=[]), "tk018": dict(t=("ink:elephants", 0, 1.16, .92, .35, "INK", False), s=[]),
+    "tk019": dict(t=("pen_empty_house", 3, 1.30, .57, .30, "INK", True), s=[]), "tk020": dict(t=("pen_hemu_arrow", 4.65, 1.5, .40, .30, "INK", True), s=[]), "tk021": dict(t=("pen_pearl_letter", 4, 1.5, .92, .80, "INK", False), s=[]),
 }
 
 

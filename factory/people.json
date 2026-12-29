@@ -929,5 +929,113 @@
 "role": "Founder of the Timurid Empire",
 "role_ur": "تیموری سلطنت کا بانی",
 "years": "1336–1405"
+},
+"yazdegerd iii": {
+"ur": "یزدگرد سوم",
+"role": "Last Sasanian king of Persia",
+"role_ur": "ایران کا آخری ساسانی بادشاہ",
+"years": "624–651"
+},
+"sophronius of jerusalem": {
+"ur": "صفرونیوس",
+"role": "Patriarch of Jerusalem",
+"role_ur": "یروشلم کے سب سے بڑے پادری",
+"years": "c. 560–638"
+},
+"theophanes the confessor": {
+"ur": "تھیوفینیز",
+"role": "Byzantine chronicler",
+"role_ur": "بازنطینی مؤرخ",
+"years": "c. 758–818"
+},
+"bernard lewis": {
+"ur": "برنارڈ لیوس",
+"role": "Historian of the Middle East",
+"role_ur": "مشرقِ وسطیٰ کا مؤرخ",
+"years": "1916–2018"
+},
+"hemu": {
+"ur": "ہیمو",
+"role": "General and chief minister of Adil Shah Suri",
+"role_ur": "عادل شاہ سوری کا سپہ سالار اور وزیر",
+"years": "died 1556"
+},
+"islam shah suri": {
+"ur": "اسلام شاہ سوری",
+"role": "Second ruler of the Sur dynasty",
+"role_ur": "سوری خاندان کا دوسرا بادشاہ",
+"years": ""
+},
+"bairam khan": {
+"ur": "بیرم خان",
+"role": "Guardian and regent of Akbar",
+"role_ur": "اکبر کا سرپرست",
+"years": "died 1561"
+},
+"abu'l-fazl": {
+"ur": "ابوالفضل",
+"role": "Court historian of Akbar",
+"role_ur": "اکبر کا درباری مؤرخ",
+"years": "1551–1602"
+},
+"vikramaditya": {
+"ur": "وکرمادتیہ",
+"role": "Legendary king of ancient India",
+"role_ur": "قدیم ہندوستان کا افسانوی راجا",
+"years": ""
+},
+"balaji baji rao": {
+"ur": "بالاجی باجی راؤ",
+"role": "Peshwa of the Marathas",
+"role_ur": "مرہٹوں کا پیشوا",
+"years": "1720–1761"
+},
+"shuja-ud-daula": {
+"ur": "نواب شجاع الدولہ",
+"role": "Nawab of Awadh",
+"role_ur": "اودھ کا نواب",
+"years": "1732–1775"
+},
+"najib ad-dawlah": {
+"ur": "نجیب الدولہ",
+"role": "Rohilla chief",
+"role_ur": "روہیلہ سردار",
+"years": "died 1770"
+},
+"dattaji rao scindia": {
+"ur": "دتا جی شندے",
+"role": "Maratha commander",
+"role_ur": "مرہٹہ سردار",
+"years": "died 1760"
+},
+"sadashivrao bhau": {
+"ur": "سداشیو راؤ بھاؤ",
+"role": "Commander of the Maratha army",
+"role_ur": "مرہٹہ فوج کا سردار",
+"years": "1730–1761"
+},
+"vishwasrao": {
+"ur": "وشواس راؤ",
+"role": "Son of the Peshwa",
+"role_ur": "پیشوا کا بیٹا",
+"years": "1742–1761"
+},
+"ibrahim khan gardi": {
+"ur": "ابراہیم خان گاردی",
+"role": "Commander of the Gardi infantry",
+"role_ur": "گاردی سپاہیوں کا سردار",
+"years": "died 1761"
+},
+"suraj mal": {
+"ur": "مہاراجہ سورج مل",
+"role": "Jat ruler of Bharatpur",
+"role_ur": "بھرت پور کا جاٹ حکمران",
+"years": "1707–1763"
+},
+"jassa singh ahluwalia": {
+"ur": "جسا سنگھ اہلووالیہ",
+"role": "Sikh leader",
+"role_ur": "سکھ سردار",
+"years": "1718–1783"
 }
 }
