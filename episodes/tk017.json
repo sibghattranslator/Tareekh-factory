@@ -1,6 +1,7 @@
 {
  "id": "tk017",
  "format": 2,
+ "style": "pen",
  "music": "persia",
  "title": "Mahmud Ghaznavi Ka Sach – महमूद ग़ज़नवी का सच – محمود غزنوی کا سچ",
  "thumb_text": "Mahmud of Ghazni",
@@ -33,7 +34,8 @@
      "img": "01a"
     },
     {
-     "clip": "tomb_doors",
+     "ink": "doors",
+     "draw": 1.9,
      "at": 2,
      "img": "v01_01"
     },
@@ -49,13 +51,11 @@
      "img": "01d"
     },
     {
-     "clip": "tomb_doors",
+     "ink": "doors",
+     "draw": 0,
+     "view": 2,
      "at": 4,
      "on": "بے عزتی",
-     "zoom": 1.4,
-     "fx": 0.3,
-     "fy": 0.8,
-     "from": 4,
      "img": "v01_04"
     },
     {
@@ -86,7 +86,9 @@
      "img": "01e"
     },
     {
-     "clip": "carved_doors",
+     "ink": "doors",
+     "draw": 1.3,
+     "view": 1,
      "at": 6,
      "img": "v01_06"
     },
@@ -98,7 +100,8 @@
      "on": "ایک ایسی"
     },
     {
-     "clip": "robe_gift",
+     "ink": "throne",
+     "draw": 1.6,
      "at": 7,
      "label": {
       "ur": "محمود غزنوی",
@@ -107,29 +110,35 @@
      "img": "v01_08"
     },
     {
-     "clip": "cavalry",
+     "ink": "army",
+     "draw": 1.4,
      "at": 8,
      "img": "v01_09"
     },
     {
-     "clip": "temple_siege",
+     "ink": "siege",
+     "draw": 1.2,
      "at": 8,
      "on": "مندر",
      "img": "v01_10"
     },
     {
-     "clip": "army_march",
+     "clip": "pen_army_march",
      "at": 9,
      "img": "v01_11"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 1.0,
+     "view": 1,
      "at": 9,
      "on": "ہیروں",
      "img": "v01_12"
     },
     {
-     "clip": "scribe",
+     "ink": "poet",
+     "draw": 1.0,
+     "view": 1,
      "at": 9,
      "on": "فردوسی",
      "img": "v01_13"
@@ -142,7 +151,7 @@
      "on": "ایاز"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 10,
      "label": {
       "ur": "سچ کتنا، کہانی کتنی؟",
@@ -151,11 +160,19 @@
      "img": "v01_15"
     },
     {
-     "clip": "carved_doors",
+     "ink": "doors",
+     "draw": 0,
+     "view": 3,
      "at": 11,
-     "zoom": 1.4,
-     "from": 5,
      "img": "v01_16"
+    },
+    {
+     "ink": "throne",
+     "draw": 0,
+     "view": 1,
+     "at": 11,
+     "on": "پہلے",
+     "img": "v01_17"
     }
    ],
    "mood": "tense",
@@ -251,7 +268,8 @@
    ],
    "shots": [
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 1.8,
      "at": 1,
      "label": {
       "ur": "ہمیں کس نے بتایا؟",
@@ -260,7 +278,9 @@
      "img": "v02_00"
     },
     {
-     "clip": "court_trial",
+     "ink": "robe",
+     "draw": 1.4,
+     "view": 3,
      "at": 2,
      "img": "v02_01"
     },
@@ -275,7 +295,7 @@
      "img": "02d"
     },
     {
-     "clip": "letter",
+     "clip": "pen_letter",
      "at": 5,
      "label": {
       "ur": "ایک چونکا دینے والا جملہ",
@@ -284,12 +304,12 @@
      "img": "v02_04"
     },
     {
-     "clip": "night_camp",
+     "clip": "pen_night_camp",
      "at": 7,
      "img": "v02_05"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 7,
      "on": "چھ",
      "label": {
@@ -299,7 +319,7 @@
      "img": "v02_06"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 8,
      "label": {
       "ur": "کس نے کہا؟ کب کہا؟",
@@ -383,7 +403,7 @@
    ],
    "shots": [
     {
-     "clip": "captives",
+     "clip": "pen_captives",
      "at": 1,
      "label": {
       "ur": "ایک غلام سے شروع",
@@ -397,7 +417,7 @@
      "img": "03a"
     },
     {
-     "clip": "captives",
+     "clip": "pen_captives",
      "at": 2,
      "on": "خرید",
      "from": 4,
@@ -405,7 +425,9 @@
      "img": "v03_02"
     },
     {
-     "clip": "robe_gift",
+     "ink": "throne",
+     "draw": 0,
+     "view": 1,
      "at": 3,
      "img": "v03_03"
     },
@@ -416,7 +438,7 @@
      "on": "غزنی"
     },
     {
-     "clip": "village",
+     "clip": "pen_village",
      "at": 4,
      "label": {
       "ur": "۹۷۱: محمود کی پیدائش",
@@ -441,25 +463,27 @@
      "img": "03e"
     },
     {
-     "clip": "court_trial",
+     "clip": "pen_court_trial",
      "at": 6,
      "flip": true,
      "from": 2,
      "img": "v03_07"
     },
     {
-     "clip": "battle",
+     "ink": "army",
+     "draw": 0,
+     "view": 1,
      "at": 7,
      "img": "v03_08"
     },
     {
-     "clip": "cavalry",
+     "clip": "pen_cavalry",
      "at": 8,
      "from": 3,
      "img": "v03_09"
     },
     {
-     "clip": "armies_face",
+     "clip": "pen_armies_face",
      "at": 9,
      "label": {
       "ur": "دو بھائی، ایک تخت",
@@ -555,7 +579,7 @@
    ],
    "shots": [
     {
-     "clip": "funeral",
+     "clip": "pen_funeral",
      "at": 1,
      "zoom": 1.3,
      "fx": 0.85,
@@ -563,13 +587,13 @@
      "img": "v04_00"
     },
     {
-     "clip": "robe_gift",
+     "clip": "pen_robe_gift",
      "at": 1,
      "on": "تخت",
      "img": "v04_01"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 2,
      "label": {
       "ur": "محمود کو نہیں!",
@@ -578,27 +602,29 @@
      "img": "v04_02"
     },
     {
-     "clip": "old_book",
+     "ink": "historian",
+     "draw": 0,
+     "view": 1,
      "at": 3,
-     "from": 2,
      "img": "v04_03"
     },
     {
-     "clip": "armies_face",
+     "clip": "pen_armies_face",
      "at": 4,
      "from": 3,
      "img": "v04_04"
     },
     {
-     "clip": "battle",
+     "clip": "pen_battle",
      "at": 4,
      "on": "ٹکرائیں",
      "img": "v04_05"
     },
     {
-     "clip": "cavalry",
+     "ink": "army",
+     "draw": 0,
+     "view": 3,
      "at": 5,
-     "flip": true,
      "img": "v04_06"
     },
     {
@@ -608,20 +634,20 @@
      "on": "غزنی"
     },
     {
-     "clip": "lonely",
+     "clip": "pen_dungeon",
      "at": 6,
      "img": "v04_08"
     },
     {
-     "clip": "messenger",
+     "clip": "pen_messenger",
      "at": 7,
      "img": "v04_09"
     },
     {
-     "clip": "robe_gift",
+     "ink": "robe",
+     "draw": 1.8,
      "at": 7,
      "on": "شاہی",
-     "from": 3,
      "img": "v04_10"
     },
     {
@@ -632,23 +658,22 @@
      "on": "لقب"
     },
     {
-     "clip": "robe_gift",
+     "ink": "throne",
+     "draw": 0,
+     "view": 2,
      "at": 8,
-     "zoom": 1.5,
-     "fx": 0.15,
-     "fy": 0.6,
-     "from": 6,
      "img": "v04_12"
     },
     {
-     "clip": "army_march",
+     "clip": "pen_army_march",
      "at": 8,
      "on": "فوج",
      "from": 2,
      "img": "v04_13"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 1.6,
      "at": 9,
      "label": {
       "ur": "کمی صرف دولت کی تھی",
@@ -809,19 +834,22 @@
      "img": "05a"
     },
     {
-     "clip": "cavalry",
+     "clip": "pen_cavalry",
      "at": 2,
      "from": 1,
      "img": "v05_01"
     },
     {
-     "clip": "elephants",
+     "ink": "elephants",
+     "draw": 1.8,
      "at": 2,
      "on": "راجا",
      "img": "v05_02"
     },
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 0,
+     "view": 3,
      "at": 3,
      "label": {
       "ur": "درباری مؤرخ کی گنتی",
@@ -841,13 +869,13 @@
      "on": "کابل"
     },
     {
-     "clip": "battle",
+     "clip": "pen_battle",
      "at": 5,
      "from": 3,
      "img": "v05_06"
     },
     {
-     "clip": "elephants",
+     "clip": "pen_elephants",
      "at": 6,
      "zoom": 1.35,
      "fx": 0.4,
@@ -856,10 +884,10 @@
      "img": "v05_07"
     },
     {
-     "clip": "captives",
+     "ink": "captive_king",
+     "draw": 1.4,
      "at": 6,
      "on": "راجا",
-     "from": 2,
      "img": "v05_08"
     },
     {
@@ -869,21 +897,21 @@
      "img": "05e"
     },
     {
-     "clip": "lonely",
+     "clip": "pen_lonely",
      "at": 8,
      "from": 2,
      "img": "v05_10"
     },
     {
-     "clip": "empty_throne",
+     "clip": "pen_empty_throne",
      "at": 9,
      "img": "v05_11"
     },
     {
-     "clip": "army_march",
+     "ink": "army",
+     "draw": 0,
+     "view": 2,
      "at": 10,
-     "flip": true,
-     "from": 5,
      "img": "v05_12"
     }
    ],
@@ -981,7 +1009,8 @@
    ],
    "shots": [
     {
-     "clip": "army_march",
+     "ink": "army",
+     "draw": 1.5,
      "at": 1,
      "label": {
       "ur": "۱۷ حملے؟",
@@ -990,7 +1019,7 @@
      "img": "v06_00"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 3,
      "from": 5,
      "img": "v06_01"
@@ -1063,56 +1092,59 @@
      "img": "06c"
     },
     {
-     "clip": "fortress_attack",
+     "clip": "pen_fortress_attack",
      "at": 5,
      "img": "v06_03"
     },
     {
-     "clip": "city_burning",
+     "ink": "burning",
+     "draw": 1.4,
      "at": 5,
      "on": "مندر",
      "img": "v06_04"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 0,
+     "view": 3,
      "at": 6,
-     "from": 2,
      "img": "v06_05"
     },
     {
-     "clip": "elephants",
+     "clip": "pen_elephants",
      "at": 6,
      "on": "ہاتھی",
      "from": 5,
      "img": "v06_06"
     },
     {
-     "clip": "captives",
+     "clip": "pen_captives",
      "at": 6,
      "on": "قیدی",
      "img": "v06_07"
     },
     {
-     "clip": "village",
+     "clip": "pen_village",
      "at": 7,
      "from": 5,
      "img": "v06_08"
     },
     {
-     "clip": "cavalry",
+     "clip": "pen_cavalry",
      "at": 8,
      "from": 4,
      "img": "v06_09"
     },
     {
-     "clip": "city_burning",
+     "ink": "burning",
+     "draw": 0,
+     "view": 2,
      "at": 8,
      "on": "لوٹتا",
-     "from": 4,
      "img": "v06_10"
     },
     {
-     "clip": "caravan",
+     "clip": "pen_caravan",
      "at": 8,
      "on": "واپس",
      "img": "v06_11"
@@ -1123,15 +1155,14 @@
      "img": "06g"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 0,
+     "view": 4,
      "at": 10,
      "label": {
       "ur": "دین یا خزانہ؟",
       "en": "Faith or treasure?"
      },
-     "zoom": 1.3,
-     "fy": 0.9,
-     "from": 5,
      "img": "v06_13"
     }
    ],
@@ -1229,30 +1260,33 @@
    ],
    "shots": [
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 0,
+     "view": 2,
      "at": 1,
-     "from": 2,
      "img": "v07_00"
     },
     {
-     "clip": "golden_city",
+     "clip": "pen_golden_city",
      "at": 2,
      "img": "v07_01"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 0,
+     "view": 2,
      "at": 3,
      "img": "v07_02"
     },
     {
-     "clip": "army_march",
+     "clip": "pen_army_march",
      "at": 3,
      "on": "فوج",
      "from": 5,
      "img": "v07_03"
     },
     {
-     "clip": "letter",
+     "clip": "pen_letter",
      "at": 4,
      "label": {
       "ur": "آئیے ثبوت دیکھتے ہیں",
@@ -1261,7 +1295,7 @@
      "img": "v07_04"
     },
     {
-     "clip": "fortress_attack",
+     "clip": "pen_fortress_attack",
      "at": 5,
      "label": {
       "ur": "پہلا ثبوت",
@@ -1318,7 +1352,9 @@
      "img": "07e"
     },
     {
-     "clip": "elephants",
+     "ink": "elephants",
+     "draw": 0,
+     "view": 1,
      "at": 7,
      "label": {
       "ur": "دوسرا ثبوت: اس کی فوج",
@@ -1327,7 +1363,7 @@
      "img": "v07_07"
     },
     {
-     "clip": "treasure",
+     "clip": "pen_treasure",
      "at": 8,
      "label": {
       "ur": "تیسرا ثبوت: ایک سکہ",
@@ -1351,20 +1387,20 @@
      "on": "سنسکرت"
     },
     {
-     "clip": "temple_siege",
+     "clip": "pen_temple_siege",
      "at": 10,
      "from": 2,
      "img": "v07_11"
     },
     {
-     "clip": "court_trial",
+     "clip": "pen_court_trial",
      "at": 10,
      "on": "زبان",
      "from": 4,
      "img": "v07_12"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 11,
      "from": 4,
      "img": "v07_13"
@@ -1463,7 +1499,7 @@
    ],
    "shots": [
     {
-     "clip": "letter",
+     "clip": "pen_letter",
      "at": 1,
      "from": 1,
      "img": "v08_00"
@@ -1474,7 +1510,7 @@
      "img": "08c"
     },
     {
-     "clip": "fortress_attack",
+     "clip": "pen_fortress_attack",
      "at": 2,
      "on": "فتح",
      "from": 5,
@@ -1509,23 +1545,27 @@
      "on": "انہیں"
     },
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 1.4,
+     "view": 1,
      "at": 3,
      "img": "v08_04"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 3,
      "on": "کتاب",
      "img": "v08_05"
     },
     {
-     "clip": "city_burning",
+     "ink": "burning",
+     "draw": 0,
+     "view": 1,
      "at": 4,
      "img": "v08_06"
     },
     {
-     "clip": "captives",
+     "clip": "pen_captives",
      "at": 4,
      "on": "لوگ",
      "label": {
@@ -1535,7 +1575,7 @@
      "img": "v08_07"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 5,
      "label": {
       "ur": "یہ دشمن نے نہیں لکھا",
@@ -1550,20 +1590,22 @@
      "img": "08e"
     },
     {
-     "clip": "captives",
+     "clip": "pen_captives",
      "at": 7,
      "flip": true,
      "from": 4,
      "img": "v08_10"
     },
     {
-     "clip": "army_march",
+     "ink": "army",
+     "draw": 0,
+     "view": 1,
      "at": 8,
-     "from": 6,
      "img": "v08_11"
     },
     {
-     "clip": "temple_sea",
+     "ink": "temple",
+     "draw": 2.0,
      "at": 9,
      "label": {
       "ur": "سومنات",
@@ -1653,13 +1695,14 @@
    ],
    "shots": [
     {
-     "clip": "cavalry",
+     "ink": "army",
+     "draw": 1.4,
+     "view": 2,
      "at": 1,
      "label": {
       "ur": "۱۸ اکتوبر ۱۰۲۵",
       "en": "18 October 1025"
      },
-     "from": 2,
      "img": "v09_00"
     },
     {
@@ -1701,9 +1744,10 @@
      "on": "فوج"
     },
     {
-     "clip": "temple_sea",
+     "ink": "temple",
+     "draw": 0,
+     "view": 1,
      "at": 2,
-     "from": 2,
      "img": "v09_02"
     },
     {
@@ -1713,12 +1757,13 @@
      "on": "مشہور"
     },
     {
-     "clip": "caravan",
+     "clip": "pen_caravan",
      "at": 3,
      "img": "v09_04"
     },
     {
-     "clip": "desert_army",
+     "ink": "desert",
+     "draw": 1.8,
      "at": 3,
      "on": "صحرا",
      "img": "v09_05"
@@ -1729,7 +1774,7 @@
      "img": "09c"
     },
     {
-     "clip": "desert_army",
+     "clip": "pen_desert_army",
      "at": 5,
      "zoom": 1.3,
      "fx": 0.4,
@@ -1738,22 +1783,21 @@
      "img": "v09_07"
     },
     {
-     "clip": "desert_army",
+     "ink": "desert",
+     "draw": 0,
+     "view": 3,
      "at": 6,
      "label": {
       "ur": "ایک غلط موڑ، سب ختم",
       "en": "One wrong turn, all lost"
      },
-     "flip": true,
-     "from": 6,
      "img": "v09_08"
     },
     {
-     "clip": "temple_sea",
+     "ink": "temple",
+     "draw": 0,
+     "view": 2,
      "at": 7,
-     "zoom": 1.3,
-     "fx": 0.2,
-     "from": 5,
      "img": "v09_09"
     },
     {
@@ -1800,7 +1844,8 @@
      "img": "09g"
     },
     {
-     "clip": "temple_siege",
+     "ink": "siege",
+     "draw": 1.6,
      "at": 9,
      "label": {
       "ur": "جنوری ۱۰۲۶",
@@ -1896,13 +1941,14 @@
    ],
    "shots": [
     {
-     "clip": "temple_siege",
+     "ink": "siege",
+     "draw": 0,
+     "view": 1,
      "at": 1,
-     "from": 2,
      "img": "v10_00"
     },
     {
-     "clip": "temple_siege",
+     "clip": "pen_temple_siege",
      "at": 2,
      "zoom": 1.4,
      "fx": 0.9,
@@ -1911,7 +1957,7 @@
      "img": "v10_01"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 3,
      "label": {
       "ur": "پچاس ہزار؟",
@@ -1959,18 +2005,20 @@
      "img": "10f"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 1.3,
      "at": 7,
      "img": "v10_06"
     },
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 0,
+     "view": 1,
      "at": 8,
-     "from": 4,
      "img": "v10_07"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 9,
      "label": {
       "ur": "پھر وہ قصہ کہاں سے آیا؟",
@@ -2060,31 +2108,32 @@
    ],
    "shots": [
     {
-     "clip": "temple_sea",
+     "clip": "pen_temple_sea",
      "at": 1,
      "from": 1,
      "img": "v11_00"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 0,
+     "view": 1,
      "at": 1,
      "on": "سونا",
      "img": "v11_01"
     },
     {
-     "clip": "cavalry",
+     "ink": "throne",
+     "draw": 1.3,
+     "view": 1,
      "at": 2,
      "label": {
       "ur": "بت فروش یا بت شکن؟",
       "en": "Idol-seller or idol-breaker?"
      },
-     "zoom": 1.4,
-     "fx": 0.3,
-     "fy": 0.8,
      "img": "v11_02"
     },
     {
-     "clip": "treasure",
+     "clip": "pen_treasure",
      "at": 3,
      "from": 4,
      "flip": true,
@@ -2097,13 +2146,13 @@
      "on": "ہیرے"
     },
     {
-     "clip": "night_camp",
+     "clip": "pen_night_camp",
      "at": 4,
      "from": 2,
      "img": "v11_05"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 5,
      "label": {
       "ur": "لیکن ایک مسئلہ ہے",
@@ -2125,7 +2174,7 @@
      "on": "پتھر"
     },
     {
-     "clip": "treasure",
+     "clip": "pen_treasure",
      "at": 7,
      "label": {
       "ur": "ہیرے کہاں سے نکلے؟",
@@ -2137,9 +2186,10 @@
      "img": "v11_09"
     },
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 0,
+     "view": 2,
      "at": 8,
-     "from": 1,
      "img": "v11_10"
     },
     {
@@ -2149,16 +2199,17 @@
      "on": "فرشتہ"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 9,
      "from": 4,
      "img": "v11_12"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 0,
+     "view": 3,
      "at": 9,
      "on": "سونا",
-     "from": 1,
      "img": "v11_13"
     }
    ],
@@ -2248,7 +2299,7 @@
    ],
    "shots": [
     {
-     "clip": "letter",
+     "clip": "pen_letter",
      "at": 1,
      "label": {
       "ur": "بہت کم لوگ جانتے ہیں",
@@ -2258,7 +2309,9 @@
      "img": "v12_00"
     },
     {
-     "clip": "temple_sea",
+     "ink": "temple",
+     "draw": 1.4,
+     "view": 3,
      "at": 2,
      "img": "v12_01"
     },
@@ -2268,7 +2321,7 @@
      "img": "12b"
     },
     {
-     "clip": "fleet",
+     "clip": "pen_fleet",
      "at": 4,
      "from": 2,
      "zoom": 1.3,
@@ -2310,7 +2363,7 @@
      "img": "12d"
     },
     {
-     "clip": "court_trial",
+     "clip": "pen_court_trial",
      "at": 6,
      "from": 1,
      "img": "v12_06"
@@ -2322,7 +2375,7 @@
      "on": "زمین دے"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 7,
      "label": {
       "ur": "پتھر پر لکھا ہوا",
@@ -2332,14 +2385,14 @@
      "img": "v12_08"
     },
     {
-     "clip": "temple_sea",
+     "ink": "temple",
+     "draw": 0,
+     "view": 1,
      "at": 8,
-     "flip": true,
-     "from": 4,
      "img": "v12_09"
     },
     {
-     "clip": "golden_city",
+     "clip": "pen_golden_city",
      "at": 8,
      "on": "مسجد",
      "from": 3,
@@ -2440,25 +2493,30 @@
      "img": "13a"
     },
     {
-     "clip": "robe_gift",
+     "ink": "throne",
+     "draw": 0,
+     "view": 2,
      "at": 2,
-     "from": 1,
      "img": "v13_01"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 0,
+     "view": 2,
      "at": 2,
      "on": "سونے",
-     "from": 3,
      "img": "v13_02"
     },
     {
-     "clip": "scribe",
+     "ink": "poet",
+     "draw": 1.8,
      "at": 3,
      "img": "v13_03"
     },
     {
-     "clip": "old_book",
+     "ink": "poet",
+     "draw": 0,
+     "view": 4,
      "at": 3,
      "on": "ہزاروں",
      "img": "v13_04"
@@ -2469,31 +2527,32 @@
      "img": "13d"
     },
     {
-     "clip": "lonely",
+     "clip": "pen_lonely",
      "at": 5,
      "from": 1,
      "img": "v13_06"
     },
     {
-     "clip": "messenger",
+     "clip": "pen_messenger",
      "at": 5,
      "on": "نکل",
      "from": 3,
      "img": "v13_07"
     },
     {
-     "clip": "caravan",
+     "clip": "pen_caravan",
      "at": 6,
      "img": "v13_08"
     },
     {
-     "clip": "funeral",
+     "ink": "gate_funeral",
+     "draw": 1.6,
      "at": 6,
      "on": "اونٹ",
      "img": "v13_09"
     },
     {
-     "clip": "funeral",
+     "clip": "pen_funeral",
      "at": 7,
      "label": {
       "ur": "کیا ایسا واقعی ہوا تھا؟",
@@ -2506,13 +2565,14 @@
      "img": "v13_10"
     },
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 0,
+     "view": 3,
      "at": 8,
      "label": {
       "ur": "۱۰۰ سال سے بھی زیادہ بعد",
       "en": "More than 100 years later"
      },
-     "from": 5,
      "img": "v13_11"
     },
     {
@@ -2521,13 +2581,14 @@
      "img": "13c"
     },
     {
-     "clip": "old_book",
+     "ink": "poet",
+     "draw": 0,
+     "view": 1,
      "at": 10,
-     "from": 6,
      "img": "v13_13"
     },
     {
-     "clip": "lonely",
+     "clip": "pen_lonely",
      "at": 11,
      "zoom": 1.5,
      "fx": 0.3,
@@ -2536,14 +2597,14 @@
      "img": "v13_14"
     },
     {
-     "clip": "funeral",
+     "ink": "gate_funeral",
+     "draw": 0,
+     "view": 3,
      "at": 12,
      "label": {
       "ur": "جنازے والا منظر: ثابت نہیں",
       "en": "The funeral scene: not proven"
      },
-     "flip": true,
-     "from": 2,
      "img": "v13_15"
     }
    ],
@@ -2662,27 +2723,28 @@
      "img": "14b"
     },
     {
-     "clip": "army_march",
+     "clip": "pen_big_army",
      "at": 2,
      "on": "ایک ہی",
      "from": 3,
      "img": "v14_02"
     },
     {
-     "clip": "court_trial",
+     "clip": "pen_court_trial",
      "at": 3,
      "from": 5,
      "img": "v14_03"
     },
     {
-     "clip": "robe_gift",
+     "ink": "robe",
+     "draw": 0,
+     "view": 1,
      "at": 3,
      "on": "بہت",
-     "from": 2,
      "img": "v14_04"
     },
     {
-     "clip": "cavalry",
+     "clip": "pen_cavalry",
      "at": 4,
      "from": 5,
      "img": "v14_05"
@@ -2694,7 +2756,7 @@
      "on": "حاکم"
     },
     {
-     "clip": "letter",
+     "clip": "pen_letter",
      "at": 5,
      "label": {
       "ur": "پکا ثبوت نہیں",
@@ -2731,9 +2793,10 @@
      "img": "14f"
     },
     {
-     "clip": "scribe",
+     "ink": "poet",
+     "draw": 0,
+     "view": 2,
      "at": 7,
-     "from": 3,
      "img": "v14_09"
     },
     {
@@ -2749,7 +2812,7 @@
      "img": "14h"
     },
     {
-     "clip": "lonely",
+     "clip": "pen_lonely",
      "at": 9,
      "from": 3,
      "img": "v14_12"
@@ -2851,7 +2914,7 @@
      "img": "15a"
     },
     {
-     "clip": "funeral",
+     "clip": "pen_funeral",
      "at": 2,
      "zoom": 1.3,
      "fx": 0.8,
@@ -2897,20 +2960,20 @@
      "img": "15c"
     },
     {
-     "clip": "battle",
+     "clip": "pen_battle",
      "at": 4,
      "flip": true,
      "from": 2,
      "img": "v15_03"
     },
     {
-     "clip": "retreat",
+     "clip": "pen_retreat",
      "at": 4,
      "on": "خراسان",
      "img": "v15_04"
     },
     {
-     "clip": "cavalry",
+     "clip": "pen_cavalry",
      "at": 5,
      "flip": true,
      "from": 3,
@@ -2946,13 +3009,14 @@
      "on": "علاء"
     },
     {
-     "clip": "few_men",
+     "clip": "pen_few_men",
      "at": 6,
      "from": 1,
      "img": "v15_07"
     },
     {
-     "clip": "city_burning",
+     "ink": "burning",
+     "draw": 1.8,
      "at": 7,
      "label": {
       "ur": "سات دن کی آگ",
@@ -2966,7 +3030,7 @@
      "img": "15g"
     },
     {
-     "clip": "city_burning",
+     "clip": "pen_city_burning",
      "at": 8,
      "on": "راکھ",
      "flip": true,
@@ -2974,7 +3038,7 @@
      "img": "v15_10"
     },
     {
-     "clip": "kingdom_falls",
+     "clip": "pen_kingdom_falls",
      "at": 9,
      "from": 2,
      "img": "v15_11"
@@ -2986,9 +3050,10 @@
      "img": "15i"
     },
     {
-     "clip": "tomb_doors",
+     "ink": "doors",
+     "draw": 0,
+     "view": 3,
      "at": 11,
-     "from": 1,
      "img": "v15_13"
     }
    ],
@@ -3094,7 +3159,8 @@
    ],
    "shots": [
     {
-     "clip": "carved_doors",
+     "ink": "doors",
+     "draw": 1.8,
      "at": 1,
      "label": {
       "ur": "دروازوں کا راز",
@@ -3103,9 +3169,10 @@
      "img": "v16_00"
     },
     {
-     "clip": "tomb_doors",
+     "ink": "doors",
+     "draw": 0,
+     "view": 1,
      "at": 2,
-     "from": 2,
      "img": "v16_01"
     },
     {
@@ -3126,7 +3193,7 @@
      "img": "16a"
     },
     {
-     "clip": "carved_doors",
+     "clip": "pen_carved_doors",
      "at": 5,
      "zoom": 1.6,
      "fx": 0.45,
@@ -3134,7 +3201,7 @@
      "img": "v16_05"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 6,
      "label": {
       "ur": "کس کا نام؟",
@@ -3143,15 +3210,14 @@
      "img": "v16_06"
     },
     {
-     "clip": "robe_gift",
+     "ink": "throne",
+     "draw": 0,
+     "view": 1,
      "at": 7,
      "label": {
       "ur": "خود محمود کا!",
       "en": "Mahmud's own!"
      },
-     "zoom": 1.3,
-     "fx": 0.15,
-     "fy": 0.6,
      "img": "v16_07"
     },
     {
@@ -3172,20 +3238,20 @@
      "on": "گورنر"
     },
     {
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "at": 10,
      "from": 3,
      "img": "v16_11"
     },
     {
-     "clip": "temple_siege",
+     "clip": "pen_temple_siege",
      "at": 10,
      "on": "زخم",
      "from": 6,
      "img": "v16_12"
     },
     {
-     "clip": "tomb_doors",
+     "clip": "pen_tomb_doors",
      "at": 11,
      "from": 5,
      "zoom": 1.25,
@@ -3302,17 +3368,18 @@
    ],
    "shots": [
     {
-     "clip": "cavalry",
+     "ink": "army",
+     "draw": 1.3,
+     "view": 1,
      "at": 1,
      "label": {
       "ur": "ہیرو یا لٹیرا؟",
       "en": "Hero or looter?"
      },
-     "from": 5,
      "img": "v17_00"
     },
     {
-     "clip": "army_march",
+     "clip": "pen_army_march",
      "at": 2,
      "label": {
       "ur": "پاکستان: ایک فاتح",
@@ -3322,10 +3389,10 @@
      "img": "v17_01"
     },
     {
-     "clip": "temple_siege",
+     "ink": "siege",
+     "draw": 0,
+     "view": 2,
      "at": 3,
-     "flip": true,
-     "from": 1,
      "img": "v17_02"
     },
     {
@@ -3340,56 +3407,60 @@
      "img": "17d"
     },
     {
-     "clip": "golden_city",
+     "clip": "pen_golden_city",
      "at": 4,
      "on": "علم",
      "from": 2,
      "img": "v17_05"
     },
     {
-     "clip": "battle",
+     "clip": "pen_battle",
      "at": 5,
      "from": 6,
      "img": "v17_06"
     },
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 0,
+     "view": 1,
      "at": 5,
      "on": "عالموں",
-     "from": 2,
      "img": "v17_07"
     },
     {
-     "clip": "treasure",
+     "ink": "treasure",
+     "draw": 0,
+     "view": 1,
      "at": 5,
      "on": "شہروں",
-     "from": 2,
      "img": "v17_08"
     },
     {
-     "clip": "city_burning",
+     "ink": "burning",
+     "draw": 0,
+     "view": 3,
      "at": 6,
-     "from": 2,
      "img": "v17_09"
     },
     {
-     "clip": "treasure",
+     "clip": "pen_treasure",
      "at": 7,
      "from": 5,
      "img": "v17_10"
     },
     {
-     "clip": "carved_doors",
+     "clip": "pen_carved_doors",
      "at": 7,
      "on": "سومنات",
      "from": 2,
      "img": "v17_11"
     },
     {
-     "clip": "funeral",
+     "ink": "gate_funeral",
+     "draw": 0,
+     "view": 1,
      "at": 7,
      "on": "فردوسی",
-     "from": 4,
      "img": "v17_12"
     }
    ],
@@ -3460,27 +3531,29 @@
    ],
    "shots": [
     {
-     "clip": "captives",
+     "clip": "pen_captives",
      "at": 1,
      "from": 1,
      "img": "v18_00"
     },
     {
-     "clip": "temple_siege",
+     "ink": "siege",
+     "draw": 0,
+     "view": 3,
      "at": 1,
      "on": "سومنات",
-     "from": 4,
      "img": "v18_01"
     },
     {
-     "clip": "tomb_doors",
+     "ink": "doors",
+     "draw": 0,
+     "view": 1,
      "at": 1,
      "on": "دروازے",
-     "from": 3,
      "img": "v18_02"
     },
     {
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "at": 2,
      "label": {
       "ur": "کون سا قصہ سچ لگا تھا؟",
@@ -3490,13 +3563,15 @@
      "img": "v18_03"
     },
     {
-     "clip": "scribe",
+     "ink": "historian",
+     "draw": 0,
+     "view": 2,
      "at": 3,
-     "from": 6,
      "img": "v18_04"
     },
     {
-     "clip": "elephants",
+     "ink": "elephants",
+     "draw": 1.4,
      "at": 4,
      "label": {
       "ur": "اگلی ویڈیو: پانی پت",
@@ -3511,7 +3586,7 @@
      "on": "بابر"
     },
     {
-     "clip": "caravan",
+     "clip": "pen_caravan",
      "at": 5,
      "label": {
       "ur": "پھر: حضرت عمرؓ کا دور",
@@ -3520,7 +3595,7 @@
      "img": "v18_07"
     },
     {
-     "clip": "golden_city",
+     "clip": "pen_golden_city",
      "at": 6,
      "label": {
       "ur": "سبسکرائب کریں • گھنٹی دبائیں",
@@ -3529,7 +3604,7 @@
      "img": "v18_08"
     },
     {
-     "clip": "caravan",
+     "clip": "pen_caravan",
      "at": 7,
      "flip": true,
      "from": 5,
@@ -3600,8 +3675,8 @@
       "to": 2
      },
      "text_on_screen": "Ghazni, 1842",
-     "clip": "tomb_doors",
-     "fx": 0.62
+     "fx": 0.72,
+     "ink": "doors"
     },
     {
      "long": {
@@ -3610,8 +3685,8 @@
       "to": 3
      },
      "text_on_screen": "A king dead for 800 years",
-     "clip": "funeral",
-     "fx": 0.72
+     "fx": 0.62,
+     "ink": "gate_funeral"
     },
     {
      "long": {
@@ -3620,9 +3695,8 @@
       "to": 4
      },
      "text_on_screen": "Revenge after 800 years?",
-     "clip": "tomb_doors",
-     "fx": 0.35,
-     "from": 4
+     "fx": 0.72,
+     "ink": "doors"
     },
     {
      "long": {
@@ -3631,7 +3705,7 @@
       "to": 6
      },
      "text_on_screen": "Then they looked at the wood…",
-     "clip": "carved_doors",
+     "clip": "pen_carved_doors",
      "fx": 0.5
     }
    ],
@@ -3648,8 +3722,8 @@
       "to": 1
      },
      "text_on_screen": "Take the gold, spare the idol",
-     "clip": "temple_sea",
-     "fx": 0.32
+     "fx": 0.28,
+     "ink": "temple"
     },
     {
      "long": {
@@ -3658,7 +3732,7 @@
       "to": 2
      },
      "text_on_screen": "The idol-breaker?",
-     "clip": "cavalry"
+     "clip": "pen_cavalry"
     },
     {
      "long": {
@@ -3667,7 +3741,8 @@
       "to": 4
      },
      "text_on_screen": "Diamonds from its belly?",
-     "clip": "treasure"
+     "ink": "treasure",
+     "fx": 0.2
     },
     {
      "long": {
@@ -3676,7 +3751,7 @@
       "to": 6
      },
      "text_on_screen": "But there is a problem",
-     "clip": "mystery",
+     "clip": "pen_mystery",
      "fx": 0.62
     },
     {
@@ -3686,8 +3761,8 @@
       "to": 7
      },
      "text_on_screen": "So where did they come from?",
-     "clip": "treasure",
-     "from": 5
+     "ink": "treasure",
+     "fx": 0.2
     }
    ],
    "cover": 2
@@ -3703,7 +3778,8 @@
       "to": 2
      },
      "text_on_screen": "One gold coin for every verse",
-     "clip": "treasure"
+     "ink": "treasure",
+     "fx": 0.2
     },
     {
      "long": {
@@ -3712,8 +3788,8 @@
       "to": 3
      },
      "text_on_screen": "Thirty years of work",
-     "clip": "scribe",
-     "fx": 0.5
+     "fx": 0.45,
+     "ink": "historian"
     },
     {
      "long": {
@@ -3722,7 +3798,7 @@
       "to": 5
      },
      "text_on_screen": "But it was silver",
-     "clip": "messenger",
+     "clip": "pen_messenger",
      "fx": 0.42
     },
     {
@@ -3732,8 +3808,8 @@
       "to": 6
      },
      "text_on_screen": "The camels and the funeral",
-     "clip": "funeral",
-     "fx": 0.72
+     "fx": 0.62,
+     "ink": "gate_funeral"
     },
     {
      "long": {
@@ -3742,7 +3818,7 @@
       "to": 7
      },
      "text_on_screen": "Did it really happen?",
-     "clip": "lonely",
+     "clip": "pen_lonely",
      "fx": 0.33
     }
    ],
@@ -3759,8 +3835,8 @@
       "to": 3
      },
      "text_on_screen": "The scholar who learned Sanskrit",
-     "clip": "scribe",
-     "fx": 0.5
+     "fx": 0.45,
+     "ink": "historian"
     },
     {
      "long": {
@@ -3769,7 +3845,8 @@
       "to": 4
      },
      "text_on_screen": "\"He ruined its prosperity\"",
-     "clip": "city_burning"
+     "ink": "burning",
+     "fx": 0.3
     },
     {
      "long": {
@@ -3778,7 +3855,7 @@
       "to": 6
      },
      "text_on_screen": "Not written by an enemy",
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "fx": 0.72
     },
     {
@@ -3788,8 +3865,8 @@
       "to": 9
      },
      "text_on_screen": "One raid still echoes: Somnath",
-     "clip": "temple_sea",
-     "fx": 0.32
+     "fx": 0.28,
+     "ink": "temple"
     }
    ],
    "cover": 0
@@ -3805,7 +3882,8 @@
       "to": 2
      },
      "text_on_screen": "Bought as a slave soldier",
-     "clip": "captives"
+     "ink": "captive_king",
+     "fx": 0.42
     },
     {
      "long": {
@@ -3814,8 +3892,8 @@
       "to": 3
      },
      "text_on_screen": "Then he ruled Ghazni",
-     "clip": "robe_gift",
-     "fx": 0.18
+     "fx": 0.39,
+     "ink": "throne"
     },
     {
      "long": {
@@ -3824,7 +3902,7 @@
       "to": 8
      },
      "text_on_screen": "His son: Mahmud",
-     "clip": "battle"
+     "clip": "pen_battle"
     },
     {
      "long": {
@@ -3833,7 +3911,7 @@
       "to": 9
      },
      "text_on_screen": "Two brothers, one throne",
-     "clip": "armies_face",
+     "clip": "pen_armies_face",
      "fx": 0.2
     }
    ],
@@ -3850,7 +3928,8 @@
       "to": 1
      },
      "text_on_screen": "Peshawar, 27 November 1001",
-     "clip": "army_march"
+     "ink": "army",
+     "fx": 0.55
     },
     {
      "long": {
@@ -3859,8 +3938,8 @@
       "to": 2
      },
      "text_on_screen": "15,000 horsemen, 300 elephants",
-     "clip": "elephants",
-     "fx": 0.25
+     "fx": 0.66,
+     "ink": "elephants"
     },
     {
      "long": {
@@ -3869,7 +3948,7 @@
       "to": 6
      },
      "text_on_screen": "Over by noon",
-     "clip": "battle"
+     "clip": "pen_battle"
     },
     {
      "long": {
@@ -3878,8 +3957,8 @@
       "to": 8
      },
      "text_on_screen": "A prisoner today",
-     "clip": "captives",
-     "fx": 0.4
+     "fx": 0.42,
+     "ink": "captive_king"
     }
    ],
    "cover": 1
@@ -3895,7 +3974,8 @@
       "to": 3
      },
      "text_on_screen": "17 raids: true?",
-     "clip": "army_march"
+     "ink": "army",
+     "fx": 0.55
     },
     {
      "long": {
@@ -3904,7 +3984,8 @@
       "to": 6
      },
      "text_on_screen": "Gold, elephants, captives",
-     "clip": "treasure"
+     "ink": "treasure",
+     "fx": 0.2
     },
     {
      "long": {
@@ -3913,7 +3994,8 @@
       "to": 8
      },
      "text_on_screen": "He came, plundered, left",
-     "clip": "city_burning"
+     "ink": "burning",
+     "fx": 0.3
     },
     {
      "long": {
@@ -3922,7 +4004,7 @@
       "to": 10
      },
      "text_on_screen": "Faith, or treasure?",
-     "clip": "cavalry"
+     "clip": "pen_cavalry"
     }
    ],
    "cover": 0
@@ -3938,7 +4020,7 @@
       "to": 1
      },
      "text_on_screen": "18 October 1025",
-     "clip": "cavalry"
+     "clip": "pen_cavalry"
     },
     {
      "long": {
@@ -3947,7 +4029,8 @@
       "to": 4
      },
      "text_on_screen": "No water, no shade",
-     "clip": "desert_army"
+     "ink": "desert",
+     "fx": 0.3
     },
     {
      "long": {
@@ -3956,7 +4039,7 @@
       "to": 5
      },
      "text_on_screen": "Camels loaded only with water",
-     "clip": "caravan"
+     "clip": "pen_caravan"
     },
     {
      "long": {
@@ -3965,9 +4048,8 @@
       "to": 6
      },
      "text_on_screen": "One wrong turn…",
-     "clip": "desert_army",
-     "flip": true,
-     "from": 5
+     "ink": "desert",
+     "fx": 0.3
     },
     {
      "long": {
@@ -3976,8 +4058,8 @@
       "to": 9
      },
      "text_on_screen": "January 1026: Somnath",
-     "clip": "temple_siege",
-     "fx": 0.75
+     "fx": 0.5,
+     "ink": "siege"
     }
    ],
    "cover": 1
@@ -3993,8 +4075,8 @@
       "to": 3
      },
      "text_on_screen": "Somnath did not end",
-     "clip": "temple_sea",
-     "fx": 0.32
+     "fx": 0.28,
+     "ink": "temple"
     },
     {
      "long": {
@@ -4003,7 +4085,7 @@
       "to": 5
      },
      "text_on_screen": "A merchant from Hormuz",
-     "clip": "fleet"
+     "clip": "pen_fleet"
     },
     {
      "long": {
@@ -4012,8 +4094,8 @@
       "to": 6
      },
      "text_on_screen": "He asked for land",
-     "clip": "court_trial",
-     "fx": 0.75
+     "fx": 0.4,
+     "ink": "robe"
     },
     {
      "long": {
@@ -4022,7 +4104,7 @@
       "to": 8
      },
      "text_on_screen": "Written on stone",
-     "clip": "old_book",
+     "clip": "pen_old_book",
      "fx": 0.28
     }
    ],
@@ -4039,7 +4121,7 @@
       "to": 6
      },
      "text_on_screen": "He came for revenge",
-     "clip": "cavalry",
+     "clip": "pen_cavalry",
      "flip": true
     },
     {
@@ -4049,7 +4131,8 @@
       "to": 7
      },
      "text_on_screen": "Seven days of fire",
-     "clip": "city_burning"
+     "ink": "burning",
+     "fx": 0.3
     },
     {
      "long": {
@@ -4058,7 +4141,7 @@
       "to": 9
      },
      "text_on_screen": "Palaces and libraries: ash",
-     "clip": "kingdom_falls",
+     "clip": "pen_kingdom_falls",
      "from": 2
     },
     {
@@ -4068,12 +4151,12 @@
       "to": 11
      },
      "text_on_screen": "Only three graves were spared",
-     "clip": "tomb_doors",
-     "fx": 0.62
+     "fx": 0.72,
+     "ink": "doors"
     }
    ],
    "cover": 1
   }
  ],
- "remake": 1798498923
+ "remake": 1798555994
 }

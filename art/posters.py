@@ -225,7 +225,7 @@ T = {
     "tk013": dict(t=("golden_city", 4, 1.15, .4, .6, "saladin", 1000, 700, 330, 1), s=[("desert_army", 6, 1, .35), ("golden_city", 5, 1, .36, "saladin", 500, 1560, 330, 0), ("lonely", 4, 1, .33)]),
     "tk014": dict(t=("line_map", 0, 1.05, .5, .5, None), s=[("line_map", 0, 1, .60), ("two_sides", 0, 1, .5), ("letter", 5, 1, .5)]),
     "tk015": dict(t=("surgery", 0, 1.05, .5, .5, None), s=[("dentist", 0, 1, .46), ("court_trial", 4, 1, .75), ("ether", 0, 1, .5)]),
-    "tk016": dict(t=("ships_burning", 4, 1.1, .35, .4, "tariq", 1000, 700, 330, 1), s=[]), "tk017": dict(t=("city_burning", 4, 1.15, .3, .5, "mahmud", 1000, 700, 330, 1), s=[]),
+    "tk016": dict(t=("ships_burning", 4, 1.1, .35, .4, "tariq", 1000, 700, 330, 1), s=[]), "tk017": dict(t=("ink:throne", 0, 1.42, .48, .16, "INK", True), s=[]), "tk018": dict(t=("ink:elephants", 0, 1.16, .92, .35, "INK", False), s=[]),
 }
 
 
@@ -280,12 +280,26 @@ def topil(im): return Image.fromarray(im[..., ::-1]).convert("RGBA")
 def shade(img, a): img.alpha_composite(Image.fromarray(np.dstack([np.zeros(a.shape + (3,), np.uint8), np.clip(a, 0, 255).astype(np.uint8)]), "RGBA"))
 
 
+def still(n, t=0, w=W, h=H):
+    """picture of a scene: "ink:NAME" = pen drawing (art\\ink), "pen_NAME" = film in clips, else a scene of scenes.py"""
+    if n.startswith("ink:"):
+        im = cv2.imread(str(ROOT / "art/ink" / f"{n[4:]}.jpg")); s = im.astype(np.float32); g = s.mean(2, keepdims=True); flat = float(np.abs(s - g).mean()) < 9
+        if flat: y, x = np.mgrid[0:1:im.shape[0] * 1j, 0:1:im.shape[1] * 1j].astype(np.float32); k = np.clip(1.25 - np.hypot((x - .62) * 1.3, (y - .25) * 1.5), 0, 1)[..., None]; tint = np.array([70, 150, 250], np.float32) * k + np.array([60, 70, 190], np.float32) * (1 - k); s = s * (tint / 255 * .85 + .15); im = np.clip(s * 1.12, 0, 255).astype(np.uint8)      # a drawing without colour gets a battle sky
+        return cv2.resize(im, (w, h), interpolation=cv2.INTER_AREA)
+    if n.startswith("pen_"):
+        c = cv2.VideoCapture(str(ROOT / "clips" / f"{n}.mp4")); c.set(cv2.CAP_PROP_POS_MSEC, t * 1000); ok, im = c.read()
+        if not ok: raise RuntimeError(n)
+        return im
+    return frame(n, t)
+
+
 def thumb(ep, data, out, sub_ur=""):
-    n, t, z, fx, fy, fig, *f = T[ep]["t"]; im = frame(n, t); im = pop(im); w, h = int(W / z), int(H / z); X, Y = int((W - w) * fx), int((H - h) * fy); im = cv2.resize(im[Y:Y + h, X:X + w], (1280, 720), interpolation=cv2.INTER_AREA); many = isinstance(fig, list)
+    n, t, z, fx, fy, fig, *f = T[ep]["t"]; im = still(n, t); ink_ = fig == "INK"; im = im[:, ::-1].copy() if ink_ and f[0] else im; im = pop(im); w, h = int(W / z), int(H / z); X, Y = int((W - w) * fx), int((H - h) * fy); im = cv2.resize(im[Y:Y + h, X:X + w], (1280, 720), interpolation=cv2.INTER_AREA); many = isinstance(fig, list)
     if many:
         for i, q in enumerate(fig): im = figure(im, q, (170, 1110, 480, 800)[i], (468, 468, 486, 486)[i], 160, i % 2)
+    elif ink_: f = [0, 0, 330, 1]                                                    # text on the left, the drawing itself is the hero on the right
     elif fig and fig != "LEFT": im = figure(im, fig, *f)
-    img = topil(im); yy, xx = np.mgrid[0:720, 0:1280].astype(np.float32); shade(img, np.clip((900 - xx) / 700, 0, 1) ** .7 * 175 if fig and not many else np.clip(1 - yy / 460, 0, 1) ** .7 * 190 + np.clip((yy - 470) / 250, 0, 1) * 110)
+    img = topil(im); yy, xx = np.mgrid[0:720, 0:1280].astype(np.float32); shade(img, np.clip((900 - xx) / 640, 0, 1) ** .8 * (228 if ink_ else 175) if fig and not many else np.clip(1 - yy / 460, 0, 1) ** .7 * 190 + np.clip((yy - 470) / 250, 0, 1) * 110)
     cx, mw = (330, 600) if fig == "LEFT" else (365, 650) if fig and not many and f[2] > 300 else (400, 730) if fig and not many else (640, 1160); d = ImageDraw.Draw(img); urdu_block(img, data["thumb_ur"], cx, 34, 488 if fig and not many else 235 if many else 320, mw, 250 if fig and not many else 215, 3 if fig and not many else 1); en = (data.get("thumb_text") or "").upper(); s = 66
     while v2.tlen(d, en, v2.latin(s)) > mw: s -= 3
     tw = v2.tlen(d, en, v2.latin(s)); d.rounded_rectangle((cx - tw / 2 - 26, 522, cx + tw / 2 + 26, 522 + s * 1.42), 14, fill=(190, 24, 24, 240)); v2.draw_c(d, en, v2.latin(s), cx, 522 + s * .10, (255, 255, 255, 255), False)
@@ -293,7 +307,7 @@ def thumb(ep, data, out, sub_ur=""):
 
 
 def cover(spec, ur, en, out):
-    n, t, z, fx, *f = spec; im = pop(frame(n, t)); w = int(607 / z); h = int(1080 / z); X = int((W - w) * fx); im = im[H - h:, X:X + w]; im = cv2.resize(im, (1080, 1920), interpolation=cv2.INTER_CUBIC)
+    n, t, z, fx, *f = spec; im = pop(still(n, t)); w = int(607 / z); h = int(1080 / z); X = int((W - w) * fx); im = im[H - h:, X:X + w]; im = cv2.resize(im, (1080, 1920), interpolation=cv2.INTER_CUBIC)
     if f: im = figure(im, *f)
     img = topil(im); yy = np.mgrid[0:1920, 0:1080][0].astype(np.float32); shade(img, np.maximum(np.clip(1 - (yy - 500) / 520, 0, 1) ** .8 * 165, np.clip((yy - 1330) / 420, 0, 1) * 205)); d = ImageDraw.Draw(img); urdu_block(img, ur, 540, 210, 860, 960, 215, 3)
     fe = v2.latin(62); ls = v2.wrap(d, en, fe, 920)[:3]; y = 1640 - 84 * len(ls)
@@ -306,7 +320,7 @@ def run(eps):
     for ep in eps:
         data = json.loads((ROOT / f"episodes/{ep}.json").read_text(encoding="utf-8")); o = ROOT / "thumbnails" / ep; o.mkdir(parents=True, exist_ok=True); thumb(ep, data, o / f"{ep}_thumbnail.jpg", ct.get(ep, {}).get("sub_ur", "")); L = data.get("shorts", [])
         for k, sh in enumerate(L, 1):
-            ur = sh.get("ur") or ct.get(ep, {}).get("shorts_ur", [""] * 20)[k - 1]; sp = T[ep]["s"][k - 1] if T[ep]["s"] else (lambda q: (q["clip"], (q.get("from", 0) + 3.5) % 9.5, 1, q.get("fx", .5)))(sh["scenes"][sh.get("cover", 0)]); cover(sp, ur, re.sub(r"\s*#Shorts", "", sh["title"]), o / f"{ep}_short{k}_cover.jpg")
+            ur = sh.get("ur") or ct.get(ep, {}).get("shorts_ur", [""] * 20)[k - 1]; sp = T[ep]["s"][k - 1] if T[ep]["s"] else (lambda q: ("ink:" + q["ink"] if q.get("ink") else q["clip"], (q.get("from", 0) + 3.5) % 9.5, 1, q.get("fx", .5)))(sh["scenes"][sh.get("cover", 0)]); cover(sp, ur, re.sub(r"\s*#Shorts", "", sh["title"]), o / f"{ep}_short{k}_cover.jpg")
         print(ep, 1 + len(L), flush=True)
 
 

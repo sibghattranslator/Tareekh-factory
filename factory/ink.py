@@ -8,14 +8,15 @@ smoke, dust, birds and candle light move.
   art\\ink\\scenes.json   what moves in it:
      "NAME": {"focus": [x, y],                     where the pen starts and where the camera looks (0-1)
               "near":  [[x, y, rx, ry, k], ...],   things close to us (k 0-1)
-              "move":  [[kind, x, y, rx, ry, k]],  kind = gallop | breathe | sway | water | flame
+              "move":  [[kind, x, y, rx, ry, k]],  kind = gallop | walk | breathe | sway | water | flame
               "fx":    [[kind, x, y, w, h, k]]}    kind = birds | dust | smoke | fire | candle | glint | rays | embers | snow
   shot in an episode:   {"ink": "NAME", "at": 4, "on": "word", "cam": [[x, y, zoom], [x, y, zoom]], "draw": 1.6, "label": {"ur", "en"}}
      cam  = camera at the start and at the end (left out: a slow push towards the focus)
+     view = 0, 1, 2 ... : one of the camera moves listed for this drawing in scenes.json ("views"), so a drawing never comes twice in the same way
      draw = seconds the pen needs (0 = the drawing is already there; use 0 when the same drawing comes again)
   real pictures:        {"search": ..., "pen": true}  the pen draws the photo first, then the real photo appears
 """
-import json, math
+import json, math, os, threading
 from functools import lru_cache
 from pathlib import Path
 import numpy as np
@@ -207,7 +208,7 @@ def _glow(R): y, x = np.mgrid[-R:R, -R:R].astype(np.float32); return np.clip(1 -
 
 @lru_cache(4)
 def _edge(w, h):
-    y, x = np.mgrid[-1:1:h * 1j, -1:1:w * 1j].astype(np.float32); d = np.clip(np.maximum(np.abs(x), np.abs(y)) * .55 + np.hypot(x, y) * .45 - .80, 0, 1); k = 1 - np.clip(d * 1.25, 0, .42)
+    y, x = np.mgrid[-1:1:h * 1j, -1:1:w * 1j].astype(np.float32); d = np.clip(np.hypot(x * .92, y * .92) - .78, 0, 1); k = 1 - np.clip(d ** 1.25 * .62, 0, .34)
     return np.clip(np.dstack([k ** 1.45, k ** 1.18, k]) * 255, 0, 255).astype(np.uint8)
 
 
@@ -222,8 +223,8 @@ def _load(path, w, h):
     cv2 = _cv(); im = cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_COLOR); k = max(w / im.shape[1], h / im.shape[0]); return im, im.shape[1] * k, im.shape[0] * k
 
 
-def clip(path, info, frames, out, w=1920, h=1080, cam=None, draw=1.7, pen=True, t0=0.0, after=None, flip=False):
-    """makes the film of one drawing. after = (picture path, seconds): the drawing turns into this real picture"""
+def clip(path, info, frames, out, w=1920, h=1080, cam=None, draw=1.7, pen=True, t0=0.0, after=None, flip=False, label=None):
+    """makes the film of one drawing. after = (picture path, seconds): the drawing turns into this real picture; label = (png, second it appears)"""
     import subprocess, v2
     cv2 = _cv(); im, SX, SY = _load(path, w, h); f = info.get("focus", [.5, .5]); T = frames / FPS; draw = min(draw, T * .72) if draw else 0
     if flip:
@@ -239,7 +240,9 @@ def clip(path, info, frames, out, w=1920, h=1080, cam=None, draw=1.7, pen=True, 
     ff = subprocess.Popen([v2.ffmpeg(), "-hide_banner", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}", "-r", str(FPS), "-i", "-", "-an", "-vf", "format=yuv420p", "-frames:v", str(frames), "-c:v", "libx264", "-preset", v2.PRESET, "-crf", str(v2.CRF), "-pix_fmt", "yuv420p", "-r", str(FPS), str(out)], stdin=subprocess.PIPE)
     aft = None
     if after: a_, ax, ay = _load(after[0], w, h); aft = (a_, after[1])
-    ed = _edge(w, h); u = min(w, h) / 1080; side = 1 if (hash(str(path)) & 1) else -1; side = 1 if cam[0][0] <= cam[-1][0] else -1
+    ed = _edge(w, h); u = min(w, h) / 1080; side = 1 if cam[0][0] <= cam[-1][0] else -1; lab = None
+    if label:
+        q_ = cv2.imdecode(np.fromfile(str(label[0]), np.uint8), cv2.IMREAD_UNCHANGED); ys = np.where(q_[..., 3].max(1) > 0)[0]; y0 = int(ys.min()) if len(ys) else 0; q_ = q_[y0:]; al = cv2.merge([q_[..., 3]] * 3); lab = (y0, cv2.multiply(q_[..., :3], al, scale=1 / 255), 255 - al, label[1])
     try:
         for n in range(frames):
             t = n / FPS; p = n / max(1, frames - 1); cx, cy, z = _view(cam, p); base = d.at(t, draw); k = S / SX
@@ -265,6 +268,8 @@ def clip(path, info, frames, out, w=1920, h=1080, cam=None, draw=1.7, pen=True, 
             if draw and pen and t < draw * .80:
                 i = min(60.0, ease(t / draw / .62) * 1.08 * 60); j = int(i); P0, P1 = d.track[min(60, j)], d.track[min(60, j + 1)]; px, py = P0[0] + (P1[0] - P0[0]) * (i - j), P0[1] + (P1[1] - P0[1]) * (i - j); jx, jy = 5 * u * sin(t * 31), 6 * u * sin(t * 39 + 1); o = ease((t / draw - .60) / .20)
                 X, Y, _, _ = _region([px, py, 0, 0], w, h, C); fr = put_pen(fr, X + jx + o * 420 * u, Y + jy - o * 160 * u, min(1.0, t / .15) * (1 - o * .6), 620 * u)
+            if lab is not None and t > lab[3]:
+                g = ease((t - lab[3]) / .5); y0, c_, ia, _t = lab; d_ = fr[y0:]; n_ = cv2.add(cv2.multiply(d_, ia, scale=1 / 255), c_); fr = fr if fr.flags.writeable else fr.copy(); fr[y0:] = n_ if g >= 1 else cv2.addWeighted(n_, g, d_, 1 - g, 0)
             ff.stdin.write(fr.tobytes())
     finally:
         ff.stdin.close(); ff.wait()
@@ -272,13 +277,36 @@ def clip(path, info, frames, out, w=1920, h=1080, cam=None, draw=1.7, pen=True, 
     return out
 
 
+_POOL, _JOBS, _LOCK = [None], [], threading.Lock()
+
+
+def later(f, *a, **k):
+    """film this drawing in the background (2-3 at the same time on a PC with 4 or more cores)"""
+    if _POOL[0] is None: from concurrent.futures import ThreadPoolExecutor; _POOL[0] = ThreadPoolExecutor(int(os.environ.get("TK_PEN_JOBS", 0)) or max(1, min(3, (os.cpu_count() or 2) // 2)))
+    _JOBS.append(_POOL[0].submit(f, *a, **k))
+
+
+def wait_all():
+    jobs = list(_JOBS); _JOBS.clear(); [j.result() for j in jobs]
+
+
+def photo_or_plain(c2, frames, out, tmp, motion):
+    """real picture drawn by the pen; if that fails, the normal moving picture"""
+    try: photo_shot(c2, frames, out, tmp, motion)
+    except Exception as e:
+        import v2; print(f"    (pen drawing of a picture failed: {e} - normal picture used)"); v2.shot_clip(c2, frames, motion, out)
+
+
 def name_ok(s): return bool(s.get("ink")) and picture(s["ink"]) is not None
 
 
-def ink_shot(s, frames, out, w=1920, h=1080, cam=None):
+def ink_shot(s, frames, out, w=1920, h=1080, cam=None, tmp=None):
     """film of one shot {"ink": NAME, ...}"""
-    info = registry().get(s["ink"], {}); dr = s.get("draw", 1.7)
-    return clip(picture(s["ink"]), info, frames, out, w, h, cam or s.get("cam"), float(dr), bool(s.get("pen_hand", dr >= 1.5)), float(s.get("from", 0)), flip=bool(s.get("flip")))
+    info = registry().get(s["ink"], {}); dr = float(s.get("draw", 1.7)); vs = info.get("views") or []; cam = cam or s.get("cam") or (vs[int(s["view"]) % len(vs)] if vs and s.get("view") is not None else None); lab = s.get("label") or {}; label = None
+    if tmp and (lab.get("ur") or lab.get("en")):
+        with _LOCK: label_png(tmp, lab.get("ur", ""), lab.get("en", ""), w, h)
+        label = (tmp, max(.45, dr * .75))
+    return clip(picture(s["ink"]), info, frames, out, w, h, cam, dr, bool(s.get("pen_hand", dr >= 1.5)), float(s.get("from", 0)), flip=bool(s.get("flip")), label=label)
 
 
 # ------------------------------------------------------------------ real pictures: the pen draws them first

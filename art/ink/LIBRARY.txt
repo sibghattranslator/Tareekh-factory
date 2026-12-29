@@ -42,3 +42,22 @@ throne        SHOWS: A powerful sultan with a white turban sits on a carved thro
 
 treasure      SHOWS: Two chests full of gold coins and pearls, clerks weigh gold, a guard at the door
               USE FOR: loot, taxes, wealth of a kingdom, rewards
+
+
+MOVING PEN SCENES DRAWN BY CLAUDE (clips\pen_NAME.mp4, 10 seconds each)   shot: {"clip": "pen_NAME", "at": 4, "from": 3, "flip": true}
+
+pen_arrow_storm      archers shoot, the sky is full of arrows
+pen_babur_garden     garden with water, cypress trees and a pavilion
+pen_battle_plan      PLAN of Panipat 1526 with names and moving arrows (model for other battle plans)
+pen_boy_king         a boy on a throne between nobles
+pen_cannon_fire      two men fire a big cannon, flash and smoke
+pen_carts_guns       line of tied carts with guns, shields and matchlock men
+pen_diamond          a huge sparkling diamond on a cushion
+pen_dungeon          a sultan shows a prisoner's chains, barred window
+pen_lodi_tomb        simple brick tomb under trees, two visitors
+pen_night_raid       horsemen gallop through the night
+pen_poison_plate     a hand pours poison on a plate of food
+pen_sick_dog         a sick dog on the floor of a palace, guards watch
+pen_snow_pass        riders and men cross snowy mountains
+
+Other moving scenes (the name says what they show): pen_armies_face, pen_army_march, pen_battle, pen_big_army, pen_captives, pen_caravan, pen_carved_doors, pen_cavalry, pen_city_burning, pen_court_trial, pen_desert_army, pen_deserters, pen_elephants, pen_empty_throne, pen_few_men, pen_fleet, pen_fortress_attack, pen_funeral, pen_golden_city, pen_king_throne, pen_kingdom_falls, pen_landing, pen_letter, pen_lonely, pen_messenger, pen_mystery, pen_night_camp, pen_old_book, pen_retreat, pen_riderless, pen_robe_gift, pen_scouts, pen_scribe, pen_speech, pen_temple_sea, pen_temple_siege, pen_tomb_doors, pen_tower_lord, pen_treasure, pen_two_commanders, pen_village

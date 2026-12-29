@@ -75,8 +75,9 @@ def locator_png(name_en, name_ur, lat, lon, half, dst, pw=560, ph=350):
     x, y = xy(lat, lon)
     ov = Image.new("RGBA", (pw, ph), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     R = 34
-    d.ellipse([x - R, y - R, x + R, y + R], fill=(245, 196, 86, 70), outline=(245, 196, 86, 255), width=4)
-    d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=(245, 196, 86, 255), outline=(0, 0, 0, 255), width=3)
+    C = mapanim.GOLD if mapanim.PEN[0] else (245, 196, 86)
+    d.ellipse([x - R, y - R, x + R, y + R], fill=C + (70,), outline=C + (255,), width=4)
+    d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=C + (255,), outline=(0, 0, 0, 255), width=3)
     m = Image.alpha_composite(base.convert("RGBA"), ov)
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); x0, y0 = W - 60 - pw, 130
     bar = 70 + (54 if name_ur else 0)

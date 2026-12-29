@@ -469,7 +469,12 @@ def make_clip_v3(sc, pic, ov, wav, out, secs, idx, cover=None):
     """one part of a Short: the scene fills the whole phone screen and glides slowly. cover = picture shown for the first half second (so it can be chosen as the cover on the phone)"""
     import v2
     fr = int(secs * FPS) + 1
-    if sc.get("clip") and v2.clip_file(sc["clip"]):
+    if sc.get("ink"):                                            # pen drawing: the first part of a Short is already complete, later parts are drawn
+        import ink
+        if ink.name_ok(sc):
+            fx = float(sc.get("fx", .5)); e = .05 if idx % 2 else -.05; big = Path(str(out) + "_ink.mp4"); ink.ink_shot(dict(sc, draw=sc.get("draw", 0 if idx == 0 else 1.3), pen_hand=False), fr + 2, big, SW, SH, [[fx - e, .5, 1.02], [fx + e, .5, 1.12]]); sc = dict(sc, _film=big)
+    if sc.get("_film"): parts = 1; v = f"[0:v]fps={FPS},setsar=1[bg]"; src = ["-i", sc["_film"]]
+    elif sc.get("clip") and v2.clip_file(sc["clip"]):
         fx = float(sc.get("fx", .5)); parts = max(1, int(-(-secs // 9.6))); each = secs / parts; src = []; v = ""      # longer than the 10-second scene: another camera view, never a jump back
         for j in range(parts):
             t0 = max(0.0, min(float(sc.get("from", 0)) if j == 0 else 9.0, 9.9 - each)); f_ = (fx, .3, .7, .5)[j % 4]; a, b = max(0, f_ - .10), min(1, f_ + .10); fj = int(each * FPS) + 1; zh = int(SH * (1.22 if j % 2 else 1)) // 2 * 2
@@ -515,8 +520,8 @@ def build_short_v2(ep, sh, k, work, rec_dir, final, long_scenes=None, data=None)
     n = len(sh["scenes"]); t = 0.0
     for i, sc in enumerate(sh["scenes"], 1):
         print(f"  {ep} SHORT {k} scene {i}/{n} ...", end=" ", flush=True)
-        full = bool(sc.get("clip")) or v2.new_sound(ep); pic = find_pic(ep, sc.get("image", i)); had = bool(pic) or bool(sc.get("clip"))
-        if not pic and not sc.get("clip"):
+        full = bool(sc.get("clip") or sc.get("ink")) or v2.new_sound(ep); pic = find_pic(ep, sc.get("image", i)); had = bool(pic) or bool(sc.get("clip") or sc.get("ink"))
+        if not pic and not sc.get("clip") and not sc.get("ink"):
             pic = work / f"{i:02d}_placeholder.jpg"; placeholder(pic, sc, i)
         a, who = long_slice(ep, sc["long"], long_scenes, work) if sc.get("long") else v2.scene_voice(ep, i, sc, work, rec_dir)
         wav = work / f"{i:02d}.wav"; v2.write_wav(wav, a)

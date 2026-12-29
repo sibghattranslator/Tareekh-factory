@@ -15,6 +15,15 @@ _W = [None]
 SEA, LAND, EDGE, RIVER = (16, 26, 42), (70, 76, 64), (118, 122, 98), (52, 86, 120)
 GOLD, WHITE = (245, 196, 86), (255, 255, 255)
 BORDER = (168, 170, 150)
+OUTL, WARM, INK_ = GOLD, (255, 226, 150), (0, 0, 0)                      # small text / edge of the letters
+_DARK = dict(SEA=SEA, LAND=LAND, EDGE=EDGE, RIVER=RIVER, GOLD=GOLD, WHITE=WHITE, BORDER=BORDER, WARM=WARM, INK_=INK_, OUTL=OUTL)
+_PAPER = dict(SEA=(203, 217, 220), LAND=(241, 230, 206), EDGE=(96, 74, 56), RIVER=(128, 158, 176), GOLD=(170, 48, 34), WHITE=(40, 26, 22), BORDER=(166, 138, 106), OUTL=(150, 100, 58), WARM=(120, 60, 40), INK_=(246, 238, 220))
+PEN = [False]
+
+
+def theme(pen):
+    """True = map drawn on old paper with red ink (videos in the pen style), False = the dark map of the earlier videos"""
+    PEN[0] = bool(pen); globals().update(_PAPER if pen else _DARK)
 
 
 def _world():
@@ -50,6 +59,9 @@ def _base(places, W, H, SS=2, minx=16.0, miny=9.0):
     for r in w["lakes"]:
         if seen(r): d.polygon([xy(la, lo) for lo, la in r], fill=SEA, outline=RIVER)
     im = im.resize((W, H), Image.LANCZOS)
+    if PEN[0]:                                              # paper grain
+        import ink, numpy as np
+        im = Image.fromarray(np.clip(np.asarray(im, np.float32) * (ink.paper(W, H, (232, 232, 232)).astype(np.float32) / 232), 0, 255).astype(np.uint8))
     xy1, _ = _view(places, W, H, minx, miny)
     return im, xy1
 
@@ -146,11 +158,11 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
             p = _ease((t - (0.8 if not arcs else t_in)) / 4.0)
             if p > 0:
                 n = max(2, int(round(p * (len(bpts) - 1))) + 1); part = bpts[:n]
-                d.line(part, fill=(0, 0, 0, 160), width=18, joint="curve"); d.line(part, fill=GOLD + (255,), width=9, joint="curve")
+                d.line(part, fill=INK_ + (160,), width=18, joint="curve"); d.line(part, fill=GOLD + (255,), width=9, joint="curve")
                 hx, hy = part[-1]
                 if p < 1: d.ellipse([hx - 13, hy - 13, hx + 13, hy + 13], fill=WHITE + (255,))
                 if spec.get("line_label"):
-                    mx, my = bpts[len(bpts) // 2]; d.text((mx + 40, my - 20), spec["line_label"], font=f_reg, fill=WHITE + (int(255 * min(1, p * 2)),), stroke_width=5, stroke_fill=(0, 0, 0, 240))
+                    mx, my = bpts[len(bpts) // 2]; d.text((mx + 40, my - 20), spec["line_label"], font=f_reg, fill=WHITE + (int(255 * min(1, p * 2)),), stroke_width=5, stroke_fill=INK_ + (240,))
         for cn, polys in cpoly.items():
             a = _ease((t - shown_at.get(cfirst[cn], 0.0) + 0.2) / 0.6)
             if a <= 0: continue
@@ -158,9 +170,9 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
             for poly in fills:
                 if len(poly) < 3: continue
                 d.polygon(poly, fill=GOLD + (int(48 * a),))
-                d.line(poly + [poly[0]], fill=GOLD + (int(235 * a),), width=5, joint="curve")
+                d.line(poly + [poly[0]], fill=OUTL + (int(235 * a),), width=5, joint="curve")
             for ol in outl:
-                d.line(ol, fill=GOLD + (int(235 * a),), width=6, joint="curve")
+                d.line(ol, fill=OUTL + (int(235 * a),), width=6, joint="curve")
         for i, poly in enumerate(rpoly):                       # coloured areas: "this part goes to them"
             a = _ease((t - t_reg - i * 1.4) / 0.9)
             if a <= 0: continue
@@ -169,14 +181,14 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
             cx = sum(p[0] for p in poly) / len(poly); cy = sum(p[1] for p in poly) / len(poly)
             if regions[i].get("label"): cx, cy = xy(*regions[i]["label"])
             nm = regions[i].get("name", "")
-            d.text((cx - d.textlength(nm, font=f_reg) / 2, cy - 40), nm, font=f_reg, fill=(255, 255, 255, int(255 * a)), stroke_width=5, stroke_fill=(0, 0, 0, int(240 * a)))
+            d.text((cx - d.textlength(nm, font=f_reg) / 2, cy - 40), nm, font=f_reg, fill=WHITE + (int(255 * a),), stroke_width=5, stroke_fill=INK_ + (int(240 * a),))
             if regions[i].get("ur"):
-                v2.draw_c(d, regions[i]["ur"], f_regur, cx, cy + 26, (255, 226, 150, int(255 * a)), True, stroke=4, stroke_fill=(0, 0, 0, int(240 * a)))
+                v2.draw_c(d, regions[i]["ur"], f_regur, cx, cy + 26, WARM + (int(255 * a),), True, stroke=4, stroke_fill=INK_ + (int(240 * a),))
         for i, arc in enumerate(arcs):
             p = _ease((t - t_in - i * seg) / (seg * 0.92))
             if p <= 0: continue
             n = max(2, int(round(p * (len(arc) - 1))) + 1); part = arc[:n]
-            d.line(part, fill=(0, 0, 0, 150), width=12, joint="curve")
+            d.line(part, fill=INK_ + (150,), width=12, joint="curve")
             d.line(part, fill=GOLD + (255,), width=6, joint="curve")
             if p < 1:
                 hx, hy = part[-1]; d.ellipse([hx - 11, hy - 11, hx + 11, hy + 11], fill=WHITE + (255,))
@@ -189,13 +201,13 @@ def map_frames(spec, frames, folder, W=1920, H=1080, fps=30):
             name = str(places[j][0])
             tw = max(d.textlength(name, font=f_lab), d.textlength(str(places[j][3]), font=f_sub) if len(places[j]) > 3 and places[j][3] else 0)
             lx, ly = lab_pos[j]
-            d.text((lx, ly), name, font=f_lab, fill=WHITE + (int(255 * a),), stroke_width=4, stroke_fill=(0, 0, 0, int(230 * a)))
+            d.text((lx, ly), name, font=f_lab, fill=WHITE + (int(255 * a),), stroke_width=4, stroke_fill=INK_ + (int(230 * a),))
             if len(places[j]) > 3 and places[j][3]:                 # today's country, smaller, under the place name
-                d.text((lx, ly + 54), str(places[j][3]), font=f_sub, fill=(255, 226, 150, int(255 * a)), stroke_width=3, stroke_fill=(0, 0, 0, int(230 * a)))
+                d.text((lx, ly + 54), str(places[j][3]), font=f_sub, fill=WARM + (int(255 * a),), stroke_width=3, stroke_fill=INK_ + (int(230 * a),))
         if spec.get("title"):
-            d.text((70, 56), str(spec["title"]), font=f_title, fill=GOLD + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 230))
+            d.text((70, 56), str(spec["title"]), font=f_title, fill=GOLD + (255,), stroke_width=3, stroke_fill=INK_ + (230,))
         if regions and spec.get("approx", True):
-            d.text((70, H - 70), "Approximate areas", font=f_sub, fill=(255, 255, 255, 190), stroke_width=3, stroke_fill=(0, 0, 0, 200))
+            d.text((70, H - 70), "Approximate areas", font=f_sub, fill=WHITE + (190,), stroke_width=3, stroke_fill=INK_ + (200,))
         fr = Image.alpha_composite(im, ov).convert("RGB")
         z = 1 + 0.06 * _ease(t / max(T, 0.1))                    # slow push-in so the map is never still
         cw, ch = W / z, H / z; l, tp = (W - cw) / 2, (H - ch) / 2

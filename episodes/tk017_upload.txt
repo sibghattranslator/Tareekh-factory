@@ -11,7 +11,7 @@ OTHER TITLE OPTIONS
 5. Mahmud, Firdausi and Ayaz – महमूद, फ़िरदौसी, अयाज़ – محمود، فردوسی اور ایاز
 
 THUMBNAIL
-Made by RENDER: big Urdu words محمود غزنوی کا سچ + "MAHMUD OF GHAZNI" + "Hero or Looter? · Somnath 1026" over the 1839-40 picture of his tomb.
+Made by RENDER: big Urdu words محمود غزنوی کا سچ + "MAHMUD OF GHAZNI" + "Hero or Looter? · Somnath 1026" over the pen drawing of the sultan on his throne.
 
 DESCRIPTION  (paste; replace the CHAPTERS block with the file tk017_chapters.txt made by RENDER)
 -----------------------------------------------------------

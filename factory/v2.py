@@ -498,21 +498,28 @@ def label_png(dst, ur, en):
     img.save(dst)
 
 
+WITH_NAMES = {"pen_battle_plan"}                          # films with written names: never mirrored, never cut; in a long sentence the last picture stays
+
+
 def clip_shot(s, frames, out, tmp):
     """{"clip": name, "from": seconds, "flip": true, "zoom": 1.4, "fx": 0-1, "fy": 0-1, "label": {"ur":..,"en":..}}  -> part of the video"""
     z = max(1.0, float(s.get("zoom", 1))); fx, fy = float(s.get("fx", .5)), float(s.get("fy", .55)); t0 = max(0.0, min(float(s.get("from", 0)), 9.9 - frames / FPS))      # never jumps back to the start in the middle of a sentence
     def view(t0, z, fx, flip, secs): return f"trim=start={t0:.3f}:duration={secs:.3f},setpts=PTS-STARTPTS," + ("hflip," if flip else "") + (f"crop=iw/{z}:ih/{z}:(iw-iw/{z})*{fx}:(ih-ih/{z})*{fy}," if z > 1.001 else "") + f"scale={W}:{H}:flags=bicubic,fps={FPS},setsar=1,noise=alls=4:allf=t,format=yuv420p"
-    np_ = max(1, int(math.ceil(frames / FPS / 9.6))); src = clip_file(s["clip"])
+    np_ = max(1, int(math.ceil(frames / FPS / 9.6))); src = clip_file(s["clip"]); hold = s["clip"] in WITH_NAMES
+    if hold: np_ = 1; t0 = max(0.0, min(float(s.get("from", 0)), 9.9 - min(frames / FPS, 9.9 - float(s.get("from", 0)) if frames / FPS > 9.6 else 99)))
     if np_ > 1:                                                 # the scene is 10 seconds long: a longer sentence gets a second (third) camera view, never a jump back
         part = frames / FPS / np_ + 0.04; made = []
         for j in range(np_):
             g = Path(str(out)[:-4] + f"_v{j}.mp4"); odd = j % 2 == 1; fr = frames // np_ + (frames % np_ if j == np_ - 1 else 0)
             run(["-i", src, "-vf", view(9.9 - part if odd else 0, max(z, 1.35) if odd else z, (.25, .75)[(j // 2) % 2] if odd else fx, bool(s.get("flip")) != odd, 99), "-frames:v", fr, "-an", "-c:v", "libx264", "-preset", PRESET, "-crf", CRF, "-pix_fmt", "yuv420p", "-r", FPS, g]); made.append(g)
         lst = Path(str(out)[:-4] + "_v.txt"); lst.write_text("".join(f"file '{g.name}'\n" for g in made), encoding="utf-8"); src = Path(str(out)[:-4] + "_all.mp4"); run(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", src]); vf = "null"
-    else: vf = view(t0, z, fx, s.get("flip"), 99)
-    args = ["-stream_loop", "-1", "-i", src]; lab = s.get("label") or {}
+    else: vf = view(t0, z, fx, s.get("flip") and not hold, 99) + (f",tpad=stop_mode=clone:stop_duration={frames / FPS + 1:.2f}" if hold else "")
+    args = (["-i", src] if hold else ["-stream_loop", "-1", "-i", src]); lab = s.get("label") or {}
     if lab.get("ur") or lab.get("en"):
-        label_png(tmp, lab.get("ur", ""), lab.get("en", "")); args += ["-loop", "1", "-framerate", FPS, "-i", tmp]
+        if str(s["clip"]).startswith("pen_"):                     # pen style: ink letters on pale paper
+            import ink; ink.label_png(tmp, lab.get("ur", ""), lab.get("en", ""))
+        else: label_png(tmp, lab.get("ur", ""), lab.get("en", ""))
+        args += ["-loop", "1", "-framerate", FPS, "-i", tmp]
         fc = f"[0:v]{vf}[a];[1:v]format=rgba,fade=t=in:st=0.45:d=0.5:alpha=1[b];[a][b]overlay=0:0,format=yuv420p[v]"
     else: fc = f"[0:v]{vf}[v]"
     run(args + ["-filter_complex", fc, "-map", "[v]", "-frames:v", frames, "-an", "-c:v", "libx264", "-preset", PRESET, "-crf", CRF, "-pix_fmt", "yuv420p", "-r", FPS, out])
@@ -1416,6 +1423,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
     from music_synth import ensure_music
     rec_dir = rec_dir or (RECS / ep)
     work.mkdir(parents=True, exist_ok=True)
+    import mapanim; mapanim.theme(data.get("style") == "pen")          # maps on old paper only in the pen style
     scenes = data["scenes"]
     idx = list(range(1, len(scenes) + 1)) if not only else list(only)
     ensure_music(MUSIC)
@@ -1514,7 +1522,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             if SPLIT_S > 0:                                             # a picture longer than SPLIT_S seconds gets a second, different move
                 s2, v2_ = [], []
                 for s_, v_ in zip(shots, vis):
-                    if s_.get("map") or s_.get("clip") or find_vid(ep, s_["stem"]) or v_ <= SPLIT_S * FPS: s2.append(s_); v2_.append(int(v_)); continue
+                    if s_.get("map") or s_.get("clip") or s_.get("ink") or find_vid(ep, s_["stem"]) or v_ <= SPLIT_S * FPS: s2.append(s_); v2_.append(int(v_)); continue
                     parts = int(math.ceil(v_ / (SPLIT_S * FPS))); base_ = int(v_ // parts)
                     for q in range(parts):
                         s2.append(s_ if q == 0 else dict(s_, _again=True)); v2_.append(int(base_ if q < parts - 1 else v_ - base_ * (parts - 1)))
@@ -1530,14 +1538,23 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             vid = find_vid(ep, s["stem"])
             if vid:
                 clip = sdir / f"shot{k}.mp4"; video_clip(vid, fr, clip); clips.append(clip); continue
+            if s.get("ink"):                                            # pen drawing: drawn on the paper while the voice speaks (ink.py)
+                import ink
+                if ink.name_ok(s): clip = sdir / f"shot{k}.mp4"; ink.later(ink.ink_shot, s, fr, clip, tmp=sdir / f"lab{k}.png"); clips.append(clip); continue
+                log(f"    (drawing {s['ink']} not found in art\\ink)")
             if s.get("clip") and clip_file(s["clip"]):                  # our own animated scene that shows what is being said
                 clip = sdir / f"shot{k}.mp4"; clip_shot(s, fr, clip, sdir / f"lab{k}.png"); clips.append(clip); continue
             if s.get("map"):                                            # animated map: places light up, a line travels between them
                 try:
                     import mapanim
-                    clip = sdir / f"shot{k}.mp4"; mapanim.map_clip(s["map"], fr, clip, sdir / f"map{k}"); clips.append(clip); continue
+                    mapanim.theme(data.get("style") == "pen"); clip = sdir / f"shot{k}.mp4"; mapanim.map_clip(s["map"], fr, clip, sdir / f"map{k}"); clips.append(clip); continue
                 except Exception as e: log(f"    (map animation failed: {e} - picture/card used instead)")
             pic = find_pic(ep, s["stem"]); c2 = sdir / f"shot{k}_2x.jpg"
+            if pic and data.get("style") == "pen" and s.get("pen") is not False and not s.get("_again") and fr >= 2.4 * FPS:      # pen style: the pen draws the real picture first, then it turns into the picture
+                try:
+                    import ink
+                    cover2x(pic, c2); clip = sdir / f"shot{k}.mp4"; ink.later(ink.photo_or_plain, c2, fr, clip, sdir / f"pn{k}", shot_no); clips.append(clip); continue
+                except Exception as e: log(f"    (pen drawing of the picture failed: {e} - normal picture used)")
             if pic and SKETCH_ON and i <= 4 and not sketched[0] and s.get("sketch") is not False:   # the main person of the video: pencil sketch
                 pe = overlays.person_for(s.get("search"))
                 if pe and pe.get("sketch"):
@@ -1557,13 +1574,15 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                 if lines: card_text(tp, [l for l in lines if l[0]], H // 2); base = Image.alpha_composite(base, Image.open(tp))
                 base.convert("RGB").resize((W * 2, H * 2), Image.LANCZOS).save(c2, quality=92)
             clip = sdir / f"shot{k}.mp4"; shot_clip(c2, fr, shot_no, clip); clips.append(clip)
+        if data.get("style") == "pen":
+            import ink; ink.wait_all()                                  # two or three drawings are filmed at the same time
         # subtitles + key panel
         mask = voiced_mask(a)
         if texts.get(i): cues_ur, cues_en = transcribe.cues(texts[i], sc, len(a) / SR)
         else: cues_ur, cues_en = make_cues(sc, mask) if sc.get("narration_ur") else ([], [])
         ov = []
         if OVERLAYS_ON:                                                 # name + title of every person, small locator map for every place
-            has_map = any(s.get("map") or s.get("clip") for s in shots); t0s = np.concatenate([[0], np.cumsum(vis)]) / FPS; loc_end = 0.0
+            has_map = any(s.get("map") or s.get("clip") or s.get("ink") for s in shots); t0s = np.concatenate([[0], np.cumsum(vis)]) / FPS; loc_end = 0.0
             for k, s in enumerate(shots):
                 if not s.get("search") or s.get("_again"): continue
                 ta, tb = float(t0s[k]), float(t0s[k + 1])
