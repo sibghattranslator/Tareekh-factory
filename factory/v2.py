@@ -498,7 +498,7 @@ def label_png(dst, ur, en):
     img.save(dst)
 
 
-WITH_NAMES = {"pen_battle_plan", "pen_which_month", "pen_library_myth", "pen_tent_council", "pen_boy_sword", "pen_plan_1556", "pen_plan_1761"}                          # films with written names: never mirrored, never cut; in a long sentence the last picture stays
+WITH_NAMES = {"pen_battle_plan", "pen_which_month", "pen_library_myth", "pen_tent_council", "pen_boy_sword", "pen_plan_1556", "pen_plan_1761", "pen_two_papers", "pen_plan_1757", "pen_plan_1453"}                          # films with written names: never mirrored, never cut; in a long sentence the last picture stays
 
 
 def clip_shot(s, frames, out, tmp):
@@ -565,6 +565,15 @@ def settle(shots, b, total, fps=None, good=2.3, low=1.5):
         if j == 0 or j == k - 1: B[j + 1] = B[j]                  # the next picture takes over its time
         for x in (S, B, O): del x[j]
     return S, B
+
+
+def no_holes(ep, shots, b):
+    """pen style: a picture that could not be downloaded leaves no empty dark page - the picture before it (or after it) simply stays longer."""
+    here = lambda s: bool(s.get("map") or s.get("clip") or s.get("ink") or s.get("card") or find_pic(ep, s["stem"]) or find_vid(ep, s["stem"]))
+    keep = [k for k, s in enumerate(shots) if here(s)]
+    if not keep or len(keep) == len(shots): return shots, b
+    print(f"    ({len(shots) - len(keep)} picture(s) of this scene could not be downloaded - the picture next to it stays longer)")
+    return [shots[k] for k in keep], [0 if n == 0 else b[k] for n, k in enumerate(keep)]
 
 
 def cover2x(src, dst, w=W, h=H, crop=None):
@@ -1538,7 +1547,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                 j_ = min(max(s_["at"], 1), len(st)) - 1; return st[j_] + word_at(sc, s_) * max(0.0, en_[j_ + 1] - st[j_])
             b = [0 if k == 0 or not st else int(round(when(s) * FPS)) for k, s in enumerate(shots)]
             b = [min(x, body_fr - 2 * XF) for x in b]
-            if data.get("style") == "pen": shots, b = settle(shots, b, body_fr)
+            if data.get("style") == "pen": shots, b = no_holes(ep, shots, b); shots, b = settle(shots, b, body_fr)
             vis = np.array([b[k + 1] - b[k] if k + 1 < len(b) else body_fr - b[k] for k in range(len(b))], int)
             vis = np.maximum(vis, 2 * XF); vis[-1] += body_fr - vis.sum()
             if vis[-1] < 2 * XF:                                        # sentences too close together: share the time equally instead

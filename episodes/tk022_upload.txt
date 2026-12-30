@@ -1,0 +1,85 @@
+TK022 - UPLOAD DETAILS  (topic: The East India Company, 1600-1874)
+===========================================================
+
+TITLE (best, already used as the file name)
+East India Company: How It Took India – ईस्ट इंडिया कंपनी – ایسٹ انڈیا کمپنی
+
+OTHER TITLE OPTIONS
+2. The Fake Treaty That Won Bengal | East India Company – ایسٹ انڈیا کمپنی
+3. How a Shop Took Over India – East India Company Story in Urdu/Hindi
+4. ایک جھوٹا کاغذ اور ہندوستان: ایسٹ انڈیا کمپنی کی پوری کہانی
+
+THUMBNAIL
+tk022_thumbnail.jpg  (the red paper with the forged signature; words: ایک جھوٹا کاغذ)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk022_chapters.txt made by RENDER)
+-----------------------------------------------------------
+جون 1757، بنگال۔ ایک میز پر دو کاغذ ہیں، ایک سفید اور ایک لال۔ ان میں سے ایک جھوٹا ہے۔ کچھ ہی دن بعد پچاس ہزار کی فوج میدان میں کھڑی رہ جاتی ہے، اور ایک کمپنی بنگال کی مالک بن جاتی ہے۔
+
+اس ویڈیو میں: لندن 1600، جہانگیر کا دربار، اورنگزیب کی معافی، رابرٹ کلائیو، سراج الدولہ، میر جعفر، پلاسی، بکسر، دیوانی، بنگال کا قحط، بوسٹن کی چائے، 1857 اور کمپنی کا خاتمہ۔
+
+June 1757, Bengal. Two papers lie on a table, one white and one red, and one of them is false. This is the full story of the East India Company: how a shop with a royal paper became the master of India, from London in 1600 to the last account book in 1874. Told with old paintings, maps and named sources.
+
+ईस्ट इंडिया कंपनी की पूरी कहानी: प्लासी, बक्सर, दीवानी, बंगाल का अकाल और 1857।
+
+CHAPTERS
+(paste from tk022_chapters.txt)
+
+SOURCES (main)
+- Battle of Plassey, Battle of Buxar, Robert Clive, East India Company, Great Bengal famine of 1770, Anglo-Mughal war 1686-1690 (Wikipedia, with their references)
+- British Library, Foster 29: note on Benjamin West's painting of the Diwani
+- Royal Collection Trust, "Eastern Encounters", chapter 2 (the Diwani, 1765)
+- William Dalrymple, The Anarchy; Tim Dyson, A Population History of India; Rajat Datta on the famine
+- The Embassy of Sir Thomas Roe (his advice of 1616)
+
+#EastIndiaCompany #Plassey #BengalHistory #TareekhKiKahani #History
+
+TAGS (15)
+east india company, east india company history in urdu, east india company history in hindi, battle of plassey, plassey ki jang, robert clive, siraj ud daulah, mir jafar, battle of buxar, bengal famine 1770, diwani 1765, shah alam, boston tea party, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ کے خیال میں بنگال کس نے ہارا: نواب نے، میر جعفر نے، یا آپس کی لڑائیوں نے؟ احترام کے ساتھ لکھیں، کسی قوم یا مذہب کی توہین کے بغیر۔
+Main sources: Dalrymple, Dyson, Roe's embassy, British Library. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk022_subtitles_Urdu.srt
+- English: tk022_subtitles_English.srt
+
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk022_short1_cover.jpg ... tk022_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. The Fake Treaty That Won Bengal #Shorts  |  لال کاغذ: وہ جھوٹا معاہدہ  |  day 1 13:00
+2. How a Shop Took Over India #Shorts  |  ایک دکان ہندوستان کی مالک بن گئی  |  day 1 15:00
+3. The Painting Where England's King Stands in the Corner #Shorts  |  تصویر کے کونے میں انگلستان کا بادشاہ  |  day 1 17:00
+4. The English Begged Aurangzeb for Pardon #Shorts  |  جب انگریزوں نے اورنگزیب سے معافی مانگی  |  day 2 11:00
+5. 50,000 Soldiers Who Never Moved #Shorts  |  پچاس ہزار کی فوج، جو ہلی ہی نہیں  |  day 2 21:00
+6. The Nawab Threw His Turban at His Feet #Shorts  |  نواب نے پگڑی قدموں میں ڈال دی  |  day 3 11:00
+7. The Locked Room of Calcutta: What Is True? #Shorts  |  کلکتہ کی بند کوٹھری: سچ کیا ہے؟  |  day 3 21:00
+8. Tea in the Sea: Bengal's Company and America #Shorts  |  چائے سمندر میں کیوں پھینکی گئی؟  |  day 4 11:00
+9. They Raised the Tax During a Famine #Shorts  |  قحط میں بھی ٹیکس بڑھا دیا گیا  |  day 4 21:00
+10. Three Reasons the Company Won India #Shorts  |  کمپنی جیت کیسے گئی؟ تین وجہیں  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Charter 31 December 1600; 15-year monopoly | Wikipedia (East India Company) | high
+First voyage 1601; Roe sent 1615; Surat | Wikipedia | high
+Bichitr's painting: Jahangir, the Sufi, James I in the lower left | Freer Gallery picture | high
+Roe's advice ("seek it at sea, and in quiet trade") | Roe's letters, 1616 | high (well known; the page was not opened on 30 Dec 2026)
+War with the Mughals 1686-90; Bombay blockaded; envoys prostrate; fine 150,000 rupees | Wikipedia (Anglo-Mughal war) | high
+Clive: "out of measure addicted to fighting"; clerk 1742, sailed 1743, Madras 1744; Arcot 1751 | Wikipedia (Robert Clive) | high
+Calcutta taken June 1756; 146 in the room, 23 alive is Holwell's own story; number disputed | Wikipedia; Brijen Gupta | high as a dispute
+Secret treaty signed 4 June 1757; about 22 million rupees; Omichund's 3 million; white and red papers; Watson refused, his name forged | Wikipedia (Battle of Plassey) | high
+Council of war 21 June: Clive voted to wait | Wikipedia | high
+About 3,100 against about 50,000; first shot 8 am; rain; Mir Madan; turban; camel; 5 pm | Wikipedia | high
+Company dead 22 (another count 27) | Wikipedia | the script says "a little more than twenty"
+Siraj fled 24 June, caught 2 July and killed that night by Miran's people | Wikipedia | high
+Clive took 160,000 pounds; yearly 27,000; "astonished at my own moderation" (1772 inquiry) | Wikipedia (Robert Clive) | high
+Buxar 22-23 October 1764; British losses 847 | Wikipedia (Fortescue) | high
+Diwani 12 August 1765 | Wikipedia; Royal Collection Trust | high
+West's painting finished decades later, "a fantasy for the actual event" | British Library catalogue, Foster 29 | high
+Famine: rains failed 1769, rice bought for the army, tax raised 10 per cent, 7-10 million against 1.2 million | Wikipedia (Great Bengal famine) | high, both numbers given
+18 million pounds of tea = about 8 million kg; Boston 16 December 1773 | Wikipedia | high
+Tipu 1799; Delhi 1803; Marathas 1818; Sindh 1843; Punjab 1849 | standard dates | high
+260,000 soldiers, twice the British army | Wikipedia | high
+1857; 1858 Act; dissolved 1 June 1874 | Wikipedia | high
+Indian bankers lent to the Company | Dalrymple | medium-high

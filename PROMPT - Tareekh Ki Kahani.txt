@@ -406,3 +406,13 @@ are finished. From tk017 on everything looks like a pen drawing in an old histor
    Islamic videos: only places, things and maps (hand19.py is the model); never pen_mystery, pen_cavalry or any figure that a viewer
    could take for a Companion.
 8. SAFETY AS BEFORE: no Prophets, no Sahaba (also no silhouettes of them), no flags of any country or group in the drawings, no blood.
+9. FAMOUS REAL PICTURES ARE A MUST (he asked for it on 30 Dec 2026: "please also include some important images"). At least 25-30 per cent
+   of the time of every video shows real old paintings, portraits, maps and photos, not only Claude's own drawings. For every scene look for the
+   famous picture of exactly this event or person on Wikipedia/Commons and write its exact file name:
+   {"file": "The defeat of Hemu, Akbarnama.jpg", "search": "Second Battle of Panipat", "at": 5, "crop": [0.5, 0.4, 0.8],
+    "note": {"ur": "پانی پت، ۱۵۵۶ء، اکبر نامہ کی تصویر", "en": "Panipat 1556, from the Akbarnama"}}
+   "search" = an existing Wikipedia article (used only if the file cannot be loaded). "crop" = [middle x, middle y, width] shows one detail of a
+   big painting on the full screen; the same painting may come back with another crop. "note" = small paper strip that says what the picture is
+   and from which year: always honest (a painting made later is called "painted later"). File names with words like attack, execution, flag,
+   massacre are refused by the safety filter. List of file names: en.wikipedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=...
+10. NO PICTURE FLASHES BY: factory\v2.py (settle) gives every picture at least about 2 seconds and leaves out the least important one if there is no room.

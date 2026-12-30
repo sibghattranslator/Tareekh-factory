@@ -1,0 +1,4143 @@
+{
+ "id": "tk022",
+ "format": 2,
+ "style": "pen",
+ "music": "empire",
+ "title": "East India Company: How It Took India – ईस्ट इंडिया कंपनी – ایسٹ انڈیا کمپنی",
+ "thumb_text": "East India Company",
+ "thumb_ur": "ایک جھوٹا کاغذ",
+ "thumb_sub": "A shop that took India",
+ "scenes": [
+  {
+   "text_on_screen": "Two papers on a table",
+   "narration_ur": "جون سترہ سو ستاون، بنگال۔ ایک میز پر دو کاغذ رکھے ہیں، ایک سفید، اور ایک لال۔ دونوں پر ایک ہی سودے کی بات لکھی ہے۔ مگر ان میں سے ایک جھوٹا ہے۔ انگریز ایڈمرل سچے کاغذ پر دستخط کر دیتا ہے، مگر جھوٹے پر دستخط کرنے سے انکار کر دیتا ہے۔ تو اس کے دستخط بھی جعلی بنا لیے جاتے ہیں۔ کچھ ہی دن بعد پچاس ہزار کی فوج ایک میدان میں کھڑی ہے، اور اس کا بڑا حصہ اپنی جگہ سے ہلتا ہی نہیں۔ شام تک ایک پورے ملک کی قسمت بدل چکی ہے۔ یہ کام کسی بادشاہ نے نہیں، ایک دکان نے کیا تھا۔ ایک کمپنی، جو صرف مصالحے خریدنے آئی تھی۔ سوداگر ہندوستان کے مالک کیسے بن گئے؟",
+   "narration_say": "جون سترہ سو ستاون، بنگال۔ ایک میز پر دو کاغذ رکھے ہیں، ایک سفید، اور ایک لال۔ دونوں پر ایک ہی سودے کی بات لکھی ہے۔ مگر ان میں سے ایک جھوٹا ہے۔ انگریز ایڈمرل {ایڈ-مِ-رَل} سچے کاغذ پر دستخط کر دیتا ہے، مگر جھوٹے پر دستخط کرنے سے انکار کر دیتا ہے۔ تو اس کے دستخط بھی جعلی بنا لیے جاتے ہیں۔ کچھ ہی دن بعد پچاس ہزار کی فوج ایک میدان میں کھڑی ہے، اور اس کا بڑا حصہ اپنی جگہ سے ہلتا ہی نہیں۔ شام تک ایک پورے ملک کی قسمت بدل چکی ہے۔ یہ کام کسی بادشاہ نے نہیں، ایک دکان نے کیا تھا۔ ایک کمپنی، جو صرف مصالحے خریدنے آئی تھی۔ سوداگر ہندوستان کے مالک کیسے بن گئے؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "June 1757, Bengal.",
+    "Two papers lie on a table, one white and one red.",
+    "Both speak of the same deal.",
+    "But one of them is false.",
+    "The English admiral signs the true paper, but he refuses to sign the false one.",
+    "So his signature is forged as well.",
+    "Only days later an army of fifty thousand stands on a field, and most of it never moves.",
+    "By evening the fate of a whole country has changed.",
+    "This was not done by a king; it was done by a shop.",
+    "A company that had only come to buy spices.",
+    "How did merchants become the masters of India?"
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ],
+       [
+        "Murshidabad",
+        24.18,
+        88.27,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "June 1757"
+     },
+     "at": 1,
+     "img": "p01_00"
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 2,
+     "img": "p01_01"
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 3,
+     "img": "p01_02",
+     "from": 3
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 4,
+     "img": "p01_03",
+     "from": 7
+    },
+    {
+     "search": "Charles Watson (Royal Navy officer)",
+     "at": 5,
+     "img": "p01_04"
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 5,
+     "img": "p01_05",
+     "on": "جھوٹے",
+     "zoom": 1.3,
+     "fx": 0.75,
+     "fy": 0.8,
+     "from": 3.2
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 6,
+     "img": "p01_06",
+     "zoom": 1.5,
+     "fx": 0.78,
+     "fy": 0.95,
+     "from": 4.6
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 7,
+     "img": "p01_07"
+    },
+    {
+     "clip": "pen_plan_1757",
+     "at": 7,
+     "img": "p01_08",
+     "on": "بڑا",
+     "from": 5
+    },
+    {
+     "search": "Battle of Plassey",
+     "at": 8,
+     "img": "p01_09",
+     "file": "Robert Clive and Mir Jafar after the Battle of Plassey, 1757 by Francis Hayman.jpg",
+     "note": {
+      "ur": "پلاسی کے بعد، ۱۷۶۰ء کے قریب کی پینٹنگ",
+      "en": "After Plassey, painted about 1760"
+     }
+    },
+    {
+     "search": "East India House",
+     "at": 9,
+     "img": "p01_10",
+     "file": "Anonymous - A View of the East-India House, Leadenhall Street, London - B1977.14.17469 - Yale Center for British Art.jpg",
+     "note": {
+      "ur": "کمپنی کا دفتر، لندن",
+      "en": "The Company's office, London"
+     }
+    },
+    {
+     "search": "East Indiaman",
+     "at": 10,
+     "img": "p01_11",
+     "file": "Thomas Luny (1759-1837) - The East Indiaman ‘Hindustan’ in a Breeze - BHC3405 - Royal Museums Greenwich.jpg"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 11,
+     "img": "p01_12"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "One paper is false",
+    "ur": "ایک کاغذ جھوٹا ہے"
+   },
+   "feel": "راز کی طرح، بہت دھیمی آواز۔ 'جھوٹا' پر رکیں۔ 'ایک دکان' حیرت سے۔ آخری سوال پر آواز اوپر۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جون"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کاغذ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "لال"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جھوٹا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "انکار"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "جعلی"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "پچاس"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "دکان"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مصالحے"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "مالک"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "London, 31 December 1600",
+   "narration_ur": "اکتیس دسمبر سولہ سو، لندن۔ ملکہ الزبتھ نے تاجروں کے ایک گروہ کو ایک شاہی کاغذ دیا۔ اس میں لکھا تھا کہ پندرہ سال تک مشرق کے ملکوں سے تجارت صرف یہی لوگ کریں گے۔ یہ کوئی حکومت نہیں تھی۔ لوگ اس میں پیسہ لگاتے تھے، اور منافع میں سے اپنا حصہ لیتے تھے، جیسے آج کل کے شیئر۔ اس کا نام تھا ایسٹ انڈیا کمپنی۔ بعد میں اس کا دفتر لندن کی ایک گلی میں بنا، لیڈن ہال اسٹریٹ۔ اس وقت ہندوستان کے مغل بادشاہ دنیا کے سب سے امیر بادشاہوں میں سے تھے۔ کسی نے سوچا بھی نہیں ہوگا کہ یہ دکان ایک دن ان کی جگہ لے گی۔",
+   "narration_say": "اکتیس دسمبر سولہ سو، لندن۔ ملکہ الزبتھ {اِ-لِز-بَتھ} نے تاجروں کے ایک گروہ کو ایک شاہی کاغذ دیا۔ اس میں لکھا تھا کہ پندرہ سال تک مشرق کے ملکوں سے تجارت صرف یہی لوگ کریں گے۔ یہ کوئی حکومت نہیں تھی۔ لوگ اس میں پیسہ لگاتے تھے، اور منافع میں سے اپنا حصہ لیتے تھے، جیسے آج کل کے شیئر۔ اس کا نام تھا ایسٹ انڈیا کمپنی۔ بعد میں اس کا دفتر لندن کی ایک گلی میں بنا، لیڈن ہال {لے-ڈَن ہال} اسٹریٹ۔ اس وقت ہندوستان کے مغل بادشاہ دنیا کے سب سے امیر بادشاہوں میں سے تھے۔ کسی نے سوچا بھی نہیں ہوگا کہ یہ دکان ایک دن ان کی جگہ لے گی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "31 December 1600, London.",
+    "Queen Elizabeth gave a group of merchants a royal paper.",
+    "It said that for fifteen years only these people would trade with the countries of the East.",
+    "This was not a government.",
+    "People put money into it and took their share of the profit, like shares today.",
+    "Its name was the East India Company.",
+    "Later its office stood in a London street, Leadenhall Street.",
+    "At that time the Mughal emperors of India were among the richest kings in the world.",
+    "Nobody could have imagined that this shop would one day take their place."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "London",
+        51.51,
+        -0.12,
+        "United Kingdom"
+       ]
+      ],
+      "routes": "none",
+      "title": "London"
+     },
+     "at": 1,
+     "img": "p02_00"
+    },
+    {
+     "search": "Elizabeth I",
+     "at": 2,
+     "img": "p02_01"
+    },
+    {
+     "clip": "pen_london_shop",
+     "at": 2,
+     "img": "p02_02",
+     "on": "تاجروں"
+    },
+    {
+     "clip": "pen_london_shop",
+     "at": 3,
+     "img": "p02_03",
+     "label": {
+      "ur": "صرف یہی لوگ تجارت کریں گے",
+      "en": "Only they may trade with the East"
+     },
+     "zoom": 1.3,
+     "fx": 0.5,
+     "fy": 0.95,
+     "from": 5
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 4,
+     "img": "p02_04"
+    },
+    {
+     "clip": "pen_treasure",
+     "at": 5,
+     "img": "p02_05"
+    },
+    {
+     "clip": "pen_london_shop",
+     "at": 5,
+     "img": "p02_06",
+     "on": "حصہ",
+     "zoom": 1.25,
+     "fx": 0.2,
+     "fy": 0.9,
+     "from": 2
+    },
+    {
+     "search": "East Indiaman",
+     "at": 6,
+     "img": "p02_07",
+     "file": "Two views of an East Indiaman of the time of King William III.jpg",
+     "note": {
+      "ur": "کمپنی کے پرانے جہاز",
+      "en": "Early ships of the Company"
+     }
+    },
+    {
+     "search": "East India House",
+     "at": 7,
+     "img": "p02_08",
+     "file": "The Old East India House in Leadenhall Street 1648 to 1726.jpg",
+     "note": {
+      "ur": "کمپنی کا پرانا دفتر، ۱۶۴۸ تا ۱۷۲۶",
+      "en": "The old office of the Company, 1648-1726"
+     }
+    },
+    {
+     "search": "Mughal Empire",
+     "at": 8,
+     "img": "p02_09"
+    },
+    {
+     "ink": "throne",
+     "at": 8,
+     "img": "p02_10",
+     "on": "امیر",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_trade_ship",
+     "at": 9,
+     "img": "p02_11"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "A shop with a royal paper",
+    "ur": "شاہی کاغذ والی دکان"
+   },
+   "feel": "استاد کی طرح، پر سکون۔ 'یہ کوئی حکومت نہیں تھی' صاف صاف۔ آخری جملہ آہستہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اکتیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ملکہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پندرہ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "حکومت"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "شیئر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ایسٹ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لیڈن"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "مغل"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دکان"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Spices, then cloth",
+   "narration_ur": "کمپنی کے پہلے جہاز سولہ سو ایک میں مصالحوں کی تلاش میں نکلے۔ کالی مرچ، لونگ اور جائفل یورپ میں بہت مہنگے بکتے تھے۔ مگر مصالحوں کے جزیروں میں ہالینڈ کے تاجر زیادہ طاقتور نکلے۔ تو انگریزوں نے ہندوستان کے کپڑے کا رخ کیا، اور سورت کی بندرگاہ پر اپنا گودام بنایا۔ سولہ سو پندرہ میں انگلستان کے بادشاہ نے سر تھامس رو کو شہنشاہ جہانگیر کے دربار میں بھیجا۔ وہ تحفے لایا تھا، اور صرف تجارت کی اجازت مانگ رہا تھا۔ اسی زمانے کی ایک مشہور تصویر میں جہانگیر ایک صوفی بزرگ کو کتاب دے رہا ہے، اور انگلستان کا بادشاہ نیچے ایک کونے میں کھڑا ہے۔ دربار کی نظر میں انگریزوں کی حیثیت بس اتنی ہی تھی۔",
+   "narration_say": "کمپنی کے پہلے جہاز سولہ سو ایک میں مصالحوں کی تلاش میں نکلے۔ کالی مرچ، لونگ اور جائفل {جا-ئے-فَل} یورپ میں بہت مہنگے بکتے تھے۔ مگر مصالحوں کے جزیروں میں ہالینڈ کے تاجر زیادہ طاقتور نکلے۔ تو انگریزوں نے ہندوستان کے کپڑے کا رخ کیا، اور سورت کی بندرگاہ پر اپنا گودام بنایا۔ سولہ سو پندرہ میں انگلستان کے بادشاہ نے سر تھامس رو {تھا-مَس رو} کو شہنشاہ جہانگیر کے دربار میں بھیجا۔ وہ تحفے لایا تھا، اور صرف تجارت کی اجازت مانگ رہا تھا۔ اسی زمانے کی ایک مشہور تصویر میں جہانگیر ایک صوفی بزرگ کو کتاب دے رہا ہے، اور انگلستان کا بادشاہ نیچے ایک کونے میں کھڑا ہے۔ دربار کی نظر میں انگریزوں کی حیثیت بس اتنی ہی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The Company's first ships set out in 1601 in search of spices.",
+    "Pepper, cloves and nutmeg sold at a very high price in Europe.",
+    "But in the spice islands the Dutch merchants proved stronger.",
+    "So the English turned to the cloth of India, and set up a warehouse at the port of Surat.",
+    "In 1615 the king of England sent Sir Thomas Roe to the court of the emperor Jahangir.",
+    "He brought gifts, and asked only for permission to trade.",
+    "In a famous painting of that age Jahangir gives a book to a Sufi, while the king of England stands below in a corner.",
+    "In the eyes of the court, that was all the English were worth."
+   ],
+   "shots": [
+    {
+     "search": "East Indiaman",
+     "at": 1,
+     "img": "p03_00",
+     "file": "Thomas Whitcombe (c.1752-1824) - The East Indiaman 'Warren Hastings' - BHC3709 - Royal Museums Greenwich.jpg",
+     "note": {
+      "ur": "ایسٹ انڈیا کمپنی کا جہاز",
+      "en": "A ship of the East India Company"
+     }
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "London",
+        51.51,
+        -0.12,
+        "United Kingdom"
+       ],
+       [
+        "Banten",
+        -6.04,
+        106.16,
+        "Indonesia"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "To the spice islands, 1601"
+     },
+     "at": 1,
+     "img": "p03_01",
+     "on": "تلاش"
+    },
+    {
+     "search": "Clove",
+     "at": 2,
+     "img": "p03_02",
+     "on": "لونگ"
+    },
+    {
+     "search": "Banda Islands",
+     "at": 3,
+     "img": "p03_03"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "London",
+        51.51,
+        -0.12,
+        "United Kingdom"
+       ],
+       [
+        "Surat",
+        21.17,
+        72.83,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "London to Surat"
+     },
+     "at": 4,
+     "img": "p03_04"
+    },
+    {
+     "clip": "pen_trade_ship",
+     "at": 4,
+     "img": "p03_05",
+     "on": "گودام",
+     "zoom": 1.2,
+     "fx": 0.75,
+     "fy": 0.85,
+     "from": 3
+    },
+    {
+     "search": "Thomas Roe",
+     "at": 5,
+     "img": "p03_06"
+    },
+    {
+     "search": "Jahangir",
+     "at": 5,
+     "img": "p03_07",
+     "on": "جہانگیر"
+    },
+    {
+     "ink": "robe",
+     "at": 6,
+     "img": "p03_08",
+     "draw": 1.4
+    },
+    {
+     "search": "Jahangir",
+     "at": 7,
+     "img": "p03_09",
+     "file": "Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg",
+     "note": {
+      "ur": "جہانگیر، ۱۶۱۵ تا ۱۶۱۸ء کی اصل تصویر",
+      "en": "Jahangir, original painting c. 1615-18"
+     }
+    },
+    {
+     "search": "Jahangir",
+     "at": 7,
+     "img": "p03_10",
+     "on": "انگلستان",
+     "file": "Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg",
+     "crop": [
+      0.3,
+      0.64,
+      0.38
+     ],
+     "note": {
+      "ur": "نیچے: انگلستان کا بادشاہ جیمز",
+      "en": "Below: King James of England"
+     }
+    },
+    {
+     "search": "Jahangir",
+     "at": 8,
+     "img": "p03_11",
+     "file": "Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg",
+     "crop": [
+      0.42,
+      0.45,
+      0.58
+     ]
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "At the emperor's door",
+    "ur": "بادشاہ کے دروازے پر"
+   },
+   "chapter": {
+    "n": 1,
+    "ur": "سوداگر",
+    "en": "The merchants"
+   },
+   "feel": "سفر کا جوش۔ پھر جہانگیر کا دربار، آواز میں شان۔ تصویر والی بات مزے لے کر۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مصالحوں"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "لونگ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ہالینڈ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کپڑے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سورت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تھامس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اجازت"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "صوفی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "کونے"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "حیثیت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Good advice, forgotten",
+   "narration_ur": "تھامس رو نے اپنی کمپنی کو ایک مشورہ لکھ کر بھیجا۔ اگر نفع چاہتے ہو تو اسے سمندر پر، اور خاموش تجارت میں ڈھونڈو۔ ہندوستان میں قلعے بنانا اور زمین پر جنگیں لڑنا غلطی ہوگی۔ کمپنی نے سمندر کے کنارے چھوٹی چھوٹی بستیاں بنائیں: مدراس، بمبئی، اور بعد میں کلکتہ۔ پھر سولہ سو چھیاسی میں اس نے مغلوں سے جنگ چھیڑ دی۔ نتیجہ الٹا نکلا۔ مغلوں کے ساتھی بیڑے نے بمبئی کا گھیرا کر لیا، اور قلعے کے اندر کھانا ختم ہونے لگا۔ کمپنی کے آدمی اورنگزیب کے دربار میں زمین پر جھکے، معافی مانگی، اور ڈیڑھ لاکھ روپے جرمانہ دیا۔ اورنگزیب نے انہیں معاف کر دیا۔ تو پھر اگلے ستر سال میں ایسا کیا بدل گیا؟",
+   "narration_say": "تھامس رو نے اپنی کمپنی کو ایک مشورہ لکھ کر بھیجا۔ اگر نفع چاہتے ہو تو اسے سمندر پر، اور خاموش تجارت میں ڈھونڈو۔ ہندوستان میں قلعے بنانا اور زمین پر جنگیں لڑنا غلطی ہوگی۔ کمپنی نے سمندر کے کنارے چھوٹی چھوٹی بستیاں بنائیں: مدراس، بمبئی، اور بعد میں کلکتہ۔ پھر سولہ سو چھیاسی میں اس نے مغلوں سے جنگ چھیڑ دی۔ نتیجہ الٹا نکلا۔ مغلوں کے ساتھی بیڑے نے بمبئی کا گھیرا کر لیا، اور قلعے کے اندر کھانا ختم ہونے لگا۔ کمپنی کے آدمی اورنگزیب {اَو-رَنگ-زیب} کے دربار میں زمین پر جھکے، معافی مانگی، اور ڈیڑھ لاکھ روپے جرمانہ دیا۔ اورنگزیب نے انہیں معاف کر دیا۔ تو پھر اگلے ستر سال میں ایسا کیا بدل گیا؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Thomas Roe wrote a piece of advice to his company.",
+    "If you want profit, look for it at sea, and in quiet trade.",
+    "To build forts and fight wars on land in India would be a mistake.",
+    "The Company built small settlements by the sea: Madras, Bombay, and later Calcutta.",
+    "Then in 1686 it started a war with the Mughals.",
+    "It went the other way.",
+    "A fleet on the side of the Mughals besieged Bombay, and food ran out inside the fort.",
+    "The Company's men bowed to the ground at Aurangzeb's court, begged pardon, and paid a fine of 150,000 rupees.",
+    "Aurangzeb forgave them.",
+    "So what changed in the next seventy years?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_letter",
+     "at": 1,
+     "img": "p04_00"
+    },
+    {
+     "search": "East Indiaman",
+     "at": 2,
+     "img": "p04_01",
+     "on": "سمندر",
+     "file": "Thomas Luny (1759-1837) - The East Indiaman ‘Hindustan’ in a Breeze - BHC3405 - Royal Museums Greenwich.jpg",
+     "note": {
+      "ur": "سمندر پر، خاموش تجارت",
+      "en": "At sea, in quiet trade"
+     }
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 3,
+     "img": "p04_02"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Chennai (Madras)",
+        13.08,
+        80.27,
+        "India"
+       ],
+       [
+        "Mumbai (Bombay)",
+        19.08,
+        72.88,
+        "India"
+       ],
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Three small settlements"
+     },
+     "at": 4,
+     "img": "p04_03"
+    },
+    {
+     "search": "Fort St. George, India",
+     "at": 4,
+     "img": "p04_04",
+     "on": "مدراس",
+     "file": "George Lambert (c.1700-1765) - Fort St George, Madras - F46 - British Library.jpg",
+     "note": {
+      "ur": "مدراس کا قلعہ، پرانی پینٹنگ",
+      "en": "Fort St George, Madras, old painting"
+     }
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 5,
+     "img": "p04_05"
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 6,
+     "img": "p04_06"
+    },
+    {
+     "ink": "siege",
+     "at": 7,
+     "img": "p04_07",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_hungry_camp",
+     "at": 7,
+     "img": "p04_08",
+     "on": "کھانا",
+     "zoom": 1.25,
+     "fx": 0.5,
+     "fy": 0.9,
+     "from": 3
+    },
+    {
+     "search": "Aurangzeb",
+     "at": 8,
+     "img": "p04_09"
+    },
+    {
+     "clip": "pen_court_trial",
+     "at": 8,
+     "img": "p04_10",
+     "on": "معافی"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 9,
+     "img": "p04_11"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 10,
+     "img": "p04_12"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Do not fight on land",
+    "ur": "زمین پر جنگ مت کرنا"
+   },
+   "feel": "مشورہ بزرگوں کی طرح سنائیں۔ معافی والا منظر آہستہ۔ آخری سوال پر آواز اوپر۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مشورہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "خاموش"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "غلطی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مدراس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جنگ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "الٹا"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "گھیرا"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "معافی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "معاف"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "بدل"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The empire breaks",
+   "narration_ur": "سترہ سو سات میں اورنگزیب کا انتقال ہو گیا۔ اس کے بعد شہزادے آپس میں لڑتے رہے، اور صوبے ایک ایک کر کے الگ ہوتے گئے۔ سترہ سو انتالیس میں ایران کا نادر شاہ دہلی کو لوٹ کر چلا گیا۔ پھر ابدالی اور مرہٹے آئے، جن کی کہانی ہم پانی پت والی ویڈیو میں سنا چکے ہیں۔ ان ٹوٹے ہوئے ٹکڑوں میں سب سے امیر ٹکڑا تھا: بنگال۔ وہاں کا باریک کپڑا دور دور کے ملکوں میں بکتا تھا۔ بنگال کے حاکم کو نواب کہتے تھے، اور اس کا دارالحکومت مرشد آباد تھا۔ اور بنگال ہی میں کمپنی کی سب سے اہم بستی تھی: کلکتہ۔",
+   "narration_say": "سترہ سو سات میں اورنگزیب کا انتقال ہو گیا۔ اس کے بعد شہزادے آپس میں لڑتے رہے، اور صوبے ایک ایک کر کے الگ ہوتے گئے۔ سترہ سو انتالیس میں ایران کا نادر شاہ دہلی کو لوٹ کر چلا گیا۔ پھر ابدالی اور مرہٹے آئے، جن کی کہانی ہم پانی پت والی ویڈیو میں سنا چکے ہیں۔ ان ٹوٹے ہوئے ٹکڑوں میں سب سے امیر ٹکڑا تھا: بنگال۔ وہاں کا باریک کپڑا دور دور کے ملکوں میں بکتا تھا۔ بنگال کے حاکم کو نواب کہتے تھے، اور اس کا دارالحکومت مرشد آباد {مُر-شِد آ-باد} تھا۔ اور بنگال ہی میں کمپنی کی سب سے اہم بستی تھی: کلکتہ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1707 Aurangzeb died.",
+    "After him the princes fought each other, and the provinces broke away one by one.",
+    "In 1739 Nadir Shah of Iran plundered Delhi and left.",
+    "Then came Abdali and the Marathas, whose story we told in the Panipat video.",
+    "Among these broken pieces the richest was Bengal.",
+    "Its fine cloth was sold in far-off countries.",
+    "The ruler of Bengal was called the Nawab, and his capital was Murshidabad.",
+    "And in Bengal was also the Company's most important settlement: Calcutta."
+   ],
+   "shots": [
+    {
+     "search": "Aurangzeb",
+     "at": 1,
+     "img": "p05_00"
+    },
+    {
+     "clip": "pen_kingdom_falls",
+     "at": 2,
+     "img": "p05_01"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 2,
+     "img": "p05_02",
+     "on": "لڑتے"
+    },
+    {
+     "search": "Nader Shah",
+     "at": 3,
+     "img": "p05_03"
+    },
+    {
+     "ink": "burning",
+     "at": 3,
+     "img": "p05_04",
+     "on": "لوٹ",
+     "draw": 1.3
+    },
+    {
+     "search": "Third Battle of Panipat",
+     "at": 4,
+     "img": "p05_05",
+     "file": "The Third battle of Panipat 13 January 1761.jpg",
+     "crop": [
+      0.8,
+      0.26,
+      0.42
+     ],
+     "note": {
+      "ur": "پانی پت، ۱۷۶۱ء",
+      "en": "Panipat, 1761"
+     }
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Murshidabad",
+        24.18,
+        88.27,
+        "India"
+       ],
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Bengal"
+     },
+     "at": 5,
+     "img": "p05_06"
+    },
+    {
+     "clip": "pen_bazaar",
+     "at": 6,
+     "img": "p05_07"
+    },
+    {
+     "search": "Nawabs of Bengal",
+     "at": 7,
+     "img": "p05_08",
+     "file": "Siraj-ud-Daula, Subedar of Bengal.jpg",
+     "note": {
+      "ur": "نواب سراج الدولہ، پرانی تصویر",
+      "en": "Nawab Siraj ud-Daulah, old picture"
+     }
+    },
+    {
+     "search": "Fort William, India",
+     "at": 8,
+     "img": "p05_09",
+     "file": "George Lambert (c.1700-1765) - Fort William, Calcutta - F45 - British Library.jpg",
+     "note": {
+      "ur": "کلکتہ کا فورٹ ولیم، ۱۷۳۰ کی دہائی",
+      "en": "Fort William, Calcutta, 1730s"
+     }
+    }
+   ],
+   "mood": "sad",
+   "key": {
+    "en": "The richest piece",
+    "ur": "سب سے امیر ٹکڑا"
+   },
+   "feel": "اداس، آہستہ۔ ٹوٹتی ہوئی سلطنت۔ 'بنگال' پر آواز روشن۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "انتقال"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "شہزادے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "نادر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ابدالی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بنگال"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "کپڑا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نواب"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کلکتہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The clerk with a sword",
+   "narration_ur": "اب کہانی میں ایک ضدی لڑکا آتا ہے: رابرٹ کلائیو۔ اس کے اپنے رشتے دار نے لکھا کہ اسے لڑنے جھگڑنے کی لت تھی۔ سترہ سال کی عمر میں باپ نے اسے کمپنی میں منشی لگوا دیا، اور سمندر پار مدراس بھیج دیا۔ کام تھا حساب لکھنا اور کپڑے کی گانٹھیں گننا، اور تنخواہ بہت کم تھی۔ پھر ہندوستان میں انگریزوں اور فرانسیسیوں کی لڑائی شروع ہوئی، اور منشی نے قلم رکھ کر تلوار اٹھا لی۔ سترہ سو اکاون میں اس نے ارکاٹ کا شہر لیا، اور ایک بڑی فوج کے گھیرے میں ڈٹا رہا۔ کمپنی نے یہاں ایک نئی بات سیکھ لی۔ ہندوستانی سپاہیوں کو یورپ کے طریقے سے تربیت دو، اور وقت پر تنخواہ دو، تو وہ اپنے سے کئی گنا بڑی فوج کو روک سکتے ہیں۔",
+   "narration_say": "اب کہانی میں ایک ضدی لڑکا آتا ہے: رابرٹ کلائیو {کلا-ئیو}۔ اس کے اپنے رشتے دار نے لکھا کہ اسے لڑنے جھگڑنے کی لت تھی۔ سترہ سال کی عمر میں باپ نے اسے کمپنی میں منشی لگوا دیا، اور سمندر پار مدراس بھیج دیا۔ کام تھا حساب لکھنا اور کپڑے کی گانٹھیں گننا، اور تنخواہ بہت کم تھی۔ پھر ہندوستان میں انگریزوں اور فرانسیسیوں کی لڑائی شروع ہوئی، اور منشی نے قلم رکھ کر تلوار اٹھا لی۔ سترہ سو اکاون میں اس نے ارکاٹ {اَر-کاٹ} کا شہر لیا، اور ایک بڑی فوج کے گھیرے میں ڈٹا رہا۔ کمپنی نے یہاں ایک نئی بات سیکھ لی۔ ہندوستانی سپاہیوں کو یورپ کے طریقے سے تربیت دو، اور وقت پر تنخواہ دو، تو وہ اپنے سے کئی گنا بڑی فوج کو روک سکتے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now a stubborn boy enters the story: Robert Clive.",
+    "His own relative wrote that he was addicted to fighting.",
+    "At seventeen his father got him a post as a clerk of the Company, and sent him overseas to Madras.",
+    "The work was to write accounts and count bales of cloth, and the pay was very small.",
+    "Then the English and the French began to fight in India, and the clerk put down his pen and picked up a sword.",
+    "In 1751 he took the town of Arcot, and held out against the siege of a large army.",
+    "Here the Company learned something new.",
+    "Train Indian soldiers in the European way and pay them on time, and they can stop an army many times their size."
+   ],
+   "shots": [
+    {
+     "search": "Robert Clive",
+     "at": 1,
+     "img": "p06_00"
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 2,
+     "img": "p06_01"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "London",
+        51.51,
+        -0.12,
+        "United Kingdom"
+       ],
+       [
+        "Chennai (Madras)",
+        13.08,
+        80.27,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "London to Madras, 1743-44"
+     },
+     "at": 3,
+     "img": "p06_02"
+    },
+    {
+     "search": "Fort St. George, India",
+     "at": 3,
+     "img": "p06_03",
+     "on": "مدراس",
+     "file": "George Lambert (c.1700-1765) - Fort St George, Madras - F46 - British Library.jpg",
+     "crop": [
+      0.5,
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "clip": "pen_registers",
+     "at": 4,
+     "img": "p06_04"
+    },
+    {
+     "search": "Carnatic wars",
+     "at": 5,
+     "img": "p06_05",
+     "file": "A large painting depicting the Battle of Condore in December 1758, during the Third Carnatic War, with East India Company troops under Colonel Forde engaged against French troops and their allies, South India, 19th Century.jpg",
+     "note": {
+      "ur": "انگریز اور فرانسیسی فوجیں، پرانی پینٹنگ",
+      "en": "English and French armies, old painting"
+     }
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 5,
+     "img": "p06_06",
+     "on": "منشی"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Chennai (Madras)",
+        13.08,
+        80.27,
+        "India"
+       ],
+       [
+        "Arcot",
+        12.9,
+        79.33,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Arcot, 1751"
+     },
+     "at": 6,
+     "img": "p06_07"
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 6,
+     "img": "p06_08",
+     "on": "گھیرے"
+    },
+    {
+     "clip": "pen_mystery",
+     "at": 7,
+     "img": "p06_09"
+    },
+    {
+     "clip": "pen_sepoy_line",
+     "at": 8,
+     "img": "p06_10"
+    },
+    {
+     "search": "Siege of Cuddalore",
+     "at": 8,
+     "img": "p06_11",
+     "on": "تنخواہ",
+     "file": "SiegeOfCuddalore1783.jpg",
+     "crop": [
+      0.5,
+      0.55,
+      0.85
+     ],
+     "note": {
+      "ur": "کمپنی کے ہندوستانی سپاہی، پرانی پینٹنگ",
+      "en": "Indian soldiers of the Company, old painting"
+     }
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Robert Clive",
+    "ur": "رابرٹ کلائیو"
+   },
+   "feel": "کہانی میں نیا کردار، دلچسپی سے۔ منشی سے سپاہی تک، رفتار بڑھائیں۔ آخری بات راز کی طرح۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ضدی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کلائیو"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "جھگڑنے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "منشی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "تنخواہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تلوار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ارکاٹ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "نئی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وقت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Calcutta falls",
+   "narration_ur": "سترہ سو چھپن میں بنگال کا نیا نواب بنا: سراج الدولہ، ایک جوان آدمی۔ کمپنی اس کی اجازت کے بغیر کلکتہ کے قلعے کو مضبوط کر رہی تھی۔ نواب نے روکا، مگر اس کی بات نہیں مانی گئی۔ جون میں وہ بڑی فوج لے کر آیا، اور کلکتہ پر قبضہ کر لیا۔ اس رات بہت سے انگریز قیدی ایک چھوٹی سی کوٹھری میں بند کر دیے گئے۔ گرمی اور گھٹن سے کئی لوگ صبح تک مر گئے۔ ایک قیدی نے بعد میں لکھا کہ ایک سو چھیالیس میں سے صرف تئیس زندہ نکلے۔ مگر کئی مؤرخ کہتے ہیں کہ یہ تعداد بڑھا کر لکھی گئی، اور نواب کو شاید اس کی خبر بھی نہیں تھی۔ انگلستان میں یہ کہانی نسلوں تک سنائی جاتی رہی۔ اور مدراس سے رابرٹ کلائیو جہازوں کے ساتھ روانہ ہو گیا۔",
+   "narration_say": "سترہ سو چھپن میں بنگال کا نیا نواب بنا: سراج الدولہ {سِ-را-جُد دَو-لہ}، ایک جوان آدمی۔ کمپنی اس کی اجازت کے بغیر کلکتہ کے قلعے کو مضبوط کر رہی تھی۔ نواب نے روکا، مگر اس کی بات نہیں مانی گئی۔ جون میں وہ بڑی فوج لے کر آیا، اور کلکتہ پر قبضہ کر لیا۔ اس رات بہت سے انگریز قیدی ایک چھوٹی سی کوٹھری میں بند کر دیے گئے۔ گرمی اور گھٹن سے کئی لوگ صبح تک مر گئے۔ ایک قیدی نے بعد میں لکھا کہ ایک سو چھیالیس میں سے صرف تئیس زندہ نکلے۔ مگر کئی مؤرخ کہتے ہیں کہ یہ تعداد بڑھا کر لکھی گئی، اور نواب کو شاید اس کی خبر بھی نہیں تھی۔ انگلستان میں یہ کہانی نسلوں تک سنائی جاتی رہی۔ اور مدراس سے رابرٹ کلائیو جہازوں کے ساتھ روانہ ہو گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1756 Bengal got a new Nawab: Siraj ud-Daulah, a young man.",
+    "The Company was strengthening the fort of Calcutta without his permission.",
+    "The Nawab told them to stop, but he was not obeyed.",
+    "In June he came with a large army and took Calcutta.",
+    "That night many English prisoners were locked in one small room.",
+    "Many of them died of heat and lack of air before morning.",
+    "One prisoner later wrote that only twenty-three of 146 came out alive.",
+    "But several historians say this number was exaggerated, and that the Nawab perhaps did not even know of it.",
+    "In England this story was told for generations.",
+    "And from Madras Robert Clive set out with ships."
+   ],
+   "shots": [
+    {
+     "search": "Siraj ud-Daulah",
+     "at": 1,
+     "img": "p07_00",
+     "file": "Siraj-ud-Daula, Subedar of Bengal.jpg"
+    },
+    {
+     "search": "Fort William, India",
+     "at": 2,
+     "img": "p07_01",
+     "file": "Fort William, Calcutta, 1735.jpg",
+     "note": {
+      "ur": "کلکتہ، ۱۷۳۵ء",
+      "en": "Calcutta, 1735"
+     }
+    },
+    {
+     "clip": "pen_letter",
+     "at": 3,
+     "img": "p07_02"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Murshidabad",
+        24.18,
+        88.27,
+        "India"
+       ],
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "June 1756"
+     },
+     "at": 4,
+     "img": "p07_03"
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 4,
+     "img": "p07_04",
+     "on": "فوج"
+    },
+    {
+     "clip": "pen_dungeon",
+     "at": 5,
+     "img": "p07_05"
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 6,
+     "img": "p07_06"
+    },
+    {
+     "search": "John Zephaniah Holwell",
+     "at": 7,
+     "img": "p07_07"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 7,
+     "img": "p07_08",
+     "on": "چھیالیس"
+    },
+    {
+     "ink": "historian",
+     "at": 8,
+     "img": "p07_09",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 8,
+     "img": "p07_10",
+     "on": "نواب"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 9,
+     "img": "p07_11",
+     "from": 5
+    },
+    {
+     "search": "East Indiaman",
+     "at": 10,
+     "img": "p07_12",
+     "file": "Thomas Whitcombe (c.1752-1824) - The East Indiaman 'Warren Hastings' - BHC3709 - Royal Museums Greenwich.jpg"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Chennai (Madras)",
+        13.08,
+        80.27,
+        "India"
+       ],
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Madras to Calcutta"
+     },
+     "at": 10,
+     "img": "p07_13",
+     "on": "کلائیو"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The locked room",
+    "ur": "بند کوٹھری"
+   },
+   "chapter": {
+    "n": 2,
+    "ur": "بنگال",
+    "en": "Bengal"
+   },
+   "feel": "تناؤ۔ کوٹھری والا حصہ احترام سے، دھیما۔ مؤرخوں کی بات صاف اور برابر وزن سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سراج"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اجازت"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بات"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "قبضہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کوٹھری"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "گھٹن"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تئیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مؤرخ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "نسلوں"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "جہازوں"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The secret deal",
+   "narration_ur": "جنوری سترہ سو ستاون میں کلائیو نے کلکتہ واپس لے لیا۔ مگر اب کمپنی کو صرف ایک شہر نہیں چاہیے تھا۔ نواب کے اپنے دربار میں بھی کئی طاقتور لوگ اس سے ناراض تھے۔ ایک اس کا سپہ سالار میر جعفر، اور دوسرے بنگال کے سب سے بڑے ساہوکار، جگت سیٹھ۔ ایک خفیہ سودا طے ہوا۔ جنگ کے دن میر جعفر نواب کا ساتھ چھوڑ دے گا، اور بدلے میں نیا نواب وہی بنے گا۔ اور کمپنی اور اس کے آدمیوں کو ملیں گے دو کروڑ سے زیادہ روپے۔ بیچ کا آدمی ایک امیر تاجر تھا: امی چند۔ اس نے دھمکی دی: مجھے تیس لاکھ روپے دو، ورنہ میں نواب کو سب بتا دوں گا۔",
+   "narration_say": "جنوری سترہ سو ستاون میں کلائیو نے کلکتہ واپس لے لیا۔ مگر اب کمپنی کو صرف ایک شہر نہیں چاہیے تھا۔ نواب کے اپنے دربار میں بھی کئی طاقتور لوگ اس سے ناراض تھے۔ ایک اس کا سپہ سالار میر جعفر، اور دوسرے بنگال کے سب سے بڑے ساہوکار، جگت سیٹھ {جَ-گَت سیٹھ}۔ ایک خفیہ سودا طے ہوا۔ جنگ کے دن میر جعفر نواب کا ساتھ چھوڑ دے گا، اور بدلے میں نیا نواب وہی بنے گا۔ اور کمپنی اور اس کے آدمیوں کو ملیں گے دو کروڑ سے زیادہ روپے۔ بیچ کا آدمی ایک امیر تاجر تھا: امی چند {اَ-می چَند}۔ اس نے دھمکی دی: مجھے تیس لاکھ روپے دو، ورنہ میں نواب کو سب بتا دوں گا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In January 1757 Clive took Calcutta back.",
+    "But now the Company wanted more than one town.",
+    "In the Nawab's own court too, several powerful people were angry with him.",
+    "One was his commander Mir Jafar, and others were the greatest bankers of Bengal, the Jagat Seths.",
+    "A secret deal was made.",
+    "On the day of battle Mir Jafar would abandon the Nawab, and in return he would be the new Nawab.",
+    "And the Company and its men would get more than twenty million rupees.",
+    "The go-between was a rich merchant: Omichund.",
+    "He threatened: give me three million rupees, or I will tell the Nawab everything."
+   ],
+   "shots": [
+    {
+     "search": "Fort William, India",
+     "at": 1,
+     "img": "p08_00",
+     "file": "George Lambert (c.1700-1765) - Fort William, Calcutta - F45 - British Library.jpg",
+     "crop": [
+      0.5,
+      0.55,
+      0.7
+     ]
+    },
+    {
+     "clip": "pen_trade_ship",
+     "at": 2,
+     "img": "p08_01"
+    },
+    {
+     "clip": "pen_court_trial",
+     "at": 3,
+     "img": "p08_02"
+    },
+    {
+     "search": "Mir Jafar",
+     "at": 4,
+     "img": "p08_03",
+     "file": "Robert Clive and Mir Jafar after the Battle of Plassey, 1757 by Francis Hayman.jpg",
+     "crop": [
+      0.7,
+      0.59,
+      0.42
+     ],
+     "note": {
+      "ur": "میر جعفر، ۱۷۶۰ء کے قریب کی پینٹنگ",
+      "en": "Mir Jafar, painted about 1760"
+     }
+    },
+    {
+     "clip": "pen_treasure",
+     "at": 4,
+     "img": "p08_04",
+     "on": "ساہوکار"
+    },
+    {
+     "clip": "pen_tent_shadow",
+     "at": 5,
+     "img": "p08_05"
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 6,
+     "img": "p08_06"
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 6,
+     "img": "p08_07",
+     "on": "نیا"
+    },
+    {
+     "clip": "pen_silver_boats",
+     "at": 7,
+     "img": "p08_08"
+    },
+    {
+     "clip": "pen_bazaar",
+     "at": 8,
+     "img": "p08_09",
+     "label": {
+      "ur": "امی چند",
+      "en": "Omichund"
+     }
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 9,
+     "img": "p08_10"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 9,
+     "img": "p08_11",
+     "on": "تیس"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The commander is for sale",
+    "ur": "سپہ سالار بک گیا"
+   },
+   "feel": "سازش۔ سرگوشی کے انداز میں۔ دھمکی والا جملہ تیز اور سخت۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "واپس"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ناراض"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "میر"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جگت"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "خفیہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ساتھ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کروڑ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "امی"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دھمکی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "White paper, red paper",
+   "narration_ur": "کلائیو نے فوراً ہاں کہہ دی۔ پھر اس نے ایک نہیں، دو معاہدے لکھوائے۔ سفید کاغذ والا اصلی تھا، اور اس میں امی چند کے پیسوں کا کوئی ذکر نہیں تھا۔ لال کاغذ والا نقلی تھا، اور اس میں تیس لاکھ کا وعدہ لکھا ہوا تھا۔ ایڈمرل واٹسن نے لال کاغذ پر دستخط کرنے سے انکار کیا، تو کسی اور نے اس کا نام لکھ دیا۔ امی چند نے لال کاغذ دیکھا، اور خوش ہو گیا۔ چار جون کو میر جعفر نے بھی خفیہ معاہدے پر دستخط کر دیے۔ اب صرف ایک جنگ کی ضرورت تھی۔",
+   "narration_say": "کلائیو نے فوراً ہاں کہہ دی۔ پھر اس نے ایک نہیں، دو معاہدے لکھوائے۔ سفید کاغذ والا اصلی تھا، اور اس میں امی چند کے پیسوں کا کوئی ذکر نہیں تھا۔ لال کاغذ والا نقلی تھا، اور اس میں تیس لاکھ کا وعدہ لکھا ہوا تھا۔ ایڈمرل واٹسن {واٹ-سَن} نے لال کاغذ پر دستخط کرنے سے انکار کیا، تو کسی اور نے اس کا نام لکھ دیا۔ امی چند نے لال کاغذ دیکھا، اور خوش ہو گیا۔ چار جون کو میر جعفر نے بھی خفیہ معاہدے پر دستخط کر دیے۔ اب صرف ایک جنگ کی ضرورت تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Clive said yes at once.",
+    "Then he had not one but two treaties written.",
+    "The one on white paper was real, and it said nothing of Omichund's money.",
+    "The one on red paper was fake, and in it the three million were promised.",
+    "Admiral Watson refused to sign the red paper, so someone else wrote his name.",
+    "Omichund saw the red paper, and he was happy.",
+    "On 4 June Mir Jafar too signed the secret treaty.",
+    "Now only a battle was needed."
+   ],
+   "shots": [
+    {
+     "search": "Robert Clive",
+     "at": 1,
+     "img": "p09_00"
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 2,
+     "img": "p09_01"
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 3,
+     "img": "p09_02",
+     "label": {
+      "ur": "سفید کاغذ: اصلی",
+      "en": "White paper: real"
+     },
+     "zoom": 1.35,
+     "fx": 0.12,
+     "fy": 0.75,
+     "from": 1
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 4,
+     "img": "p09_03",
+     "label": {
+      "ur": "لال کاغذ: نقلی",
+      "en": "Red paper: fake"
+     },
+     "zoom": 1.35,
+     "fx": 0.88,
+     "fy": 0.75,
+     "from": 5
+    },
+    {
+     "search": "Charles Watson (Royal Navy officer)",
+     "at": 5,
+     "img": "p09_04"
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 5,
+     "img": "p09_05",
+     "on": "نام",
+     "zoom": 1.5,
+     "fx": 0.78,
+     "fy": 0.95,
+     "from": 4.8
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 6,
+     "img": "p09_06",
+     "from": 6.5
+    },
+    {
+     "clip": "pen_tent_shadow",
+     "at": 7,
+     "img": "p09_07"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 8,
+     "img": "p09_08"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The red paper",
+    "ur": "لال کاغذ"
+   },
+   "feel": "یہ ویڈیو کا دل ہے۔ سفید اور لال کو الگ الگ وزن دیں۔ 'خوش ہو گیا' پر ہلکا سا طنز، پھر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ہاں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سفید"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ذکر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "لال"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "نقلی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "واٹسن"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "خوش"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جون"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "جنگ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Plassey, 23 June 1757",
+   "narration_ur": "تئیس جون سترہ سو ستاون، پلاسی۔ دریا کے کنارے آم کا ایک باغ ہے، اور اس میں کلائیو کے تقریباً تین ہزار آدمی ہیں۔ ان میں سے دو ہزار سے زیادہ خود ہندوستانی سپاہی ہیں۔ سامنے نواب کی تقریباً پچاس ہزار کی فوج ہے، ہاتھی ہیں، اور بڑی بڑی توپیں ہیں۔ صبح آٹھ بجے پہلا گولا چلا، اور آدھے گھنٹے میں کلائیو کو باغ کے اندر پیچھے ہٹنا پڑا۔ دو دن پہلے اس نے اپنے افسروں سے پوچھا تھا کہ لڑیں یا رکیں، اور خود اس نے رکنے کے لیے ووٹ دیا تھا۔ اب اس کی امید صرف یہ تھی کہ کسی طرح دن گزر جائے، اور رات کو حملہ کیا جائے۔ پھر آسمان کالا ہو گیا۔",
+   "narration_say": "تئیس جون سترہ سو ستاون، پلاسی {پَ-لا-سی}۔ دریا کے کنارے آم کا ایک باغ ہے، اور اس میں کلائیو کے تقریباً تین ہزار آدمی ہیں۔ ان میں سے دو ہزار سے زیادہ خود ہندوستانی سپاہی ہیں۔ سامنے نواب کی تقریباً پچاس ہزار کی فوج ہے، ہاتھی ہیں، اور بڑی بڑی توپیں ہیں۔ صبح آٹھ بجے پہلا گولا چلا، اور آدھے گھنٹے میں کلائیو کو باغ کے اندر پیچھے ہٹنا پڑا۔ دو دن پہلے اس نے اپنے افسروں سے پوچھا تھا کہ لڑیں یا رکیں، اور خود اس نے رکنے کے لیے ووٹ دیا تھا۔ اب اس کی امید صرف یہ تھی کہ کسی طرح دن گزر جائے، اور رات کو حملہ کیا جائے۔ پھر آسمان کالا ہو گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "23 June 1757, Plassey.",
+    "There is a mango grove beside the river, and in it are about three thousand men of Clive.",
+    "More than two thousand of them are themselves Indian soldiers.",
+    "Facing them are the Nawab's army of about fifty thousand, elephants, and great guns.",
+    "At eight in the morning the first shot was fired, and within half an hour Clive had to fall back into the grove.",
+    "Two days earlier he had asked his officers whether to fight or to wait, and he himself had voted to wait.",
+    "Now his only hope was to get through the day somehow and attack at night.",
+    "Then the sky turned black."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ],
+       [
+        "Plassey",
+        23.8,
+        88.25,
+        "India"
+       ],
+       [
+        "Murshidabad",
+        24.18,
+        88.27,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Plassey, 23 June 1757"
+     },
+     "at": 1,
+     "img": "p10_00"
+    },
+    {
+     "clip": "pen_mango_grove",
+     "at": 2,
+     "img": "p10_01"
+    },
+    {
+     "clip": "pen_sepoy_line",
+     "at": 3,
+     "img": "p10_02",
+     "label": {
+      "ur": "دو ہزار سے زیادہ ہندوستانی سپاہی",
+      "en": "More than 2,000 Indian soldiers"
+     },
+     "from": 2
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 4,
+     "img": "p10_03"
+    },
+    {
+     "ink": "elephants",
+     "at": 4,
+     "img": "p10_04",
+     "on": "ہاتھی",
+     "draw": 1.3
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 5,
+     "img": "p10_05"
+    },
+    {
+     "clip": "pen_mango_grove",
+     "at": 5,
+     "img": "p10_06",
+     "on": "باغ",
+     "from": 3
+    },
+    {
+     "clip": "pen_tent_council",
+     "at": 6,
+     "img": "p10_07",
+     "zoom": 1.3,
+     "fx": 0.5,
+     "fy": 0.7,
+     "from": 0.5
+    },
+    {
+     "search": "Robert Clive",
+     "at": 6,
+     "img": "p10_08",
+     "on": "ووٹ"
+    },
+    {
+     "clip": "pen_mango_grove",
+     "at": 7,
+     "img": "p10_09",
+     "zoom": 1.2,
+     "fx": 0.3,
+     "fy": 0.7,
+     "from": 5
+    },
+    {
+     "clip": "pen_rain_powder",
+     "at": 8,
+     "img": "p10_10"
+    }
+   ],
+   "mood": "battle",
+   "key": {
+    "en": "A mango grove",
+    "ur": "آم کا باغ"
+   },
+   "chapter": {
+    "n": 3,
+    "ur": "پلاسی کا سودا",
+    "en": "The deal of Plassey"
+   },
+   "feel": "میدان کا نقشہ آنکھوں کے سامنے لائیں۔ گنتی صاف صاف۔ آخر میں آسمان کالا، آواز نیچی۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پلاسی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "آم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "ہندوستانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پچاس"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "گولا"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "پیچھے"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "رکنے"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "رات"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "کالا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The rain and the turban",
+   "narration_ur": "تیز بارش شروع ہو گئی۔ انگریزوں نے اپنا بارود ڈھانپ لیا، مگر نواب کی توپوں کا بارود بھیگ گیا۔ نواب کے وفادار سردار میر مدن نے سمجھا کہ انگریزوں کا بارود بھی بھیگ گیا ہوگا، اور وہ گھوڑے لے کر ٹوٹ پڑا۔ وہ غلط تھا، اور ایک گولے سے ایسا زخمی ہوا کہ بچ نہ سکا۔ گھبرا کر نواب نے میر جعفر کو بلایا، اپنی پگڑی اس کے قدموں میں ڈال دی، اور مدد کی بھیک مانگی۔ میر جعفر نے وعدہ کیا، اور باہر نکل کر سیدھا کلائیو کو خبر بھیج دی۔ ایک اور سردار نے مشورہ دیا کہ فوج پیچھے ہٹا لیں، اور آپ خود دارالحکومت چلے جائیں۔ نواب اونٹ پر بیٹھا، اور میدان سے چلا گیا۔",
+   "narration_say": "تیز بارش شروع ہو گئی۔ انگریزوں نے اپنا بارود ڈھانپ لیا، مگر نواب کی توپوں کا بارود بھیگ گیا۔ نواب کے وفادار سردار میر مدن {میر مَ-دَن} نے سمجھا کہ انگریزوں کا بارود بھی بھیگ گیا ہوگا، اور وہ گھوڑے لے کر ٹوٹ پڑا۔ وہ غلط تھا، اور ایک گولے سے ایسا زخمی ہوا کہ بچ نہ سکا۔ گھبرا کر نواب نے میر جعفر کو بلایا، اپنی پگڑی اس کے قدموں میں ڈال دی، اور مدد کی بھیک مانگی۔ میر جعفر نے وعدہ کیا، اور باہر نکل کر سیدھا کلائیو کو خبر بھیج دی۔ ایک اور سردار نے مشورہ دیا کہ فوج پیچھے ہٹا لیں، اور آپ خود دارالحکومت چلے جائیں۔ نواب اونٹ پر بیٹھا، اور میدان سے چلا گیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Heavy rain began.",
+    "The English covered their powder, but the powder of the Nawab's guns got wet.",
+    "The Nawab's loyal commander Mir Madan thought the English powder must be wet too, and he charged with his horsemen.",
+    "He was wrong, and he was wounded so badly by a shot that he did not survive.",
+    "In fear the Nawab called Mir Jafar, threw his turban at his feet, and begged for help.",
+    "Mir Jafar promised, went out, and sent word straight to Clive.",
+    "Another commander advised him to pull the army back and go to the capital himself.",
+    "The Nawab mounted a camel and left the field."
+   ],
+   "shots": [
+    {
+     "clip": "pen_rain_powder",
+     "at": 1,
+     "img": "p11_00",
+     "zoom": 1.15,
+     "from": 2
+    },
+    {
+     "clip": "pen_rain_powder",
+     "at": 2,
+     "img": "p11_01",
+     "zoom": 1.3,
+     "fx": 0.1,
+     "fy": 0.8,
+     "from": 3
+    },
+    {
+     "clip": "pen_rain_powder",
+     "at": 2,
+     "img": "p11_02",
+     "on": "بھیگ",
+     "zoom": 1.3,
+     "fx": 0.92,
+     "fy": 0.8,
+     "from": 4
+    },
+    {
+     "clip": "pen_cavalry",
+     "at": 3,
+     "img": "p11_03"
+    },
+    {
+     "clip": "pen_plan_1757",
+     "at": 3,
+     "img": "p11_04",
+     "on": "گھوڑے",
+     "from": 1
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 4,
+     "img": "p11_05"
+    },
+    {
+     "clip": "pen_turban_feet",
+     "at": 5,
+     "img": "p11_06"
+    },
+    {
+     "clip": "pen_turban_feet",
+     "at": 5,
+     "img": "p11_07",
+     "on": "بھیک",
+     "zoom": 1.35,
+     "fx": 0.5,
+     "fy": 0.95,
+     "from": 3
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 6,
+     "img": "p11_08"
+    },
+    {
+     "clip": "pen_red_tent",
+     "at": 7,
+     "img": "p11_09",
+     "zoom": 1.2,
+     "fx": 0.6,
+     "fy": 0.6
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 8,
+     "img": "p11_10",
+     "label": {
+      "ur": "نواب میدان سے چلا گیا",
+      "en": "The Nawab leaves the field"
+     }
+    }
+   ],
+   "mood": "battle",
+   "key": {
+    "en": "The turban at his feet",
+    "ur": "قدموں میں پگڑی"
+   },
+   "feel": "بارش تیز رفتار میں۔ میر مدن کا ذکر احترام سے۔ پگڑی والا منظر بہت آہستہ، درد سے۔",
+   "delivery": [
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بارش"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ڈھانپ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بھیگ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "وفادار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "غلط"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "پگڑی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "بھیک"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "وعدہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "سیدھا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اونٹ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The army that never moved",
+   "narration_ur": "میر جعفر، یار لطف خان اور رائے درلبھ: تینوں کی فوجیں اپنی جگہ کھڑی رہیں۔ انہوں نے نہ نواب کا ساتھ دیا، نہ کھل کر انگریزوں کا۔ چند فرانسیسی توپچی، اور میر مدن کے ساتھی، پھر بھی دیر تک لڑتے رہے۔ شام پانچ بجے انگریز نواب کے کیمپ میں تھے۔ کمپنی کے صرف بیس سے کچھ زیادہ آدمی مارے گئے تھے۔ اسی لیے کئی مؤرخ کہتے ہیں کہ پلاسی جنگ کم تھی، اور سودا زیادہ۔",
+   "narration_say": "میر جعفر، یار لطف خان {یار لُطف خان} اور رائے درلبھ {را-ئے دُر-لَبھ}: تینوں کی فوجیں اپنی جگہ کھڑی رہیں۔ انہوں نے نہ نواب کا ساتھ دیا، نہ کھل کر انگریزوں کا۔ چند فرانسیسی توپچی، اور میر مدن کے ساتھی، پھر بھی دیر تک لڑتے رہے۔ شام پانچ بجے انگریز نواب کے کیمپ میں تھے۔ کمپنی کے صرف بیس سے کچھ زیادہ آدمی مارے گئے تھے۔ اسی لیے کئی مؤرخ کہتے ہیں کہ پلاسی جنگ کم تھی، اور سودا زیادہ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Mir Jafar, Yar Lutf Khan and Rai Durlabh: the armies of all three stood where they were.",
+    "They helped neither the Nawab, nor openly the English.",
+    "A few French gunners, and the comrades of Mir Madan, still fought on for a long time.",
+    "At five in the evening the English were in the Nawab's camp.",
+    "Only a little more than twenty of the Company's men had been killed.",
+    "That is why several historians say that Plassey was less a battle and more a deal."
+   ],
+   "shots": [
+    {
+     "clip": "pen_plan_1757",
+     "at": 1,
+     "img": "p12_00",
+     "from": 4.8
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 2,
+     "img": "p12_01"
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 3,
+     "img": "p12_02"
+    },
+    {
+     "clip": "pen_battle",
+     "at": 3,
+     "img": "p12_03",
+     "on": "لڑتے"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 4,
+     "img": "p12_04"
+    },
+    {
+     "search": "Battle of Plassey",
+     "at": 5,
+     "img": "p12_05",
+     "file": "Robert Clive and Mir Jafar after the Battle of Plassey, 1757 by Francis Hayman.jpg",
+     "note": {
+      "ur": "کلائیو اور میر جعفر، پلاسی کے بعد",
+      "en": "Clive and Mir Jafar after Plassey"
+     }
+    },
+    {
+     "ink": "historian",
+     "at": 6,
+     "img": "p12_06",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 6,
+     "img": "p12_07",
+     "on": "سودا",
+     "from": 6.5
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "They only watched",
+    "ur": "وہ صرف دیکھتے رہے"
+   },
+   "feel": "ٹھہری ہوئی آواز، جیسے وہ فوج ٹھہری ہوئی تھی۔ 'سودا' پر زور۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تینوں"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کھڑی"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "کھل"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "دیر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پانچ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بیس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سودا"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The price of Bengal",
+   "narration_ur": "اگلی رات سراج الدولہ بھیس بدل کر کشتی میں بھاگا، مگر کچھ دن بعد پکڑا گیا۔ اسے میر جعفر کے بیٹے کے حوالے کیا گیا، اور اسی رات قتل کر دیا گیا۔ میر جعفر نیا نواب بن گیا۔ اب امی چند اپنے تیس لاکھ روپے لینے آیا۔ اسے بتایا گیا: لال کاغذ ایک چال تھا، تمہیں کچھ نہیں ملے گا۔ کہا جاتا ہے کہ یہ سن کر وہ اپنے ہوش کھو بیٹھا۔ بنگال کا خزانہ کشتیوں میں بھر کر کلکتہ جانے لگا۔ صرف کلائیو نے اپنے لیے ایک لاکھ ساٹھ ہزار پاؤنڈ لیے، اور بعد میں ایک سالانہ آمدنی بھی۔ برسوں بعد جب اس سے حساب مانگا گیا، تو اس نے کہا: مجھے تو حیرت ہے کہ میں نے اتنا کم لیا۔",
+   "narration_say": "اگلی رات سراج الدولہ بھیس بدل کر کشتی میں بھاگا، مگر کچھ دن بعد پکڑا گیا۔ اسے میر جعفر کے بیٹے کے حوالے کیا گیا، اور اسی رات قتل کر دیا گیا۔ میر جعفر نیا نواب بن گیا۔ اب امی چند اپنے تیس لاکھ روپے لینے آیا۔ اسے بتایا گیا: لال کاغذ ایک چال تھا، تمہیں کچھ نہیں ملے گا۔ کہا جاتا ہے کہ یہ سن کر وہ اپنے ہوش کھو بیٹھا۔ بنگال کا خزانہ کشتیوں میں بھر کر کلکتہ جانے لگا۔ صرف کلائیو نے اپنے لیے ایک لاکھ ساٹھ ہزار پاؤنڈ لیے، اور بعد میں ایک سالانہ آمدنی بھی۔ برسوں بعد جب اس سے حساب مانگا گیا، تو اس نے کہا: مجھے تو حیرت ہے کہ میں نے اتنا کم لیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The next night Siraj ud-Daulah fled by boat in disguise, but some days later he was caught.",
+    "He was handed to Mir Jafar's son, and killed that same night.",
+    "Mir Jafar became the new Nawab.",
+    "Now Omichund came to collect his three million rupees.",
+    "He was told: the red paper was a trick, you will get nothing.",
+    "It is said that when he heard this he lost his mind.",
+    "The treasure of Bengal began to go to Calcutta, loaded on boats.",
+    "Clive alone took 160,000 pounds for himself, and later a yearly income too.",
+    "Years later, when he was asked to explain, he said he was astonished at how little he had taken."
+   ],
+   "shots": [
+    {
+     "clip": "pen_river_ford",
+     "at": 1,
+     "img": "p13_00"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Murshidabad",
+        24.18,
+        88.27,
+        "India"
+       ],
+       [
+        "Rajmahal",
+        25.05,
+        87.84,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "The flight of Siraj ud-Daulah"
+     },
+     "at": 1,
+     "img": "p13_01",
+     "on": "کشتی"
+    },
+    {
+     "clip": "pen_dungeon",
+     "at": 2,
+     "img": "p13_02"
+    },
+    {
+     "search": "Mir Jafar",
+     "at": 3,
+     "img": "p13_03",
+     "file": "Robert Clive and Mir Jafar after the Battle of Plassey, 1757 by Francis Hayman.jpg",
+     "crop": [
+      0.68,
+      0.6,
+      0.5
+     ],
+     "note": {
+      "ur": "نیا نواب، میر جعفر",
+      "en": "The new Nawab, Mir Jafar"
+     }
+    },
+    {
+     "clip": "pen_bazaar",
+     "at": 4,
+     "img": "p13_04",
+     "flip": true
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 5,
+     "img": "p13_05",
+     "label": {
+      "ur": "لال کاغذ ایک چال تھا",
+      "en": "The red paper was a trick"
+     },
+     "zoom": 1.35,
+     "fx": 0.88,
+     "fy": 0.75,
+     "from": 6
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 6,
+     "img": "p13_06"
+    },
+    {
+     "clip": "pen_silver_boats",
+     "at": 7,
+     "img": "p13_07"
+    },
+    {
+     "ink": "treasure",
+     "at": 8,
+     "img": "p13_08",
+     "draw": 1.3
+    },
+    {
+     "search": "Robert Clive",
+     "at": 8,
+     "img": "p13_09",
+     "on": "پاؤنڈ"
+    },
+    {
+     "search": "Battle of Plassey",
+     "at": 9,
+     "img": "p13_10",
+     "file": "Robert Clive and Mir Jafar after the Battle of Plassey, 1757 by Francis Hayman.jpg",
+     "crop": [
+      0.42,
+      0.58,
+      0.42
+     ]
+    },
+    {
+     "clip": "pen_court_trial",
+     "at": 9,
+     "img": "p13_11",
+     "on": "حیرت"
+    }
+   ],
+   "mood": "sad",
+   "key": {
+    "en": "You will get nothing",
+    "ur": "تمہیں کچھ نہیں ملے گا"
+   },
+   "feel": "سراج کا انجام دھیمی آواز میں۔ امی چند والا موڑ رک کر۔ کلائیو کا جملہ حیرت سے۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بھیس"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "قتل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "نیا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیس"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "چال"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ہوش"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خزانہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پاؤنڈ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "حیرت"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Buxar, October 1764",
+   "narration_ur": "مگر نیا نواب بھی کمپنی کا پیٹ نہیں بھر سکا۔ اسے ہٹا کر میر قاسم کو بٹھایا گیا، اور جب میر قاسم نے سر اٹھایا، تو اسے بھی نکال دیا گیا۔ اب تین حاکم ایک ساتھ کھڑے ہوئے: میر قاسم، اودھ کا نواب شجاع الدولہ، اور خود مغل بادشاہ شاہ عالم۔ یہ وہی شجاع الدولہ ہے، جو تین سال پہلے پانی پت میں ابدالی کے ساتھ کھڑا تھا۔ بائیس اکتوبر سترہ سو چونسٹھ، بکسر کا میدان۔ اس بار کوئی سودا نہیں تھا، یہ سچی جنگ تھی۔ کمپنی کے تقریباً آٹھ سو آدمی مارے گئے یا زخمی ہوئے، مگر جیت اسی کی ہوئی۔ پلاسی نے کمپنی کو بنگال کا دروازہ دیا تھا، بکسر نے پورا گھر دے دیا۔",
+   "narration_say": "مگر نیا نواب بھی کمپنی کا پیٹ نہیں بھر سکا۔ اسے ہٹا کر میر قاسم {میر قا-سِم} کو بٹھایا گیا، اور جب میر قاسم نے سر اٹھایا، تو اسے بھی نکال دیا گیا۔ اب تین حاکم ایک ساتھ کھڑے ہوئے: میر قاسم، اودھ {اَ-وَدھ} کا نواب شجاع الدولہ {شُ-جا-عُد دَو-لہ}، اور خود مغل بادشاہ شاہ عالم۔ یہ وہی شجاع الدولہ ہے، جو تین سال پہلے پانی پت میں ابدالی کے ساتھ کھڑا تھا۔ بائیس اکتوبر سترہ سو چونسٹھ، بکسر {بَک-سَر} کا میدان۔ اس بار کوئی سودا نہیں تھا، یہ سچی جنگ تھی۔ کمپنی کے تقریباً آٹھ سو آدمی مارے گئے یا زخمی ہوئے، مگر جیت اسی کی ہوئی۔ پلاسی نے کمپنی کو بنگال کا دروازہ دیا تھا، بکسر نے پورا گھر دے دیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "But even the new Nawab could not satisfy the Company.",
+    "He was removed and Mir Qasim was put in his place, and when Mir Qasim raised his head, he was driven out too.",
+    "Now three rulers stood together: Mir Qasim, the Nawab of Awadh Shuja-ud-Daula, and the Mughal emperor Shah Alam himself.",
+    "This is the same Shuja-ud-Daula who had stood with Abdali at Panipat three years before.",
+    "22 October 1764, the field of Buxar.",
+    "This time there was no deal; it was a real battle.",
+    "About eight hundred of the Company's men were killed or wounded, but the victory was theirs.",
+    "Plassey had given the Company the door of Bengal; Buxar gave it the whole house."
+   ],
+   "shots": [
+    {
+     "clip": "pen_empty_throne",
+     "at": 1,
+     "img": "p14_00"
+    },
+    {
+     "search": "Mir Qasim",
+     "at": 2,
+     "img": "p14_01"
+    },
+    {
+     "clip": "pen_retreat",
+     "at": 2,
+     "img": "p14_02",
+     "on": "نکال"
+    },
+    {
+     "search": "Shuja-ud-Daula",
+     "at": 3,
+     "img": "p14_03"
+    },
+    {
+     "search": "Shah Alam II",
+     "at": 3,
+     "img": "p14_04",
+     "on": "مغل"
+    },
+    {
+     "search": "Third Battle of Panipat",
+     "at": 4,
+     "img": "p14_05",
+     "file": "The Third battle of Panipat 13 January 1761.jpg",
+     "crop": [
+      0.55,
+      0.5,
+      0.8
+     ]
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Patna",
+        25.59,
+        85.14,
+        "India"
+       ],
+       [
+        "Buxar",
+        25.56,
+        83.98,
+        "India"
+       ],
+       [
+        "Allahabad",
+        25.44,
+        81.85,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Buxar, 22 October 1764"
+     },
+     "at": 5,
+     "img": "p14_06"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 6,
+     "img": "p14_07"
+    },
+    {
+     "search": "Battle of Buxar",
+     "at": 7,
+     "img": "p14_08",
+     "file": "SiegeOfCuddalore1783.jpg",
+     "note": {
+      "ur": "کمپنی کی فوج، اٹھارہویں صدی کی پینٹنگ",
+      "en": "The Company's army, 18th-century painting"
+     }
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 7,
+     "img": "p14_09",
+     "on": "زخمی"
+    },
+    {
+     "clip": "pen_carved_doors",
+     "at": 8,
+     "img": "p14_10"
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 8,
+     "img": "p14_11",
+     "on": "پورا"
+    }
+   ],
+   "mood": "battle",
+   "key": {
+    "en": "The real battle",
+    "ur": "اصلی جنگ"
+   },
+   "feel": "پھر سے جنگ کا جوش۔ شجاع الدولہ والی بات یاد دلاتے ہوئے۔ آخری جملہ دو حصوں میں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پیٹ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "نکال"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "شاہ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بکسر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "سچی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "آٹھ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دروازہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گھر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The emperor's paper",
+   "narration_ur": "بارہ اگست سترہ سو پینسٹھ۔ شاہ عالم نے کلائیو کو ایک شاہی کاغذ دیا، جس کا نام تھا دیوانی۔ یعنی بنگال، بہار اور اڑیسہ کا ٹیکس اب کمپنی جمع کرے گی۔ اس مشہور پینٹنگ میں ایک شاندار دربار نظر آتا ہے۔ مگر یہ تصویر دہائیوں بعد مکمل ہوئی، اور ماہرین کے مطابق اس کا منظر خیالی ہے۔ ذرا سوچیے: ایک تجارتی کمپنی، جس کے مالک لندن میں بیٹھے تھے، اب کروڑوں لوگوں سے ٹیکس لے رہی تھی۔ پہلے وہ ہندوستان کا کپڑا باہر سے لائی ہوئی چاندی سے خریدتی تھی۔ اب وہ بنگال کا کپڑا بنگال ہی کے ٹیکس سے خریدنے لگی۔",
+   "narration_say": "بارہ اگست سترہ سو پینسٹھ۔ شاہ عالم نے کلائیو کو ایک شاہی کاغذ دیا، جس کا نام تھا دیوانی {دی-وا-نی}۔ یعنی بنگال، بہار اور اڑیسہ {اُ-ڑی-سہ} کا ٹیکس اب کمپنی جمع کرے گی۔ اس مشہور پینٹنگ میں ایک شاندار دربار نظر آتا ہے۔ مگر یہ تصویر دہائیوں بعد مکمل ہوئی، اور ماہرین کے مطابق اس کا منظر خیالی ہے۔ ذرا سوچیے: ایک تجارتی کمپنی، جس کے مالک لندن میں بیٹھے تھے، اب کروڑوں لوگوں سے ٹیکس لے رہی تھی۔ پہلے وہ ہندوستان کا کپڑا باہر سے لائی ہوئی چاندی سے خریدتی تھی۔ اب وہ بنگال کا کپڑا بنگال ہی کے ٹیکس سے خریدنے لگی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "12 August 1765.",
+    "Shah Alam gave Clive an imperial paper, whose name was the Diwani.",
+    "That is, the Company would now collect the taxes of Bengal, Bihar and Orissa.",
+    "In this famous painting you see a splendid court.",
+    "But the picture was finished decades later, and according to experts its scene is imaginary.",
+    "Just think: a trading company whose owners sat in London was now taking taxes from tens of millions of people.",
+    "Before, it bought India's cloth with silver brought from outside.",
+    "Now it began to buy Bengal's cloth with Bengal's own taxes."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Allahabad",
+        25.44,
+        81.85,
+        "India"
+       ],
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Allahabad, 12 August 1765"
+     },
+     "at": 1,
+     "img": "p15_00"
+    },
+    {
+     "search": "Treaty of Allahabad",
+     "at": 2,
+     "img": "p15_01",
+     "file": "Shah 'Alam conveying the grant of the Diwani to Lord Clive.jpg",
+     "note": {
+      "ur": "شاہ عالم کلائیو کو دیوانی دیتے ہوئے",
+      "en": "Shah Alam gives the Diwani to Clive"
+     }
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ],
+       [
+        "Patna",
+        25.59,
+        85.14,
+        "India"
+       ],
+       [
+        "Cuttack",
+        20.46,
+        85.88,
+        "India"
+       ]
+      ],
+      "routes": "none",
+      "title": "Bengal, Bihar and Orissa"
+     },
+     "at": 3,
+     "img": "p15_02"
+    },
+    {
+     "search": "Treaty of Allahabad",
+     "at": 4,
+     "img": "p15_03",
+     "file": "Shah 'Alam conveying the grant of the Diwani to Lord Clive.jpg",
+     "crop": [
+      0.48,
+      0.45,
+      0.62
+     ]
+    },
+    {
+     "search": "Treaty of Allahabad",
+     "at": 5,
+     "img": "p15_04",
+     "file": "Shah 'Alam conveying the grant of the Diwani to Lord Clive.jpg",
+     "crop": [
+      0.5,
+      0.55,
+      0.8
+     ],
+     "note": {
+      "ur": "دہائیوں بعد بنی، خیالی منظر",
+      "en": "Finished decades later, an imagined scene"
+     }
+    },
+    {
+     "search": "East India House",
+     "at": 6,
+     "img": "p15_05",
+     "file": "Anonymous - A View of the East-India House, Leadenhall Street, London - B1977.14.17469 - Yale Center for British Art.jpg",
+     "note": {
+      "ur": "کمپنی کے مالک یہاں بیٹھتے تھے، لندن",
+      "en": "Its owners sat here, London"
+     }
+    },
+    {
+     "clip": "pen_registers",
+     "at": 6,
+     "img": "p15_06",
+     "on": "ٹیکس"
+    },
+    {
+     "clip": "pen_trade_ship",
+     "at": 7,
+     "img": "p15_07"
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 8,
+     "img": "p15_08"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "A company collects taxes",
+    "ur": "کمپنی ٹیکس لینے لگی"
+   },
+   "chapter": {
+    "n": 4,
+    "ur": "مالک",
+    "en": "The masters"
+   },
+   "feel": "کاغذ والا منظر آہستہ۔ 'ذرا سوچیے' سننے والے سے بات کی طرح۔ آخری دو جملے فرق دکھا کر۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اگست"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دیوانی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بنگال"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "دربار"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "خیالی"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "سوچیے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کروڑوں"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "چاندی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ٹیکس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The great famine",
+   "narration_ur": "سترہ سو انہتر میں بنگال میں بارش نہیں ہوئی۔ فصل سوکھ گئی، چاول مہنگا ہو گیا، اور پھر بیماری پھیل گئی۔ گاؤں کے گاؤں خالی ہونے لگے۔ کمپنی نے اپنی فوج کے لیے بہت سا چاول خرید کر رکھ لیا۔ اس کے کچھ ملازموں پر الزام لگا کہ وہ اناج روک کر نفع کما رہے ہیں۔ اور ٹیکس معاف کرنے کے بجائے، اسے دس فیصد بڑھا دیا گیا۔ کتنے لوگ مرے؟ پرانا اندازہ ستر لاکھ سے ایک کروڑ کا ہے، مگر آج کے کچھ مؤرخ بارہ لاکھ کے قریب کہتے ہیں۔ سب سے چھوٹی گنتی بھی ایک بہت بڑا غم ہے۔",
+   "narration_say": "سترہ سو انہتر میں بنگال میں بارش نہیں ہوئی۔ فصل سوکھ گئی، چاول مہنگا ہو گیا، اور پھر بیماری پھیل گئی۔ گاؤں کے گاؤں خالی ہونے لگے۔ کمپنی نے اپنی فوج کے لیے بہت سا چاول خرید کر رکھ لیا۔ اس کے کچھ ملازموں پر الزام لگا کہ وہ اناج روک کر نفع کما رہے ہیں۔ اور ٹیکس معاف کرنے کے بجائے، اسے دس فیصد بڑھا دیا گیا۔ کتنے لوگ مرے؟ پرانا اندازہ ستر لاکھ سے ایک کروڑ کا ہے، مگر آج کے کچھ مؤرخ بارہ لاکھ کے قریب کہتے ہیں۔ سب سے چھوٹی گنتی بھی ایک بہت بڑا غم ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1769 the rains failed in Bengal.",
+    "The crop dried up, rice became dear, and then disease spread.",
+    "Whole villages began to empty.",
+    "The Company bought up and stored a great deal of rice for its army.",
+    "Some of its servants were accused of holding back grain to make a profit.",
+    "And instead of being forgiven, the tax was raised by ten per cent.",
+    "How many people died?",
+    "The old estimate is seven to ten million, but some historians today say about 1.2 million.",
+    "Even the smallest count is a very great sorrow."
+   ],
+   "shots": [
+    {
+     "clip": "pen_ash_year",
+     "at": 1,
+     "img": "p16_00"
+    },
+    {
+     "clip": "pen_ash_year",
+     "at": 2,
+     "img": "p16_01",
+     "zoom": 1.25,
+     "from": 5
+    },
+    {
+     "clip": "pen_grain_lock",
+     "at": 2,
+     "img": "p16_02",
+     "on": "بیماری"
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 3,
+     "img": "p16_03"
+    },
+    {
+     "clip": "pen_grain_lock",
+     "at": 4,
+     "img": "p16_04",
+     "label": {
+      "ur": "چاول فوج کے لیے رکھ لیا گیا",
+      "en": "Rice was stored for the army"
+     },
+     "zoom": 1.35,
+     "fx": 0.85,
+     "fy": 0.4,
+     "from": 2
+    },
+    {
+     "clip": "pen_grain_lock",
+     "at": 5,
+     "img": "p16_05",
+     "zoom": 1.35,
+     "fx": 0.42,
+     "fy": 0.4,
+     "from": 4
+    },
+    {
+     "clip": "pen_registers",
+     "at": 6,
+     "img": "p16_06",
+     "label": {
+      "ur": "ٹیکس: دس فیصد زیادہ",
+      "en": "Tax: ten per cent more"
+     }
+    },
+    {
+     "clip": "pen_grain_lock",
+     "at": 7,
+     "img": "p16_07",
+     "zoom": 1.3,
+     "fx": 0.5,
+     "fy": 0.95,
+     "from": 1
+    },
+    {
+     "ink": "historian",
+     "at": 8,
+     "img": "p16_08",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 8,
+     "img": "p16_09",
+     "on": "آج"
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 9,
+     "img": "p16_10"
+    }
+   ],
+   "mood": "sad",
+   "key": {
+    "en": "The rains failed",
+    "ur": "بارش نہیں ہوئی"
+   },
+   "feel": "سب سے اداس حصہ۔ بہت آہستہ، بغیر غصے کے۔ آخری جملہ دل سے۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بارش"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سوکھ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "خالی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چاول"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "نفع"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دس"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "کتنے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کروڑ"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "غم"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Tea in the sea",
+   "narration_ur": "عجیب بات یہ ہے کہ اتنی دولت کے باوجود کمپنی ڈوبنے لگی۔ اس کے ملازم امیر ہو رہے تھے، اور وہ خود قرض میں تھی۔ اس کے گوداموں میں تقریباً اسی لاکھ کلو چائے پڑی تھی۔ سترہ سو تہتر میں برطانیہ کی حکومت نے اسے قرض دیا، اور اجازت دی کہ یہ چائے امریکہ میں بیچ دو۔ سولہ دسمبر کی رات بوسٹن کی بندرگاہ میں غصے سے بھرے لوگوں نے چائے کی پیٹیاں سمندر میں پھینک دیں۔ یہ امریکہ کی آزادی کی جنگ کی طرف ایک بڑا قدم تھا۔ ایک کمپنی نے دنیا کے دوسرے کنارے پر بھی تاریخ بدل دی تھی۔",
+   "narration_say": "عجیب بات یہ ہے کہ اتنی دولت کے باوجود کمپنی ڈوبنے لگی۔ اس کے ملازم امیر ہو رہے تھے، اور وہ خود قرض میں تھی۔ اس کے گوداموں میں تقریباً اسی لاکھ کلو چائے پڑی تھی۔ سترہ سو تہتر میں برطانیہ کی حکومت نے اسے قرض دیا، اور اجازت دی کہ یہ چائے امریکہ میں بیچ دو۔ سولہ دسمبر کی رات بوسٹن {بَوس-ٹَن} کی بندرگاہ میں غصے سے بھرے لوگوں نے چائے کی پیٹیاں سمندر میں پھینک دیں۔ یہ امریکہ کی آزادی کی جنگ کی طرف ایک بڑا قدم تھا۔ ایک کمپنی نے دنیا کے دوسرے کنارے پر بھی تاریخ بدل دی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The strange thing is that in spite of so much wealth, the Company began to sink.",
+    "Its servants were growing rich, and it was itself in debt.",
+    "About eight million kilos of tea lay in its warehouses.",
+    "In 1773 the British government lent it money, and allowed it to sell this tea in America.",
+    "On the night of 16 December, in Boston harbour, angry people threw the chests of tea into the sea.",
+    "It was a big step towards the American War of Independence.",
+    "One company had changed history on the other side of the world too."
+   ],
+   "shots": [
+    {
+     "search": "East India House",
+     "at": 1,
+     "img": "p17_00",
+     "file": "The Old East India House in Leadenhall Street 1648 to 1726.jpg"
+    },
+    {
+     "clip": "pen_treasure",
+     "at": 2,
+     "img": "p17_01"
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 2,
+     "img": "p17_02",
+     "on": "قرض"
+    },
+    {
+     "search": "Tea",
+     "at": 3,
+     "img": "p17_03"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "London",
+        51.51,
+        -0.12,
+        "United Kingdom"
+       ],
+       [
+        "Boston",
+        42.36,
+        -71.06,
+        "United States"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Tea for America, 1773"
+     },
+     "at": 4,
+     "img": "p17_04"
+    },
+    {
+     "search": "Lord North",
+     "at": 4,
+     "img": "p17_05",
+     "on": "حکومت"
+    },
+    {
+     "clip": "pen_tea_harbour",
+     "at": 5,
+     "img": "p17_06"
+    },
+    {
+     "search": "Boston Tea Party",
+     "at": 5,
+     "img": "p17_07",
+     "on": "پیٹیاں",
+     "file": "Boston Tea Party Currier colored.jpg",
+     "note": {
+      "ur": "بوسٹن ٹی پارٹی، پرانی تصویر",
+      "en": "The Boston Tea Party, old print"
+     }
+    },
+    {
+     "search": "Boston Tea Party",
+     "at": 6,
+     "img": "p17_08",
+     "file": "Boston Tea Party Currier colored.jpg",
+     "crop": [
+      0.5,
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ],
+       [
+        "London",
+        51.51,
+        -0.12,
+        "United Kingdom"
+       ],
+       [
+        "Boston",
+        42.36,
+        -71.06,
+        "United States"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "One company, two sides of the world"
+     },
+     "at": 7,
+     "img": "p17_09"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "A night in Boston",
+    "ur": "بوسٹن کی ایک رات"
+   },
+   "feel": "حیرت کا رنگ۔ امریکہ والا موڑ مزے سے۔ چائے کی پیٹیاں سمندر میں: رفتار تیز۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ڈوبنے"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "قرض"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "چائے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "امریکہ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دسمبر"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "پیٹیاں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "آزادی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کنارے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Bigger than an army",
+   "narration_ur": "پھر ہندوستان کی طاقتیں ایک ایک کر کے گرتی گئیں۔ سترہ سو ننانوے میں میسور کا ٹیپو سلطان اپنے ہی قلعے میں لڑتے ہوئے مارا گیا۔ اٹھارہ سو تین میں دہلی، اٹھارہ سو اٹھارہ میں مرہٹے، اٹھارہ سو تینتالیس میں سندھ، اور اٹھارہ سو انچاس میں پنجاب۔ ایک وقت ایسا آیا کہ کمپنی کی فوج میں دو لاکھ ساٹھ ہزار سپاہی تھے۔ یہ خود برطانیہ کی فوج سے تقریباً دگنی تھی۔ اور اس کے زیادہ تر سپاہی ہندوستانی تھے۔ کمپنی گنگا کے علاقے میں افیون اگواتی تھی، اور وہ چین میں بکتی تھی۔ چین نے روکا، تو وہاں بھی جنگ ہو گئی۔",
+   "narration_say": "پھر ہندوستان کی طاقتیں ایک ایک کر کے گرتی گئیں۔ سترہ سو ننانوے میں میسور {مَے-سور} کا ٹیپو {ٹی-پو} سلطان اپنے ہی قلعے میں لڑتے ہوئے مارا گیا۔ اٹھارہ سو تین میں دہلی، اٹھارہ سو اٹھارہ میں مرہٹے، اٹھارہ سو تینتالیس میں سندھ، اور اٹھارہ سو انچاس میں پنجاب۔ ایک وقت ایسا آیا کہ کمپنی کی فوج میں دو لاکھ ساٹھ ہزار سپاہی تھے۔ یہ خود برطانیہ کی فوج سے تقریباً دگنی تھی۔ اور اس کے زیادہ تر سپاہی ہندوستانی تھے۔ کمپنی گنگا کے علاقے میں افیون اگواتی تھی، اور وہ چین میں بکتی تھی۔ چین نے روکا، تو وہاں بھی جنگ ہو گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Then the powers of India fell one after another.",
+    "In 1799 Tipu Sultan of Mysore was killed fighting in his own fort.",
+    "Delhi in 1803, the Marathas in 1818, Sindh in 1843, and the Punjab in 1849.",
+    "A time came when the Company's army had 260,000 soldiers.",
+    "That was about twice the size of Britain's own army.",
+    "And most of its soldiers were Indians.",
+    "The Company had opium grown in the Ganges region, and it was sold in China.",
+    "When China tried to stop it, there was a war there too."
+   ],
+   "shots": [
+    {
+     "clip": "pen_kingdom_falls",
+     "at": 1,
+     "img": "p18_00"
+    },
+    {
+     "search": "Tipu Sultan",
+     "at": 2,
+     "img": "p18_01"
+    },
+    {
+     "search": "Siege of Seringapatam (1799)",
+     "at": 2,
+     "img": "p18_02",
+     "on": "لڑتے",
+     "file": "Sir David Baird Discovering Body of Tipu Sultan.jpg",
+     "note": {
+      "ur": "ٹیپو سلطان، پرانی پینٹنگ",
+      "en": "Tipu Sultan, old painting"
+     }
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ],
+       [
+        "Pune",
+        18.52,
+        73.86,
+        "India"
+       ],
+       [
+        "Hyderabad (Sindh)",
+        25.39,
+        68.37,
+        "Pakistan"
+       ],
+       [
+        "Lahore",
+        31.55,
+        74.34,
+        "Pakistan"
+       ]
+      ],
+      "routes": "none",
+      "title": "1803, 1818, 1843, 1849"
+     },
+     "at": 3,
+     "img": "p18_03"
+    },
+    {
+     "clip": "pen_sepoy_line",
+     "at": 4,
+     "img": "p18_04"
+    },
+    {
+     "search": "Presidency armies",
+     "at": 5,
+     "img": "p18_05",
+     "file": "SiegeOfCuddalore1783.jpg",
+     "crop": [
+      0.35,
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "clip": "pen_sepoy_line",
+     "at": 6,
+     "img": "p18_06",
+     "label": {
+      "ur": "زیادہ تر ہندوستانی",
+      "en": "Most of them Indian"
+     },
+     "from": 4
+    },
+    {
+     "search": "Opium",
+     "at": 7,
+     "img": "p18_07",
+     "file": "A busy stacking room in the opium factory at Patna, India. L Wellcome V0019154.jpg",
+     "note": {
+      "ur": "پٹنہ کا افیون گودام، پرانی تصویر",
+      "en": "Opium store at Patna, old print"
+     }
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kolkata",
+        22.57,
+        88.36,
+        "India"
+       ],
+       [
+        "Guangzhou",
+        23.13,
+        113.26,
+        "China"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Opium for China"
+     },
+     "at": 8,
+     "img": "p18_08"
+    },
+    {
+     "search": "First Opium War",
+     "at": 8,
+     "img": "p18_09",
+     "on": "جنگ"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "260,000 soldiers",
+    "ur": "دو لاکھ ساٹھ ہزار سپاہی"
+   },
+   "feel": "آواز بڑی ہوتی جائے۔ سال اور نام صاف صاف۔ 'زیادہ تر ہندوستانی' پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ایک"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ٹیپو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دہلی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پنجاب"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ساٹھ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "دگنی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ہندوستانی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "افیون"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چین"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The last account book",
+   "narration_ur": "مئی اٹھارہ سو ستاون میں کمپنی کے اپنے ہی سپاہی اس کے خلاف اٹھ کھڑے ہوئے۔ انہوں نے دہلی میں بوڑھے بادشاہ بہادر شاہ ظفر کو اپنا سردار مانا۔ بڑی خونریزی کے بعد انگریزوں نے دہلی واپس لی، اور بادشاہ کو قید کر کے رنگون بھیج دیا۔ اٹھارہ سو اٹھاون میں ملکہ کی حکومت نے ہندوستان کمپنی کے ہاتھ سے لے لیا۔ لندن کا وہ بڑا دفتر بھی گرا دیا گیا۔ اور یکم جون اٹھارہ سو چوہتر کو کمپنی ہمیشہ کے لیے ختم ہو گئی۔ نہ کوئی جنگ، نہ کوئی جنازہ، بس حساب کی ایک کتاب بند ہو گئی۔",
+   "narration_say": "مئی اٹھارہ سو ستاون میں کمپنی کے اپنے ہی سپاہی اس کے خلاف اٹھ کھڑے ہوئے۔ انہوں نے دہلی میں بوڑھے بادشاہ بہادر شاہ ظفر کو اپنا سردار مانا۔ بڑی خونریزی کے بعد انگریزوں نے دہلی واپس لی، اور بادشاہ کو قید کر کے رنگون {رَن-گُون} بھیج دیا۔ اٹھارہ سو اٹھاون میں ملکہ کی حکومت نے ہندوستان کمپنی کے ہاتھ سے لے لیا۔ لندن کا وہ بڑا دفتر بھی گرا دیا گیا۔ اور یکم جون اٹھارہ سو چوہتر کو کمپنی ہمیشہ کے لیے ختم ہو گئی۔ نہ کوئی جنگ، نہ کوئی جنازہ، بس حساب کی ایک کتاب بند ہو گئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In May 1857 the Company's own soldiers rose against it.",
+    "In Delhi they took the old emperor Bahadur Shah Zafar as their leader.",
+    "After great bloodshed the British took Delhi back, and sent the emperor to Rangoon as a prisoner.",
+    "In 1858 the Queen's government took India out of the Company's hands.",
+    "The great office in London was pulled down too.",
+    "And on 1 June 1874 the Company came to an end for ever.",
+    "No battle, no funeral; only an account book was closed."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Meerut",
+        28.98,
+        77.71,
+        "India"
+       ],
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "May 1857"
+     },
+     "at": 1,
+     "img": "p19_00"
+    },
+    {
+     "clip": "pen_sepoy_line",
+     "at": 1,
+     "img": "p19_01",
+     "on": "سپاہی",
+     "from": 1
+    },
+    {
+     "search": "Bahadur Shah Zafar",
+     "at": 2,
+     "img": "p19_02"
+    },
+    {
+     "search": "Red Fort",
+     "at": 2,
+     "img": "p19_03",
+     "on": "سردار"
+    },
+    {
+     "search": "Bahadur Shah Zafar",
+     "at": 3,
+     "img": "p19_04",
+     "file": "\"Capture of the King of Delhi by Captain Hodson\".jpg",
+     "note": {
+      "ur": "بہادر شاہ ظفر کی گرفتاری، ۱۸۵۷ء",
+      "en": "Bahadur Shah Zafar is taken, 1857"
+     }
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Delhi",
+        28.61,
+        77.21,
+        "India"
+       ],
+       [
+        "Yangon",
+        16.87,
+        96.2,
+        "Myanmar"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "To Rangoon"
+     },
+     "at": 3,
+     "img": "p19_05",
+     "on": "رنگون"
+    },
+    {
+     "search": "Queen Victoria",
+     "at": 4,
+     "img": "p19_06"
+    },
+    {
+     "search": "East India House",
+     "at": 5,
+     "img": "p19_07",
+     "file": "Anonymous - A View of the East-India House, Leadenhall Street, London - B1977.14.17469 - Yale Center for British Art.jpg",
+     "note": {
+      "ur": "یہ عمارت بھی گرا دی گئی",
+      "en": "This building was pulled down too"
+     }
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 6,
+     "img": "p19_08"
+    },
+    {
+     "clip": "pen_registers",
+     "at": 7,
+     "img": "p19_09",
+     "from": 5
+    }
+   ],
+   "mood": "sad",
+   "key": {
+    "en": "The end of the Company",
+    "ur": "کمپنی کا خاتمہ"
+   },
+   "feel": "ظفر کا ذکر احترام اور اداسی سے۔ آخر میں بہت سادہ، ٹھنڈی آواز۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مئی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اپنے"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "ظفر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "رنگون"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ملکہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "گرا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "جون"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "جنازہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "How did a shop win?",
+   "narration_ur": "تو ہزاروں میل دور کی ایک دکان جیت کیسے گئی؟ پہلی وجہ: ہندوستان کے حاکم ایک دوسرے سے لڑ رہے تھے، اور کمپنی ہر لڑائی میں کسی ایک کا ساتھ دیتی تھی۔ دوسری وجہ تھی پیسہ۔ ہندوستان کے اپنے ساہوکاروں نے کمپنی کو قرض دیا، کیونکہ وہ قرض وقت پر واپس کرتی تھی۔ تیسری وجہ: اس کی فوج ہندوستانی تھی، مگر تنخواہ وقت پر ملتی تھی، اس لیے وفادار کمپنی کی تھی۔ اور تھامس رو کا وہ مشورہ یاد ہے؟ اس کی بات نہیں مانی گئی، اور اس کی قیمت کروڑوں لوگوں نے چکائی۔ اور بنگال کا سودا ایک سفید، اور ایک لال کاغذ پر ہوا تھا۔",
+   "narration_say": "تو ہزاروں میل دور کی ایک دکان جیت کیسے گئی؟ پہلی وجہ: ہندوستان کے حاکم ایک دوسرے سے لڑ رہے تھے، اور کمپنی ہر لڑائی میں کسی ایک کا ساتھ دیتی تھی۔ دوسری وجہ تھی پیسہ۔ ہندوستان کے اپنے ساہوکاروں نے کمپنی کو قرض دیا، کیونکہ وہ قرض وقت پر واپس کرتی تھی۔ تیسری وجہ: اس کی فوج ہندوستانی تھی، مگر تنخواہ وقت پر ملتی تھی، اس لیے وفادار کمپنی کی تھی۔ اور تھامس رو کا وہ مشورہ یاد ہے؟ اس کی بات نہیں مانی گئی، اور اس کی قیمت کروڑوں لوگوں نے چکائی۔ اور بنگال کا سودا ایک سفید، اور ایک لال کاغذ پر ہوا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So how did a shop from thousands of miles away win?",
+    "First: the rulers of India were fighting each other, and in every fight the Company took somebody's side.",
+    "The second reason was money.",
+    "India's own bankers lent to the Company, because it paid its debts on time.",
+    "Third: its army was Indian, but it was paid on time, so it was loyal to the Company.",
+    "And do you remember the advice of Thomas Roe?",
+    "He was not listened to, and tens of millions of people paid the price.",
+    "And the deal for Bengal had been made on one white, and one red paper."
+   ],
+   "shots": [
+    {
+     "search": "East India House",
+     "at": 1,
+     "img": "p20_00",
+     "file": "The Old East India House in Leadenhall Street 1648 to 1726.jpg"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 2,
+     "img": "p20_01"
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 2,
+     "img": "p20_02",
+     "on": "ساتھ"
+    },
+    {
+     "clip": "pen_treasure",
+     "at": 3,
+     "img": "p20_03"
+    },
+    {
+     "clip": "pen_debt_scale",
+     "at": 4,
+     "img": "p20_04"
+    },
+    {
+     "clip": "pen_sepoy_line",
+     "at": 5,
+     "img": "p20_05",
+     "from": 3
+    },
+    {
+     "search": "Thomas Roe",
+     "at": 6,
+     "img": "p20_06"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 6,
+     "img": "p20_07",
+     "on": "مشورہ"
+    },
+    {
+     "clip": "pen_grain_lock",
+     "at": 7,
+     "img": "p20_08",
+     "zoom": 1.2,
+     "fx": 0.5,
+     "fy": 0.9
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 8,
+     "img": "p20_09",
+     "from": 6.8
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Three reasons",
+    "ur": "تین وجہیں"
+   },
+   "feel": "سمجھانے والا انداز۔ ہر وجہ کے بعد رکیں۔ آخر میں لال کاغذ پر واپس، راز کی طرح۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "کیسے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پہلی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "ساتھ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دوسری"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ساہوکاروں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیسری"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "وفادار"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مشورہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "قیمت"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "لال"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Next videos",
+   "narration_ur": "تو یہ تھی ایسٹ انڈیا کمپنی: ایک دکان، آم کا ایک باغ، اور ایک جھوٹا کاغذ۔ آپ کے خیال میں بنگال کس نے ہارا: نواب نے، میر جعفر نے، یا آپس کی لڑائیوں نے؟ کمنٹ میں لکھیں، احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ اگلی ویڈیو ایک ایسے شہر کی ہے، جس کی دیواریں ایک ہزار سال سے کھڑی تھیں۔ پھر ایک صبح اس کے پہرے داروں نے دیکھا کہ دشمن کے جہاز پہاڑی کے اوپر سے آ رہے ہیں۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_say": "تو یہ تھی ایسٹ انڈیا کمپنی: ایک دکان، آم کا ایک باغ، اور ایک جھوٹا کاغذ۔ آپ کے خیال میں بنگال کس نے ہارا: نواب نے، میر جعفر نے، یا آپس کی لڑائیوں نے؟ کمنٹ میں لکھیں، احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ اگلی ویڈیو ایک ایسے شہر کی ہے، جس کی دیواریں ایک ہزار سال سے کھڑی تھیں۔ پھر ایک صبح اس کے پہرے داروں نے دیکھا کہ دشمن کے جہاز پہاڑی کے اوپر سے آ رہے ہیں۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So that was the East India Company: a shop, a mango grove, and a false paper.",
+    "Who do you think lost Bengal: the Nawab, Mir Jafar, or the quarrels among the rulers?",
+    "Write in the comments, respectfully, without insulting any people or religion.",
+    "The next video is about a city whose walls had stood for a thousand years.",
+    "Then one morning its watchmen saw enemy ships coming over a hill.",
+    "If you liked the video, subscribe to the channel, press the bell, and send it to your friends.",
+    "We will meet again on Tareekh Ki Kahani, goodbye."
+   ],
+   "shots": [
+    {
+     "search": "East Indiaman",
+     "at": 1,
+     "img": "p21_00",
+     "file": "Thomas Luny (1759-1837) - The East Indiaman ‘Hindustan’ in a Breeze - BHC3405 - Royal Museums Greenwich.jpg"
+    },
+    {
+     "clip": "pen_mango_grove",
+     "at": 1,
+     "img": "p21_01",
+     "on": "آم"
+    },
+    {
+     "clip": "pen_two_papers",
+     "at": 1,
+     "img": "p21_02",
+     "on": "جھوٹا",
+     "from": 7.6
+    },
+    {
+     "clip": "pen_turban_feet",
+     "at": 2,
+     "img": "p21_03"
+    },
+    {
+     "search": "Mir Jafar",
+     "at": 2,
+     "img": "p21_04",
+     "on": "جعفر",
+     "file": "Robert Clive and Mir Jafar after the Battle of Plassey, 1757 by Francis Hayman.jpg",
+     "crop": [
+      0.68,
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 3,
+     "img": "p21_05"
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 4,
+     "img": "p21_06"
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 5,
+     "img": "p21_07",
+     "label": {
+      "ur": "اگلی ویڈیو: قسطنطنیہ، ۱۴۵۳",
+      "en": "Next: Constantinople, 1453"
+     }
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 6,
+     "img": "p21_08",
+     "label": {
+      "ur": "سبسکرائب کریں • گھنٹی دبائیں",
+      "en": "SUBSCRIBE  •  BELL"
+     }
+    },
+    {
+     "clip": "pen_trade_ship",
+     "at": 7,
+     "img": "p21_09"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Next videos",
+    "ur": "اگلی ویڈیوز"
+   },
+   "feel": "گرمجوشی سے۔ اگلی ویڈیو کا اشارہ راز بھری آواز میں۔ سبسکرائب پر مسکراہٹ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دکان"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "ہارا"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دیواریں"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "پہاڑی"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "سبسکرائب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خدا"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The Fake Treaty That Won Bengal #Shorts",
+   "ur": "لال کاغذ: وہ جھوٹا معاہدہ",
+   "scenes": [
+    {
+     "long": {
+      "scene": 9,
+      "from": 1,
+      "to": 3
+     },
+     "text_on_screen": "Two treaties",
+     "clip": "pen_two_papers",
+     "fx": 0.3
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "The red paper is fake",
+     "clip": "pen_two_papers",
+     "fx": 0.72
+    },
+    {
+     "long": {
+      "scene": 13,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "You will get nothing",
+     "clip": "pen_lonely",
+     "fx": 0.5
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "How a Shop Took Over India #Shorts",
+   "ur": "ایک دکان ہندوستان کی مالک بن گئی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 2,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "London, 1600",
+     "clip": "pen_london_shop",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 2,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "Not a government",
+     "clip": "pen_london_shop",
+     "fx": 0.3
+    },
+    {
+     "long": {
+      "scene": 2,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "Nobody imagined it",
+     "clip": "pen_trade_ship",
+     "fx": 0.45
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "The Painting Where England's King Stands in the Corner #Shorts",
+   "ur": "تصویر کے کونے میں انگلستان کا بادشاہ",
+   "scenes": [
+    {
+     "long": {
+      "scene": 3,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "Asking for permission",
+     "ink": "robe",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 3,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "Look in the corner",
+     "ink": "throne",
+     "fx": 0.5
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The English Begged Aurangzeb for Pardon #Shorts",
+   "ur": "جب انگریزوں نے اورنگزیب سے معافی مانگی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 4,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "War on the Mughals",
+     "clip": "pen_cannon_fire",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 4,
+      "from": 7,
+      "to": 10
+     },
+     "text_on_screen": "On their knees",
+     "clip": "pen_court_trial",
+     "fx": 0.72
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "50,000 Soldiers Who Never Moved #Shorts",
+   "ur": "پچاس ہزار کی فوج، جو ہلی ہی نہیں",
+   "scenes": [
+    {
+     "long": {
+      "scene": 10,
+      "from": 1,
+      "to": 4
+     },
+     "text_on_screen": "3,000 against 50,000",
+     "clip": "pen_mango_grove",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "They only watched",
+     "clip": "pen_armies_face",
+     "fx": 0.28
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "A deal, not a battle",
+     "clip": "pen_silver_boats",
+     "fx": 0.3
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Nawab Threw His Turban at His Feet #Shorts",
+   "ur": "نواب نے پگڑی قدموں میں ڈال دی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 11,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "The rain begins",
+     "clip": "pen_rain_powder",
+     "fx": 0.85
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "The turban",
+     "clip": "pen_turban_feet",
+     "fx": 0.4
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "He left on a camel",
+     "clip": "pen_lonely",
+     "fx": 0.5
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Locked Room of Calcutta: What Is True? #Shorts",
+   "ur": "کلکتہ کی بند کوٹھری: سچ کیا ہے؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 7,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "One small room",
+     "clip": "pen_dungeon",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 7,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "146 or fewer?",
+     "clip": "pen_old_book",
+     "fx": 0.5
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Tea in the Sea: Bengal's Company and America #Shorts",
+   "ur": "چائے سمندر میں کیوں پھینکی گئی؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 17,
+      "from": 2,
+      "to": 4
+     },
+     "text_on_screen": "Eight million kilos of tea",
+     "clip": "pen_trade_ship",
+     "fx": 0.4
+    },
+    {
+     "long": {
+      "scene": 17,
+      "from": 4,
+      "to": 6
+     },
+     "text_on_screen": "A night in Boston",
+     "clip": "pen_tea_harbour",
+     "fx": 0.4
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "They Raised the Tax During a Famine #Shorts",
+   "ur": "قحط میں بھی ٹیکس بڑھا دیا گیا",
+   "scenes": [
+    {
+     "long": {
+      "scene": 16,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "The rains failed",
+     "clip": "pen_ash_year",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "The rice was locked away",
+     "clip": "pen_grain_lock",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 6,
+      "to": 7
+     },
+     "text_on_screen": "How many died?",
+     "clip": "pen_grain_lock",
+     "fx": 0.25
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "Three Reasons the Company Won India #Shorts",
+   "ur": "کمپنی جیت کیسے گئی؟ تین وجہیں",
+   "scenes": [
+    {
+     "long": {
+      "scene": 20,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "They fought each other",
+     "clip": "pen_armies_face",
+     "fx": 0.28
+    },
+    {
+     "long": {
+      "scene": 20,
+      "from": 2,
+      "to": 4
+     },
+     "text_on_screen": "Money",
+     "clip": "pen_debt_scale",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 20,
+      "from": 4,
+      "to": 5
+     },
+     "text_on_screen": "Pay on time",
+     "clip": "pen_sepoy_line",
+     "fx": 0.4
+    }
+   ],
+   "cover": 2
+  }
+ ]
+}

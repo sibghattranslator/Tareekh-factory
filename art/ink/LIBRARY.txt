@@ -89,4 +89,20 @@ pen_wazir_call       commander on foot stops runaways      pen_refugees       ti
 pen_hill_grief       lonely man below a hill temple        pen_trade_ship     European merchant ship (East India Company)
 pen_plan_1761        PLAN of Panipat 1761 (never flip)
 
+NEW SCENES OF tk022 (art\hand22.py)
+pen_two_papers       white treaty and red treaty, the red signature is forged (words inside: never flip)
+pen_london_shop      merchants in London sign a royal paper            pen_mango_grove    soldiers wait behind a bank in a mango grove
+pen_rain_powder      rain: covered powder and wet powder               pen_turban_feet    a ruler's turban lies at his commander's feet
+pen_silver_boats     boats full of treasure chests on a river          pen_grain_lock     famine: locked grain store, empty bowls
+pen_tea_harbour      night harbour, tea chests fly into the sea        pen_sepoy_line     Indian soldiers in red coats march
+pen_plan_1757        PLAN of Plassey 1757 (never flip)
+
+NEW SCENES OF tk023 (art\hand23.py)
+pen_chain_walls      the great walls of Constantinople, moat, dome     pen_iron_chain     giant chain across a harbour
+pen_ships_hill       ships pulled over a hill by oxen and men          pen_great_gun      giant bronze cannon pulled by oxen
+pen_wall_breaks      a stone ball breaks a tower (hit at second 2)     pen_night_repair   people fill a broken wall at night
+pen_throat_fort      fort on a strait, a ship is sunk (second 4.5)     pen_sultan_sea     sultan on a horse in the waves
+pen_tunnel_fight     two tunnels under a wall                          pen_moon_city      eclipse of the moon over the city
+pen_empty_palace     spider web and owl in a ruined hall               pen_plan_1453      PLAN of the siege with the ships' road (never flip)
+
 Other moving scenes (the name says what they show): pen_armies_face, pen_army_march, pen_battle, pen_big_army, pen_captives, pen_caravan, pen_carved_doors, pen_cavalry, pen_city_burning, pen_court_trial, pen_desert_army, pen_deserters, pen_elephants, pen_empty_throne, pen_few_men, pen_fleet, pen_fortress_attack, pen_funeral, pen_golden_city, pen_king_throne, pen_kingdom_falls, pen_landing, pen_letter, pen_lonely, pen_messenger, pen_mystery, pen_night_camp, pen_old_book, pen_retreat, pen_riderless, pen_robe_gift, pen_scouts, pen_scribe, pen_speech, pen_temple_sea, pen_temple_siege, pen_tomb_doors, pen_tower_lord, pen_treasure, pen_two_commanders, pen_village

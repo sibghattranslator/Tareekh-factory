@@ -1,0 +1,84 @@
+TK023 - UPLOAD DETAILS  (topic: The conquest of Constantinople, 1453)
+===========================================================
+
+TITLE (best, already used as the file name)
+Constantinople 1453: Ships Over a Hill – क़ुस्तुन्तुनिया की फ़तह – فتح قسطنطنیہ
+
+OTHER TITLE OPTIONS
+2. He Moved His Fleet Over a Mountain | Constantinople 1453 – فتح قسطنطنیہ
+3. Sultan Mehmed Fatih and the Ships on Dry Land – Full Story in Urdu/Hindi
+4. جہاز پہاڑی پر: سلطان محمد فاتح اور قسطنطنیہ کی پوری کہانی
+
+THUMBNAIL
+tk023_thumbnail.jpg  (a ship with an open sail on dry land; words: جہاز پہاڑی پر)
+
+DESCRIPTION  (paste; replace the CHAPTERS block with the file tk023_chapters.txt made by RENDER)
+-----------------------------------------------------------
+22 اپریل 1453 کی صبح۔ قسطنطنیہ کے پہرے داروں نے دیکھا کہ دشمن کے جہاز پہاڑی کے اوپر سے آ رہے ہیں۔ بندرگاہ پر لوہے کی زنجیر تھی، سمندر کا راستہ بند تھا، اور سلطان صرف اکیس سال کا تھا۔
+
+اس ویڈیو میں: ہزار سال پرانی دیواریں، سلطان محمد فاتح، گلا کاٹنے والا قلعہ، اوربان کی توپ، خشکی پر جہاز، زمین کے نیچے کی جنگ، انتیس مئی کا آخری حملہ، اور شہر کے لوگوں کے ساتھ کیا ہوا۔ دونوں طرف کے گواہوں کی کتابوں سے۔
+
+The morning of 22 April 1453. The guards of Constantinople see enemy ships coming over a hill. This is the story of the siege of 1453 from the books of both sides: the thousand-year-old walls, the cannon of Orban, the ships on dry land, the war under the ground, and the last night.
+
+सुल्तान मोहम्मद फ़ातेह और क़ुस्तुन्तुनिया की फ़तह 1453 की पूरी कहानी।
+
+CHAPTERS
+(paste from tk023_chapters.txt)
+
+SOURCES (main)
+- Fall of Constantinople (Wikipedia, with Runciman, Norwich, Nicol, Crowley, Nicolle)
+- Nicolo Barbaro, Diary of the Siege of Constantinople
+- Kritovoulos, History of Mehmed the Conqueror (De Re Militari)
+- Tursun Beg, The History of Mehmed the Conqueror
+- Musnad Ahmad 18957; al-Hakim 8300: scholars differ about its grade (IslamWeb fatwa 290122)
+
+#Constantinople #MehmedFatih #OttomanEmpire #TareekhKiKahani #History
+
+TAGS (15)
+constantinople 1453, fatah e constantinople, fateh qustuntunia, sultan muhammad fateh, sultan mehmed fatih, ottoman empire history in urdu, usmani saltanat, ships over land 1453, hagia sophia, orban cannon, istanbul history, islamic history in urdu, fall of constantinople, tareekh ki kahani, history urdu hindi
+
+PINNED COMMENT
+آپ کو کس بات نے سب سے زیادہ حیران کیا: توپ نے، خشکی پر چلتے جہازوں نے، یا شہر والوں کی ہمت نے؟ احترام کے ساتھ لکھیں۔
+Main sources: Barbaro, Kritovoulos, Tursun Beg, Runciman, Crowley. Full list in the description.
+
+SUBTITLES TO UPLOAD (YouTube Studio > Subtitles > Add language)
+- Urdu: tk023_subtitles_Urdu.srt
+- English: tk023_subtitles_English.srt
+
+SHORTS (10, cut from the long recording; made by RENDER_ONE.bat; covers: tk023_short1_cover.jpg ... tk023_short10_cover.jpg)
+The cover is also the first half second of every Short: on the phone choose that first moment as the cover.
+1. He Moved Ships Over a Mountain #Shorts  |  جہاز پہاڑی پر چڑھا دیے  |  day 1 13:00
+2. The Morning the Guards Saw Ships on a Hill #Shorts  |  وہ صبح، جب جہاز پہاڑی پر نظر آئے  |  day 1 15:00
+3. The Cannon Pulled by 60 Oxen #Shorts  |  ساٹھ بیلوں سے کھینچی جانے والی توپ  |  day 1 17:00
+4. A Fortress Called the Throat-Cutter #Shorts  |  گلا کاٹنے والا قلعہ  |  day 2 11:00
+5. The Secret Number: 4,773 Men #Shorts  |  وہ گنتی، جو راز رکھی گئی  |  day 2 21:00
+6. The Sultan Rode His Horse Into the Sea #Shorts  |  سلطان نے گھوڑا سمندر میں ڈال دیا  |  day 3 11:00
+7. War Under the Ground #Shorts  |  زمین کے نیچے کی جنگ  |  day 3 21:00
+8. They Came Back to a Doomed City #Shorts  |  وہ بچ سکتے تھے، مگر واپس آئے  |  day 4 11:00
+9. How Did the Last Emperor of Rome Die? #Shorts  |  روم کا آخری شہنشاہ کیسے مرا؟  |  day 4 21:00
+10. The Spider in Caesar's Palace #Shorts  |  قیصر کے محل میں مکڑی  |  day 5 11:00
+(DAILY_2_PUBLISH.bat sets these titles, descriptions and times by itself. Day 1 = the day of the long video.)
+
+FACT-CHECK TABLE
+Claim | Source | Confidence
+Mehmed born 1432, first sultan 1444-46, again 1451 at 19, 21 at the conquest | Wikipedia | high
+Rumeli Hisari 1452, Bogazkesen | Wikipedia (Norwich) | high
+Venetian ship sunk November 1452 | Crowley; Runciman | high (not opened again on 30 Dec 2026)
+Orban: cannon cast at Edirne in three months, 27 feet, 600-pound stone over a mile, 60 oxen, 400 men, three hours to reload | Wikipedia (Runciman, Norwich) | high; the walls of Babylon sentence is from Doukas
+4,773 Greeks counted by Sphrantzes; about 7-8,000 defenders; 50-80,000 Ottomans | Wikipedia | high, range given
+Giustiniani with 700 men, January 1453 | Wikipedia | high
+20 April: four ships reach the harbour; Baltoghlu whipped | Wikipedia | high
+22 April: road of greased logs across Galata, ships behind the chain | Wikipedia (Norwich); Kritovoulos; Barbaro | high
+Number of ships: sources give about 67 to 80 | Stanton; Barbaro; Kritovoulos | the script says "about seventy, some fewer, some more"
+Night attack on the ships betrayed | Vasiliev | high
+Mines mid-May; John (Johannes) Grant's counter-mines | Wikipedia | high
+Partial eclipse 22 May; fog four days later | Wikipedia (Kritovoulos) | high
+Constantine's answer to the offer | Wikipedia | high
+Assault after midnight 29 May; Giustiniani wounded | Wikipedia | high
+Hasan of Ulubat first with the banner | Turkish tradition | the script calls it a tradition
+Death of Constantine unknown | Wikipedia (Nicolle) | high; two accounts given
+About 4,000 dead, about 30,000 captives | Wikipedia | high
+Plunder stopped on the first day | Wikipedia (Runciman) "reportedly" | the script says "according to several books"
+Persian verse of the spider and the owl | Tursun Beg; Runciman | medium-high, "it is said"
+Hadith: Musnad Ahmad; al-Hakim and al-Dhahabi sahih, al-Albani and al-Arna'ut weak | IslamWeb | high; both opinions given
+Gennadius patriarch; Hagia Sophia a mosque; people brought to the city, some by order | Wikipedia; Inalcik | high

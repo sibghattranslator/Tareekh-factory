@@ -45,6 +45,10 @@ tk020 | roadmap 35a | Second Battle of Panipat 1556 – पानीपत क�
 
 tk021 | roadmap 44 | Third Battle of Panipat 1761 – पानीपत की तीसरी जंग – پانی پت کی تیسری جنگ | 2026-12-30
 
+tk022 | new order | The East India Company 1600-1874 – ईस्ट इंडिया कंपनी – ایسٹ انڈیا کمپنی | 2026-12-30
+
+tk023 | Islamic | The conquest of Constantinople 1453 (Sultan Mehmed Fatih) – क़ुस्तुन्तुनिया की फ़तह – فتح قسطنطنیہ | 2026-12-30
+
 PRIORITY LIST (user, 2026-12-09): Mahmud of Ghazni and ALL the Panipat battles must be in the queue. Order (2 region, then 1 Islamic):
   tk017 Mahmud of Ghazni - facts vs myths (roadmap 19)
   tk018 First Battle of Panipat (1526) - Babur vs Ibrahim Lodi (roadmap 30)
@@ -53,4 +57,4 @@ PRIORITY LIST (user, 2026-12-09): Mahmud of Ghazni and ALL the Panipat battles m
   tk021 Third Battle of Panipat (1761) - Durranis vs Marathas (roadmap 44)
   then East India Company, Third Anglo-Afghan War, etc.
 
-NEXT: tk022 = East India Company (promised at the end of tk021), then an Islamic video, then the Third Anglo-Afghan War
+NEXT: tk024 = the Third Anglo-Afghan War, 1919 (promised at the end of tk023), then one more video of our region, then an Islamic video

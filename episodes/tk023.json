@@ -1,0 +1,3361 @@
+{
+ "id": "tk023",
+ "format": 2,
+ "style": "pen",
+ "music": "persia",
+ "title": "Constantinople 1453: Ships Over a Hill – क़ुस्तुन्तुनिया की फ़तह – فتح قسطنطنیہ",
+ "thumb_text": "Constantinople 1453",
+ "thumb_ur": "جہاز پہاڑی پر",
+ "thumb_sub": "The Sultan who moved a fleet by land",
+ "scenes": [
+  {
+   "text_on_screen": "22 April 1453, morning",
+   "narration_ur": "بائیس اپریل چودہ سو ترپن، صبح کا وقت۔ شہر کی دیوار پر کھڑے پہرے دار اپنی بندرگاہ کو دیکھ رہے ہیں۔ بندرگاہ کے منہ پر لوہے کی ایک بہت بڑی زنجیر ہے، اور دشمن کا کوئی جہاز اسے پار نہیں کر سکا۔ یہاں وہ خود کو محفوظ سمجھتے ہیں۔ پھر پیچھے سے ڈھول اور شور کی آواز آتی ہے۔ وہ مڑ کر دیکھتے ہیں، اور یقین نہیں آتا: جہاز پہاڑی کے اوپر چل رہے ہیں۔ بادبان کھلے ہوئے ہیں، اور نیچے پانی نہیں، زمین ہے۔ آدمی اور بیل رسوں سے انہیں کھینچ رہے ہیں۔ یہ حکم اکیس سال کے ایک نوجوان نے دیا تھا۔ وہ کون تھا، اور اس نے جہازوں کو خشکی پر کیوں چڑھا دیا؟",
+   "narration_say": "بائیس اپریل چودہ سو ترپن، صبح کا وقت۔ شہر کی دیوار پر کھڑے پہرے دار اپنی بندرگاہ کو دیکھ رہے ہیں۔ بندرگاہ کے منہ پر لوہے کی ایک بہت بڑی زنجیر ہے، اور دشمن کا کوئی جہاز اسے پار نہیں کر سکا۔ یہاں وہ خود کو محفوظ سمجھتے ہیں۔ پھر پیچھے سے ڈھول اور شور کی آواز آتی ہے۔ وہ مڑ کر دیکھتے ہیں، اور یقین نہیں آتا: جہاز پہاڑی کے اوپر چل رہے ہیں۔ بادبان کھلے ہوئے ہیں، اور نیچے پانی نہیں، زمین ہے۔ آدمی اور بیل رسوں سے انہیں کھینچ رہے ہیں۔ یہ حکم اکیس سال کے ایک نوجوان نے دیا تھا۔ وہ کون تھا، اور اس نے جہازوں کو خشکی پر کیوں چڑھا دیا؟",
+   "narration_roman": "",
+   "subtitle_en": [
+    "22 April 1453, in the morning.",
+    "Guards on the city wall are looking at their harbour.",
+    "Across the mouth of the harbour lies a giant iron chain, and no enemy ship has been able to pass it.",
+    "Here they believe they are safe.",
+    "Then from behind comes the sound of drums and shouting.",
+    "They turn and look, and cannot believe it: ships are moving over the hill.",
+    "Their sails are open, and beneath them is not water but earth.",
+    "Men and oxen are pulling them with ropes.",
+    "The order had been given by a young man of twenty-one.",
+    "Who was he, and why did he send ships over dry land?"
+   ],
+   "shots": [
+    {
+     "clip": "pen_chain_walls",
+     "at": 1,
+     "img": "p01_00",
+     "label": {
+      "ur": "۲۲ اپریل ۱۴۵۳",
+      "en": "22 April 1453"
+     }
+    },
+    {
+     "search": "Constantinople",
+     "at": 2,
+     "img": "p01_01",
+     "file": "Map of Constantinople, Buondelmonti.jpg",
+     "note": {
+      "ur": "قسطنطنیہ، پندرہویں صدی کا نقشہ",
+      "en": "Constantinople, map of the 15th century"
+     }
+    },
+    {
+     "clip": "pen_iron_chain",
+     "at": 3,
+     "img": "p01_02",
+     "label": {
+      "ur": "لوہے کی زنجیر",
+      "en": "The iron chain"
+     }
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 4,
+     "img": "p01_03",
+     "zoom": 1.2,
+     "fx": 0.7,
+     "fy": 0.4,
+     "from": 4
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 5,
+     "img": "p01_04"
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 6,
+     "img": "p01_05"
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 7,
+     "img": "p01_06",
+     "file": "Conquest of Constantinople, Zonaro.jpg",
+     "note": {
+      "ur": "جہاز خشکی پر، مصور زونارو",
+      "en": "Ships over land, painted by Fausto Zonaro"
+     }
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 8,
+     "img": "p01_07",
+     "zoom": 1.25,
+     "fx": 0.4,
+     "fy": 0.85,
+     "from": 4
+    },
+    {
+     "search": "Mehmed II",
+     "at": 9,
+     "img": "p01_08"
+    },
+    {
+     "clip": "pen_plan_1453",
+     "at": 10,
+     "img": "p01_09",
+     "from": 3
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Ships over a hill",
+    "ur": "پہاڑی پر جہاز"
+   },
+   "feel": "صبح کی خاموشی، دھیمی آواز۔ زنجیر پر زور۔ 'پہاڑی' پر رکیں۔ آخری سوال پر آواز اوپر۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اپریل"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "زنجیر"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "محفوظ"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "شور"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پہاڑی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "بادبان"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بیل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اکیس"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "خشکی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The city of the world",
+   "narration_ur": "یہ قسطنطنیہ تھا، جسے آج استنبول کہتے ہیں۔ ایک طرف یورپ، دوسری طرف ایشیا، اور بیچ میں سمندر۔ گیارہ سو سال سے زیادہ عرصے سے یہ مشرقی روم کی سلطنت کا دارالحکومت تھا، جسے بازنطینی سلطنت بھی کہتے ہیں۔ خشکی کی طرف تین دیواریں تھیں، ایک کے پیچھے ایک۔ اور ان کے آگے پانی کی گہری خندق۔ بیس سے زیادہ بار اس شہر کا گھیرا ہوا۔ لڑ کر صرف ایک بار، بارہ سو چار میں، صلیبی فوج سمندر کی طرف سے اندر گھس سکی تھی۔ مسلمان فوجیں بھی صدیوں پہلے آئی تھیں، اور انہی میں رسول اللہ صلی اللہ علیہ وسلم کے صحابی حضرت ابو ایوب انصاری رضی اللہ عنہ بھی تھے۔ ان کی قبر آج بھی استنبول میں، انہی دیواروں کے باہر ہے۔",
+   "narration_say": "یہ قسطنطنیہ {قُس-طَن-طُ-نی-یہ} تھا، جسے آج استنبول کہتے ہیں۔ ایک طرف یورپ، دوسری طرف ایشیا، اور بیچ میں سمندر۔ گیارہ سو سال سے زیادہ عرصے سے یہ مشرقی روم کی سلطنت کا دارالحکومت تھا، جسے بازنطینی {با-زَن-طی-نی} سلطنت بھی کہتے ہیں۔ خشکی کی طرف تین دیواریں تھیں، ایک کے پیچھے ایک۔ اور ان کے آگے پانی کی گہری خندق۔ بیس سے زیادہ بار اس شہر کا گھیرا ہوا۔ لڑ کر صرف ایک بار، بارہ سو چار میں، صلیبی فوج سمندر کی طرف سے اندر گھس سکی تھی۔ مسلمان فوجیں بھی صدیوں پہلے آئی تھیں، اور انہی میں رسول اللہ صلی اللہ علیہ وسلم کے صحابی حضرت ابو ایوب انصاری {اَ-بُو اَی-یوب اَن-صا-ری} رضی اللہ عنہ بھی تھے۔ ان کی قبر آج بھی استنبول میں، انہی دیواروں کے باہر ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "This was Constantinople, which today is called Istanbul.",
+    "Europe on one side, Asia on the other, and the sea between.",
+    "For more than eleven hundred years it had been the capital of the Eastern Roman Empire, also called the Byzantine Empire.",
+    "On the land side there were three walls, one behind the other.",
+    "And in front of them a deep moat of water.",
+    "More than twenty times this city was besieged.",
+    "Only once, in 1204, had an army fought its way in: the crusaders, from the side of the sea.",
+    "Muslim armies too had come centuries earlier, and among them was the Prophet's companion Hazrat Abu Ayyub al-Ansari, may God be pleased with him.",
+    "His grave is still in Istanbul today, outside those same walls."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ],
+       [
+        "Rome",
+        41.9,
+        12.5,
+        "Italy"
+       ]
+      ],
+      "routes": "none",
+      "title": "Constantinople, today Istanbul"
+     },
+     "at": 1,
+     "img": "p02_00"
+    },
+    {
+     "search": "Constantinople",
+     "at": 2,
+     "img": "p02_01",
+     "file": "Map of Constantinople in Liber insularum Archipelagi (Walters Art Museum).jpg",
+     "note": {
+      "ur": "شہر کا پرانا نقشہ",
+      "en": "Old map of the city"
+     }
+    },
+    {
+     "search": "Hagia Sophia",
+     "at": 3,
+     "img": "p02_02"
+    },
+    {
+     "search": "Constantine the Great",
+     "at": 3,
+     "img": "p02_03",
+     "on": "بازنطینی"
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 4,
+     "img": "p02_04"
+    },
+    {
+     "search": "Walls of Constantinople",
+     "at": 4,
+     "img": "p02_05",
+     "on": "پیچھے",
+     "file": "Walls of Istanbul 06135.jpg",
+     "note": {
+      "ur": "وہی دیواریں، آج",
+      "en": "The same walls today"
+     }
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 5,
+     "img": "p02_06",
+     "zoom": 1.35,
+     "fx": 0.5,
+     "fy": 0.95,
+     "from": 3
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 6,
+     "img": "p02_07",
+     "file": "Siege of Constantinople BnF MS Fr 9087.jpg",
+     "note": {
+      "ur": "شہر کا گھیرا، پندرہویں صدی کی تصویر",
+      "en": "Siege of the city, 15th-century picture"
+     }
+    },
+    {
+     "search": "Fourth Crusade",
+     "at": 7,
+     "img": "p02_08"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Damascus",
+        33.51,
+        36.29,
+        "Syria"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Muslim armies before the walls"
+     },
+     "at": 8,
+     "img": "p02_09"
+    },
+    {
+     "search": "Eyüp Sultan Mosque",
+     "at": 8,
+     "img": "p02_10",
+     "on": "انصاری"
+    },
+    {
+     "search": "Eyüp Sultan Mosque",
+     "at": 9,
+     "img": "p02_11"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "A thousand years of walls",
+    "ur": "ہزار سال کی دیواریں"
+   },
+   "feel": "استاد کی طرح۔ دیواروں کی گنتی صاف صاف۔ ایوب انصاری رضی اللہ عنہ کا نام احترام سے، آہستہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قسطنطنیہ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "یورپ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گیارہ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "تین"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "خندق"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "بیس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ایک"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "انصاری"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "دیواروں"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Who tells this story?",
+   "narration_ur": "یہ کہانی ہمیں دونوں طرف کے لوگوں نے سنائی ہے۔ شہر کے اندر وینس کا ایک ڈاکٹر تھا، نکولو باربارو، جو ہر دن کی ڈائری لکھ رہا تھا۔ باہر سلطان کی طرف سے طورسون بیگ نے لکھا، اور بعد میں ایک یونانی مؤرخ کریتوولس نے بھی۔ مسند احمد میں ایک روایت بھی ہے کہ قسطنطنیہ ضرور فتح ہوگا، اور اس کا امیر کیا ہی اچھا امیر ہوگا۔ کچھ محدثین نے اسے صحیح کہا ہے، اور کچھ نے اس کی سند کو کمزور۔ ہم فیصلہ نہیں کرتے، مگر یہ سچ ہے کہ مسلمان صدیوں سے اس شہر کا خواب دیکھتے آئے تھے۔ اور جہاں کتابیں الگ الگ بات کہتی ہیں، وہاں ہم آپ کو دونوں باتیں بتائیں گے۔",
+   "narration_say": "یہ کہانی ہمیں دونوں طرف کے لوگوں نے سنائی ہے۔ شہر کے اندر وینس کا ایک ڈاکٹر تھا، نکولو باربارو {نِ-کو-لو بار-با-رو}، جو ہر دن کی ڈائری لکھ رہا تھا۔ باہر سلطان کی طرف سے طورسون بیگ {طور-سون بیگ} نے لکھا، اور بعد میں ایک یونانی مؤرخ کریتوولس {کرِ-تو-وو-لَس} نے بھی۔ مسند احمد میں ایک روایت بھی ہے کہ قسطنطنیہ ضرور فتح ہوگا، اور اس کا امیر کیا ہی اچھا امیر ہوگا۔ کچھ محدثین نے اسے صحیح کہا ہے، اور کچھ نے اس کی سند کو کمزور۔ ہم فیصلہ نہیں کرتے، مگر یہ سچ ہے کہ مسلمان صدیوں سے اس شہر کا خواب دیکھتے آئے تھے۔ اور جہاں کتابیں الگ الگ بات کہتی ہیں، وہاں ہم آپ کو دونوں باتیں بتائیں گے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "This story was told to us by people from both sides.",
+    "Inside the city was a doctor from Venice, Nicolò Barbaro, who was writing a diary of every day.",
+    "Outside, on the Sultan's side, Tursun Beg wrote, and later so did a Greek historian, Kritovoulos.",
+    "There is also a report in Musnad Ahmad that Constantinople will surely be conquered, and how excellent its commander will be.",
+    "Some hadith scholars have called it sound, and some have called its chain weak.",
+    "We do not judge, but it is true that Muslims had dreamed of this city for centuries.",
+    "And where the books say different things, we will tell you both."
+   ],
+   "shots": [
+    {
+     "clip": "pen_scribe",
+     "at": 1,
+     "img": "p03_00"
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 2,
+     "img": "p03_01",
+     "file": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg",
+     "note": {
+      "ur": "گھیرے کی تصویر، ۱۴۵۵ء کے قریب",
+      "en": "Picture of the siege, about 1455"
+     }
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 2,
+     "img": "p03_02",
+     "on": "ڈائری"
+    },
+    {
+     "ink": "historian",
+     "at": 3,
+     "img": "p03_03",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 3,
+     "img": "p03_04",
+     "on": "یونانی"
+    },
+    {
+     "clip": "pen_medina",
+     "at": 4,
+     "img": "p03_05"
+    },
+    {
+     "clip": "pen_letter",
+     "at": 5,
+     "img": "p03_06"
+    },
+    {
+     "search": "Constantinople",
+     "at": 6,
+     "img": "p03_07",
+     "file": "Map of Constantinople in Liber insularum Archipelagi (Walters Art Museum).jpg",
+     "crop": [
+      0.5,
+      0.5,
+      0.75
+     ]
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 6,
+     "img": "p03_08",
+     "on": "خواب",
+     "from": 5
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 7,
+     "img": "p03_09"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Books from both sides",
+    "ur": "دونوں طرف کی کتابیں"
+   },
+   "feel": "پر سکون، ایماندار لہجہ۔ حدیث والی بات بہت احترام اور احتیاط سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "باربارو"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ڈائری"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کریتوولس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "طورسون"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "مسند"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "صحیح"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "کمزور"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "خواب"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "الگ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The boy nobody feared",
+   "narration_ur": "چودہ سو چوالیس میں عثمانی سلطان مراد نے تخت اپنے بیٹے محمد کو دے دیا، جو صرف بارہ سال کا تھا۔ دو سال بعد اسے ہٹا کر باپ کو واپس بلانا پڑا۔ چودہ سو اکاون میں باپ کا انتقال ہوا، اور محمد انیس سال کی عمر میں پھر سلطان بنا۔ یورپ میں کسی نے اسے سنجیدہ نہیں لیا۔ وہ سفیروں سے نرمی سے ملتا، تحفے دیتا، اور صلح کے وعدے کرتا تھا۔ مگر رات کو، کہا جاتا ہے، وہ قسطنطنیہ کے نقشے بناتا رہتا تھا۔ شہر کے اندر آخری شہنشاہ تھا: قسطنطین یازدہم۔ اس کی سلطنت اب تقریباً صرف شہر کی دیواروں تک رہ گئی تھی۔",
+   "narration_say": "چودہ سو چوالیس میں عثمانی سلطان مراد نے تخت اپنے بیٹے محمد کو دے دیا، جو صرف بارہ سال کا تھا۔ دو سال بعد اسے ہٹا کر باپ کو واپس بلانا پڑا۔ چودہ سو اکاون میں باپ کا انتقال ہوا، اور محمد انیس سال کی عمر میں پھر سلطان بنا۔ یورپ میں کسی نے اسے سنجیدہ نہیں لیا۔ وہ سفیروں سے نرمی سے ملتا، تحفے دیتا، اور صلح کے وعدے کرتا تھا۔ مگر رات کو، کہا جاتا ہے، وہ قسطنطنیہ کے نقشے بناتا رہتا تھا۔ شہر کے اندر آخری شہنشاہ تھا: قسطنطین یازدہم {قُس-طَن-طین یاز-دَ-ہُم}۔ اس کی سلطنت اب تقریباً صرف شہر کی دیواروں تک رہ گئی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1444 the Ottoman sultan Murad gave the throne to his son Mehmed, who was only twelve years old.",
+    "Two years later he was removed, and his father had to be called back.",
+    "In 1451 his father died, and Mehmed became sultan again at nineteen.",
+    "In Europe nobody took him seriously.",
+    "He met ambassadors gently, gave gifts, and made promises of peace.",
+    "But at night, it is said, he kept drawing plans of Constantinople.",
+    "Inside the city was the last emperor: Constantine the Eleventh.",
+    "His empire had now shrunk almost to the walls of the city."
+   ],
+   "shots": [
+    {
+     "search": "Murad II",
+     "at": 1,
+     "img": "p04_00"
+    },
+    {
+     "clip": "pen_boy_king",
+     "at": 1,
+     "img": "p04_01",
+     "on": "محمد",
+     "label": {
+      "ur": "محمد، بارہ سال",
+      "en": "Mehmed, aged twelve"
+     }
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 2,
+     "img": "p04_02"
+    },
+    {
+     "search": "Mehmed II",
+     "at": 3,
+     "img": "p04_03"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 4,
+     "img": "p04_04"
+    },
+    {
+     "ink": "robe",
+     "at": 5,
+     "img": "p04_05",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 6,
+     "img": "p04_06"
+    },
+    {
+     "search": "Constantinople",
+     "at": 6,
+     "img": "p04_07",
+     "on": "نقشے",
+     "file": "Map of Constantinople, Buondelmonti.jpg",
+     "crop": [
+      0.5,
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "search": "Constantine XI Palaiologos",
+     "at": 7,
+     "img": "p04_08"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ],
+       [
+        "Edirne",
+        41.68,
+        26.56,
+        "Turkey"
+       ],
+       [
+        "Bursa",
+        40.18,
+        29.06,
+        "Turkey"
+       ]
+      ],
+      "routes": "none",
+      "title": "Almost nothing was left"
+     },
+     "at": 8,
+     "img": "p04_09"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Sultan Mehmed II",
+    "ur": "سلطان محمد ثانی"
+   },
+   "chapter": {
+    "n": 1,
+    "ur": "نوجوان سلطان",
+    "en": "The young sultan"
+   },
+   "feel": "کہانی سنانے کا انداز۔ 'کسی نے سنجیدہ نہیں لیا' پر ہلکی مسکراہٹ۔ آخر میں خطرے کا اشارہ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "مراد"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بارہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ہٹا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "انیس"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "سنجیدہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "تحفے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "نقشے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قسطنطین"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "دیواروں"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The throat-cutter",
+   "narration_ur": "چودہ سو باون میں سلطان نے باسفورس کے کنارے، شہر سے تھوڑا اوپر، ایک قلعہ بنانا شروع کیا۔ ہزاروں مزدور لگے، اور چند ہی مہینوں میں قلعہ کھڑا ہو گیا۔ اس کا ایک نام تھا بوغاز کیسن، یعنی آبنائے کاٹنے والا، یا گلا کاٹنے والا۔ شہنشاہ نے سفیر بھیجے، مگر کام نہیں رکا۔ اب سمندر کے راستے سے جو جہاز گزرتا، اسے رکنا پڑتا تھا۔ نومبر میں وینس کا ایک جہاز بغیر رکے نکلنے لگا۔ قلعے کی توپ چلی، اور جہاز ڈوب گیا۔ بحیرہ اسود کی طرف سے آنے والا راستہ بند ہو چکا تھا۔",
+   "narration_say": "چودہ سو باون میں سلطان نے باسفورس {باس-فو-رَس} کے کنارے، شہر سے تھوڑا اوپر، ایک قلعہ بنانا شروع کیا۔ ہزاروں مزدور لگے، اور چند ہی مہینوں میں قلعہ کھڑا ہو گیا۔ اس کا ایک نام تھا بوغاز کیسن {بو-غاز کے-سَن}، یعنی آبنائے کاٹنے والا، یا گلا کاٹنے والا۔ شہنشاہ نے سفیر بھیجے، مگر کام نہیں رکا۔ اب سمندر کے راستے سے جو جہاز گزرتا، اسے رکنا پڑتا تھا۔ نومبر میں وینس کا ایک جہاز بغیر رکے نکلنے لگا۔ قلعے کی توپ چلی، اور جہاز ڈوب گیا۔ بحیرہ اسود {بُ-حَے-رہ اَس-وَد} کی طرف سے آنے والا راستہ بند ہو چکا تھا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "In 1452 the Sultan began to build a fortress on the shore of the Bosphorus, a little above the city.",
+    "Thousands of workers were put to it, and within a few months the fortress stood.",
+    "One of its names was Boğazkesen: the cutter of the strait, or the cutter of the throat.",
+    "The emperor sent envoys, but the work did not stop.",
+    "Now every ship that passed through the strait had to stop.",
+    "In November a ship from Venice tried to pass without stopping.",
+    "The gun of the fortress fired, and the ship sank.",
+    "The road from the Black Sea was now closed."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Rumeli Hisari",
+        41.085,
+        29.056,
+        "Turkey"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ],
+       [
+        "Edirne",
+        41.68,
+        26.56,
+        "Turkey"
+       ]
+      ],
+      "routes": "none",
+      "title": "A new fortress, 1452"
+     },
+     "at": 1,
+     "img": "p05_00"
+    },
+    {
+     "clip": "pen_throat_fort",
+     "at": 1,
+     "img": "p05_01",
+     "on": "قلعہ",
+     "from": 0.5
+    },
+    {
+     "search": "Rumelihisarı",
+     "at": 2,
+     "img": "p05_02"
+    },
+    {
+     "clip": "pen_throat_fort",
+     "at": 3,
+     "img": "p05_03",
+     "label": {
+      "ur": "گلا کاٹنے والا",
+      "en": "The throat-cutter"
+     }
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 4,
+     "img": "p05_04"
+    },
+    {
+     "clip": "pen_throat_fort",
+     "at": 5,
+     "img": "p05_05",
+     "zoom": 1.2,
+     "fx": 0.75,
+     "fy": 0.7
+    },
+    {
+     "clip": "pen_throat_fort",
+     "at": 6,
+     "img": "p05_06",
+     "from": 1.2
+    },
+    {
+     "clip": "pen_throat_fort",
+     "at": 7,
+     "img": "p05_07",
+     "from": 3.2
+    },
+    {
+     "search": "Bosporus",
+     "at": 8,
+     "img": "p05_08"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "A fort in a few months",
+    "ur": "چند مہینوں میں قلعہ"
+   },
+   "feel": "تعمیر کی رفتار، تیز لہجہ۔ قلعے کا نام دھیرے، ڈرانے والا۔ جہاز ڈوبنے پر رکیں۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "باسفورس"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "مہینوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گلا"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "سفیر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بغیر"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "توپ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ڈوب"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "راستہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The man who made cannon",
+   "narration_ur": "ہنگری کا ایک کاریگر تھا، اوربان، جو توپیں ڈھالتا تھا۔ پہلے وہ شہنشاہ کے پاس آیا، مگر شہر کے خزانے میں اسے دینے کے لیے پیسے نہیں تھے۔ پھر وہ سلطان کے پاس چلا گیا۔ سلطان نے پوچھا: کیا تم ایسی توپ بنا سکتے ہو جو ان دیواروں کو توڑ دے؟ اس نے کہا: یہ دیواریں کیا، میں بابل کی دیواریں بھی توڑ دوں گا۔ تین مہینے میں ایک دیو جیسی توپ تیار ہوئی، آٹھ میٹر سے زیادہ لمبی۔ یہ تقریباً دو سو ستر کلو کا پتھر ایک میل سے زیادہ دور پھینک سکتی تھی۔ اسے کھینچنے کے لیے ساٹھ بیل اور چار سو آدمی لگے۔ اور وہ آہستہ آہستہ قسطنطنیہ کی طرف بڑھنے لگی۔",
+   "narration_say": "ہنگری کا ایک کاریگر تھا، اوربان {اور-بان}، جو توپیں ڈھالتا تھا۔ پہلے وہ شہنشاہ کے پاس آیا، مگر شہر کے خزانے میں اسے دینے کے لیے پیسے نہیں تھے۔ پھر وہ سلطان کے پاس چلا گیا۔ سلطان نے پوچھا: کیا تم ایسی توپ بنا سکتے ہو جو ان دیواروں کو توڑ دے؟ اس نے کہا: یہ دیواریں کیا، میں بابل کی دیواریں بھی توڑ دوں گا۔ تین مہینے میں ایک دیو جیسی توپ تیار ہوئی، آٹھ میٹر سے زیادہ لمبی۔ یہ تقریباً دو سو ستر کلو کا پتھر ایک میل سے زیادہ دور پھینک سکتی تھی۔ اسے کھینچنے کے لیے ساٹھ بیل اور چار سو آدمی لگے۔ اور وہ آہستہ آہستہ قسطنطنیہ کی طرف بڑھنے لگی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "There was a craftsman from Hungary, Orban, who cast cannon.",
+    "First he came to the emperor, but the city's treasury had no money to pay him.",
+    "Then he went to the Sultan.",
+    "The Sultan asked: can you make a cannon that will break those walls?",
+    "He said: these walls are nothing; I will break even the walls of Babylon.",
+    "In three months a monster of a cannon was ready, more than eight metres long.",
+    "It could throw a stone of about 270 kilos more than a mile.",
+    "It took sixty oxen and four hundred men to pull it.",
+    "And slowly it began to move towards Constantinople."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Hungary",
+        47.5,
+        19.04,
+        "Hungary"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ],
+       [
+        "Edirne",
+        41.68,
+        26.56,
+        "Turkey"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "Orban the Hungarian"
+     },
+     "at": 1,
+     "img": "p06_00"
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 1,
+     "img": "p06_01",
+     "on": "توپیں"
+    },
+    {
+     "search": "Constantine XI Palaiologos",
+     "at": 2,
+     "img": "p06_02"
+    },
+    {
+     "clip": "pen_empty_throne",
+     "at": 2,
+     "img": "p06_03",
+     "on": "خزانے"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 3,
+     "img": "p06_04"
+    },
+    {
+     "clip": "pen_two_commanders",
+     "at": 4,
+     "img": "p06_05"
+    },
+    {
+     "clip": "pen_wall_breaks",
+     "at": 5,
+     "img": "p06_06",
+     "from": 1.6
+    },
+    {
+     "clip": "pen_great_gun",
+     "at": 6,
+     "img": "p06_07"
+    },
+    {
+     "search": "Dardanelles Gun",
+     "at": 7,
+     "img": "p06_08",
+     "file": "Dardanelles Gun Turkish Bronze.jpg",
+     "note": {
+      "ur": "ایسی ہی ایک عثمانی توپ، ۱۴۶۴ء",
+      "en": "A similar Ottoman gun, 1464"
+     }
+    },
+    {
+     "clip": "pen_great_gun",
+     "at": 8,
+     "img": "p06_09",
+     "zoom": 1.2,
+     "fx": 0.85,
+     "fy": 0.85,
+     "from": 4
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Edirne",
+        41.68,
+        26.56,
+        "Turkey"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "Edirne to Constantinople"
+     },
+     "at": 9,
+     "img": "p06_10"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The cannon of Orban",
+    "ur": "اوربان کی توپ"
+   },
+   "feel": "دلچسپ موڑ۔ اوربان کی بات اعتماد سے۔ توپ کے ناپ آہستہ اور حیرت سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اوربان"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "پیسے"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "بابل"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "چار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "آٹھ"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "کلو"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ساٹھ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "آہستہ"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The secret number",
+   "narration_ur": "اپریل چودہ سو ترپن کے شروع میں عثمانی فوج دیواروں کے سامنے پہنچ گئی۔ زیادہ تر مؤرخ اس کی تعداد پچاس سے اسی ہزار کے بیچ بتاتے ہیں، اور کچھ اس سے بھی زیادہ۔ شہنشاہ نے چپکے سے اپنے آدمی گنوائے۔ لڑنے کے قابل یونانی صرف چار ہزار سات سو تہتر نکلے۔ اس نے حکم دیا کہ یہ گنتی راز رہے۔ باہر سے آئے ہوئے سپاہی ملا کر بھی شہر میں سات آٹھ ہزار آدمی تھے۔ ان کا سب سے ماہر سردار جنیوا کا جسٹنیانی تھا، جو سات سو سپاہیوں کے ساتھ خود مدد کو آیا تھا۔ اور بندرگاہ کے منہ پر وہ زنجیر ڈال دی گئی، لکڑی کے بڑے بڑے لٹھوں پر تیرتی ہوئی۔",
+   "narration_say": "اپریل چودہ سو ترپن کے شروع میں عثمانی فوج دیواروں کے سامنے پہنچ گئی۔ زیادہ تر مؤرخ اس کی تعداد پچاس سے اسی ہزار کے بیچ بتاتے ہیں، اور کچھ اس سے بھی زیادہ۔ شہنشاہ نے چپکے سے اپنے آدمی گنوائے۔ لڑنے کے قابل یونانی صرف چار ہزار سات سو تہتر نکلے۔ اس نے حکم دیا کہ یہ گنتی راز رہے۔ باہر سے آئے ہوئے سپاہی ملا کر بھی شہر میں سات آٹھ ہزار آدمی تھے۔ ان کا سب سے ماہر سردار جنیوا کا جسٹنیانی {جَس-ٹِن-یا-نی} تھا، جو سات سو سپاہیوں کے ساتھ خود مدد کو آیا تھا۔ اور بندرگاہ کے منہ پر وہ زنجیر ڈال دی گئی، لکڑی کے بڑے بڑے لٹھوں پر تیرتی ہوئی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "At the beginning of April 1453 the Ottoman army arrived before the walls.",
+    "Most historians put it between fifty and eighty thousand men, and some even higher.",
+    "The emperor quietly had his own men counted.",
+    "The Greeks who could fight were only 4,773.",
+    "He ordered that this number be kept secret.",
+    "Even with the soldiers from abroad, there were seven or eight thousand men in the city.",
+    "Their most skilful commander was Giustiniani of Genoa, who had come to help with seven hundred soldiers.",
+    "And across the mouth of the harbour the chain was drawn, floating on great wooden logs."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Edirne",
+        41.68,
+        26.56,
+        "Turkey"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ]
+      ],
+      "title": "April 1453"
+     },
+     "at": 1,
+     "img": "p07_00"
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 1,
+     "img": "p07_01",
+     "on": "دیواروں",
+     "file": "Kusatma Zonaro.jpg",
+     "note": {
+      "ur": "شہر کا گھیرا، مصور زونارو",
+      "en": "The siege, painted by Fausto Zonaro"
+     }
+    },
+    {
+     "clip": "pen_big_army",
+     "at": 2,
+     "img": "p07_02"
+    },
+    {
+     "search": "Constantine XI Palaiologos",
+     "at": 3,
+     "img": "p07_03"
+    },
+    {
+     "clip": "pen_registers",
+     "at": 4,
+     "img": "p07_04",
+     "label": {
+      "ur": "۴٬۷۷۳",
+      "en": "4,773"
+     }
+    },
+    {
+     "clip": "pen_letter",
+     "at": 5,
+     "img": "p07_05"
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 6,
+     "img": "p07_06"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Genoa",
+        44.41,
+        8.93,
+        "Italy"
+       ],
+       [
+        "Chios",
+        38.37,
+        26.14,
+        "Greece"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "Giustiniani comes from Genoa"
+     },
+     "at": 7,
+     "img": "p07_07"
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 7,
+     "img": "p07_08",
+     "on": "سپاہیوں",
+     "zoom": 1.3,
+     "fx": 0.3,
+     "fy": 0.4,
+     "from": 2
+    },
+    {
+     "clip": "pen_iron_chain",
+     "at": 8,
+     "img": "p07_09"
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "4,773 men",
+    "ur": "چار ہزار سات سو تہتر"
+   },
+   "chapter": {
+    "n": 2,
+    "ur": "گھیرا",
+    "en": "The siege"
+   },
+   "feel": "گنتی والا راز بہت دھیمی آواز میں۔ دونوں فوجوں کو برابر عزت دیں۔ زنجیر پر آواز مضبوط۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "اپریل"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "اسی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "چپکے"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "تہتر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "راز"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "جسٹنیانی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "زنجیر"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Stone against stone",
+   "narration_ur": "توپیں گرج اٹھیں۔ ہر طرف دھواں تھا، اور ہزار سال پرانی دیواروں کے ٹکڑے گرنے لگے۔ مگر بڑی توپ بہت سست تھی، ایک گولے کے بعد اسے پھر بھرنے میں گھنٹے لگ جاتے۔ اور جب رات ہوتی، شہر کے لوگ باہر نکل آتے۔ مرد، عورتیں اور بچے، سب مل کر ٹوٹی ہوئی جگہ کو لکڑی، مٹی اور پیپوں سے بھر دیتے۔ صبح عثمانی سپاہی دیکھتے کہ دیوار پھر کھڑی ہے۔ اٹھارہ اپریل کی رات پہلا بڑا حملہ ہوا، اور ناکام ہو گیا۔ سوال یہ تھا کہ پہلے کون تھکے گا۔",
+   "narration_say": "توپیں گرج اٹھیں۔ ہر طرف دھواں تھا، اور ہزار سال پرانی دیواروں کے ٹکڑے گرنے لگے۔ مگر بڑی توپ بہت سست تھی، ایک گولے کے بعد اسے پھر بھرنے میں گھنٹے لگ جاتے۔ اور جب رات ہوتی، شہر کے لوگ باہر نکل آتے۔ مرد، عورتیں اور بچے، سب مل کر ٹوٹی ہوئی جگہ کو لکڑی، مٹی اور پیپوں سے بھر دیتے۔ صبح عثمانی سپاہی دیکھتے کہ دیوار پھر کھڑی ہے۔ اٹھارہ اپریل کی رات پہلا بڑا حملہ ہوا، اور ناکام ہو گیا۔ سوال یہ تھا کہ پہلے کون تھکے گا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The cannon began to roar.",
+    "There was smoke everywhere, and pieces of the thousand-year-old walls began to fall.",
+    "But the great cannon was very slow; after one shot it took hours to load it again.",
+    "And when night came, the people of the city came out.",
+    "Men, women and children together filled the broken place with wood, earth and barrels.",
+    "In the morning the Ottoman soldiers saw that the wall was standing again.",
+    "On the night of 18 April came the first great assault, and it failed.",
+    "The question was who would tire first."
+   ],
+   "shots": [
+    {
+     "search": "Fall of Constantinople",
+     "at": 1,
+     "img": "p08_00",
+     "file": "Siege of Constantinople BnF MS Fr 9087.jpg",
+     "crop": [
+      0.5,
+      0.62,
+      0.85
+     ],
+     "note": {
+      "ur": "گھیرے کی تصویر، پندرہویں صدی",
+      "en": "The siege, 15th-century picture"
+     }
+    },
+    {
+     "clip": "pen_wall_breaks",
+     "at": 2,
+     "img": "p08_01",
+     "from": 1.4
+    },
+    {
+     "search": "Dardanelles Gun",
+     "at": 3,
+     "img": "p08_02",
+     "file": "Dardanelles Gun Turkish Bronze.jpg",
+     "crop": [
+      0.5,
+      0.5,
+      0.75
+     ]
+    },
+    {
+     "clip": "pen_night_repair",
+     "at": 4,
+     "img": "p08_03"
+    },
+    {
+     "clip": "pen_night_repair",
+     "at": 5,
+     "img": "p08_04",
+     "zoom": 1.25,
+     "fx": 0.5,
+     "fy": 0.7,
+     "from": 4
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 6,
+     "img": "p08_05"
+    },
+    {
+     "search": "Walls of Constantinople",
+     "at": 6,
+     "img": "p08_06",
+     "on": "دیوار",
+     "file": "Walls of Istanbul 06135.jpg",
+     "crop": [
+      0.5,
+      0.5,
+      0.8
+     ]
+    },
+    {
+     "clip": "pen_night_raid",
+     "at": 7,
+     "img": "p08_07"
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 7,
+     "img": "p08_08",
+     "on": "حملہ"
+    },
+    {
+     "clip": "pen_armies_face",
+     "at": 8,
+     "img": "p08_09"
+    }
+   ],
+   "mood": "battle",
+   "key": {
+    "en": "Broken by day, mended by night",
+    "ur": "دن میں ٹوٹتی، رات میں بنتی"
+   },
+   "feel": "توپوں کی گرج کی طرح مضبوط آواز۔ رات والا حصہ نرم۔ دونوں طرف کی ہمت برابر دکھائیں۔",
+   "delivery": [
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گرج"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دھواں"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سست"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "رات"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "عورتیں"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "مٹی"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ناکام"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "تھکے"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "A horse in the sea",
+   "narration_ur": "بیس اپریل کو سمندر میں چار بڑے عیسائی جہاز نظر آئے، جو شہر کے لیے مدد لا رہے تھے۔ سلطان نے اپنے پورے بیڑے کو حکم دیا: انہیں روکو، یا واپس مت آنا۔ ہوا رک گئی، اور چھوٹے جہازوں نے ان چاروں کو گھیر لیا۔ گھنٹوں لڑائی ہوئی، اور دیواروں سے پورا شہر دیکھ رہا تھا۔ کنارے پر کھڑے سلطان سے رہا نہ گیا، اس نے گھوڑا سمندر میں ڈال دیا، اور چیخ چیخ کر حکم دینے لگا۔ پھر اچانک ہوا چلی، اور چاروں جہاز نکل کر زنجیر کے پیچھے پہنچ گئے۔ سلطان نے اپنے امیر البحر کو عہدے سے ہٹا دیا، اور اسے کوڑے لگوائے۔ اس کے اپنے کیمپ میں کچھ لوگ کہنے لگے: اب واپس چلتے ہیں۔",
+   "narration_say": "بیس اپریل کو سمندر میں چار بڑے عیسائی جہاز نظر آئے، جو شہر کے لیے مدد لا رہے تھے۔ سلطان نے اپنے پورے بیڑے کو حکم دیا: انہیں روکو، یا واپس مت آنا۔ ہوا رک گئی، اور چھوٹے جہازوں نے ان چاروں کو گھیر لیا۔ گھنٹوں لڑائی ہوئی، اور دیواروں سے پورا شہر دیکھ رہا تھا۔ کنارے پر کھڑے سلطان سے رہا نہ گیا، اس نے گھوڑا سمندر میں ڈال دیا، اور چیخ چیخ کر حکم دینے لگا۔ پھر اچانک ہوا چلی، اور چاروں جہاز نکل کر زنجیر کے پیچھے پہنچ گئے۔ سلطان نے اپنے امیر البحر کو عہدے سے ہٹا دیا، اور اسے کوڑے لگوائے۔ اس کے اپنے کیمپ میں کچھ لوگ کہنے لگے: اب واپس چلتے ہیں۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "On 20 April four large Christian ships appeared at sea, bringing help for the city.",
+    "The Sultan ordered his whole fleet: stop them, or do not come back.",
+    "The wind dropped, and the small ships surrounded the four.",
+    "The fight went on for hours, and the whole city watched from the walls.",
+    "The Sultan on the shore could not bear it; he drove his horse into the sea and began to shout orders.",
+    "Then suddenly the wind rose, and the four ships broke away and got behind the chain.",
+    "The Sultan removed his admiral and had him whipped.",
+    "In his own camp some people began to say: let us go home."
+   ],
+   "shots": [
+    {
+     "map": {
+      "places": [
+       [
+        "Rome",
+        41.9,
+        12.5,
+        "Italy"
+       ],
+       [
+        "Chios",
+        38.37,
+        26.14,
+        "Greece"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "Four ships bring help"
+     },
+     "at": 1,
+     "img": "p09_00"
+    },
+    {
+     "clip": "pen_trade_ship",
+     "at": 1,
+     "img": "p09_01",
+     "on": "جہاز"
+    },
+    {
+     "clip": "pen_sultan_sea",
+     "at": 2,
+     "img": "p09_02",
+     "from": 0
+    },
+    {
+     "clip": "pen_sultan_sea",
+     "at": 3,
+     "img": "p09_03",
+     "zoom": 1.4,
+     "fx": 0.95,
+     "fy": 0.6,
+     "from": 2
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 4,
+     "img": "p09_04",
+     "zoom": 1.25,
+     "fx": 0.4,
+     "fy": 0.35,
+     "from": 1
+    },
+    {
+     "clip": "pen_sultan_sea",
+     "at": 5,
+     "img": "p09_05",
+     "on": "گھوڑا",
+     "from": 3
+    },
+    {
+     "clip": "pen_iron_chain",
+     "at": 6,
+     "img": "p09_06"
+    },
+    {
+     "clip": "pen_court_trial",
+     "at": 7,
+     "img": "p09_07"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 8,
+     "img": "p09_08"
+    }
+   ],
+   "mood": "battle",
+   "key": {
+    "en": "Four ships against a fleet",
+    "ur": "چار جہاز، پورا بیڑا"
+   },
+   "feel": "سمندری لڑائی، تیز رفتار۔ سلطان کا غصہ دکھائیں۔ آخر میں مایوسی، آواز نیچی۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بیس"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چار"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "ہوا"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "رک"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گھوڑا"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "زنجیر"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "کوڑے"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "واپس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The idea",
+   "narration_ur": "زنجیر نہیں ٹوٹ رہی تھی، اور سمندر کا راستہ بند تھا۔ سلطان نے کہا: تو ہم خشکی کے راستے جائیں گے۔ بندرگاہ کے دوسری طرف گلاتا نام کی بستی تھی، اور اس کے پیچھے ایک پہاڑی۔ پہاڑی پر لکڑی کے تختے اور لٹھے بچھائے گئے، اور ان پر چربی مل دی گئی، تاکہ جہاز پھسلتے جائیں۔ پھر ایک ایک کر کے جہاز پانی سے نکالے گئے، اور آدمیوں اور بیلوں نے انہیں کھینچنا شروع کیا۔ کچھ جہازوں پر بادبان کھلے تھے، اور ملاح ہوا میں ایسے چپو چلا رہے تھے جیسے سمندر میں ہوں۔ کسی نے ستر کے قریب جہاز لکھے، کسی نے کچھ کم، کسی نے کچھ زیادہ۔ بائیس اپریل کو یہ جہاز زنجیر کے پیچھے، بندرگاہ کے اندر، پانی میں اتر گئے۔ زنجیر اپنی جگہ سلامت تھی، اور بیکار ہو چکی تھی۔",
+   "narration_say": "زنجیر نہیں ٹوٹ رہی تھی، اور سمندر کا راستہ بند تھا۔ سلطان نے کہا: تو ہم خشکی کے راستے جائیں گے۔ بندرگاہ کے دوسری طرف گلاتا {گَ-لا-تا} نام کی بستی تھی، اور اس کے پیچھے ایک پہاڑی۔ پہاڑی پر لکڑی کے تختے اور لٹھے بچھائے گئے، اور ان پر چربی مل دی گئی، تاکہ جہاز پھسلتے جائیں۔ پھر ایک ایک کر کے جہاز پانی سے نکالے گئے، اور آدمیوں اور بیلوں نے انہیں کھینچنا شروع کیا۔ کچھ جہازوں پر بادبان کھلے تھے، اور ملاح ہوا میں ایسے چپو چلا رہے تھے جیسے سمندر میں ہوں۔ کسی نے ستر کے قریب جہاز لکھے، کسی نے کچھ کم، کسی نے کچھ زیادہ۔ بائیس اپریل کو یہ جہاز زنجیر کے پیچھے، بندرگاہ کے اندر، پانی میں اتر گئے۔ زنجیر اپنی جگہ سلامت تھی، اور بیکار ہو چکی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The chain would not break, and the way by sea was closed.",
+    "The Sultan's answer was: then we will go by land.",
+    "On the other side of the harbour was a settlement called Galata, and behind it a hill.",
+    "Over the hill planks and logs were laid and rubbed with fat, so that the ships would slide.",
+    "Then one by one the ships were taken out of the water, and men and oxen began to pull them.",
+    "On some ships the sails were open, and the sailors rowed in the air as if they were at sea.",
+    "One wrote about seventy ships, another a few less, another a few more.",
+    "On 22 April these ships slid into the water, behind the chain, inside the harbour.",
+    "The chain was still in its place, unbroken, and it had become useless."
+   ],
+   "shots": [
+    {
+     "clip": "pen_iron_chain",
+     "at": 1,
+     "img": "p10_00",
+     "zoom": 1.25,
+     "fx": 0.5,
+     "fy": 0.9,
+     "from": 3
+    },
+    {
+     "search": "Mehmed II",
+     "at": 2,
+     "img": "p10_01"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ],
+       [
+        "Galata",
+        41.026,
+        28.974,
+        "Turkey"
+       ],
+       [
+        "Rumeli Hisari",
+        41.085,
+        29.056,
+        "Turkey"
+       ]
+      ],
+      "routes": "none",
+      "title": "Galata, across the harbour"
+     },
+     "at": 3,
+     "img": "p10_02"
+    },
+    {
+     "search": "Galata Tower",
+     "at": 3,
+     "img": "p10_03",
+     "on": "گلاتا"
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 4,
+     "img": "p10_04",
+     "zoom": 1.3,
+     "fx": 0.7,
+     "fy": 0.75,
+     "from": 5
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 5,
+     "img": "p10_05",
+     "label": {
+      "ur": "جہاز پہاڑی پر",
+      "en": "Ships over the hill"
+     }
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 6,
+     "img": "p10_06",
+     "file": "Conquest of Constantinople, Zonaro.jpg",
+     "note": {
+      "ur": "مصور زونارو کی مشہور پینٹنگ",
+      "en": "The famous painting by Zonaro"
+     }
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 6,
+     "img": "p10_07",
+     "on": "چپو",
+     "flip": true,
+     "from": 3
+    },
+    {
+     "ink": "historian",
+     "at": 7,
+     "img": "p10_08",
+     "draw": 1.4
+    },
+    {
+     "clip": "pen_plan_1453",
+     "at": 8,
+     "img": "p10_09",
+     "from": 3
+    },
+    {
+     "clip": "pen_iron_chain",
+     "at": 9,
+     "img": "p10_10",
+     "from": 6
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "If the sea is closed…",
+    "ur": "اگر سمندر بند ہے"
+   },
+   "chapter": {
+    "n": 3,
+    "ur": "پہاڑی پر جہاز",
+    "en": "Ships over the hill"
+   },
+   "feel": "دھیمے شروع کریں، جیسے راز ہو۔ پھر رفتار بڑھتی جائے۔ 'خشکی' پر زور۔ آخر میں فتح کا احساس۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بند"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خشکی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "لکڑی"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "چربی"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "بیلوں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ستر"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "پانی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "بیکار"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "One night, one secret",
+   "narration_ur": "اب بندرگاہ والی دیوار کی بھی حفاظت کرنی تھی۔ اور آدمی پہلے ہی بہت تھوڑے تھے۔ شہر والوں نے طے کیا کہ رات کے اندھیرے میں عثمانی جہازوں کو جلا دیں گے۔ مگر اس منصوبے کی خبر پہلے ہی سلطان تک پہنچ چکی تھی۔ جیسے ہی ان کی کشتیاں آگے بڑھیں، عثمانی توپیں چل پڑیں، اور سب سے آگے والا جہاز ڈوب گیا۔ اب شہر میں کھانا بھی کم ہو رہا تھا۔ ایک چھوٹا جہاز مدد ڈھونڈنے نکلا، اور خالی ہاتھ لوٹا: کوئی بیڑا نہیں آ رہا تھا۔ اس کے ملاح چاہتے تو بچ سکتے تھے، مگر وہ خبر دینے واپس شہر میں آئے۔",
+   "narration_say": "اب بندرگاہ والی دیوار کی بھی حفاظت کرنی تھی۔ اور آدمی پہلے ہی بہت تھوڑے تھے۔ شہر والوں نے طے کیا کہ رات کے اندھیرے میں عثمانی جہازوں کو جلا دیں گے۔ مگر اس منصوبے کی خبر پہلے ہی سلطان تک پہنچ چکی تھی۔ جیسے ہی ان کی کشتیاں آگے بڑھیں، عثمانی توپیں چل پڑیں، اور سب سے آگے والا جہاز ڈوب گیا۔ اب شہر میں کھانا بھی کم ہو رہا تھا۔ ایک چھوٹا جہاز مدد ڈھونڈنے نکلا، اور خالی ہاتھ لوٹا: کوئی بیڑا نہیں آ رہا تھا۔ اس کے ملاح چاہتے تو بچ سکتے تھے، مگر وہ خبر دینے واپس شہر میں آئے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Now the wall along the harbour had to be guarded too.",
+    "And there were already far too few men.",
+    "The defenders decided to burn the Ottoman ships in the dark of night.",
+    "But news of the plan had already reached the Sultan.",
+    "As soon as their boats moved forward, the Ottoman guns opened fire, and the leading ship sank.",
+    "Now food was running low in the city too.",
+    "A small ship went out to look for help, and came back empty-handed: no fleet was coming.",
+    "Its sailors could have saved themselves, but they came back into the city to bring the news."
+   ],
+   "shots": [
+    {
+     "clip": "pen_plan_1453",
+     "at": 1,
+     "img": "p11_00",
+     "from": 6.4
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 2,
+     "img": "p11_01"
+    },
+    {
+     "clip": "pen_tent_shadow",
+     "at": 3,
+     "img": "p11_02"
+    },
+    {
+     "clip": "pen_messenger",
+     "at": 4,
+     "img": "p11_03"
+    },
+    {
+     "clip": "pen_cannon_fire",
+     "at": 5,
+     "img": "p11_04"
+    },
+    {
+     "clip": "pen_throat_fort",
+     "at": 5,
+     "img": "p11_05",
+     "on": "ڈوب",
+     "zoom": 1.3,
+     "fx": 0.9,
+     "fy": 0.75,
+     "from": 5
+    },
+    {
+     "clip": "pen_hungry_camp",
+     "at": 6,
+     "img": "p11_06",
+     "zoom": 1.3,
+     "fx": 0.5,
+     "fy": 0.9,
+     "from": 3
+    },
+    {
+     "clip": "pen_trade_ship",
+     "at": 7,
+     "img": "p11_07",
+     "zoom": 1.2,
+     "fx": 0.4,
+     "fy": 0.3
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 7,
+     "img": "p11_08",
+     "on": "خالی"
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 8,
+     "img": "p11_09",
+     "from": 6
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "The plan is betrayed",
+    "ur": "راز کھل گیا"
+   },
+   "feel": "رات کا منظر، سرگوشی۔ دھماکے پر آواز تیز۔ آخر میں تھکن۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دیوار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تھوڑے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "رات"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "خبر"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "توپ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "ڈوب"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "کم"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "واپس"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "War under the ground",
+   "narration_ur": "پھر جنگ زمین کے نیچے چلی گئی۔ سلطان کے کان کن دیوار کے نیچے سرنگیں کھودنے لگے۔ شہر کے پاس بھی ایک ماہر تھا، جان گرانٹ، جو ان سرنگوں کو روکنے کے لیے سامنے سے اپنی سرنگیں کھودتا تھا۔ اندھیرے میں، آگ اور دھوئیں کے بیچ، دونوں طرف کے لوگ لڑتے رہے۔ بائیس مئی کی رات چاند کو گرہن لگا، اور کچھ دن بعد شہر گہری دھند میں چھپ گیا۔ شہر کے لوگ ڈر گئے، انہیں یہ برا شگون لگا۔ عثمانی کیمپ میں بھی بحث ہو رہی تھی: وزیر خلیل پاشا نے کہا کہ گھیرا اٹھا لیں۔ زغنوس پاشا نے کہا: نہیں، ایک آخری حملہ۔ سلطان نے آخری حملے کا فیصلہ کیا۔",
+   "narration_say": "پھر جنگ زمین کے نیچے چلی گئی۔ سلطان کے کان کن دیوار کے نیچے سرنگیں کھودنے لگے۔ شہر کے پاس بھی ایک ماہر تھا، جان گرانٹ {گرانٹ}، جو ان سرنگوں کو روکنے کے لیے سامنے سے اپنی سرنگیں کھودتا تھا۔ اندھیرے میں، آگ اور دھوئیں کے بیچ، دونوں طرف کے لوگ لڑتے رہے۔ بائیس مئی کی رات چاند کو گرہن لگا، اور کچھ دن بعد شہر گہری دھند میں چھپ گیا۔ شہر کے لوگ ڈر گئے، انہیں یہ برا شگون لگا۔ عثمانی کیمپ میں بھی بحث ہو رہی تھی: وزیر خلیل پاشا {خَ-لیل پا-شا} نے کہا کہ گھیرا اٹھا لیں۔ زغنوس پاشا {زَ-غَ-نوس پا-شا} نے کہا: نہیں، ایک آخری حملہ۔ سلطان نے آخری حملے کا فیصلہ کیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Then the war went under the ground.",
+    "The Sultan's miners began to dig tunnels under the wall.",
+    "The city too had an expert, John Grant, who dug his own tunnels towards them to stop them.",
+    "In the dark, among fire and smoke, men of both sides fought on.",
+    "On the night of 22 May the moon was eclipsed, and some days later the city was hidden in thick fog.",
+    "The people of the city were afraid; to them it was a bad omen.",
+    "In the Ottoman camp too there was a debate: the vizier Halil Pasha said they should lift the siege.",
+    "Zaganos Pasha said: no, one last assault.",
+    "The Sultan decided on the last assault."
+   ],
+   "shots": [
+    {
+     "clip": "pen_tunnel_fight",
+     "at": 1,
+     "img": "p12_00"
+    },
+    {
+     "clip": "pen_tunnel_fight",
+     "at": 2,
+     "img": "p12_01",
+     "zoom": 1.35,
+     "fx": 0.1,
+     "fy": 0.8,
+     "from": 2
+    },
+    {
+     "clip": "pen_tunnel_fight",
+     "at": 3,
+     "img": "p12_02",
+     "zoom": 1.35,
+     "fx": 0.92,
+     "fy": 0.8,
+     "from": 3
+    },
+    {
+     "clip": "pen_tunnel_fight",
+     "at": 4,
+     "img": "p12_03",
+     "zoom": 1.2,
+     "fx": 0.5,
+     "fy": 0.85,
+     "from": 5
+    },
+    {
+     "clip": "pen_moon_city",
+     "at": 5,
+     "img": "p12_04"
+    },
+    {
+     "search": "Hagia Sophia",
+     "at": 5,
+     "img": "p12_05",
+     "on": "دھند"
+    },
+    {
+     "clip": "pen_moon_city",
+     "at": 6,
+     "img": "p12_06",
+     "zoom": 1.25,
+     "fx": 0.4,
+     "fy": 0.9,
+     "from": 5
+    },
+    {
+     "clip": "pen_tent_council",
+     "at": 7,
+     "img": "p12_07",
+     "zoom": 1.25,
+     "fx": 0.5,
+     "fy": 0.75,
+     "from": 0.5
+    },
+    {
+     "clip": "pen_speech",
+     "at": 8,
+     "img": "p12_08"
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 9,
+     "img": "p12_09",
+     "file": "Kusatma Zonaro.jpg",
+     "crop": [
+      0.5,
+      0.5,
+      0.75
+     ]
+    }
+   ],
+   "mood": "tense",
+   "key": {
+    "en": "Beneath the wall",
+    "ur": "دیوار کے نیچے"
+   },
+   "feel": "دم گھٹنے والا ماحول، دھیمی آواز۔ چاند گرہن پر خوف۔ آخر میں عثمانی کیمپ کی بحث صاف صاف۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "نیچے"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "سرنگیں"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "گرانٹ"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "دھوئیں"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "چاند"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دھند"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "خلیل"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "زغنوس"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "آخری"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "The last evening",
+   "narration_ur": "حملے سے کچھ دن پہلے سلطان نے پیغام بھیجا تھا: شہر دے دو، سب کی جان بچ جائے گی۔ شہنشاہ نے جواب دیا کہ شہر دینا نہ میرے اختیار میں ہے، نہ کسی اور کے، ہم اپنی مرضی سے مرنے کو تیار ہیں۔ اٹھائیس مئی کو توپیں خاموش ہو گئیں۔ عثمانی کیمپ میں دعائیں ہوئیں، اور سپاہیوں نے آرام کیا۔ شہر کے اندر لوگ آیا صوفیہ کے گرجا گھر میں جمع ہوئے۔ یونانی اور اطالوی، جو برسوں سے آپس میں ناراض تھے، اس شام ساتھ کھڑے ہو کر روئے۔ پھر سب اپنی اپنی جگہ دیوار پر چلے گئے۔ اور آدھی رات کے بعد ڈھول بج اٹھے۔",
+   "narration_say": "حملے سے کچھ دن پہلے سلطان نے پیغام بھیجا تھا: شہر دے دو، سب کی جان بچ جائے گی۔ شہنشاہ نے جواب دیا کہ شہر دینا نہ میرے اختیار میں ہے، نہ کسی اور کے، ہم اپنی مرضی سے مرنے کو تیار ہیں۔ اٹھائیس مئی کو توپیں خاموش ہو گئیں۔ عثمانی کیمپ میں دعائیں ہوئیں، اور سپاہیوں نے آرام کیا۔ شہر کے اندر لوگ آیا صوفیہ {آ-یا صو-فی-یہ} کے گرجا گھر میں جمع ہوئے۔ یونانی اور اطالوی، جو برسوں سے آپس میں ناراض تھے، اس شام ساتھ کھڑے ہو کر روئے۔ پھر سب اپنی اپنی جگہ دیوار پر چلے گئے۔ اور آدھی رات کے بعد ڈھول بج اٹھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Some days before the assault the Sultan had sent a message: give up the city, and everyone's life will be spared.",
+    "The emperor answered that to give up the city was neither in his power nor in anyone else's; we are ready to die of our own will.",
+    "On 28 May the guns fell silent.",
+    "In the Ottoman camp prayers were said, and the soldiers rested.",
+    "Inside the city people gathered in the church of Hagia Sophia.",
+    "Greeks and Italians, who had been angry with each other for years, stood together that evening and wept.",
+    "Then all of them went to their places on the wall.",
+    "And after midnight the drums began to beat."
+   ],
+   "shots": [
+    {
+     "clip": "pen_messenger",
+     "at": 1,
+     "img": "p13_00"
+    },
+    {
+     "search": "Constantine XI Palaiologos",
+     "at": 2,
+     "img": "p13_01"
+    },
+    {
+     "clip": "pen_king_throne",
+     "at": 2,
+     "img": "p13_02",
+     "on": "اختیار"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 3,
+     "img": "p13_03"
+    },
+    {
+     "clip": "pen_night_camp",
+     "at": 4,
+     "img": "p13_04",
+     "flip": true,
+     "from": 4
+    },
+    {
+     "search": "Hagia Sophia",
+     "at": 5,
+     "img": "p13_05"
+    },
+    {
+     "clip": "pen_moon_city",
+     "at": 6,
+     "img": "p13_06",
+     "zoom": 1.2,
+     "fx": 0.55,
+     "fy": 0.6,
+     "from": 7
+    },
+    {
+     "search": "Golden Gate (Constantinople)",
+     "at": 7,
+     "img": "p13_07",
+     "file": "Golden Gate of Constantinole.jpg",
+     "note": {
+      "ur": "شہر کا سنہری دروازہ، آج",
+      "en": "The Golden Gate of the city, today"
+     }
+    },
+    {
+     "clip": "pen_army_march",
+     "at": 8,
+     "img": "p13_08"
+    }
+   ],
+   "mood": "sad",
+   "key": {
+    "en": "28 May 1453",
+    "ur": "اٹھائیس مئی کی شام"
+   },
+   "feel": "سب سے نرم حصہ۔ دونوں طرف کی دعا برابر احترام سے۔ شہنشاہ کا جواب وقار سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پیغام"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جان"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "شہنشاہ"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "مرضی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "خاموش"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "دعا"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "رو"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "صوفیہ"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "آدھی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "29 May, before dawn",
+   "narration_ur": "پہلی لہر آئی، اور گھنٹوں لڑ کر پیچھے ہٹ گئی۔ فوراً دوسری لہر آئی، اور وہ بھی رک گئی۔ پھر سلطان نے اپنے سب سے اچھے سپاہی بھیجے: ینی چری۔ اسی وقت دیوار پر جسٹنیانی سخت زخمی ہو گیا۔ شہنشاہ نے اسے رکنے کو کہا، مگر اس کے آدمی اسے اٹھا کر لے گئے۔ یہ دیکھ کر بہت سے سپاہیوں کی ہمت ٹوٹ گئی۔ گھبراہٹ پھیلی، اور ینی چری ٹوٹی ہوئی دیوار پر چڑھ گئے۔ ترک روایت کہتی ہے کہ سب سے پہلے اولوباتلی حسن نے جھنڈا گاڑا، اور وہیں شہید ہو گیا۔ صبح ہوئی تو عثمانی جھنڈے برجوں پر لہرا رہے تھے۔",
+   "narration_say": "پہلی لہر آئی، اور گھنٹوں لڑ کر پیچھے ہٹ گئی۔ فوراً دوسری لہر آئی، اور وہ بھی رک گئی۔ پھر سلطان نے اپنے سب سے اچھے سپاہی بھیجے: ینی چری {یِ-نی چَ-ری}۔ اسی وقت دیوار پر جسٹنیانی سخت زخمی ہو گیا۔ شہنشاہ نے اسے رکنے کو کہا، مگر اس کے آدمی اسے اٹھا کر لے گئے۔ یہ دیکھ کر بہت سے سپاہیوں کی ہمت ٹوٹ گئی۔ گھبراہٹ پھیلی، اور ینی چری ٹوٹی ہوئی دیوار پر چڑھ گئے۔ ترک روایت کہتی ہے کہ سب سے پہلے اولوباتلی حسن {او-لو-بات-لی حَ-سَن} نے جھنڈا گاڑا، اور وہیں شہید ہو گیا۔ صبح ہوئی تو عثمانی جھنڈے برجوں پر لہرا رہے تھے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "The first wave came, fought for hours, and fell back.",
+    "At once the second wave came, and it too was stopped.",
+    "Then the Sultan sent his best soldiers: the Janissaries.",
+    "At that very moment, on the wall, Giustiniani was badly wounded.",
+    "The emperor asked him to stay, but his men carried him away.",
+    "Seeing this, many soldiers lost heart.",
+    "Panic spread, and the Janissaries climbed the broken wall.",
+    "Turkish tradition says that Hasan of Ulubat was the first to plant the banner, and that he fell there.",
+    "When morning came, Ottoman banners were flying on the towers."
+   ],
+   "shots": [
+    {
+     "clip": "pen_fortress_attack",
+     "at": 1,
+     "img": "p14_00",
+     "label": {
+      "ur": "پہلی لہر",
+      "en": "The first wave"
+     }
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 2,
+     "img": "p14_01",
+     "file": "Siege of Constantinople fresco, Moldovița monastery, Vatra Moldoviței, 2017.jpg",
+     "note": {
+      "ur": "گھیرے کی دیواری تصویر، رومانیہ، ۱۵۳۷ء",
+      "en": "Wall painting of the siege, Romania, 1537"
+     }
+    },
+    {
+     "search": "Janissary",
+     "at": 3,
+     "img": "p14_02"
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 3,
+     "img": "p14_03",
+     "on": "سپاہی",
+     "zoom": 1.2,
+     "fx": 0.3,
+     "fy": 0.6,
+     "from": 3
+    },
+    {
+     "clip": "pen_arrow_storm",
+     "at": 4,
+     "img": "p14_04"
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 5,
+     "img": "p14_05"
+    },
+    {
+     "clip": "pen_deserters",
+     "at": 6,
+     "img": "p14_06"
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 7,
+     "img": "p14_07",
+     "file": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg",
+     "crop": [
+      0.5,
+      0.45,
+      0.85
+     ],
+     "note": {
+      "ur": "آخری حملہ، پرانی تصویر",
+      "en": "The last assault, old picture"
+     }
+    },
+    {
+     "clip": "pen_wall_breaks",
+     "at": 7,
+     "img": "p14_08",
+     "on": "دیوار",
+     "from": 5.5
+    },
+    {
+     "clip": "pen_fortress_attack",
+     "at": 8,
+     "img": "p14_09",
+     "zoom": 1.3,
+     "fx": 0.6,
+     "fy": 0.3,
+     "from": 4
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 9,
+     "img": "p14_10",
+     "file": "Kusatma Zonaro.jpg",
+     "crop": [
+      0.5,
+      0.35,
+      0.7
+     ]
+    }
+   ],
+   "mood": "battle",
+   "key": {
+    "en": "Three waves",
+    "ur": "تین لہریں"
+   },
+   "chapter": {
+    "n": 4,
+    "ur": "انتیس مئی",
+    "en": "29 May"
+   },
+   "feel": "پوری ویڈیو کا عروج۔ رفتار تیز، ہر لہر کے ساتھ آواز اوپر۔ جسٹنیانی کے زخمی ہونے پر اچانک دھیمی آواز۔",
+   "delivery": [
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "لہر"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دوسری"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "ینی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "جسٹنیانی"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "زخمی"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "ہمت"
+    },
+    {
+     "m": [
+      "fast"
+     ],
+     "w": "گھبراہٹ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "جھنڈا"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "صبح"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "How did the emperor die?",
+   "narration_ur": "شہنشاہ قسطنطین کا کیا ہوا؟ ایک روایت ہے کہ اس نے اپنا شاہی لباس اتار پھینکا، تلوار اٹھائی، اور لڑتے ہوئے مارا گیا۔ کچھ عثمانی کتابیں کہتی ہیں کہ وہ بندرگاہ کی طرف جاتے ہوئے سپاہیوں سے لڑ کر مارا گیا۔ سچ یہ ہے کہ یقین سے کوئی نہیں جانتا۔ اس کے ساتھ وہ سلطنت بھی ختم ہو گئی، جو خود کو روم کہتی تھی۔",
+   "narration_say": "شہنشاہ قسطنطین کا کیا ہوا؟ ایک روایت ہے کہ اس نے اپنا شاہی لباس اتار پھینکا، تلوار اٹھائی، اور لڑتے ہوئے مارا گیا۔ کچھ عثمانی کتابیں کہتی ہیں کہ وہ بندرگاہ کی طرف جاتے ہوئے سپاہیوں سے لڑ کر مارا گیا۔ سچ یہ ہے کہ یقین سے کوئی نہیں جانتا۔ اس کے ساتھ وہ سلطنت بھی ختم ہو گئی، جو خود کو روم کہتی تھی۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "What happened to the emperor Constantine?",
+    "One account says that he threw off his imperial robes, took up his sword, and was killed fighting.",
+    "Some Ottoman books say that he was killed in a fight with soldiers on his way towards the harbour.",
+    "The truth is that nobody knows for certain.",
+    "With him ended an empire that called itself Rome."
+   ],
+   "shots": [
+    {
+     "search": "Constantine XI Palaiologos",
+     "at": 1,
+     "img": "p15_00"
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 2,
+     "img": "p15_01"
+    },
+    {
+     "clip": "pen_battle",
+     "at": 2,
+     "img": "p15_02",
+     "on": "لڑتے"
+    },
+    {
+     "clip": "pen_iron_chain",
+     "at": 3,
+     "img": "p15_03",
+     "zoom": 1.2,
+     "fx": 0.3,
+     "fy": 0.4
+    },
+    {
+     "clip": "pen_riderless",
+     "at": 4,
+     "img": "p15_04",
+     "flip": true,
+     "from": 4
+    },
+    {
+     "clip": "pen_two_crowns",
+     "at": 5,
+     "img": "p15_05"
+    }
+   ],
+   "mood": "sad",
+   "key": {
+    "en": "Nobody knows",
+    "ur": "کوئی نہیں جانتا"
+   },
+   "feel": "دھیمی، سوگوار آواز۔ دونوں روایتیں برابر وزن سے۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "قسطنطین"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "تلوار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "لباس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بندرگاہ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "یقین"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "روم"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Inside the city",
+   "narration_ur": "اس زمانے کے دستور کے مطابق شہر کو لوٹا گیا۔ تقریباً چار ہزار لوگ مارے گئے، اور تیس ہزار کے قریب قیدی بنے۔ کئی کتابوں کے مطابق سلطان نے پہلے ہی دن لوٹ مار رکوا دی۔ وہ شہر میں داخل ہوا، اور خالی گلیوں اور ٹوٹے ہوئے محل کو دیکھ کر خاموش ہو گیا۔ کہا جاتا ہے کہ اس نے فارسی کا ایک پرانا شعر پڑھا۔ مکڑی قیصر کے محل میں پردہ دار بنی ہوئی ہے۔ اور الو افراسیاب کے برج پر پہرے کی نوبت بجا رہا ہے۔",
+   "narration_say": "اس زمانے کے دستور کے مطابق شہر کو لوٹا گیا۔ تقریباً چار ہزار لوگ مارے گئے، اور تیس ہزار کے قریب قیدی بنے۔ کئی کتابوں کے مطابق سلطان نے پہلے ہی دن لوٹ مار رکوا دی۔ وہ شہر میں داخل ہوا، اور خالی گلیوں اور ٹوٹے ہوئے محل کو دیکھ کر خاموش ہو گیا۔ کہا جاتا ہے کہ اس نے فارسی کا ایک پرانا شعر پڑھا۔ مکڑی قیصر کے محل میں پردہ دار بنی ہوئی ہے۔ اور الو افراسیاب {اَف-را-سی-یاب} کے برج پر پہرے کی نوبت بجا رہا ہے۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "By the custom of that age the city was plundered.",
+    "About four thousand people were killed, and nearly thirty thousand were made captives.",
+    "According to several books the Sultan stopped the plunder on the very first day.",
+    "He entered the city, and at the sight of empty streets and a ruined palace he fell silent.",
+    "It is said that he recited an old Persian verse.",
+    "The spider is the curtain-bearer in the palace of Caesar.",
+    "And the owl beats the watch on the tower of Afrasiab."
+   ],
+   "shots": [
+    {
+     "clip": "pen_captives",
+     "at": 1,
+     "img": "p16_00"
+    },
+    {
+     "clip": "pen_captives",
+     "at": 2,
+     "img": "p16_01",
+     "flip": true,
+     "from": 4
+    },
+    {
+     "clip": "pen_lonely",
+     "at": 2,
+     "img": "p16_02",
+     "on": "تیس"
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 3,
+     "img": "p16_03",
+     "file": "Zonaro GatesofConst.jpg",
+     "note": {
+      "ur": "سلطان شہر میں داخل ہوتا ہے، مصور زونارو",
+      "en": "The Sultan enters the city, painted by Zonaro"
+     }
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 4,
+     "img": "p16_04",
+     "file": "Zonaro GatesofConst.jpg",
+     "crop": [
+      0.5,
+      0.4,
+      0.7
+     ]
+    },
+    {
+     "clip": "pen_empty_palace",
+     "at": 4,
+     "img": "p16_05",
+     "on": "محل"
+    },
+    {
+     "clip": "pen_old_book",
+     "at": 5,
+     "img": "p16_06"
+    },
+    {
+     "clip": "pen_empty_palace",
+     "at": 6,
+     "img": "p16_07",
+     "label": {
+      "ur": "مکڑی قیصر کے محل میں پردہ دار ہے",
+      "en": "The spider keeps the curtain of Caesar's palace"
+     },
+     "zoom": 1.3,
+     "fx": 0.05,
+     "fy": 0.2,
+     "from": 2
+    },
+    {
+     "clip": "pen_empty_palace",
+     "at": 7,
+     "img": "p16_08",
+     "label": {
+      "ur": "الو افراسیاب کے برج پر نوبت بجاتا ہے",
+      "en": "The owl beats the watch on Afrasiab's tower"
+     },
+     "zoom": 1.3,
+     "fx": 0.98,
+     "fy": 0.35,
+     "from": 5
+    }
+   ],
+   "mood": "sad",
+   "key": {
+    "en": "What happened to the people?",
+    "ur": "لوگوں کے ساتھ کیا ہوا؟"
+   },
+   "feel": "ایمانداری اور درد سے، بغیر فخر کے۔ شعر بہت آہستہ، ٹھہر ٹھہر کر۔",
+   "delivery": [
+    {
+     "m": [
+      "low"
+     ],
+     "w": "لوٹ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "چار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیس"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "پہلے"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "خاموش"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "مکڑی"
+    },
+    {
+     "m": [
+      "soft"
+     ],
+     "w": "الو"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "افراسیاب"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "A new city",
+   "narration_ur": "آیا صوفیہ کو مسجد بنا دیا گیا۔ مگر سلطان نے یونانی عیسائیوں کے لیے ایک نیا بطریق بھی مقرر کیا، گناڈیوس۔ خالی شہر کو بسانے کے لیے دور دور سے لوگ لائے گئے، مسلمان، عیسائی اور یہودی۔ کچھ اپنی مرضی سے آئے، اور کچھ کو حکم سے لایا گیا۔ بازار، مدرسے اور مسجدیں بنیں، اور شہر عثمانی سلطنت کا دارالحکومت بن گیا۔ اور اکیس سال کا وہ نوجوان تاریخ میں محمد فاتح کہلایا۔",
+   "narration_say": "آیا صوفیہ کو مسجد بنا دیا گیا۔ مگر سلطان نے یونانی عیسائیوں کے لیے ایک نیا بطریق {بِط-ریق} بھی مقرر کیا، گناڈیوس {گِ-نا-ڈی-یَس}۔ خالی شہر کو بسانے کے لیے دور دور سے لوگ لائے گئے، مسلمان، عیسائی اور یہودی۔ کچھ اپنی مرضی سے آئے، اور کچھ کو حکم سے لایا گیا۔ بازار، مدرسے اور مسجدیں بنیں، اور شہر عثمانی سلطنت کا دارالحکومت بن گیا۔ اور اکیس سال کا وہ نوجوان تاریخ میں محمد فاتح کہلایا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "Hagia Sophia was made into a mosque.",
+    "But the Sultan also appointed a new patriarch for the Greek Christians, Gennadius.",
+    "To fill the empty city people were brought from far away, Muslims, Christians and Jews.",
+    "Some came of their own will, and some were brought by order.",
+    "Markets, schools and mosques were built, and the city became the capital of the Ottoman Empire.",
+    "And that young man of twenty-one is known to history as Mehmed the Conqueror."
+   ],
+   "shots": [
+    {
+     "search": "Hagia Sophia",
+     "at": 1,
+     "img": "p17_00"
+    },
+    {
+     "search": "Gennadius Scholarius",
+     "at": 2,
+     "img": "p17_01"
+    },
+    {
+     "clip": "pen_caravan",
+     "at": 3,
+     "img": "p17_02"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Edirne",
+        41.68,
+        26.56,
+        "Turkey"
+       ],
+       [
+        "Bursa",
+        40.18,
+        29.06,
+        "Turkey"
+       ],
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "People for an empty city"
+     },
+     "at": 3,
+     "img": "p17_03",
+     "on": "مسلمان"
+    },
+    {
+     "clip": "pen_refugees",
+     "at": 4,
+     "img": "p17_04"
+    },
+    {
+     "search": "Grand Bazaar, Istanbul",
+     "at": 5,
+     "img": "p17_05"
+    },
+    {
+     "search": "Fatih Mosque, Istanbul",
+     "at": 5,
+     "img": "p17_06",
+     "on": "مسجدیں"
+    },
+    {
+     "search": "Mehmed II",
+     "at": 6,
+     "img": "p17_07"
+    }
+   ],
+   "mood": "epic",
+   "key": {
+    "en": "Istanbul begins",
+    "ur": "نیا شہر"
+   },
+   "feel": "روشنی لوٹ آتی ہے۔ آواز میں امید۔ مذہب والی بات برابر اور نرم۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "آیا"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "مسجد"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "یونانی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "بطریق"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "یہودی"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "بازار"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دارالحکومت"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "فاتح"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "What changed?",
+   "narration_ur": "تو اس ایک دن نے کیا بدلا؟ پہلی بات: بارود نے دکھا دیا کہ اب کوئی دیوار ہمیشہ کے لیے محفوظ نہیں۔ دوسری بات: بہت سے یونانی عالم اپنی کتابیں لے کر اٹلی چلے گئے، اور یورپ کے علم میں حصہ ڈالا۔ تیسری بات: شہر صرف بڑی توپ سے فتح نہیں ہوا تھا۔ وہ توپ، پہاڑی والے جہاز، ایک چھوٹی سی تھکی ہوئی فوج، اور باہر سے نہ آنے والی مدد، سب نے مل کر فیصلہ کیا۔ مگر لوگوں کو سب سے زیادہ وہی صبح یاد رہی۔ جب سمندر کا راستہ بند تھا، تو کسی نے خشکی کو سمندر بنا دیا۔",
+   "narration_say": "تو اس ایک دن نے کیا بدلا؟ پہلی بات: بارود نے دکھا دیا کہ اب کوئی دیوار ہمیشہ کے لیے محفوظ نہیں۔ دوسری بات: بہت سے یونانی عالم اپنی کتابیں لے کر اٹلی چلے گئے، اور یورپ کے علم میں حصہ ڈالا۔ تیسری بات: شہر صرف بڑی توپ سے فتح نہیں ہوا تھا۔ وہ توپ، پہاڑی والے جہاز، ایک چھوٹی سی تھکی ہوئی فوج، اور باہر سے نہ آنے والی مدد، سب نے مل کر فیصلہ کیا۔ مگر لوگوں کو سب سے زیادہ وہی صبح یاد رہی۔ جب سمندر کا راستہ بند تھا، تو کسی نے خشکی کو سمندر بنا دیا۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So what did that one day change?",
+    "First: gunpowder had shown that no wall was safe for ever.",
+    "Second: many Greek scholars went to Italy with their books, and added to the learning of Europe.",
+    "Third: the city was not conquered by the great cannon alone.",
+    "The cannon, the ships over the hill, a small and tired garrison, and help that never came: together they decided it.",
+    "But what people remembered most was that one morning.",
+    "When the way by sea was closed, someone turned the land into a sea."
+   ],
+   "shots": [
+    {
+     "clip": "pen_plan_1453",
+     "at": 1,
+     "img": "p18_00",
+     "from": 8
+    },
+    {
+     "clip": "pen_wall_breaks",
+     "at": 2,
+     "img": "p18_01",
+     "from": 1.6
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Istanbul",
+        41.01,
+        28.97,
+        "Turkey"
+       ],
+       [
+        "Venice",
+        45.44,
+        12.34,
+        "Italy"
+       ],
+       [
+        "Rome",
+        41.9,
+        12.5,
+        "Italy"
+       ]
+      ],
+      "routes": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "title": "Scholars go to Italy"
+     },
+     "at": 3,
+     "img": "p18_02"
+    },
+    {
+     "search": "Bessarion",
+     "at": 3,
+     "img": "p18_03",
+     "on": "کتابیں"
+    },
+    {
+     "search": "Dardanelles Gun",
+     "at": 4,
+     "img": "p18_04",
+     "file": "Dardanelles Gun Turkish Bronze.jpg"
+    },
+    {
+     "clip": "pen_great_gun",
+     "at": 5,
+     "img": "p18_05"
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 5,
+     "img": "p18_06",
+     "on": "جہاز",
+     "from": 2
+    },
+    {
+     "clip": "pen_few_men",
+     "at": 5,
+     "img": "p18_07",
+     "on": "تھکی"
+    },
+    {
+     "search": "Fall of Constantinople",
+     "at": 6,
+     "img": "p18_08",
+     "file": "Conquest of Constantinople, Zonaro.jpg"
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 7,
+     "img": "p18_09",
+     "label": {
+      "ur": "جب خشکی سمندر بن گئی",
+      "en": "When the land became a sea"
+     },
+     "from": 1
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Three lessons",
+    "ur": "تین باتیں"
+   },
+   "feel": "سمجھانے والا انداز۔ ہر بات کے بعد رکیں۔ آخری جملہ یاد رہ جانے والا۔",
+   "delivery": [
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "بدلا"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "پہلی"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "توپ"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "دوسری"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "عالم"
+    },
+    {
+     "m": [
+      "stress"
+     ],
+     "w": "تیسری"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "راستہ"
+    },
+    {
+     "m": [
+      "low"
+     ],
+     "w": "دیوار"
+    },
+    {
+     "m": [
+      "pause2"
+     ],
+     "w": "خشکی"
+    }
+   ]
+  },
+  {
+   "text_on_screen": "Next videos",
+   "narration_ur": "تو یہ تھی قسطنطنیہ کی فتح: ایک زنجیر، ایک پہاڑی، اور اکیس سال کا ایک سلطان۔ آپ کو کس بات نے سب سے زیادہ حیران کیا: توپ نے، جہازوں نے، یا شہر والوں کی ہمت نے؟ کمنٹ میں لکھیں، احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ اگلی ویڈیو میں ہم اپنے علاقے میں واپس آئیں گے، سن انیس سو انیس میں۔ تیسری اینگلو افغان جنگ، جب ایک نئے امیر نے برطانیہ سے آزادی چھین لی۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_say": "تو یہ تھی قسطنطنیہ کی فتح: ایک زنجیر، ایک پہاڑی، اور اکیس سال کا ایک سلطان۔ آپ کو کس بات نے سب سے زیادہ حیران کیا: توپ نے، جہازوں نے، یا شہر والوں کی ہمت نے؟ کمنٹ میں لکھیں، احترام کے ساتھ، کسی قوم یا مذہب کی توہین کے بغیر۔ اگلی ویڈیو میں ہم اپنے علاقے میں واپس آئیں گے، سن انیس سو انیس میں۔ تیسری اینگلو افغان جنگ، جب ایک نئے امیر نے برطانیہ سے آزادی چھین لی۔ ویڈیو پسند آئی ہو تو چینل کو سبسکرائب کریں، گھنٹی دبائیں، اور اپنے دوستوں کو بھیجیں۔ تاریخ کی کہانی میں پھر ملیں گے، خدا حافظ۔",
+   "narration_roman": "",
+   "subtitle_en": [
+    "So that was the conquest of Constantinople: a chain, a hill, and a sultan of twenty-one.",
+    "What surprised you most: the cannon, the ships, or the courage of the defenders?",
+    "Write in the comments, respectfully, without insulting any people or religion.",
+    "In the next video we return to our own region, to the year 1919.",
+    "The Third Anglo-Afghan War, when a new Amir won independence from Britain.",
+    "If you liked the video, subscribe to the channel, press the bell, and send it to your friends.",
+    "We will meet again on Tareekh Ki Kahani, goodbye."
+   ],
+   "shots": [
+    {
+     "clip": "pen_iron_chain",
+     "at": 1,
+     "img": "p19_00"
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 1,
+     "img": "p19_01",
+     "on": "پہاڑی"
+    },
+    {
+     "clip": "pen_great_gun",
+     "at": 2,
+     "img": "p19_02"
+    },
+    {
+     "clip": "pen_ships_hill",
+     "at": 2,
+     "img": "p19_03",
+     "on": "جہازوں",
+     "from": 5
+    },
+    {
+     "clip": "pen_night_repair",
+     "at": 2,
+     "img": "p19_04",
+     "on": "شہر"
+    },
+    {
+     "clip": "pen_scribe",
+     "at": 3,
+     "img": "p19_05"
+    },
+    {
+     "map": {
+      "places": [
+       [
+        "Kabul",
+        34.53,
+        69.17,
+        "Afghanistan"
+       ],
+       [
+        "Peshawar",
+        34.01,
+        71.58,
+        "Pakistan"
+       ]
+      ],
+      "routes": "none",
+      "title": "1919"
+     },
+     "at": 4,
+     "img": "p19_06"
+    },
+    {
+     "clip": "pen_snow_pass",
+     "at": 5,
+     "img": "p19_07",
+     "label": {
+      "ur": "اگلی ویڈیو: تیسری اینگلو افغان جنگ",
+      "en": "Next: the Third Anglo-Afghan War"
+     }
+    },
+    {
+     "clip": "pen_golden_city",
+     "at": 6,
+     "img": "p19_08",
+     "label": {
+      "ur": "سبسکرائب کریں • گھنٹی دبائیں",
+      "en": "SUBSCRIBE  •  BELL"
+     }
+    },
+    {
+     "clip": "pen_chain_walls",
+     "at": 7,
+     "img": "p19_09"
+    }
+   ],
+   "mood": "calm",
+   "key": {
+    "en": "Next videos",
+    "ur": "اگلی ویڈیوز"
+   },
+   "feel": "گرمجوشی سے۔ اگلی ویڈیو کا اشارہ راز بھری آواز میں۔ سبسکرائب پر مسکراہٹ۔",
+   "delivery": [
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "زنجیر"
+    },
+    {
+     "m": [
+      "rise"
+     ],
+     "w": "حیران"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "احترام"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "انیس"
+    },
+    {
+     "m": [
+      "pause"
+     ],
+     "w": "تیسری"
+    },
+    {
+     "m": [
+      "warm"
+     ],
+     "w": "سبسکرائب"
+    },
+    {
+     "m": [
+      "slow"
+     ],
+     "w": "خدا"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "He Moved Ships Over a Mountain #Shorts",
+   "ur": "جہاز پہاڑی پر چڑھا دیے",
+   "scenes": [
+    {
+     "long": {
+      "scene": 10,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "The chain will not break",
+     "clip": "pen_iron_chain",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 10,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "Logs, fat and oxen",
+     "clip": "pen_ships_hill",
+     "fx": 0.06
+    },
+    {
+     "long": {
+      "scene": 10,
+      "from": 7,
+      "to": 9
+     },
+     "text_on_screen": "Behind the chain",
+     "clip": "pen_ships_hill",
+     "fx": 0.97
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Morning the Guards Saw Ships on a Hill #Shorts",
+   "ur": "وہ صبح، جب جہاز پہاڑی پر نظر آئے",
+   "scenes": [
+    {
+     "long": {
+      "scene": 1,
+      "from": 1,
+      "to": 4
+     },
+     "text_on_screen": "We are safe here",
+     "clip": "pen_chain_walls",
+     "fx": 0.6
+    },
+    {
+     "long": {
+      "scene": 1,
+      "from": 4,
+      "to": 8
+     },
+     "text_on_screen": "Ships on dry land",
+     "clip": "pen_ships_hill",
+     "fx": 0.06
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Cannon Pulled by 60 Oxen #Shorts",
+   "ur": "ساٹھ بیلوں سے کھینچی جانے والی توپ",
+   "scenes": [
+    {
+     "long": {
+      "scene": 6,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "No money for him",
+     "clip": "pen_empty_throne",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "The walls of Babylon",
+     "clip": "pen_great_gun",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 6,
+      "from": 5,
+      "to": 8
+     },
+     "text_on_screen": "A monster of a gun",
+     "clip": "pen_great_gun",
+     "fx": 0.3
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "A Fortress Called the Throat-Cutter #Shorts",
+   "ur": "گلا کاٹنے والا قلعہ",
+   "scenes": [
+    {
+     "long": {
+      "scene": 5,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Built in months",
+     "clip": "pen_throat_fort",
+     "fx": 0.22
+    },
+    {
+     "long": {
+      "scene": 5,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "The ship that did not stop",
+     "clip": "pen_throat_fort",
+     "fx": 0.7
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "The Secret Number: 4,773 Men #Shorts",
+   "ur": "وہ گنتی، جو راز رکھی گئی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 7,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "50 to 80 thousand outside",
+     "clip": "pen_big_army",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 7,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "Keep it secret",
+     "clip": "pen_registers",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 7,
+      "from": 5,
+      "to": 6
+     },
+     "text_on_screen": "Inside the walls",
+     "clip": "pen_few_men",
+     "fx": 0.3
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "The Sultan Rode His Horse Into the Sea #Shorts",
+   "ur": "سلطان نے گھوڑا سمندر میں ڈال دیا",
+   "scenes": [
+    {
+     "long": {
+      "scene": 9,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "Stop them!",
+     "clip": "pen_trade_ship",
+     "fx": 0.45
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 3,
+      "to": 5
+     },
+     "text_on_screen": "Into the waves",
+     "clip": "pen_sultan_sea",
+     "fx": 0.4
+    },
+    {
+     "long": {
+      "scene": 9,
+      "from": 5,
+      "to": 6
+     },
+     "text_on_screen": "Then the wind rose…",
+     "clip": "pen_iron_chain",
+     "fx": 0.5
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "War Under the Ground #Shorts",
+   "ur": "زمین کے نیچے کی جنگ",
+   "scenes": [
+    {
+     "long": {
+      "scene": 12,
+      "from": 0,
+      "to": 3
+     },
+     "text_on_screen": "Digging under the wall",
+     "clip": "pen_tunnel_fight",
+     "fx": 0.3
+    },
+    {
+     "long": {
+      "scene": 12,
+      "from": 3,
+      "to": 6
+     },
+     "text_on_screen": "Then the moon went dark",
+     "clip": "pen_moon_city",
+     "fx": 0.3
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "They Came Back to a Doomed City #Shorts",
+   "ur": "وہ بچ سکتے تھے، مگر واپس آئے",
+   "scenes": [
+    {
+     "long": {
+      "scene": 11,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "The plan is betrayed",
+     "clip": "pen_tent_shadow",
+     "fx": 0.5
+    },
+    {
+     "long": {
+      "scene": 11,
+      "from": 6,
+      "to": 8
+     },
+     "text_on_screen": "No fleet was coming",
+     "clip": "pen_chain_walls",
+     "fx": 0.6
+    }
+   ],
+   "cover": 1
+  },
+  {
+   "title": "How Did the Last Emperor of Rome Die? #Shorts",
+   "ur": "روم کا آخری شہنشاہ کیسے مرا؟",
+   "scenes": [
+    {
+     "long": {
+      "scene": 15,
+      "from": 0,
+      "to": 2
+     },
+     "text_on_screen": "Sword in hand?",
+     "clip": "pen_riderless",
+     "fx": 0.84
+    },
+    {
+     "long": {
+      "scene": 15,
+      "from": 2,
+      "to": 5
+     },
+     "text_on_screen": "Nobody knows",
+     "clip": "pen_two_crowns",
+     "fx": 0.5
+    }
+   ],
+   "cover": 0
+  },
+  {
+   "title": "The Spider in Caesar's Palace #Shorts",
+   "ur": "قیصر کے محل میں مکڑی",
+   "scenes": [
+    {
+     "long": {
+      "scene": 16,
+      "from": 2,
+      "to": 4
+     },
+     "text_on_screen": "He fell silent",
+     "clip": "pen_empty_palace",
+     "fx": 0.22
+    },
+    {
+     "long": {
+      "scene": 16,
+      "from": 4,
+      "to": 7
+     },
+     "text_on_screen": "An old Persian verse",
+     "clip": "pen_empty_palace",
+     "fx": 0.22
+    }
+   ],
+   "cover": 1
+  }
+ ]
+}

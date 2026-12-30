@@ -352,5 +352,5 @@ def cli(a):
 
 
 if __name__ == "__main__":
-    import hand, hand19, hand20, hand21                 # the scenes of the later videos (same tools, one file per video)
+    import hand, hand19, hand20, hand21, hand22, hand23                 # the scenes of the later videos (same tools, one file per video)
     hand.cli(sys.argv[1:])

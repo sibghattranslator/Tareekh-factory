@@ -1037,5 +1037,131 @@
 "role": "Sikh leader",
 "role_ur": "سکھ سردار",
 "years": "1718–1783"
+},
+"elizabeth i": {
+"ur": "ملکہ الزبتھ اول",
+"role": "Queen of England",
+"role_ur": "ملکۂ انگلستان",
+"years": "1533–1603"
+},
+"thomas roe": {
+"ur": "سر تھامس رو",
+"role": "English ambassador to Jahangir",
+"role_ur": "جہانگیر کے دربار میں انگریز سفیر",
+"years": "1581–1644"
+},
+"aurangzeb": {
+"ur": "اورنگزیب عالمگیر",
+"role": "Mughal emperor",
+"role_ur": "مغل شہنشاہ",
+"years": "1618–1707"
+},
+"robert clive": {
+"ur": "رابرٹ کلائیو",
+"role": "Clerk, then commander of the Company",
+"role_ur": "کمپنی کا منشی، پھر سپہ سالار",
+"years": "1725–1774"
+},
+"siraj ud-daulah": {
+"ur": "سراج الدولہ",
+"role": "Last independent Nawab of Bengal",
+"role_ur": "بنگال کا آخری آزاد نواب",
+"years": "d. 1757"
+},
+"mir jafar": {
+"ur": "میر جعفر",
+"role": "Commander, then Nawab of Bengal",
+"role_ur": "سپہ سالار، پھر بنگال کا نواب",
+"years": "d. 1765"
+},
+"mir qasim": {
+"ur": "میر قاسم",
+"role": "Nawab of Bengal 1760–1763",
+"role_ur": "بنگال کا نواب",
+"years": "d. 1777"
+},
+"shah alam ii": {
+"ur": "شاہ عالم ثانی",
+"role": "Mughal emperor",
+"role_ur": "مغل بادشاہ",
+"years": "1728–1806"
+},
+"tipu sultan": {
+"ur": "ٹیپو سلطان",
+"role": "Ruler of Mysore",
+"role_ur": "میسور کا حکمران",
+"years": "1751–1799"
+},
+"queen victoria": {
+"ur": "ملکہ وکٹوریہ",
+"role": "Queen of the United Kingdom",
+"role_ur": "برطانیہ کی ملکہ",
+"years": "1819–1901"
+},
+"charles watson (royal navy officer)": {
+"ur": "ایڈمرل چارلس واٹسن",
+"role": "British admiral, refused to sign the red paper",
+"role_ur": "برطانوی ایڈمرل",
+"years": "1714–1757"
+},
+"john zephaniah holwell": {
+"ur": "جان ہول ویل",
+"role": "Survivor who told the story of the locked room",
+"role_ur": "بند کوٹھری کی کہانی لکھنے والا",
+"years": "1711–1798"
+},
+"lord north": {
+"ur": "لارڈ نارتھ",
+"role": "Prime Minister of Great Britain",
+"role_ur": "برطانیہ کا وزیراعظم",
+"years": "1732–1792"
+},
+"mahadaji shinde": {
+"ur": "مہادجی سندھیا",
+"role": "Maratha ruler of Gwalior",
+"role_ur": "گوالیار کا مرہٹہ حکمران",
+"years": "1730–1794"
+},
+"malhar rao holkar": {
+"ur": "ملہار راؤ ہولکر",
+"role": "Maratha commander, founder of Indore",
+"role_ur": "مرہٹہ سردار، اندور کا بانی",
+"years": "1693–1766"
+},
+"mehmed ii": {
+"ur": "سلطان محمد فاتح",
+"role": "Ottoman sultan",
+"role_ur": "عثمانی سلطان",
+"years": "1432–1481"
+},
+"constantine xi palaiologos": {
+"ur": "قسطنطین یازدہم",
+"role": "Last Byzantine emperor",
+"role_ur": "آخری بازنطینی شہنشاہ",
+"years": "1404–1453"
+},
+"theodosius ii": {
+"ur": "تھیوڈوسیس دوم",
+"role": "Roman emperor who built the great walls",
+"role_ur": "بڑی دیواریں بنوانے والا رومی شہنشاہ",
+"years": "401–450"
+},
+"gennadius scholarius": {
+"ur": "گناڈیوس",
+"role": "First patriarch under the Ottomans",
+"role_ur": "عثمانی دور کا پہلا بطریق",
+"years": "c. 1400–1473"
+},
+"murad ii": {
+"ur": "سلطان مراد دوم",
+"role": "Ottoman sultan, father of Mehmed",
+"role_ur": "عثمانی سلطان، محمد فاتح کے والد",
+"years": "1404–1451"
+},
+"constantine the great": {
+"ur": "قسطنطین اعظم",
+"role": "Roman emperor who founded Constantinople",
+"role_ur": "قسطنطنیہ کا بانی رومی شہنشاہ",
+"years": "c. 272–337"
 }
 }
