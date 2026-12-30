@@ -387,8 +387,13 @@
    "shots": [
     {
      "search": "Mecca",
+     "file": "Edited Khalili Collection Hajj and Arts of Pilgrimage arc.pp 0211.02-Photo of Mecca by Muhammad Sadiq Bey ca.1880-ccbysa3.0.png",
      "at": 1,
-     "img": "p03_00"
+     "img": "r03_00",
+     "note": {
+      "ur": "مکہ مکرمہ، ۱۸۸۰ء کی فوٹو",
+      "en": "Mecca, photographed about 1880"
+     }
     },
     {
      "clip": "pen_medina",
@@ -446,14 +451,24 @@
      "img": "p03_08"
     },
     {
-     "search": "Quran",
+     "search": "Birmingham Quran manuscript",
+     "file": "Birmingham Quran manuscript full.jpg",
      "at": 9,
-     "img": "p03_09"
+     "img": "r03_01",
+     "note": {
+      "ur": "بہت پرانا نسخہ، جس میں سورہ طٰہٰ بھی ہے",
+      "en": "Very old manuscript with part of Surah Ta-Ha (Birmingham)"
+     }
     },
     {
      "search": "Kaaba",
+     "file": "Edited Khalili Collection Hajj and Arts of Pilgrimage arc.pp 0211.04 The Kaaba photo by M Sadiq Bey ca. 1880-ccbysa3.0.jpg",
      "at": 10,
-     "img": "p03_10"
+     "img": "r03_02",
+     "note": {
+      "ur": "خانہ کعبہ، ۱۸۸۰ء کی فوٹو",
+      "en": "The Kaaba, photographed about 1880"
+     }
     },
     {
      "map": {
@@ -620,8 +635,13 @@
     },
     {
      "search": "Heraclius",
+     "file": "Solidus of Heraclius MET ME36 30 67.jpg",
      "at": 5,
-     "img": "p04_05",
+     "img": "r04_03",
+     "note": {
+      "ur": "روم کے بادشاہ ہرقل کا سونے کا سکہ",
+      "en": "Gold coin of the Roman emperor Heraclius"
+     },
      "on": "بازنطینی"
     },
     {
@@ -709,8 +729,13 @@
     },
     {
      "search": "Taq Kasra",
+     "file": "Ctesiphon, Iraq, 1932.jpg",
      "at": 8,
-     "img": "p04_11",
+     "img": "r04_04",
+     "note": {
+      "ur": "مدائن کا شاہی محل، ۱۹۳۲ء کی فوٹو",
+      "en": "The palace of Ctesiphon, photo of 1932"
+     },
      "on": "مدائن"
     },
     {
@@ -1013,9 +1038,14 @@
    ],
    "shots": [
     {
-     "search": "Jerusalem",
+     "search": "Madaba Map",
+     "file": "Madaba Jerusalem Mosaic.jpg",
      "at": 1,
-     "img": "p06_00"
+     "img": "r06_05",
+     "note": {
+      "ur": "یروشلم کا سب سے پرانا نقشہ، چھٹی صدی",
+      "en": "The oldest map of Jerusalem, 6th century"
+     }
     },
     {
      "clip": "pen_city_keys",
@@ -1415,10 +1445,14 @@
      "fy": 0.3
     },
     {
-     "clip": "pen_two_crowns",
+     "search": "Yazdegerd III",
+     "file": "Silver coin of Yazdegerd III minted in Sakastan.jpg",
      "at": 7,
-     "img": "p08_07",
-     "from": 4
+     "img": "r08_06",
+     "note": {
+      "ur": "ایران کے بادشاہ یزدگرد کا سکہ",
+      "en": "Coin of the Persian king Yazdegerd III"
+     }
     },
     {
      "map": {
@@ -1634,9 +1668,14 @@
      "img": "p09_03"
     },
     {
-     "search": "Fustat",
+     "search": "Mosque of Amr ibn al-As",
+     "file": "Amr Ibn al-Aas Mosque Interior.jpg",
      "at": 3,
-     "img": "p09_04",
+     "img": "r09_07",
+     "note": {
+      "ur": "فسطاط کی پہلی مسجد، قاہرہ",
+      "en": "The first mosque of Fustat, Cairo"
+     },
      "on": "فسطاط"
     },
     {
@@ -2873,14 +2912,15 @@
      "from": 4
     },
     {
-     "clip": "pen_workshop",
+     "search": "Nashtifan",
+     "file": "Nashtifan Windmills.jpg",
      "at": 6,
-     "img": "p15_05",
-     "on": "چکی",
-     "zoom": 1.4,
-     "fx": 0.8,
-     "fy": 0.25,
-     "from": 4
+     "img": "r15_08",
+     "note": {
+      "ur": "ایران کی پرانی ہوا چکیاں، نشتیفان",
+      "en": "Old Persian windmills, Nashtifan"
+     },
+     "on": "چکی"
     },
     {
      "clip": "pen_workshop",

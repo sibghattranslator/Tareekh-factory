@@ -69,11 +69,19 @@
      "img": "p01_03"
     },
     {
-     "clip": "pen_elephants",
+     "search": "Second Battle of Panipat",
+     "file": "The defeat of Hemu, Akbarnama.jpg",
      "at": 5,
-     "img": "p01_04",
-     "flip": true,
-     "from": 4
+     "img": "r01_00",
+     "crop": [
+      0.5,
+      0.42,
+      0.85
+     ],
+     "note": {
+      "ur": "پانی پت، ۱۵۵۶ء، اکبر نامہ کی تصویر",
+      "en": "Panipat 1556, from the Akbarnama"
+     }
     },
     {
      "clip": "pen_hemu_arrow",
@@ -459,6 +467,22 @@
      "img": "p03_09"
     },
     {
+     "search": "Akbar",
+     "file": "Akbar and Humayun in a tree house, Kabul (1550-56) detail.jpg",
+     "at": 8,
+     "img": "r03_01",
+     "on": "عمر",
+     "crop": [
+      0.5,
+      0.5,
+      0.7
+     ],
+     "note": {
+      "ur": "ننھا اکبر اور ہمایوں، کابل، ۱۵۵۰ء کی دہائی",
+      "en": "Young Akbar with Humayun, Kabul, 1550s"
+     }
+    },
+    {
      "clip": "pen_garden_crown",
      "at": 9,
      "img": "p03_10",
@@ -466,6 +490,38 @@
      "label": {
       "ur": "کلانور، ۱۴ فروری ۱۵۵۶",
       "en": "Kalanaur, 14 February 1556"
+     }
+    },
+    {
+     "search": "Akbar",
+     "file": "Akbar the Great Mogul, 1542-1605 (1917) (14586866427).jpg",
+     "at": 9,
+     "img": "r03_02",
+     "on": "چبوترے",
+     "crop": [
+      0.5,
+      0.55,
+      0.9
+     ],
+     "note": {
+      "ur": "کلانور کا وہی چبوترا، پرانی فوٹو",
+      "en": "The platform at Kalanaur, old photograph"
+     }
+    },
+    {
+     "search": "Akbar",
+     "file": "'An Enthroned Prince Receives a Turban', depicting the coronation ceremony of Mughal emperor Akbar, Mughal, ca.1590.jpg",
+     "at": 9,
+     "img": "r03_03",
+     "on": "بادشاہ",
+     "crop": [
+      0.5,
+      0.58,
+      0.62
+     ],
+     "note": {
+      "ur": "اکبر کی تاج پوشی، تقریباً ۱۵۹۰ء",
+      "en": "The coronation of Akbar, c. 1590"
      }
     },
     {
@@ -573,8 +629,13 @@
    "shots": [
     {
      "search": "Sher Shah Suri",
+     "file": "Painting of Sher Shah Suri from a manuscript of Tarikh-i-Khandan-i-Timuriya, prepared by the court painters of Mughal emperor Akbar, circa 16th century (colour scan).jpg",
      "at": 1,
-     "img": "p04_00"
+     "img": "r04_04",
+     "note": {
+      "ur": "شیر شاہ سوری، اکبر کے زمانے کی تصویر",
+      "en": "Sher Shah Suri, painted at Akbar's court"
+     }
     },
     {
      "clip": "pen_retreat",
@@ -777,9 +838,19 @@
      "img": "p05_07"
     },
     {
-     "clip": "pen_battle",
+     "search": "Akbarnama",
+     "file": "1567-The Fight between Wazir Khan and Bahadur Khan Against Ali Quli Khan near Chunar-Akbarnama.jpg",
      "at": 7,
-     "img": "p05_08"
+     "img": "r05_05",
+     "crop": [
+      0.5,
+      0.5,
+      0.9
+     ],
+     "note": {
+      "ur": "اس زمانے کی ایک جنگ، اکبر نامہ، ۱۵۹۰ء",
+      "en": "A battle of that age, Akbarnama, c. 1590"
+     }
     },
     {
      "clip": "pen_fortress_attack",
@@ -1143,6 +1214,22 @@
      }
     },
     {
+     "search": "Hemu",
+     "file": "Hemu, who was first Adil Shah Suri's general and then the Sultan of Bengal's, was defeated and killed in the Second Battle of Panipat, in 1556. Here (bazaar art, 1910's) - Upper Larger Scan.jpg",
+     "at": 1,
+     "img": "r07_06",
+     "on": "لقب",
+     "crop": [
+      0.5,
+      0.66,
+      0.6
+     ],
+     "note": {
+      "ur": "ہیمو، ۱۹۱۰ء کے قریب چھپی تصویر",
+      "en": "Hemu, a print from about 1910"
+     }
+    },
+    {
      "search": "Vikramaditya",
      "at": 2,
      "img": "p07_01"
@@ -1324,8 +1411,13 @@
     },
     {
      "search": "Bairam Khan",
+     "file": "Bairam Khan in 1556.jpg",
      "at": 3,
-     "img": "p08_03"
+     "img": "r08_07",
+     "note": {
+      "ur": "بیرم خان، پرانی مغل تصویر",
+      "en": "Bairam Khan, old Mughal painting"
+     }
     },
     {
      "clip": "pen_tent_council",
@@ -1557,9 +1649,14 @@
      "from": 4
     },
     {
-     "clip": "pen_elephants",
+     "search": "Akbarnama",
+     "file": "Chitranand tötet Udiya.jpg",
      "at": 8,
-     "img": "p09_09"
+     "img": "r09_08",
+     "note": {
+      "ur": "جنگی ہاتھیوں کی ٹکر، اکبر نامہ، ۱۵۹۰ء",
+      "en": "War elephants collide, Akbarnama, c. 1590"
+     }
     },
     {
      "ink": "elephants",
@@ -1889,9 +1986,15 @@
      "img": "p11_10"
     },
     {
-     "clip": "pen_battle",
+     "search": "Second Battle of Panipat",
+     "file": "The defeat of Hemu, Akbarnama.jpg",
      "at": 9,
-     "img": "p11_11"
+     "img": "r11_09",
+     "crop": [
+      0.5,
+      0.74,
+      0.85
+     ]
     },
     {
      "clip": "pen_hemu_arrow",
@@ -2056,9 +2159,15 @@
      "on": "پوری"
     },
     {
-     "clip": "pen_riderless",
+     "search": "Second Battle of Panipat",
+     "file": "The defeat of Hemu, Akbarnama.jpg",
      "at": 9,
-     "img": "p12_09"
+     "img": "r12_10",
+     "crop": [
+      0.5,
+      0.88,
+      0.85
+     ]
     },
     {
      "clip": "pen_hemu_arrow",
@@ -2172,13 +2281,19 @@
      "from": 0.5
     },
     {
-     "clip": "pen_hemu_arrow",
+     "search": "Hemu",
+     "file": "2. AN, Gefangennahme von Hemu 1556.jpg",
      "at": 5,
-     "img": "p13_04",
-     "zoom": 1.35,
-     "fx": 0.42,
-     "fy": 0.35,
-     "from": 6.6
+     "img": "r13_11",
+     "crop": [
+      0.56,
+      0.7,
+      0.82
+     ],
+     "note": {
+      "ur": "زخمی ہیمو، اکبر نامہ، تقریباً ۱۶۰۵ء",
+      "en": "The wounded Hemu, Akbarnama, c. 1603-05"
+     }
     },
     {
      "clip": "pen_catch_elephant",
@@ -2482,9 +2597,14 @@
      "img": "p15_06"
     },
     {
-     "clip": "pen_elephants",
+     "search": "Akbarnama",
+     "file": "1561-Akbar riding the elephant Hawa'I pursuing another elephant across a collapsing bridge of boats (left).jpg",
      "at": 5,
-     "img": "p15_07"
+     "img": "r15_12",
+     "note": {
+      "ur": "اکبر ایک جنگی ہاتھی پر، اکبر نامہ، ۱۵۹۰ء",
+      "en": "Akbar on a war elephant, Akbarnama, c. 1590"
+     }
     },
     {
      "clip": "pen_golden_city",
@@ -2492,9 +2612,19 @@
      "img": "p15_08"
     },
     {
-     "clip": "pen_army_march",
+     "search": "Akbar",
+     "file": "Akbar’s victory over Hemu at the Second Battle of Panipat. Mughal-style at Kishangarh, North India, circa early 18th century.jpg",
      "at": 6,
-     "img": "p15_09",
+     "img": "r15_13",
+     "crop": [
+      0.5,
+      0.42,
+      0.97
+     ],
+     "note": {
+      "ur": "پانی پت کے بعد اکبر، ۱۷۰۰ء کے قریب کی تصویر",
+      "en": "Akbar after Panipat, early 18th-century painting"
+     },
      "on": "داخل"
     },
     {
@@ -2614,8 +2744,13 @@
     },
     {
      "search": "Bairam Khan",
+     "file": "PORTRAIT OF NAWAB BAIRAM KHAN (dated ca. 1710 – 40).jpg",
      "at": 6,
-     "img": "p16_05"
+     "img": "r16_14",
+     "note": {
+      "ur": "نواب بیرم خان، ۱۷۲۵ء کے قریب کی تصویر",
+      "en": "Nawab Bairam Khan, painted c. 1710-40"
+     }
     },
     {
      "clip": "pen_caravan",
@@ -2623,15 +2758,30 @@
      "img": "p16_06"
     },
     {
-     "clip": "pen_night_raid",
+     "search": "Bairam Khan",
+     "file": "Ermordung von Bairam Khan.jpg",
      "at": 7,
-     "img": "p16_07",
+     "img": "r16_15",
+     "note": {
+      "ur": "بیرم خان کی موت، اکبر نامہ",
+      "en": "The death of Bairam Khan, Akbarnama"
+     },
      "on": "قتل"
     },
     {
      "search": "Panipat",
+     "file": "Statue of Hem Chandra Vikramaditya at Panipat.JPG",
      "at": 8,
-     "img": "p16_08"
+     "img": "r16_16",
+     "crop": [
+      0.5,
+      0.21,
+      0.95
+     ],
+     "note": {
+      "ur": "ہیمو کا مجسمہ، پانی پت",
+      "en": "Statue of Hemu, Panipat"
+     }
     },
     {
      "clip": "pen_letter",

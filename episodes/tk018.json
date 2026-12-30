@@ -120,6 +120,17 @@
      "on": "ایک لاکھ"
     },
     {
+     "search": "First Battle of Panipat",
+     "file": "Battle of Panipat (20 April 1526). Baburnama of 1598.jpg",
+     "at": 13,
+     "img": "r01_00",
+     "on": "دوپہر",
+     "note": {
+      "ur": "پانی پت کی جنگ، بابر نامہ، ۱۵۹۸ء",
+      "en": "The Battle of Panipat, Baburnama of 1598"
+     }
+    },
+    {
      "clip": "pen_carts_guns",
      "at": 14,
      "img": "p01_13",
@@ -217,6 +228,17 @@
      "search": "Baburnama",
      "at": 1,
      "img": "p02_00"
+    },
+    {
+     "search": "Baburnama",
+     "file": "\"Emperor Babur Receiving a Visitor\", Folio from a Baburnama (The Book of Babur) MET DP-12601-001.jpg",
+     "at": 1,
+     "img": "r02_01",
+     "on": "کتاب",
+     "note": {
+      "ur": "بابر نامہ کا ایک پرانا ورق",
+      "en": "A page from an old Baburnama"
+     }
     },
     {
      "ink": "historian",
@@ -394,6 +416,17 @@
      }
     },
     {
+     "search": "Babur",
+     "file": "Enthronement of Babur in 1494, at the age of 11. Baburnama of circa 1590. Or. 3714, f. 2v (detail).jpg",
+     "at": 2,
+     "img": "r03_02",
+     "on": "عمر",
+     "note": {
+      "ur": "بابر کی تخت نشینی، بابر نامہ، ۱۵۹۰ء",
+      "en": "Babur becomes king, Baburnama, c. 1590"
+     }
+    },
+    {
      "search": "Timur",
      "at": 3,
      "img": "p03_02"
@@ -415,9 +448,14 @@
      "img": "p03_05"
     },
     {
-     "clip": "pen_fortress_attack",
+     "search": "Samarkand",
+     "file": "Babur’s meeting with Sultan ‘Ali Mirza near the Kohik water, to beleaguer Samarqand (1495-96). Baburnama of 1598.jpg",
      "at": 5,
-     "img": "p03_06",
+     "img": "r03_03",
+     "note": {
+      "ur": "بابر سمرقند کے باہر، بابر نامہ، ۱۵۹۸ء",
+      "en": "Babur outside Samarkand, Baburnama of 1598"
+     },
      "on": "گھیرے"
     },
     {
@@ -545,11 +583,15 @@
      "img": "p04_02"
     },
     {
-     "clip": "pen_retreat",
+     "search": "Muhammad Shaybani",
+     "file": "Battle of Babur with Shaibaq Khan in May 1509. Artist Haydar Kashmiri, Mughal period. First Baburnama, circa 1589.jpg",
      "at": 2,
-     "img": "p04_03",
-     "on": "نکال",
-     "flip": true
+     "img": "r04_04",
+     "note": {
+      "ur": "بابر اور شیبانی خان کی لڑائی، ۱۵۸۹ء کی تصویر",
+      "en": "Babur fights Shaybani Khan, painted c. 1589"
+     },
+     "on": "نکال"
     },
     {
      "map": {
@@ -1058,8 +1100,9 @@
     },
     {
      "search": "Babur",
+     "file": "Babur in 1525, distribution treasures after the occupation of Agra, Baburnama circa 1589 painting.jpg",
      "at": 2,
-     "img": "p07_02"
+     "img": "r07_05"
     },
     {
      "clip": "pen_battle",
@@ -1232,9 +1275,14 @@
      "img": "p08_02"
     },
     {
-     "clip": "pen_landing",
+     "search": "Baburnama",
+     "file": "Babur, crossing the River Saun, Baburnama, National Museum, New Delhi. Dated 1598.jpg",
      "at": 3,
-     "img": "p08_03",
+     "img": "r08_06",
+     "note": {
+      "ur": "بابر ایک دریا پار کرتے ہوئے، بابر نامہ، ۱۵۹۸ء",
+      "en": "Babur crossing a river, Baburnama of 1598"
+     },
      "on": "بارہ"
     },
     {
@@ -1263,9 +1311,14 @@
      "img": "p08_07"
     },
     {
-     "clip": "pen_cavalry",
+     "search": "Humayun",
+     "file": "Humayun defeating the army of Hamid Khan Lodhi, 1598 CE, Baburnama, National Museum Collection.jpg",
      "at": 6,
-     "img": "p08_08",
+     "img": "r08_07",
+     "note": {
+      "ur": "ہمایوں کی پہلی جنگ، بابر نامہ، ۱۵۹۸ء",
+      "en": "Humayun's first battle, Baburnama of 1598"
+     },
      "on": "پہلی"
     },
     {
@@ -1940,9 +1993,15 @@
      "img": "p12_03"
     },
     {
-     "clip": "pen_cavalry",
+     "search": "First Battle of Panipat",
+     "file": "Vaki'at-i Baburi - The Battle of Panipat (1526) by Deo Gujarati.jpg",
      "at": 4,
-     "img": "p12_04"
+     "img": "r12_08",
+     "crop": [
+      0.5,
+      0.3,
+      0.8
+     ]
     },
     {
      "clip": "pen_carts_guns",
@@ -1951,9 +2010,15 @@
      "from": 2
     },
     {
-     "clip": "pen_big_army",
+     "search": "First Battle of Panipat",
+     "file": "Battle of Panipat (20 April 1526). Baburnama of 1598.jpg",
      "at": 6,
-     "img": "p12_06"
+     "img": "r12_09",
+     "crop": [
+      0.27,
+      0.72,
+      0.48
+     ]
     },
     {
      "clip": "pen_battle_plan",
@@ -2106,6 +2171,22 @@
      "img": "p13_04"
     },
     {
+     "search": "First Battle of Panipat",
+     "file": "Vaki'at-i Baburi - The Battle of Panipat (1526) by Deo Gujarati.jpg",
+     "at": 5,
+     "img": "r13_10",
+     "on": "پیچھے",
+     "crop": [
+      0.5,
+      0.5,
+      0.85
+     ],
+     "note": {
+      "ur": "پانی پت، مصور دیو گجراتی، تقریباً ۱۵۹۰ء",
+      "en": "Panipat, painted by Deo Gujarati, c. 1590"
+     }
+    },
+    {
      "clip": "pen_cannon_fire",
      "at": 6,
      "img": "p13_05"
@@ -2163,9 +2244,15 @@
      "from": 4
     },
     {
-     "clip": "pen_battle",
+     "search": "First Battle of Panipat",
+     "file": "Battle of Panipat (20 April 1526). Baburnama of 1598.jpg",
      "at": 10,
-     "img": "p13_12",
+     "img": "r13_11",
+     "crop": [
+      0.74,
+      0.74,
+      0.46
+     ],
      "on": "گھیرے"
     },
     {
@@ -2285,12 +2372,13 @@
      "img": "p14_02"
     },
     {
-     "clip": "pen_kingdom_falls",
+     "search": "First Battle of Panipat",
+     "file": "The battle of Panipat and the death of Sultan Ibrāhīm, the last of the Lōdī Sultans of Delhi.jpg",
      "at": 3,
-     "img": "p14_03",
-     "label": {
-      "ur": "وہ بھاگا نہیں تھا",
-      "en": "He had not run away"
+     "img": "r14_12",
+     "note": {
+      "ur": "سلطان ابراہیم کی موت، پرانی مغل تصویر",
+      "en": "The death of Sultan Ibrahim, old Mughal painting"
      }
     },
     {
@@ -2303,6 +2391,17 @@
      "search": "Gwalior Fort",
      "at": 5,
      "img": "p14_05"
+    },
+    {
+     "search": "Gwalior Fort",
+     "file": "Babur inspects the palaces of Mai Singh and Bikramajit (p. 478a). Baburnama of 1590. British Library Or. 3714.jpg",
+     "at": 5,
+     "img": "r14_13",
+     "on": "ابراہیم",
+     "note": {
+      "ur": "بکرماجیت کے محل، گوالیار، بابر نامہ، ۱۵۹۰ء",
+      "en": "Bikramajit's palaces at Gwalior, Baburnama of 1590"
+     }
     },
     {
      "clip": "pen_armies_face",
@@ -2479,6 +2578,17 @@
      "at": 8,
      "img": "p15_08",
      "draw": 1.3
+    },
+    {
+     "search": "Baburnama",
+     "file": "Babur in 1525, distribution treasures after the occupation of Agra, detached folio from a copy of the Baburnama, by Ramdas, about 1590, Mughal. Museum no. IM.275-1913. Victoria and Albert Museum,.jpg",
+     "at": 8,
+     "img": "r15_14",
+     "on": "حصہ",
+     "note": {
+      "ur": "بابر آگرہ کا خزانہ بانٹ رہا ہے، ۱۵۹۰ء کی تصویر",
+      "en": "Babur gives away the treasure of Agra, c. 1590"
+     }
     },
     {
      "clip": "pen_caravan",
@@ -2680,11 +2790,15 @@
      "img": "p16_11"
     },
     {
-     "clip": "pen_babur_garden",
+     "search": "Gardens of Babur",
+     "file": "Babur supervising the laying out of the Garden of Fidelity-right-large.jpg",
      "at": 10,
-     "img": "p16_12",
-     "on": "کابل",
-     "from": 5
+     "img": "r16_15",
+     "note": {
+      "ur": "بابر اپنا باغ بنوا رہا ہے، تقریباً ۱۵۹۰ء",
+      "en": "Babur laying out a garden, c. 1590"
+     },
+     "on": "کابل"
     }
    ],
    "mood": "calm",
@@ -2951,6 +3065,17 @@
      "img": "p18_00"
     },
     {
+     "search": "Panipat",
+     "file": "Kabuli Bagh Mosque inside enclosure wall.JPG",
+     "at": 1,
+     "img": "r18_16",
+     "on": "بدلا",
+     "note": {
+      "ur": "کابلی باغ مسجد، پانی پت",
+      "en": "Kabuli Bagh Mosque, built by Babur at Panipat"
+     }
+    },
+    {
      "search": "Mughal Empire",
      "at": 2,
      "img": "p18_01"
@@ -2988,6 +3113,17 @@
      "clip": "pen_lodi_tomb",
      "at": 6,
      "img": "p18_07"
+    },
+    {
+     "search": "Panipat",
+     "file": "Ibrahim Lodhi's Tomb.jpg",
+     "at": 6,
+     "img": "r18_17",
+     "on": "پانی پت",
+     "note": {
+      "ur": "ابراہیم لودھی کی قبر، پانی پت",
+      "en": "The grave of Ibrahim Lodi, Panipat"
+     }
     },
     {
      "search": "Bu Ali Shah Qalandar",

@@ -65,6 +65,20 @@ def lowerthird_png(name_en, name_ur, role_en, role_ur, years, dst):
     img.save(dst)
 
 
+def note_png(ur, en, dst):
+    """small paper strip at the bottom left: what this old painting or photo is, and its year"""
+    import v2
+    W, H = v2.W, v2.H
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img); fu, fe = v2.urdu(38), v2.latin(27, False); ur = (ur or "").replace(" ", "  ")
+    wu = v2.tlen(d, ur, fu, True) if ur else 0; we = v2.tlen(d, en, fe) if en else 0
+    w = int(max(wu, we) + 74); x0, h = 60, (78 if ur else 0) + (46 if en else 0) + 14; y0 = H - 58 - h
+    d.rectangle([x0 + 5, y0 + 6, x0 + w + 5, y0 + h + 6], fill=(40, 26, 16, 90))
+    d.rectangle([x0, y0, x0 + w, y0 + h], fill=(243, 232, 208, 240)); d.rectangle([x0, y0, x0 + 9, y0 + h], fill=(146, 34, 28, 255))
+    if ur: v2.draw_at(d, ur, fu, x0 + w - 28 - wu, y0 + 4, (36, 24, 22, 255), True, stroke=0)
+    if en: d.text((x0 + 34, y0 + h - 44), en, font=fe, fill=(120, 40, 30, 255))
+    img.save(dst)
+
+
 # ----------------------------------------------------------------------------- locator inset
 def locator_png(name_en, name_ur, lat, lon, half, dst, pw=560, ph=350):
     import v2, mapanim

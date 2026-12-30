@@ -549,8 +549,31 @@ def norm_shots(si, sc):
     return out
 
 
-def cover2x(src, dst, w=W, h=H):
+def settle(shots, b, total, fps=None, good=2.3, low=1.5):
+    """pen style: no picture may flash by. A picture shorter than 'good' seconds starts a little earlier / ends a little later;
+    if it still has less than 'low' seconds, the least important picture at that moment is left out (famous real pictures stay)."""
+    fps = fps or FPS; S, B, O = list(shots), [int(x) for x in b], [int(x) for x in b]; M, LOW, E, L = int(good * fps), int(low * fps), int(1.2 * fps), int(.9 * fps)
+    ln = lambda k: (B[k + 1] if k + 1 < len(B) else total) - B[k]
+    rank = lambda s: 3 if s.get("file") else 2 if s.get("map") or s.get("search") or s.get("label") else 1
+    for _ in range(3 * len(S)):
+        for k in range(len(S)):
+            if k and ln(k) < M: B[k] -= max(0, min(M - ln(k), ln(k - 1) - M, B[k] - (O[k] - E)))
+            if k + 1 < len(S) and ln(k) < M: B[k + 1] += max(0, min(M - ln(k), ln(k + 1) - M, O[k + 1] + L - B[k + 1]))
+        short = [k for k in range(len(S)) if ln(k) < LOW]
+        if not short or len(S) < 2: break
+        k = min(short, key=ln); j = min([j for j in (k, k - 1, k + 1) if 0 <= j < len(S) and (j == k or ln(j) < 2 * M)], key=lambda j: (rank(S[j]), abs(j - k), ln(j)))
+        if j == 0 or j == k - 1: B[j + 1] = B[j]                  # the next picture takes over its time
+        for x in (S, B, O): del x[j]
+    return S, B
+
+
+def cover2x(src, dst, w=W, h=H, crop=None):
     im = Image.open(src).convert("RGB"); tw, th = w * 2, h * 2
+    if crop:                                            # "crop": [middle x, middle y, width] (parts of the picture, 0-1): show one detail of a big painting, full screen
+        cx, cy, cw = crop; bw = im.width * cw; bh = bw * h / w
+        if bh > im.height: bh = im.height; bw = bh * w / h
+        x0 = min(max(cx * im.width - bw / 2, 0), im.width - bw); y0 = min(max(cy * im.height - bh / 2, 0), im.height - bh)
+        im = im.crop((int(x0), int(y0), int(x0 + bw), int(y0 + bh)))
     if w > h and im.height > im.width * 0.95:          # tall picture (a mask, a statue, a portrait): show ALL of it over a soft blurred copy
         bg = im.resize((tw, int(im.height * tw / im.width) + 1), Image.BILINEAR)
         t = (bg.height - th) // 2; bg = bg.crop((0, t, tw, t + th)).filter(ImageFilter.GaussianBlur(60))
@@ -671,7 +694,7 @@ def _get_via_ip(url, timeout=60):
     if not ip: raise OSError("backup DNS also failed for " + host)
     curl = shutil.which("curl") or shutil.which("curl.exe")
     if curl:
-        r = subprocess.run([curl, "-L", "-f", "-s", "-S", "--retry", "2", "--resolve", f"{host}:443:{ip}", "-A", UA, url], capture_output=True)
+        r = subprocess.run([curl, "-L", "-f", "-s", "-S", "--retry", "5", "--resolve", f"{host}:443:{ip}", "-A", UA, url], capture_output=True)
         if r.returncode == 0 and r.stdout: return r.stdout
     ctx = ssl.create_default_context()
 
@@ -690,7 +713,7 @@ def _get_via_ip(url, timeout=60):
 def _http_get(url, timeout=60):
     curl = shutil.which("curl") or shutil.which("curl.exe")
     if curl:
-        r = subprocess.run([curl, "-L", "-f", "-s", "-S", "--retry", "2", "-A", UA, url], capture_output=True)
+        r = subprocess.run([curl, "-L", "-f", "-s", "-S", "--retry", "5", "-A", UA, url], capture_output=True)
         if r.returncode == 0 and r.stdout: return r.stdout
     import urllib.request, ssl
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -1515,6 +1538,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                 j_ = min(max(s_["at"], 1), len(st)) - 1; return st[j_] + word_at(sc, s_) * max(0.0, en_[j_ + 1] - st[j_])
             b = [0 if k == 0 or not st else int(round(when(s) * FPS)) for k, s in enumerate(shots)]
             b = [min(x, body_fr - 2 * XF) for x in b]
+            if data.get("style") == "pen": shots, b = settle(shots, b, body_fr)
             vis = np.array([b[k + 1] - b[k] if k + 1 < len(b) else body_fr - b[k] for k in range(len(b))], int)
             vis = np.maximum(vis, 2 * XF); vis[-1] += body_fr - vis.sum()
             if vis[-1] < 2 * XF:                                        # sentences too close together: share the time equally instead
@@ -1553,7 +1577,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             if pic and data.get("style") == "pen" and s.get("pen") is not False and not s.get("_again") and fr >= 2.4 * FPS:      # pen style: the pen draws the real picture first, then it turns into the picture
                 try:
                     import ink
-                    cover2x(pic, c2); clip = sdir / f"shot{k}.mp4"; ink.later(ink.photo_or_plain, c2, fr, clip, sdir / f"pn{k}", shot_no); clips.append(clip); continue
+                    cover2x(pic, c2, crop=s.get("crop")); clip = sdir / f"shot{k}.mp4"; ink.later(ink.photo_or_plain, c2, fr, clip, sdir / f"pn{k}", shot_no); clips.append(clip); continue
                 except Exception as e: log(f"    (pen drawing of the picture failed: {e} - normal picture used)")
             if pic and SKETCH_ON and i <= 4 and not sketched[0] and s.get("sketch") is not False:   # the main person of the video: pencil sketch
                 pe = overlays.person_for(s.get("search"))
@@ -1562,7 +1586,7 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
                         clip = sdir / f"shot{k}.mp4"; overlays.sketch_clip(pic, fr, clip, sdir / f"sk{k}", FPS)
                         clips.append(clip); sketched[0] = True; continue
                     except Exception as e: log(f"    (pencil sketch failed: {e} - normal picture used)")
-            if pic: cover2x(pic, c2)
+            if pic: cover2x(pic, c2, crop=s.get("crop"))
             else:
                 bgp = sdir / f"shot{k}_bg.jpg"; card_bg(bgp, seed=shot_no, warm=(shot_no % 2 == 0))
                 base = Image.open(bgp).convert("RGBA"); txt = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -1586,6 +1610,8 @@ def render_episode(ep, data, work, out_video, out_dir, rec_dir=None, only=None, 
             for k, s in enumerate(shots):
                 if not s.get("search") or s.get("_again"): continue
                 ta, tb = float(t0s[k]), float(t0s[k + 1])
+                if s.get("note") and find_pic(ep, s["stem"]):              # what this old painting / photo is, and from which year
+                    np_ = sdir / f"note{k}.png"; overlays.note_png(s["note"].get("ur", ""), s["note"].get("en", ""), np_); ov.append((str(np_), ta + 0.6, max(tb, ta + 2.2), True))
                 try:
                     pe = overlays.person_for(s["search"]); pl = None if pe else overlays.place_for(s["search"])
                     if pe and s["search"].lower() not in seen_people:
