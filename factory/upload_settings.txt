@@ -7,3 +7,5 @@ days_between_episodes=1
 first_day_offset=0
 # Only for the video named here: the long video and Short 1 go public at once, the other Shorts at these times (the last 5 are spare, only used if it is run late).
 now_tk016=2026-12-29 20:30, 2026-12-29 22:30, 2026-12-30 10:00, 2026-12-30 14:00, 2026-12-30 18:00, 2026-12-30 22:00, 2026-12-31 10:00, 2026-12-31 14:00, 2026-12-31 18:00, 2026-12-31 21:00, 2027-01-01 10:00, 2027-01-01 14:00, 2027-01-01 18:00, 2027-01-01 21:00
+# Only for the video named here: first time = the long video, then its Shorts in order, 3 a day (the last 5 are spare, only used if it is run late).
+plan_tk017=2026-12-31 07:00, 2027-01-01 11:00, 2027-01-01 16:00, 2027-01-01 21:00, 2027-01-02 11:00, 2027-01-02 16:00, 2027-01-02 21:00, 2027-01-03 11:00, 2027-01-03 16:00, 2027-01-03 21:00, 2027-01-04 11:00, 2027-01-04 16:00, 2027-01-04 21:00, 2027-01-05 11:00, 2027-01-05 16:00, 2027-01-05 21:00

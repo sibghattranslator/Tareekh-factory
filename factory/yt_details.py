@@ -317,6 +317,24 @@ def quick_times(found, ep, times):
     for t, x in zip(wait, free): t["when"] = x
 
 
+def fixed_times(found, ep, times):
+    """'plan_tkNNN=2026-12-31 07:00, 2027-01-01 11:00, ...' in upload_settings.txt: the first time is the long video, the others are its Shorts
+    in order. A time that has already passed: the long video goes out at once, the Shorts take the next times. Running it again changes nothing."""
+    now = dt.datetime.now(); slots = [Y.parse_when(x) for x in times.split(",") if x.strip()]
+    mine = [(v, t) for v, t in found if t["ep"] == ep and v["status"]["privacyStatus"] != "public"]
+    for v, t in found:
+        if t["ep"] == ep: t["when"] = now                                             # already out: untouched
+    soon = now + dt.timedelta(minutes=12)
+    for v, t in mine:
+        if t["kind"] != "long": continue
+        if slots[0] > soon or (is_future(v) and pub_local(v) == slots[0]): t["when"] = slots[0]
+        else: t["now"] = True
+    wait = [(v, t) for v, t in mine if t["kind"] == "short"]; has = {pub_local(v) for v, t in wait if is_future(v)}
+    free = [x for x in slots[1:] if x > soon or (x > now and x in has)]
+    while len(free) < len(wait): free.append(max(free + slots + [now]) + dt.timedelta(hours=4))
+    for (v, t), x in zip(wait, free): t["when"] = x
+
+
 def quick_plan(found, ep, per_day, live, earliest):
     """'now_tkNNN=5' in upload_settings.txt: the long video goes out at once, its Shorts 5 a day from the next day (10:00 to 22:00).
     Shorts that already have a date keep it once the long video is out, so running it again changes nothing."""
@@ -431,9 +449,10 @@ def main():
     day = dt.date.today() + dt.timedelta(days=int(st["first_day_offset"]))
     slot = {}
     live = {t["ep"] for v, t in found if t["kind"] == "long" and v["status"]["privacyStatus"] == "public"}
-    quick = [e for e in queued if st.get("now_" + e)]                                 # video out now, Shorts in the next days (upload_settings.txt)
+    quick = [e for e in queued if st.get("now_" + e) or st.get("plan_" + e)]   # video out now or at a fixed time, Shorts in the next days (upload_settings.txt)
     for ep in quick:
-        if ":" in st["now_" + ep]: quick_times(found, ep, st["now_" + ep])
+        if st.get("plan_" + ep): fixed_times(found, ep, st["plan_" + ep])
+        elif ":" in st["now_" + ep]: quick_times(found, ep, st["now_" + ep])
         else: quick_plan(found, ep, int(st["now_" + ep]), live, earliest)
     queued = [e for e in queued if e not in quick]
     rest = {t["ep"] for v, t in found if t.get("many")} & live & set(queued)          # video is out, only its extra Shorts wait: they keep their dates and take no new day
